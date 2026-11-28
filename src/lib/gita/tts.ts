@@ -13,6 +13,8 @@ export interface SpeakOptions {
   pitch?: number;
   gender?: VoiceGender;
   voiceURI?: string;
+  /** Word-boundary callback for line-synced highlighting. May not fire on every platform. */
+  onBoundary?: (charIndex: number) => void;
 }
 
 const LANG_CODE: Record<SpeechLang, string> = {
@@ -95,6 +97,11 @@ export function speak(text: string, lang: SpeechLang, options: SpeakOptions = {}
     if (voice) utterance.voice = voice;
     utterance.onend = () => resolve();
     utterance.onerror = () => resolve();
+    if (options.onBoundary) {
+      utterance.onboundary = (event: SpeechSynthesisEvent) => {
+        if (typeof event.charIndex === "number") options.onBoundary?.(event.charIndex);
+      };
+    }
     currentUtterance = utterance;
     window.speechSynthesis.speak(utterance);
   });

@@ -92,7 +92,11 @@
         "akelapan feel ho raha hai",
         "koi saath nahi hai",
         "apne aap se dosti karna hai",
-        "khud ka sahara khud lena hai"
+        "khud ka sahara khud lena hai",
+        "doston ne group se nikal diya",
+        "apni pehchan nahi hai",
+        "koi meri value nahi karta",
+        "khud ko akela sambhalna hai"
       ],
       "example_hi": "एक ही समय पर मन कहता है “आज छोड़ दो, कल करेंगे” और दूसरी ओर “तुम कर सकते हो”। दोनों आवाज़ें भीतर हैं; जिसे हम पोषण देते हैं, वही मित्र बन जाता है।",
       "action_step_hi": "आज एक छोटा वादा खुद से करें (5 मिनट की सैर/पढ़ाई) और उसे निभाएँ — इससे मन धीरे-धीरे साथी बनता है।",
@@ -102,7 +106,95 @@
       ],
       "source_note": "श्रीमद्भगवद्गीता 6.5 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
       "example_en": "At the same moment the mind says “leave it today, do it tomorrow” and also “you can do it”. Both voices live inside you; the one you feed becomes your friend.",
-      "action_step_en": "Make one small promise to yourself today (a five-minute walk or study session) and keep it — this is how the mind slowly becomes an ally."
+      "action_step_en": "Make one small promise to yourself today (a five-minute walk or study session) and keep it — this is how the mind slowly becomes an ally.",
+      "scene": {
+        "template": "contrast",
+        "mood": "wisdom",
+        "cast": [],
+        "props": [
+          "diya"
+        ],
+        "beats": [
+          {
+            "at": 0,
+            "do": "fadeIn",
+            "target": "sky",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 0.3,
+            "do": "fadeIn",
+            "target": "moon",
+            "duration": 1.2,
+            "ease": "ease-out"
+          },
+          {
+            "at": 0.5,
+            "do": "fadeIn",
+            "target": "ground",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.2,
+            "do": "fadeIn",
+            "target": "dark-half",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.5,
+            "do": "fadeIn",
+            "target": "light-half",
+            "duration": 1.6,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.8,
+            "do": "reveal",
+            "target": "line-0",
+            "duration": 0.9,
+            "ease": "ease-out"
+          },
+          {
+            "at": 2.6,
+            "do": "fadeIn",
+            "target": "motif-0",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 3,
+            "do": "glow",
+            "target": "motif-0",
+            "value": 1.45,
+            "duration": 2
+          },
+          {
+            "at": 3.2,
+            "do": "reveal",
+            "target": "line-1",
+            "duration": 0.9,
+            "ease": "ease-out"
+          },
+          {
+            "at": 3.8,
+            "do": "particles",
+            "target": "particles",
+            "value": 14,
+            "duration": 2.2
+          },
+          {
+            "at": 4.8,
+            "do": "camera.zoom",
+            "target": "stage",
+            "value": 1.06,
+            "duration": 2.2,
+            "ease": "ease-in-out"
+          }
+        ]
+      }
     },
     {
       "id": "6.35",

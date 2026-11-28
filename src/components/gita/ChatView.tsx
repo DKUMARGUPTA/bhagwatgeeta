@@ -29,6 +29,7 @@ import {
 } from "@/lib/gita/composer";
 import { cancelSpeech, isSpeechSupported, speak } from "@/lib/gita/tts";
 import { registerChatSend } from "@/lib/gita/chatBridge";
+import { polishAnswer } from "@/lib/gita/aiPolish";
 import { UI, useT } from "@/lib/gita/strings";
 import { useGitaStore } from "@/lib/gita/store";
 import { verseRef } from "@/lib/gita/text";
@@ -40,6 +41,7 @@ interface ChatEntry {
   role: "user" | "assistant";
   text?: string;
   message?: ComposedMessage;
+  aiPolished?: boolean;
 }
 
 function entryId(): string {
@@ -49,15 +51,19 @@ function entryId(): string {
 export function ChatView({
   active,
   onOpenVerse,
+  onOpenAnimate,
 }: {
   active: boolean;
   onOpenVerse: (id: string) => void;
+  onOpenAnimate?: (id: string) => void;
 }) {
   const { ready, aux, search, stories, verses } = useContent();
   const { lang, t } = useT();
   const ttsRate = useGitaStore((s) => s.ttsRate);
   const ttsGender = useGitaStore((s) => s.ttsGender);
   const toggleBookmark = useGitaStore((s) => s.toggleBookmark);
+  const aiPolish = useGitaStore((s) => s.aiPolish);
+  const aiKey = useGitaStore((s) => s.aiKey);
 
   const [entries, setEntries] = useState<ChatEntry[]>([]);
   const [input, setInput] = useState("");
@@ -75,6 +81,10 @@ export function ChatView({
   searchRef.current = search;
   const storiesRef = useRef(stories);
   storiesRef.current = stories;
+  const aiPolishRef = useRef(aiPolish);
+  aiPolishRef.current = aiPolish;
+  const aiKeyRef = useRef(aiKey);
+  aiKeyRef.current = aiKey;
 
   const canCompose = ready && Boolean(aux) && Boolean(search);
 
@@ -105,7 +115,23 @@ export function ChatView({
           domain: composed.meta.domain,
           lastQuery: text,
         };
-        setEntries((prev) => [...prev, { id: composed.id, role: "assistant", message: composed }]);
+
+        let finalMessage = composed;
+        let aiPolished = false;
+        if (aiPolishRef.current && aiKeyRef.current) {
+          const outcome = await polishAnswer(composed.blocks, {
+            key: aiKeyRef.current,
+            lang: langRef.current,
+          });
+          if (outcome.polished) {
+            finalMessage = { ...composed, blocks: outcome.blocks };
+            aiPolished = true;
+          }
+        }
+        setEntries((prev) => [
+          ...prev,
+          { id: composed.id, role: "assistant", message: finalMessage, aiPolished },
+        ]);
       } catch {
         setEntries((prev) => [
           ...prev,
@@ -191,7 +217,11 @@ export function ChatView({
         break;
       }
       case "animate":
-        toast.info(t(UI.chat.followupsAnimation));
+        if (verse && onOpenAnimate) {
+          onOpenAnimate(verse.id);
+        } else {
+          toast.info(t(UI.chat.followupsAnimation));
+        }
         break;
       case "open":
         onOpenVerse(action.verseId);
@@ -282,6 +312,7 @@ export function ChatView({
                 speakingId={speakingId}
                 onChip={(chip) => handleChip(chip.action, chipVerse(chip))}
                 onOpenVerse={onOpenVerse}
+                onAnimate={onOpenAnimate}
               />
             ))}
 
@@ -369,12 +400,14 @@ function MessageBubble({
   speakingId,
   onChip,
   onOpenVerse,
+  onAnimate,
 }: {
   entry: ChatEntry;
   lang: "hi" | "en";
   speakingId: string | null;
   onChip: (chip: Chip) => void;
   onOpenVerse: (id: string) => void;
+  onAnimate?: (id: string) => void;
 }) {
   const { t } = useT();
 
@@ -405,6 +438,12 @@ function MessageBubble({
     <div className="flex items-start gap-2.5">
       <AssistantAvatar />
       <div className="min-w-0 flex-1 space-y-3">
+        {entry.aiPolished && (
+          <p className="inline-flex items-center gap-1.5 rounded-full bg-muted px-2.5 py-1 text-[10px] font-medium text-muted-foreground">
+            <Sparkles className="h-3 w-3 text-saffron" />
+            {lang === "hi" ? "AI पॉलिश लागू — श्लोक अपरिवर्तित" : "AI polish applied — verses untouched"}
+          </p>
+        )}
         {message.blocks.map((block, i) => (
           <BlockRenderer
             key={`${message.id}-${i}`}
@@ -416,6 +455,7 @@ function MessageBubble({
               if (verse) onChip({ id: `l-${verse.id}`, label: "", action: { type: "listen", verseId: verse.id } });
             }}
             onOpenVerse={onOpenVerse}
+            onAnimate={onAnimate}
           />
         ))}
 
@@ -477,12 +517,14 @@ function BlockRenderer({
   speakingId,
   onListen,
   onOpenVerse,
+  onAnimate,
 }: {
   block: ChatBlock;
   lang: "hi" | "en";
   speakingId: string | null;
   onListen: () => void;
   onOpenVerse: (id: string) => void;
+  onAnimate?: (id: string) => void;
 }) {
   const { t } = useT();
 
@@ -513,6 +555,7 @@ function BlockRenderer({
           compact
           showContext={false}
           onOpen={onOpenVerse}
+          onAnimate={onAnimate}
           className="shadow-none"
         />
       );
@@ -529,6 +572,7 @@ function BlockRenderer({
             showContext={false}
             initialWords
             onOpen={onOpenVerse}
+            onAnimate={onAnimate}
             className="shadow-none"
           />
         </div>

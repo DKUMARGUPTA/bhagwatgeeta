@@ -35,6 +35,8 @@ export interface SearchOptions {
   extraTokens?: string[];
   /** Emotion aliases — excluded from BM25 and handled by the boost. */
   emotionTokens?: string[];
+  /** Allow vocabulary prefix matching (keyword search screens only). */
+  prefixExpansion?: boolean;
   /** Require at least one matching token (default true). */
   requireMatch?: boolean;
 }
@@ -161,17 +163,19 @@ export class VerseSearchIndex {
     const emotionTokens = options.emotionTokens ?? [];
     const topicTokens = (options.extraTokens ?? []).filter(Boolean);
     const rawTokens = tokenize(normalizeText(query));
-    // Prefix fallback: "karm" should also reach "karma".
+    // Prefix fallback for keyword search screens: "karm" should reach "karma".
     const expanded = new Set(rawTokens);
-    for (const token of rawTokens) {
-      if (token.length < 3) continue;
-      let added = 0;
-      for (const word of this.vocab) {
-        if (word === token) continue;
-        if (word.startsWith(token) && word.length <= token.length + 3) {
-          expanded.add(word);
-          added += 1;
-          if (added >= 2) break;
+    if (options.prefixExpansion) {
+      for (const token of rawTokens) {
+        if (token.length < 3) continue;
+        let added = 0;
+        for (const word of this.vocab) {
+          if (word === token) continue;
+          if (word.startsWith(token) && word.length <= token.length + 3) {
+            expanded.add(word);
+            added += 1;
+            if (added >= 2) break;
+          }
         }
       }
     }

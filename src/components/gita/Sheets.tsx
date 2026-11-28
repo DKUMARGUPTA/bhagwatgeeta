@@ -19,9 +19,11 @@ import type { GitaStory } from "@/lib/gita/types";
 export function VerseSheet({
   verseId,
   onClose,
+  onOpenVerse,
 }: {
   verseId: string | null;
   onClose: () => void;
+  onOpenVerse?: (id: string) => void;
 }) {
   const { verses, index } = useContent();
   const { lang, t } = useT();
@@ -65,13 +67,14 @@ export function VerseSheet({
                   </p>
                   <div className="flex flex-wrap gap-2">
                     {related.map((v) => (
-                      <Badge
+                      <button
                         key={v.id}
-                        variant="outline"
-                        className="h-8 rounded-full border-border px-3 text-[11px] font-normal text-foreground"
+                        type="button"
+                        onClick={() => (onOpenVerse ? onOpenVerse(v.id) : undefined)}
+                        className="rounded-full border border-border px-3 py-1.5 text-[11px] font-normal text-foreground transition-colors hover:border-saffron/50 hover:bg-saffron/10"
                       >
                         {verseRef(v, lang)}
-                      </Badge>
+                      </button>
                     ))}
                   </div>
                 </div>

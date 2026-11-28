@@ -119,7 +119,96 @@
       ],
       "source_note": "श्रीमद्भगवद्गीता 11.32 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
       "example_en": "When a person feels time slipping away, they either freeze or run a pointless race. This verse reminds us that time belongs to everyone — our work is to act within it, not out of fear of it.",
-      "action_step_en": "Choose the task you have been putting off and take the first ten-minute step today."
+      "action_step_en": "Choose the task you have been putting off and take the first ten-minute step today.",
+      "scene": {
+        "template": "expansion",
+        "mood": "time",
+        "cast": [],
+        "props": [
+          "wheel"
+        ],
+        "beats": [
+          {
+            "at": 0,
+            "do": "fadeIn",
+            "target": "sky",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 0.3,
+            "do": "fadeIn",
+            "target": "moon",
+            "duration": 1.2,
+            "ease": "ease-out"
+          },
+          {
+            "at": 0.5,
+            "do": "fadeIn",
+            "target": "ground",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.2,
+            "do": "fadeIn",
+            "target": "silhouette",
+            "duration": 1.2,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.6,
+            "do": "reveal",
+            "target": "line-0",
+            "duration": 0.9,
+            "ease": "ease-out"
+          },
+          {
+            "at": 2.2,
+            "do": "scale",
+            "target": "silhouette",
+            "value": 1.55,
+            "duration": 3,
+            "ease": "ease-in-out"
+          },
+          {
+            "at": 2.6,
+            "do": "fadeIn",
+            "target": "cosmos",
+            "duration": 2.2,
+            "ease": "ease-out"
+          },
+          {
+            "at": 3.2,
+            "do": "particles",
+            "target": "particles",
+            "value": 30,
+            "duration": 2.8
+          },
+          {
+            "at": 3.6,
+            "do": "reveal",
+            "target": "line-1",
+            "duration": 0.9,
+            "ease": "ease-out"
+          },
+          {
+            "at": 4.4,
+            "do": "fadeIn",
+            "target": "motif-0",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 4.8,
+            "do": "camera.zoom",
+            "target": "stage",
+            "value": 1.07,
+            "duration": 2.4,
+            "ease": "ease-in-out"
+          }
+        ]
+      }
     }
   ]
 }

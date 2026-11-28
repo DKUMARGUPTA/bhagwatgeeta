@@ -187,32 +187,32 @@
   },
   "files": {
     "ch02.json": {
-      "sha256": "0d0c95806181d92461ecf34d649b7398c430a2b97676b2eac8a39e6b4068cf73",
-      "bytes": 24702
+      "sha256": "27280fb3582bcbaf64f38f2d635bae0d316380ec5f5288a49ab053de59fadea4",
+      "bytes": 37526
     },
     "ch03.json": {
-      "sha256": "486a07b3e60657dd918e6f24c45de415047bb39c293e196bc47d8a9319758c80",
-      "bytes": 5722
+      "sha256": "66a5ada6e2e3fb4042f3b6367df5bee58bf8009f7690dbb20911510442856a8c",
+      "bytes": 6159
     },
     "ch04.json": {
-      "sha256": "b9af301b59f6883c3d0278534344e0e41e539e54ba198167e1823d9ae92b8da0",
-      "bytes": 5198
+      "sha256": "c8cd17475a620cce0059b5286a503dd8e950dd24b43d2b163dc2503d1d316746",
+      "bytes": 7274
     },
     "ch06.json": {
-      "sha256": "4600efce883785c0f3df0f445be893167f066cf8c75760a737d06ea4f82217b9",
-      "bytes": 9756
+      "sha256": "c1adbcc767417d5c9fe742384714f142fa04882a0b0dc915dd4374200aa26f79",
+      "bytes": 11949
     },
     "ch09.json": {
-      "sha256": "3ef8d1d18b446720d160ebcde4fa78feb1293ab6e7444ec2b082f94f9716d52b",
-      "bytes": 5197
+      "sha256": "b5426c2b2f5401e1fe5fddf29306ef0d478eaffdc87b63b3b4cae10683e1c4ca",
+      "bytes": 5433
     },
     "ch11.json": {
-      "sha256": "0b1fcbd3845db501795ab92a4ec22d7f3e9da1e636a9fbc26ef4ad6a63655d7c",
-      "bytes": 6092
+      "sha256": "d89b69942af931b57c54af88d50d3bf7dedd67b80ad3e3907cbbdaeaf6127f07",
+      "bytes": 8175
     },
     "ch18.json": {
-      "sha256": "3a1363843c89e616b756d50e54a302b391e63511d63e88d9ea89ba0a54b2eaea",
-      "bytes": 5222
+      "sha256": "21d2890265e9cf9aa1e11f78978af2686a9c09b2f70ed0fe34856f2f5152018d",
+      "bytes": 5438
     },
     "motifs.json": {
       "sha256": "bab99cead02d7ab10c2fd96950a2c8ed4b02e63a04326f0e52fd20d21d42d747",
@@ -223,8 +223,8 @@
       "bytes": 10276
     },
     "synonyms.json": {
-      "sha256": "1313b3c635f8cf50a6f86907faf58ba4ae52016b7220d9bf6be8080caf4aa860",
-      "bytes": 20368
+      "sha256": "a2bcfdd1f93078002f688033453fd82b8a1459c58190ac4b0e03e24adc339594",
+      "bytes": 26055
     },
     "templates.json": {
       "sha256": "e470a32d2b31161dec294080ffff85d0c6d689db5bbd54a6b68a67613d53963a",

@@ -2,17 +2,21 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { useTheme } from "next-themes";
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
+import { Button } from "@/components/ui/button";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
 import { ContentProvider } from "./ContentProvider";
 import { HomeView } from "./HomeView";
 import { ChatView } from "./ChatView";
 import { ReadView } from "./ReadView";
+import { AnimateView } from "./AnimateView";
 import { StoriesView } from "./StoriesView";
 import { SavedView } from "./SavedView";
 import { SettingsView } from "./SettingsView";
 import { VerseSheet, StorySheet } from "./Sheets";
+import { ScenePlayerById } from "./anim/ScenePlayer";
 import type { View } from "./BottomNav";
 import { FONT_SCALE_PX, useGitaStore } from "@/lib/gita/store";
 import { requestChatSend } from "@/lib/gita/chatBridge";
@@ -25,6 +29,8 @@ export function GitaApp() {
   const [detailId, setDetailId] = useState<string | null>(null);
   const [detailStory, setDetailStory] = useState<GitaStory | null>(null);
   const [readChapter, setReadChapter] = useState<number | null>(null);
+  const [animateId, setAnimateId] = useState<string | null>(null);
+  const [sceneOpen, setSceneOpen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
 
   const { t } = useT();
@@ -38,6 +44,14 @@ export function GitaApp() {
   useEffect(() => {
     touchVisit();
   }, [touchVisit]);
+
+  useEffect(() => {
+    // Offline-first: register the service worker in production builds only,
+    // so dev-server asset churn never poisons the cache.
+    if (process.env.NODE_ENV === "production" && "serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/sw.js").catch(() => undefined);
+    }
+  }, []);
 
   useEffect(() => {
     setTheme(theme);
@@ -61,6 +75,11 @@ export function GitaApp() {
 
   const openVerse = useCallback((id: string) => setDetailId(id), []);
 
+  const openScene = useCallback((id: string) => {
+    setAnimateId(id);
+    setSceneOpen(true);
+  }, []);
+
   const ask = useCallback((query: string) => {
     requestChatSend(query);
     setView("chat");
@@ -68,13 +87,19 @@ export function GitaApp() {
 
   return (
     <ContentProvider>
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[60] focus:rounded-xl focus:bg-card focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:shadow-lg"
+      >
+        {t(UI.a11y.skipToContent)}
+      </a>
       <div className="flex h-dvh flex-col overflow-hidden bg-background text-foreground">
         <Header onSettings={() => setSettingsOpen(true)} />
 
-        <main className="min-h-0 flex-1">
+        <main id="main-content" className="min-h-0 flex-1">
           {/* Chat stays mounted so the conversation survives tab switches. */}
           <div className={cn("flex h-full min-h-0 flex-col", view !== "chat" && "hidden")}>
-            <ChatView active={view === "chat"} onOpenVerse={openVerse} />
+            <ChatView active={view === "chat"} onOpenVerse={openVerse} onOpenAnimate={openScene} />
           </div>
 
           {view !== "chat" && (
@@ -91,6 +116,9 @@ export function GitaApp() {
                 />
               )}
               {view === "read" && <ReadView initialChapter={readChapter} onOpenVerse={openVerse} />}
+              {view === "animate" && (
+                <AnimateView initialVerseId={animateId} onOpenVerse={openVerse} />
+              )}
               {view === "stories" && (
                 <StoriesView
                   onOpenStory={(story) => setDetailStory(story)}
@@ -105,7 +133,18 @@ export function GitaApp() {
         <Footer view={view} onChange={navigate} />
       </div>
 
-      <VerseSheet verseId={detailId} onClose={() => setDetailId(null)} />
+      <VerseSheet verseId={detailId} onClose={() => setDetailId(null)} onOpenVerse={openVerse} />
+
+      <Dialog open={sceneOpen} onOpenChange={setSceneOpen}>
+        <DialogContent className="max-h-[92dvh] max-w-xl overflow-y-auto rounded-2xl" aria-describedby={undefined}>
+          <DialogHeader className="text-left">
+            <DialogTitle className="text-base font-semibold">
+              {lang === "hi" ? "श्लोक से दृश्य" : "Shloka to Scene"}
+            </DialogTitle>
+          </DialogHeader>
+          {animateId && <ScenePlayerById verseId={animateId} />}
+        </DialogContent>
+      </Dialog>
       <StorySheet
         story={detailStory}
         onClose={() => setDetailStory(null)}

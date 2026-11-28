@@ -3,14 +3,14 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { getAux, getIndex, getAllVerses, type GitaAux } from "@/lib/gita/content";
 import { getSearchIndex, type VerseSearchIndex } from "@/lib/gita/search";
-import type { GitaIndex, GitaVerse } from "@/lib/gita/types";
+import type { GitaIndex, GitaStory, GitaVerse } from "@/lib/gita/types";
 
 interface ContentContextValue {
   ready: boolean;
   error: string | null;
   index: GitaIndex | null;
   verses: GitaVerse[];
-  stories: GitaAux["stories"]["stories"];
+  stories: GitaStory[];
   aux: GitaAux | null;
   search: VerseSearchIndex | null;
   reload: () => void;

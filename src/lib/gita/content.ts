@@ -1,5 +1,5 @@
-import { CONTENT_VERSION, DATA_BASE } from "./config";
-import { idbClear, idbGet, idbSet } from "./idb";
+import { DATA_BASE } from "./config";
+import { idbGet, idbSet } from "./idb";
 import type {
   GitaChapter,
   GitaIndex,
@@ -9,11 +9,6 @@ import type {
   Synonyms,
   Templates,
 } from "./types";
-
-interface CachedPayload<T> {
-  v: string;
-  data: T;
-}
 
 let indexPromise: Promise<GitaIndex> | null = null;
 let allVersesPromise: Promise<GitaVerse[]> | null = null;
@@ -27,33 +22,49 @@ export interface GitaAux {
   motifs: Motifs;
 }
 
-async function fetchJson<T>(file: string): Promise<T> {
-  const cached = await idbGet<CachedPayload<T>>("content", file);
-  if (cached && cached.v === CONTENT_VERSION) return cached.data;
-
-  const res = await fetch(`${DATA_BASE}/${file}?v=${CONTENT_VERSION}`, {
-    cache: "no-cache",
-  });
-  if (!res.ok) throw new Error(`Content load failed: ${file} (${res.status})`);
-  const data = (await res.json()) as T;
-  await idbSet<CachedPayload<T>>("content", file, { v: CONTENT_VERSION, data });
-  return data;
-}
-
-/** Load index.json; falls back to the cached copy when offline. */
+/**
+ * index.json is small and is the source of truth for content hashes, so it is
+ * always fetched when online and cached for offline use.
+ */
 export function getIndex(): Promise<GitaIndex> {
   if (!indexPromise) {
     indexPromise = (async () => {
       try {
-        return await fetchJson<GitaIndex>("index.json");
+        const res = await fetch(`${DATA_BASE}/index.json`, { cache: "no-cache" });
+        if (!res.ok) throw new Error(`index.json ${res.status}`);
+        const data = (await res.json()) as GitaIndex;
+        await idbSet<GitaIndex>("content", "index.json", data);
+        return data;
       } catch (err) {
-        const cached = await idbGet<CachedPayload<GitaIndex>>("content", "index.json");
-        if (cached) return cached.data;
+        const cached = await idbGet<GitaIndex>("content", "index.json");
+        if (cached) return cached;
         throw err;
       }
     })();
   }
   return indexPromise;
+}
+
+/**
+ * Content files are cached by their sha256 from index.json.
+ * Editing a chapter and re-running the indexer changes the hash,
+ * so every device picks up the new text on its next online visit.
+ */
+async function fetchJson<T>(file: string): Promise<T> {
+  const index = await getIndex();
+  const hash = index.files?.[file]?.sha256;
+  const key = hash ? `${file}:${hash.slice(0, 16)}` : file;
+
+  const cached = await idbGet<T>("content", key);
+  if (cached) return cached;
+
+  const res = await fetch(`${DATA_BASE}/${file}${hash ? `?v=${hash.slice(0, 8)}` : ""}`, {
+    cache: "no-cache",
+  });
+  if (!res.ok) throw new Error(`Content load failed: ${file} (${res.status})`);
+  const data = (await res.json()) as T;
+  await idbSet<T>("content", key, data);
+  return data;
 }
 
 export function getChapter(chapter: number): Promise<GitaChapter | null> {
@@ -132,13 +143,4 @@ export function parseVerseRef(input: string): string | null {
   const verse = Number(match[2]);
   if (chapter < 1 || chapter > 18) return null;
   return `${chapter}.${verse}`;
-}
-
-/** Clear cached content (called after a content version bump). */
-export async function resetContentCache(): Promise<void> {
-  indexPromise = null;
-  allVersesPromise = null;
-  auxPromise = null;
-  chapterPromises.clear();
-  await idbClear("content");
 }

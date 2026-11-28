@@ -1,0 +1,25 @@
+{
+  "2.14": {
+    "themes": [
+      "impermanence",
+      "detachment",
+      "senses",
+      "patience"
+    ],
+    "emotions": [
+      "anxiety",
+      "desire",
+      "aversion"
+    ],
+    "life_situations": [
+      "sab kuchh badal raha hai",
+      "result ka tension hai",
+      "kya log kahenge",
+      "sukh dukh ka cycle hai",
+      "isse achha wala mil jayega",
+      "yeh temporary hai"
+    ],
+    "example_hi": "किसी नौकरी पर निर्भरता करते हुए चिंतित होना। अचानक आने वाली सफलता या असफलता से उत्साह या निराशा महसूस करना।",
+    "action_step_hi": "आज किसी भी अनुभव को जबरदस्ती न बदलने की कोशिश करें, उसे बस देखें और इस बात का ध्यान रखें कि यह बदलता रहेगा।"
+  }
+}

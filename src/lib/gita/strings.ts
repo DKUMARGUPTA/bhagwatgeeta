@@ -10,6 +10,7 @@ export const UI = {
     home: { hi: "होम", en: "Home" },
     chat: { hi: "बातचीत", en: "Chat" },
     read: { hi: "पढ़ें", en: "Read" },
+    animate: { hi: "दृश्य", en: "Animate" },
     stories: { hi: "कहानियाँ", en: "Stories" },
     saved: { hi: "सहेजा", en: "Saved" },
   },
@@ -124,6 +125,10 @@ export const UI = {
       hi: "“श्लोक से दृश्य” एनिमेशन अगले चरण में आ रहा है — पूरी तरह डिवाइस पर, किसी AI पर निर्भर नहीं।",
       en: "The “Shloka to Scene” animation arrives in the next phase — fully on-device, never AI-dependent.",
     },
+  },
+  a11y: {
+    skipToContent: { hi: "मुख्य सामग्री पर जाएँ", en: "Skip to main content" },
+    sceneLabel: { hi: "दृश्य", en: "Scene" },
   },
   chips: {
     story: { hi: "पूरी कहानी", en: "Full story" },

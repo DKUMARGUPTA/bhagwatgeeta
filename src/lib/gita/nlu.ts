@@ -110,8 +110,8 @@ function scoreConcepts(
     if (entry.alias.length >= 5) {
       for (let i = 0; i < tokens.length; i++) {
         const token = tokens[i];
-        if (token.length < 5) continue;
-        const maxDist = token.length >= 7 ? 2 : 1;
+        if (token.length < 4) continue;
+        const maxDist = token.length >= 6 ? 2 : 1;
         if (Math.abs(token.length - entry.alias.length) > maxDist) continue;
         if (editDistance(token, entry.alias, maxDist) <= maxDist) {
           const positionBonus = 0.45 * (1 - i / Math.max(tokens.length, 1));
@@ -130,6 +130,12 @@ function scoreConcepts(
 }
 
 const INTENT_RULES: Array<{ intent: Intent; pattern: RegExp }> = [
+  // "जीवन का मतलब क्या है" is a purpose question, not a follow-up asking for
+  // the meaning of the previous verse — guard it before the meaning rule.
+  {
+    intent: "question",
+    pattern: /\b(jivan|jivana|jeevan|zindagi|zindagi|life)\b[^.?!]{0,24}\b(matlab|matalab|arth|artha|uddesya|uddeshya|purpose)\b/,
+  },
   { intent: "example", pattern: /\b(example|examples|udaharan|udaharana|udahar|misal|drishtant|drashtant|illustration|instance)\b/ },
   { intent: "meaning", pattern: /\b(matlab|matalab|matalaba|meaning|meanings|arth|artha|explain|explain karo|samjha do|samjhao|samajhao|samjhayiye|define|vivaran)\b/ },
   { intent: "animate", pattern: /\b(animation|animate|animated|video|scene|visual)\b/ },

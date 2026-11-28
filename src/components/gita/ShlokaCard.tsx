@@ -6,6 +6,7 @@ import {
   BookmarkCheck,
   ChevronDown,
   ChevronUp,
+  Clapperboard,
   Copy,
   Languages,
   Share2,
@@ -29,6 +30,7 @@ export function ShlokaCard({
   showContext = true,
   initialWords = false,
   onOpen,
+  onAnimate,
   className,
 }: {
   verse: GitaVerse;
@@ -36,6 +38,7 @@ export function ShlokaCard({
   showContext?: boolean;
   initialWords?: boolean;
   onOpen?: (verseId: string) => void;
+  onAnimate?: (verseId: string) => void;
   className?: string;
 }) {
   const { lang, t } = useT();
@@ -47,6 +50,7 @@ export function ShlokaCard({
   const [showEnglish, setShowEnglish] = useState(lang === "en");
   const [showWords, setShowWords] = useState(initialWords);
   const [speaking, setSpeaking] = useState(false);
+  const [speakingLine, setSpeakingLine] = useState<number | null>(null);
   const [ttsOpen, setTtsOpen] = useState(false);
 
   useEffect(() => {
@@ -70,10 +74,26 @@ export function ShlokaCard({
     const text =
       speechLang === "en" ? verse.english : speechLang === "hi" ? verse.hindi : verse.sanskrit;
     setSpeaking(true);
+    setSpeakingLine(null);
     try {
-      await speak(text, speechLang, { rate: ttsRate, gender: ttsGender });
+      await speak(text, speechLang, {
+        rate: ttsRate,
+        gender: ttsGender,
+        onBoundary: (charIndex) => {
+          if (speechLang !== "sa") return;
+          let acc = 0;
+          for (let i = 0; i < sanskritLines.length; i++) {
+            acc += sanskritLines[i].length + 1;
+            if (charIndex < acc) {
+              setSpeakingLine(i);
+              break;
+            }
+          }
+        },
+      });
     } finally {
       setSpeaking(false);
+      setSpeakingLine(null);
     }
   }
 
@@ -137,7 +157,14 @@ export function ShlokaCard({
 
         <div className={cn("shloka-text mt-4 text-foreground", compact ? "text-[1.15rem]" : "text-[1.35rem] sm:text-[1.5rem]")}>
           {sanskritLines.map((line, i) => (
-            <p key={i} className="reveal-line" style={{ animationDelay: `${i * 160}ms` }}>
+            <p
+              key={i}
+              className={cn(
+                "reveal-line transition-colors duration-300",
+                speakingLine === i && "text-saffron drop-shadow-[0_0_14px_var(--saffron)]"
+              )}
+              style={{ animationDelay: `${i * 160}ms` }}
+            >
               {line}
             </p>
           ))}
@@ -275,6 +302,17 @@ export function ShlokaCard({
           >
             <Copy className="h-3.5 w-3.5" />
           </Button>
+          {onAnimate && (
+            <Button
+              variant="ghost"
+              size="sm"
+              className="h-9 rounded-full px-2.5 text-xs"
+              onClick={() => onAnimate(verse.id)}
+              aria-label={lang === "hi" ? "दृश्य देखें" : "Watch scene"}
+            >
+              <Clapperboard className="h-3.5 w-3.5" />
+            </Button>
+          )}
           <Button
             variant="ghost"
             size="sm"

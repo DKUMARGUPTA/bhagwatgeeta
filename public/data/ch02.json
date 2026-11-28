@@ -194,7 +194,112 @@
       ],
       "source_note": "श्रीमद्भगवद्गीता 2.22 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
       "example_en": "When someone dear passes away, it feels like everything is over. Just as changing old clothes does not change the person, changing bodies does not end the soul — this view makes grief lighter.",
-      "action_step_en": "Write down one memory of them on paper, and next to it write one good thing they left behind."
+      "action_step_en": "Write down one memory of them on paper, and next to it write one good thing they left behind.",
+      "scene": {
+        "template": "transformation",
+        "mood": "wisdom",
+        "cast": [],
+        "props": [
+          "garment",
+          "light-orb"
+        ],
+        "beats": [
+          {
+            "at": 0,
+            "do": "fadeIn",
+            "target": "sky",
+            "duration": 1.1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 0.3,
+            "do": "fadeIn",
+            "target": "sun",
+            "duration": 1.4,
+            "ease": "ease-out"
+          },
+          {
+            "at": 0.5,
+            "do": "glow",
+            "target": "sun",
+            "value": 1.2,
+            "duration": 2.2
+          },
+          {
+            "at": 0.7,
+            "do": "fadeIn",
+            "target": "ground",
+            "duration": 1.1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.6,
+            "do": "fadeIn",
+            "target": "deha",
+            "duration": 1.2,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.8,
+            "do": "reveal",
+            "target": "line-0",
+            "duration": 0.9,
+            "ease": "ease-out"
+          },
+          {
+            "at": 3,
+            "do": "fadeOut",
+            "target": "deha",
+            "duration": 1.4,
+            "ease": "ease-in"
+          },
+          {
+            "at": 3.2,
+            "do": "morph",
+            "target": "atma-orb",
+            "from": "deha",
+            "to": "light-orb",
+            "duration": 1.8,
+            "ease": "ease-in-out"
+          },
+          {
+            "at": 3.4,
+            "do": "reveal",
+            "target": "line-1",
+            "duration": 0.9,
+            "ease": "ease-out"
+          },
+          {
+            "at": 4.2,
+            "do": "glow",
+            "target": "atma-orb",
+            "value": 1.55,
+            "duration": 2.2
+          },
+          {
+            "at": 4.6,
+            "do": "particles",
+            "target": "particles",
+            "value": 20,
+            "duration": 2.4
+          },
+          {
+            "at": 5.2,
+            "do": "reveal",
+            "target": "line-2",
+            "duration": 0.9,
+            "ease": "ease-out"
+          },
+          {
+            "at": 6.6,
+            "do": "camera.zoom",
+            "target": "stage",
+            "value": 1.05,
+            "duration": 2.4,
+            "ease": "ease-in-out"
+          }
+        ]
+      }
     },
     {
       "id": "2.47",
@@ -271,7 +376,8 @@
         "anxiety",
         "stress",
         "confusion",
-        "pressure"
+        "pressure",
+        "overwhelm"
       ],
       "life_situations": [
         "result ka tension hai",
@@ -283,7 +389,12 @@
         "output nahi aa raha",
         "kaam me man nahi lagta",
         "deadline ka pressure",
-        "karm kaise kare"
+        "karm kaise kare",
+        "boss ka dabav",
+        "boss pressure deta hai",
+        "office me dabav",
+        "pareshan hoon",
+        "pareshan ho raha hoon"
       ],
       "example_hi": "एक छात्र परीक्षा की तैयारी तो पूरी करता है, पर रात-रात भर नतीजे की चिंता में नींद खो देता है। नींद और ध्यान उसके वश में हैं; नतीजा नहीं। कर्म पर ध्यान देने से चिंता घटती है और प्रदर्शन सुधरता है।",
       "action_step_hi": "आज के लिए एक काम चुनें और 25 मिनट सिर्फ उस पर लगें; नतीजे को बाद के लिए छोड़ दें।",
@@ -294,7 +405,112 @@
       ],
       "source_note": "श्रीमद्भगवद्गीता 2.47 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
       "example_en": "A student prepares honestly for an exam but loses sleep night after night worrying about the result. Sleep and attention are in his control; the result is not. Focusing on the work lowers anxiety and improves performance.",
-      "action_step_en": "Choose one task for today and give it 25 uninterrupted minutes; leave the outcome for later."
+      "action_step_en": "Choose one task for today and give it 25 uninterrupted minutes; leave the outcome for later.",
+      "scene": {
+        "template": "dialogue",
+        "mood": "action",
+        "cast": [
+          "krishna",
+          "arjuna"
+        ],
+        "props": [
+          "wheel",
+          "bow"
+        ],
+        "beats": [
+          {
+            "at": 0,
+            "do": "fadeIn",
+            "target": "sky",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 0.3,
+            "do": "fadeIn",
+            "target": "sun",
+            "duration": 1.3,
+            "ease": "ease-out"
+          },
+          {
+            "at": 0.6,
+            "do": "fadeIn",
+            "target": "ground",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1,
+            "do": "fadeIn",
+            "target": "chariot",
+            "duration": 1.3,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.2,
+            "do": "fadeIn",
+            "target": "horses",
+            "duration": 1.1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.5,
+            "do": "fadeIn",
+            "target": "arjuna",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.8,
+            "do": "fadeIn",
+            "target": "krishna",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 2,
+            "do": "reveal",
+            "target": "line-0",
+            "duration": 0.9,
+            "ease": "ease-out"
+          },
+          {
+            "at": 2.6,
+            "do": "highlight",
+            "target": "krishna",
+            "duration": 1.3
+          },
+          {
+            "at": 3,
+            "do": "reveal",
+            "target": "line-1",
+            "duration": 0.9,
+            "ease": "ease-out"
+          },
+          {
+            "at": 3.4,
+            "do": "glow",
+            "target": "chariot",
+            "value": 1.25,
+            "duration": 1.8
+          },
+          {
+            "at": 3.8,
+            "do": "particles",
+            "target": "particles",
+            "value": 16,
+            "duration": 2.2
+          },
+          {
+            "at": 4.6,
+            "do": "camera.zoom",
+            "target": "stage",
+            "value": 1.06,
+            "duration": 2.4,
+            "ease": "ease-in-out"
+          }
+        ]
+      }
     },
     {
       "id": "2.62",
@@ -383,7 +599,10 @@
         "patience khatam",
         "irritation",
         "chidchidapan",
-        "addiction phone ka"
+        "addiction phone ka",
+        "bachche nahi man rahe",
+        "bacche naraz hain",
+        "ghar me sab naraz hain"
       ],
       "example_hi": "रात को देर तक रील्स देखना शुरू होता है, फिर “बस एक और” की चाह बनती है, और जब कोई रोके तो चिढ़ निकल आती है। यही कड़ी है — ध्यान → आसक्ति → कामना → क्रोध।",
       "action_step_hi": "आज एक ऐसा ट्रिगर पहचानें (समय, जगह, भाव) जिससे आसक्ति शुरू होती है और उसे 10 मिनट के लिए टालें।",
@@ -394,7 +613,165 @@
       ],
       "source_note": "श्रीमद्भगवद्गीता 2.62 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
       "example_en": "Late-night scrolling begins with “just five minutes”, becomes the craving for “one more”, and turns into irritation when someone interrupts. This is the chain: attention → attachment → craving → anger.",
-      "action_step_en": "Today, notice one trigger (time, place, feeling) where attachment begins and postpone it by ten minutes."
+      "action_step_en": "Today, notice one trigger (time, place, feeling) where attachment begins and postpone it by ten minutes.",
+      "scene": {
+        "template": "cause-effect",
+        "mood": "anger",
+        "cast": [],
+        "props": [
+          "wind-lines"
+        ],
+        "beats": [
+          {
+            "at": 0,
+            "do": "fadeIn",
+            "target": "sky",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 0.3,
+            "do": "fadeIn",
+            "target": "sun",
+            "duration": 1.2,
+            "ease": "ease-out"
+          },
+          {
+            "at": 0.5,
+            "do": "fadeIn",
+            "target": "ground",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.4,
+            "do": "fadeIn",
+            "target": "chain",
+            "duration": 0.8,
+            "ease": "ease-out"
+          },
+          {
+            "at": 2.2,
+            "do": "reveal",
+            "target": "chain-n1",
+            "duration": 0.5,
+            "ease": "ease-out"
+          },
+          {
+            "at": 2.3000000000000003,
+            "do": "glow",
+            "target": "chain-n1",
+            "value": 1.4,
+            "duration": 0.8
+          },
+          {
+            "at": 3.1500000000000004,
+            "do": "reveal",
+            "target": "chain-n2",
+            "duration": 0.5,
+            "ease": "ease-out"
+          },
+          {
+            "at": 3.2500000000000004,
+            "do": "glow",
+            "target": "chain-n2",
+            "value": 1.4,
+            "duration": 0.8
+          },
+          {
+            "at": 4.1,
+            "do": "reveal",
+            "target": "chain-n3",
+            "duration": 0.5,
+            "ease": "ease-out"
+          },
+          {
+            "at": 4.199999999999999,
+            "do": "glow",
+            "target": "chain-n3",
+            "value": 1.4,
+            "duration": 0.8
+          },
+          {
+            "at": 5.05,
+            "do": "reveal",
+            "target": "chain-n4",
+            "duration": 0.5,
+            "ease": "ease-out"
+          },
+          {
+            "at": 5.1499999999999995,
+            "do": "highlight",
+            "target": "chain-n4",
+            "value": 2,
+            "duration": 1.4
+          },
+          {
+            "at": 6,
+            "do": "reveal",
+            "target": "chain-n5",
+            "duration": 0.5,
+            "ease": "ease-out"
+          },
+          {
+            "at": 6.1,
+            "do": "glow",
+            "target": "chain-n5",
+            "value": 1.4,
+            "duration": 0.8
+          },
+          {
+            "at": 6.95,
+            "do": "reveal",
+            "target": "chain-n6",
+            "duration": 0.5,
+            "ease": "ease-out"
+          },
+          {
+            "at": 7.05,
+            "do": "glow",
+            "target": "chain-n6",
+            "value": 1.4,
+            "duration": 0.8
+          },
+          {
+            "at": 7.8999999999999995,
+            "do": "reveal",
+            "target": "chain-n7",
+            "duration": 0.5,
+            "ease": "ease-out"
+          },
+          {
+            "at": 7.999999999999999,
+            "do": "glow",
+            "target": "chain-n7",
+            "value": 1.4,
+            "duration": 0.8
+          },
+          {
+            "at": 5,
+            "do": "fadeIn",
+            "target": "motif-0",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 5.4,
+            "do": "glow",
+            "target": "motif-0",
+            "value": 1.3,
+            "duration": 1.6
+          },
+          {
+            "at": 5.8,
+            "do": "camera.zoom",
+            "target": "stage",
+            "value": 1.05,
+            "duration": 2.2,
+            "ease": "ease-in-out"
+          }
+        ]
+      }
     },
     {
       "id": "2.63",
@@ -470,7 +847,9 @@
         "gusse me relationship kharab",
         "kya kar diya maine",
         "baad me suffocation hota hai",
-        "gusse me cheen ta"
+        "gusse me cheen ta",
+        "bachche nahi man rahe to gussa aa jata hai",
+        "ghar me chidchidapan"
       ],
       "example_hi": "गुस्से में दोस्त को कड़वा संदेश भेज दिया; बाद में स्मृति और सोच दोनों भ्रमित रहती हैं और संबंध टूट जाता है। क्रोध की यह श्रृंखला रोकनी होती है, तो पहली कड़ी पर रोकना होता है।",
       "action_step_hi": "आज गुस्से के पहले संकेत (जबड़ा तनना, साँस तेज़ होना) पर छह गिनकर साँस छोड़ें, फिर जवाब दें।",
@@ -481,7 +860,165 @@
       ],
       "source_note": "श्रीमद्भगवद्गीता 2.63 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
       "example_en": "In anger you send a bitter message to a friend; afterwards both memory and judgement stay clouded and the relationship breaks. The chain of anger has to be stopped at its first link.",
-      "action_step_en": "Today, at the first sign of anger (jaw tightening, faster breath), exhale for a count of six before you reply."
+      "action_step_en": "Today, at the first sign of anger (jaw tightening, faster breath), exhale for a count of six before you reply.",
+      "scene": {
+        "template": "cause-effect",
+        "mood": "anger",
+        "cast": [],
+        "props": [
+          "fire"
+        ],
+        "beats": [
+          {
+            "at": 0,
+            "do": "fadeIn",
+            "target": "sky",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 0.3,
+            "do": "fadeIn",
+            "target": "moon",
+            "duration": 1.2,
+            "ease": "ease-out"
+          },
+          {
+            "at": 0.5,
+            "do": "fadeIn",
+            "target": "ground",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.4,
+            "do": "fadeIn",
+            "target": "chain",
+            "duration": 0.8,
+            "ease": "ease-out"
+          },
+          {
+            "at": 2.2,
+            "do": "reveal",
+            "target": "chain-n1",
+            "duration": 0.5,
+            "ease": "ease-out"
+          },
+          {
+            "at": 2.3000000000000003,
+            "do": "glow",
+            "target": "chain-n1",
+            "value": 1.4,
+            "duration": 0.8
+          },
+          {
+            "at": 3.1500000000000004,
+            "do": "reveal",
+            "target": "chain-n2",
+            "duration": 0.5,
+            "ease": "ease-out"
+          },
+          {
+            "at": 3.2500000000000004,
+            "do": "glow",
+            "target": "chain-n2",
+            "value": 1.4,
+            "duration": 0.8
+          },
+          {
+            "at": 4.1,
+            "do": "reveal",
+            "target": "chain-n3",
+            "duration": 0.5,
+            "ease": "ease-out"
+          },
+          {
+            "at": 4.199999999999999,
+            "do": "glow",
+            "target": "chain-n3",
+            "value": 1.4,
+            "duration": 0.8
+          },
+          {
+            "at": 5.05,
+            "do": "reveal",
+            "target": "chain-n4",
+            "duration": 0.5,
+            "ease": "ease-out"
+          },
+          {
+            "at": 5.1499999999999995,
+            "do": "glow",
+            "target": "chain-n4",
+            "value": 1.4,
+            "duration": 0.8
+          },
+          {
+            "at": 6,
+            "do": "reveal",
+            "target": "chain-n5",
+            "duration": 0.5,
+            "ease": "ease-out"
+          },
+          {
+            "at": 6.1,
+            "do": "glow",
+            "target": "chain-n5",
+            "value": 1.4,
+            "duration": 0.8
+          },
+          {
+            "at": 6.95,
+            "do": "reveal",
+            "target": "chain-n6",
+            "duration": 0.5,
+            "ease": "ease-out"
+          },
+          {
+            "at": 7.05,
+            "do": "glow",
+            "target": "chain-n6",
+            "value": 1.4,
+            "duration": 0.8
+          },
+          {
+            "at": 7.8999999999999995,
+            "do": "reveal",
+            "target": "chain-n7",
+            "duration": 0.5,
+            "ease": "ease-out"
+          },
+          {
+            "at": 7.999999999999999,
+            "do": "highlight",
+            "target": "chain-n7",
+            "value": 2,
+            "duration": 1.4
+          },
+          {
+            "at": 5,
+            "do": "fadeIn",
+            "target": "motif-0",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 5.4,
+            "do": "glow",
+            "target": "motif-0",
+            "value": 1.35,
+            "duration": 1.6
+          },
+          {
+            "at": 5.8,
+            "do": "camera.zoom",
+            "target": "stage",
+            "value": 1.05,
+            "duration": 2.2,
+            "ease": "ease-in-out"
+          }
+        ]
+      }
     }
   ]
 }

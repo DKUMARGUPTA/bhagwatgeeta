@@ -321,6 +321,11 @@
   animation: rise 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
+/* scene stage: elements start hidden, the timeline brings them in */
+[data-anim][data-hidden="true"] {
+  opacity: 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

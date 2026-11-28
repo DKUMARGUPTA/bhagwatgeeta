@@ -19,21 +19,41 @@ export function ReadView({
   initialChapter: number | null;
   onOpenVerse: (id: string) => void;
 }) {
-  const { ready, index, verses, search } = useContent();
+  const { ready, index, verses, search, aux } = useContent();
   const { lang, t } = useT();
   const [selected, setSelected] = useState<number | null>(initialChapter);
   const [query, setQuery] = useState("");
+  const [filter, setFilter] = useState<string | null>(null);
+
+  const filterChips = useMemo(
+    () => ["anger", "fear", "grief", "anxiety", "loneliness", "confusion", "restlessness", "jealousy"],
+    []
+  );
+
+  const emotionLabel = (key: string) => {
+    const def = aux?.synonyms.emotions[key];
+    if (!def) return key;
+    return lang === "hi" ? def.label_hi : def.label_en;
+  };
 
   const chapterVerses = useMemo(
-    () => (selected === null ? [] : verses.filter((v) => v.chapter === selected)),
-    [verses, selected]
+    () =>
+      selected === null
+        ? []
+        : verses.filter(
+            (v) => v.chapter === selected && (filter === null || v.emotions.includes(filter))
+          ),
+    [verses, selected, filter]
   );
 
   const results = useMemo(() => {
     const q = query.trim();
     if (!q || !search) return [] as GitaVerse[];
-    return search.search(q, { limit: 24 }).map((r) => r.verse);
-  }, [query, search]);
+    return search
+      .search(q, { limit: 24, emotion: filter, prefixExpansion: true })
+      .filter((r) => filter === null || r.verse.emotions.includes(filter))
+      .map((r) => r.verse);
+  }, [query, search, filter]);
 
   if (!ready) {
     return (
@@ -72,9 +92,37 @@ export function ReadView({
 
           {query.trim() ? (
             <section className="space-y-3" aria-live="polite">
-              <p className="text-xs text-muted-foreground">
-                {results.length} {t(UI.common.verses)}
-              </p>
+              <div className="flex items-center justify-between gap-2">
+                <p className="text-xs text-muted-foreground">
+                  {results.length} {t(UI.common.verses)}
+                </p>
+                {filter && (
+                  <button
+                    type="button"
+                    onClick={() => setFilter(null)}
+                    className="text-[11px] font-medium text-saffron"
+                  >
+                    {emotionLabel(filter)} ×
+                  </button>
+                )}
+              </div>
+              <div className="hide-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0">
+                {filterChips.map((key) => (
+                  <button
+                    key={key}
+                    type="button"
+                    onClick={() => setFilter(filter === key ? null : key)}
+                    className={cn(
+                      "shrink-0 rounded-full border px-3 py-1.5 text-[11px] font-medium transition-colors",
+                      filter === key
+                        ? "border-saffron/60 bg-saffron/15 text-saffron"
+                        : "border-border bg-card text-muted-foreground hover:border-saffron/40"
+                    )}
+                  >
+                    {emotionLabel(key)}
+                  </button>
+                ))}
+              </div>
               {results.length === 0 ? (
                 <p className="rounded-2xl border border-dashed border-border p-6 text-center text-sm text-muted-foreground">
                   {t(UI.common.noResults)}
@@ -82,7 +130,7 @@ export function ReadView({
               ) : (
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   {results.map((v) => (
-                    <VerseListItem key={v.id} verse={v} lang={lang} onOpen={onOpenVerse} />
+                    <VerseListItem key={v.id} verse={v} onOpen={onOpenVerse} />
                   ))}
                 </div>
               )}
@@ -148,12 +196,35 @@ export function ReadView({
                 {chapterVerses.length} {t(UI.common.verses)} · {t(UI.read.available)}
               </span>
             </div>
+            <div className="hide-scrollbar -mx-4 mt-3 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0">
+              {filterChips.map((key) => (
+                <button
+                  key={key}
+                  type="button"
+                  onClick={() => setFilter(filter === key ? null : key)}
+                  className={cn(
+                    "shrink-0 rounded-full border px-3 py-1.5 text-[11px] font-medium transition-colors",
+                    filter === key
+                      ? "border-saffron/60 bg-saffron/15 text-saffron"
+                      : "border-border bg-muted/50 text-muted-foreground hover:border-saffron/40"
+                  )}
+                >
+                  {emotionLabel(key)}
+                </button>
+              ))}
+            </div>
           </header>
 
           <div className="space-y-3">
-            {chapterVerses.map((v) => (
-              <VerseListItem key={v.id} verse={v} lang={lang} onOpen={onOpenVerse} detailed />
-            ))}
+            {chapterVerses.length === 0 ? (
+              <p className="rounded-2xl border border-dashed border-border p-6 text-center text-sm text-muted-foreground">
+                {t(UI.common.noResults)}
+              </p>
+            ) : (
+              chapterVerses.map((v) => (
+                <VerseListItem key={v.id} verse={v} onOpen={onOpenVerse} detailed />
+              ))
+            )}
           </div>
         </div>
       )}
@@ -167,7 +238,6 @@ function VerseListItem({
   detailed = false,
 }: {
   verse: GitaVerse;
-  lang: "hi" | "en";
   onOpen: (id: string) => void;
   detailed?: boolean;
 }) {
