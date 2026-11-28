@@ -1,0 +1,103 @@
+{
+  "chapter": 3,
+  "title_hi": "कर्म योग",
+  "title_en": "Karma Yoga",
+  "total_verses": 43,
+  "summary_hi": "कर्म करने का सही भाव — फल की इच्छा के बिना निष्काम कर्म और अपने स्वधर्म का पालन।",
+  "verses": [
+    {
+      "id": "3.35",
+      "chapter": 3,
+      "verse": 35,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्।\nस्वधर्मे निधनं श्रेयः परधर्मो भयावहः॥३५॥",
+      "translit": "śreyān sva-dharmo viguṇaḥ para-dharmāt svanuṣṭhitāt\nsva-dharme nidhanaṁ śreyaḥ para-dharmo bhayāvahaḥ",
+      "words": [
+        {
+          "w": "श्रेयान्",
+          "m": "श्रेष्ठ"
+        },
+        {
+          "w": "स्वधर्मः",
+          "m": "अपना धर्म"
+        },
+        {
+          "w": "विगुणः",
+          "m": "दोषपूर्ण"
+        },
+        {
+          "w": "परधर्मात्",
+          "m": "दूसरे के धर्म से"
+        },
+        {
+          "w": "स्वनुष्ठितात्",
+          "m": "भली-भाँति पालित"
+        },
+        {
+          "w": "स्वधर्मे",
+          "m": "अपने धर्म में"
+        },
+        {
+          "w": "निधनम्",
+          "m": "मृत्यु"
+        },
+        {
+          "w": "श्रेयः",
+          "m": "श्रेष्ठ"
+        },
+        {
+          "w": "परधर्मः",
+          "m": "दूसरे का धर्म"
+        },
+        {
+          "w": "भयावहः",
+          "m": "भयावहा"
+        }
+      ],
+      "hindi": "दूसरे के धर्म का भली-भाँति पालन करने से अपने धर्म का — भले ही दोषपूर्ण — पालन श्रेष्ठ है। अपने धर्म में मृत्यु भी श्रेष्ठ है; दूसरे का धर्म भयावहा होता है।",
+      "english": "It is far better to perform one's own prescribed duties, even though faulty, than to perform another's duties perfectly. Destruction in the course of one's own duty is better than engaging in another's duties, which is fearful.",
+      "context": {
+        "setting": "रथ पर — अर्जुन युद्ध करने में अपने क्षत्रिय धर्म पर पुनर्विचार कर रहे हैं",
+        "arjun_state": "अर्जुन सोच रहे हैं कि क्या युद्ध न करके भिक्षु जैसा जीवन अधिक श्रेयस्कर होगा।",
+        "situation_hi": "अर्जुन किसी और के आदर्श को अपना रहे हैं। कृष्ण समझाते हैं — अपने स्वभाव और कर्तव्य के अनुसार किया गया काम ही सच्चा और स्थायी है।"
+      },
+      "themes": [
+        "duty",
+        "authenticity",
+        "comparison",
+        "career",
+        "self-worth"
+      ],
+      "emotions": [
+        "confusion",
+        "comparison",
+        "self-doubt",
+        "jealousy"
+      ],
+      "life_situations": [
+        "sab mere jaise successful kyun hain",
+        "dusro se compare ho raha hai",
+        "apna path chhod du kya",
+        "main kis line me jaun",
+        "apni job pasand nahi",
+        "parent ki job karne ko bol rahe",
+        "identity crisis",
+        "kya mera role sahi hai",
+        "main galat career me hoon",
+        "apne dil ki sunu ya sabki",
+        "samajh nahi aa raha kya karu",
+        "kya karu samajh nahi aa raha",
+        "do raste me fas gaya hoon"
+      ],
+      "example_hi": "एक विद्यार्थी इंजीनियरिंग की तैयारी इसलिए कर रहा है क्योंकि सब कर रहे हैं, जबकि उसका झुकाव लेखन में है। दूसरों की पटरी पर चलकर बनाई गई सफलता भीतर खोखली लगती है; अपने स्वभाव के अनुसार किया गया काम धीरे पर टिकाऊ होता है।",
+      "action_step_hi": "आज 5 मिनट लिखें — वह काम क्या है जो करते समय समय का पता नहीं चलता? कल उसमें 15 मिनट लगाएँ।",
+      "related": [
+        "2.47",
+        "18.66"
+      ],
+      "source_note": "श्रीमद्भगवद्गीता 3.35 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
+      "example_en": "A student prepares for engineering because everyone else does, while his real inclination is writing. Success built on someone else’s track feels hollow; work done in line with your own nature lasts longer.",
+      "action_step_en": "Write for five minutes today: which work makes you lose track of time? Give it fifteen minutes tomorrow."
+    }
+  ]
+}

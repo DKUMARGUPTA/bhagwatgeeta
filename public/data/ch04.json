@@ -1,0 +1,109 @@
+{
+  "chapter": 4,
+  "title_hi": "ज्ञान योग",
+  "title_en": "Jnana Yoga",
+  "total_verses": 42,
+  "summary_hi": "अवतार का उद्देश्य, कर्म की शुद्धता और ज्ञान की महिमा — ज्ञान से कर्म यज्ञ बन जाता है।",
+  "verses": [
+    {
+      "id": "4.7",
+      "chapter": 4,
+      "verse": 7,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत।\nअभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥७॥",
+      "translit": "yadā yadā hi dharmasya glānir bhavati bhārata\nabhyutthānam adharmasya tadātmānaṁ sṛjāmy aham",
+      "words": [
+        {
+          "w": "यदा यदा",
+          "m": "जब-जब"
+        },
+        {
+          "w": "हि",
+          "m": "निःसंदेह"
+        },
+        {
+          "w": "धर्मस्य",
+          "m": "धर्म की"
+        },
+        {
+          "w": "ग्लानिः",
+          "m": "हानि"
+        },
+        {
+          "w": "भवति",
+          "m": "होती है"
+        },
+        {
+          "w": "भारत",
+          "m": "हे भारत"
+        },
+        {
+          "w": "अभ्युत्थानम्",
+          "m": "वृद्धि"
+        },
+        {
+          "w": "अधर्मस्य",
+          "m": "अधर्म की"
+        },
+        {
+          "w": "तदा",
+          "m": "तब-तब"
+        },
+        {
+          "w": "आत्मानम्",
+          "m": "स्वयं को"
+        },
+        {
+          "w": "सृजामि",
+          "m": "प्रकट करता हूँ"
+        },
+        {
+          "w": "अहम्",
+          "m": "मैं"
+        }
+      ],
+      "hindi": "हे भारत! जब-जब धर्म की हानि और अधर्म की वृद्धि होती है, तब-तब मैं स्वयं को प्रकट करता हूँ।",
+      "english": "Whenever there is a decline in righteousness and an increase in unrighteousness, O Arjun, at that time I manifest myself on earth.",
+      "context": {
+        "setting": "रथ पर — कृष्ण अपने अवतरण का उद्देश्य बता रहे हैं",
+        "arjun_state": "अर्जुन को लग रहा है कि अधर्म जीत रहा है और धर्म की कोई रक्षा नहीं हो रही।",
+        "situation_hi": "अर्जुन के सामने अन्याय बड़ा लग रहा है। कृष्ण आश्वासन देते हैं कि धर्म की रक्षा के लिए समय-समय पर शक्ति प्रकट होती है।"
+      },
+      "themes": [
+        "hope",
+        "dharma",
+        "justice",
+        "renewal",
+        "purpose"
+      ],
+      "emotions": [
+        "despair",
+        "helplessness",
+        "injustice",
+        "hope"
+      ],
+      "life_situations": [
+        "sab kuch galat chal raha hai",
+        "insaaf nahi milta",
+        "himmat toot gayi",
+        "world kharab ho raha hai",
+        "hope nahi hai",
+        "purpose dhund raha hu",
+        "nirasha",
+        "kya ye theek hoga",
+        "andhera lag raha hai",
+        "kuch accha nahi ho raha"
+      ],
+      "example_hi": "जब लगता है कि अन्याय बढ़ रहा है और अकेले आदमी के पास कुछ नहीं है, तब भी इतिहास में संत, शिक्षक और साधारण लोग समय-समय पर धर्म की रक्षा के लिए खड़े हुए हैं। यह श्लोक आशा की ओर इशारा है — अंधकार के बाद प्रकाश का आना नियम है।",
+      "action_step_hi": "आज जिस छोटी-सी अन्यायपूर्ण बात को देखकर चुप रहना पड़ा, उसके बारे में एक भरोसेमंद व्यक्ति से बात करें।",
+      "related": [
+        "9.22",
+        "11.32",
+        "18.66"
+      ],
+      "source_note": "श्रीमद्भगवद्गीता 4.7 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
+      "example_en": "When it seems injustice is growing and one person has nothing, history still shows teachers, saints and ordinary people standing up for what is right. This verse points towards hope — light follows darkness.",
+      "action_step_en": "Today, talk to one trusted person about the small injustice you stayed silent about."
+    }
+  ]
+}

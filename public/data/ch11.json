@@ -1,0 +1,125 @@
+{
+  "chapter": 11,
+  "title_hi": "विश्वरूप दर्शन योग",
+  "title_en": "Vishvarupa Darshana Yoga",
+  "total_verses": 55,
+  "summary_hi": "अर्जुन को श्रीकृष्ण का विराट विश्वरूप दर्शन और उसके प्रति उनकी प्रतिक्रिया।",
+  "verses": [
+    {
+      "id": "11.32",
+      "chapter": 11,
+      "verse": 32,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "कालोऽस्मि लोकक्षयकृत्प्रवृद्धो लोकान्समाहर्तुमिह प्रवृत्तः।\nऋतेऽपि त्वां न भविष्यन्ति सर्वे येऽवस्थिताः प्रत्यनीकेषु योधाः॥३२॥",
+      "translit": "kālo 'smi loka-kṣaya-kṛt pravṛddho lokān samāhartum iha pravṛttaḥ\nṛte 'pi tvāṁ na bhaviṣyanti sarve ye 'vasthitāḥ pratyanīkeṣu yodhāḥ",
+      "words": [
+        {
+          "w": "कालः",
+          "m": "समय"
+        },
+        {
+          "w": "अस्मि",
+          "m": "हूँ"
+        },
+        {
+          "w": "लोकक्षयकृत्",
+          "m": "संसारों का नाश करने वाला"
+        },
+        {
+          "w": "प्रवृद्धः",
+          "m": "प्रवृद्ध"
+        },
+        {
+          "w": "लोकान्",
+          "m": "संसारों को"
+        },
+        {
+          "w": "समाहर्तुम्",
+          "m": "संहार करने के लिए"
+        },
+        {
+          "w": "इह",
+          "m": "यहाँ"
+        },
+        {
+          "w": "प्रवृत्तः",
+          "m": "प्रवृत्त हुआ हूँ"
+        },
+        {
+          "w": "ऋते",
+          "m": "बिना"
+        },
+        {
+          "w": "अपि",
+          "m": "भी"
+        },
+        {
+          "w": "त्वाम्",
+          "m": "तुम्हारे"
+        },
+        {
+          "w": "भविष्यन्ति",
+          "m": "रहेंगे"
+        },
+        {
+          "w": "सर्वे",
+          "m": "सभी"
+        },
+        {
+          "w": "अवस्थिताः",
+          "m": "खड़े हैं"
+        },
+        {
+          "w": "प्रत्यनीकेषु",
+          "m": "विरोधी पक्ष में"
+        },
+        {
+          "w": "योधाः",
+          "m": "योद्धा"
+        }
+      ],
+      "hindi": "मैं समय हूँ, संसारों का नाश करने वाला, लोकों को संहार करने के लिए प्रवृत्त हुआ हूँ। तुम्हारे बिना भी ये सभी योद्धा, जो विरोधी पक्ष में खड़े हैं, नहीं रहेंगे।",
+      "english": "The Supreme Lord said: I am time, the destroyer of worlds, and I have come here to annihilate all people. Even without your participation, all the warriors standing in the opposing army shall cease to exist.",
+      "context": {
+        "setting": "विश्वरूप दर्शन के मध्य — कृष्ण अपने काल-स्वरूप का बोध करा रहे हैं",
+        "arjun_state": "अर्जुन विराट रूप देखकर काँप रहे हैं — उनका अहंकार और भय दोनों उभर आए हैं।",
+        "situation_hi": "अर्जुन को लग रहा था कि युद्ध उनकी इच्छा से हो रहा है। कृष्ण बताते हैं — समय स्वयं कार्य कर रहा है; तुम तो केवल निमित्त हो।"
+      },
+      "themes": [
+        "time",
+        "mortality",
+        "destiny",
+        "courage",
+        "surrender"
+      ],
+      "emotions": [
+        "fear",
+        "dread",
+        "awe",
+        "urgency"
+      ],
+      "life_situations": [
+        "maut ka dar",
+        "time nikal raha hai",
+        "kya hoga mera",
+        "life ka end",
+        "sab kuch bekaar lag raha hai",
+        "time waste ho raha hai",
+        "aging",
+        "future ka dar",
+        "mera control nahi hai",
+        "kuch bhi pakka nahi"
+      ],
+      "example_hi": "जब इंसान को लगता है कि समय उसके हाथ से निकल रहा है, तो वह या तो स्थिर हो जाता है या व्यर्थ की दौड़ में लग जाता है। यह श्लोक याद दिलाता है कि समय सबका है — हमारा काम उसके डर से नहीं, उसके भीतर कर्म करने से है।",
+      "action_step_hi": "आज उस काम को चुनें जिसे आप लंबे समय से टाल रहे हैं और उसमें पहला 10-मिनट का कदम उठाएँ।",
+      "related": [
+        "2.47",
+        "4.7",
+        "18.66"
+      ],
+      "source_note": "श्रीमद्भगवद्गीता 11.32 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
+      "example_en": "When a person feels time slipping away, they either freeze or run a pointless race. This verse reminds us that time belongs to everyone — our work is to act within it, not out of fear of it.",
+      "action_step_en": "Choose the task you have been putting off and take the first ten-minute step today."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+#!/usr/bin/env bun
+/**
+ * Content indexer — computes sha256 + byte size for every text-only JSON file
+ * in public/data and writes them back into public/data/index.json.
+ *
+ * Run: bun run scripts/build-content-index.mjs
+ */
+import { createHash } from "node:crypto";
+import { readFileSync, writeFileSync, readdirSync, statSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const dataDir = join(root, "public", "data");
+const indexPath = join(dataDir, "index.json");
+
+const index = JSON.parse(readFileSync(indexPath, "utf8"));
+const files = {};
+
+for (const name of readdirSync(dataDir)) {
+  if (!name.endsWith(".json") || name === "index.json") continue;
+  const buf = readFileSync(join(dataDir, name));
+  files[name] = {
+    sha256: createHash("sha256").update(buf).digest("hex"),
+    bytes: statSync(join(dataDir, name)).size,
+  };
+}
+
+index.files = Object.fromEntries(Object.entries(files).sort(([a], [b]) => a.localeCompare(b)));
+index.updated_at = new Date().toISOString().slice(0, 10);
+
+writeFileSync(indexPath, `${JSON.stringify(index, null, 2)}\n`, "utf8");
+
+let total = 0;
+for (const f of Object.values(files)) total += f.bytes;
+console.log(`Indexed ${Object.keys(files).length} content files (${(total / 1024).toFixed(1)} KB) -> index.json`);
+for (const [name, meta] of Object.entries(files)) {
+  console.log(`  ${name.padEnd(18)} ${String(meta.bytes).padStart(6)} B  ${meta.sha256.slice(0, 12)}`);
+}

@@ -1,0 +1,104 @@
+{
+  "chapter": 9,
+  "title_hi": "राज विद्या योग",
+  "title_en": "Raja Vidya Yoga",
+  "total_verses": 34,
+  "summary_hi": "राजविद्या — अनन्य भक्ति का महत्व और भगवान का अपने भक्तों के प्रति वचन।",
+  "verses": [
+    {
+      "id": "9.22",
+      "chapter": 9,
+      "verse": 22,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते।\nतेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥२२॥",
+      "translit": "ananyāś cintayanto māṁ ye janāḥ paryupāsate\nteṣāṁ nityābhiyuktānāṁ yoga-kṣemaṁ vahāmy aham",
+      "words": [
+        {
+          "w": "अनन्याः",
+          "m": "अनन्य भाव से"
+        },
+        {
+          "w": "चिन्तयन्तः",
+          "m": "चिंतन करते हुए"
+        },
+        {
+          "w": "माम्",
+          "m": "मेरा"
+        },
+        {
+          "w": "ये",
+          "m": "जो"
+        },
+        {
+          "w": "जनाः",
+          "m": "लोग"
+        },
+        {
+          "w": "पर्युपासते",
+          "m": "उपासना करते हैं"
+        },
+        {
+          "w": "तेषाम्",
+          "m": "उनका"
+        },
+        {
+          "w": "नित्याभियुक्तानाम्",
+          "m": "नित्य युक्त"
+        },
+        {
+          "w": "योगक्षेमम्",
+          "m": "योग और क्षेम"
+        },
+        {
+          "w": "वहामि",
+          "m": "वहन करता हूँ"
+        },
+        {
+          "w": "अहम्",
+          "m": "मैं"
+        }
+      ],
+      "hindi": "जो लोग अनन्य भाव से मेरा चिंतन करते हुए मेरी उपासना करते हैं, उन नित्य-युक्त लोगों का योग (जो नहीं है, उसकी प्राप्ति) और क्षेम (जो है, उसकी रक्षा) मैं स्वयं वहन करता हूँ।",
+      "english": "But those who always worship Me with exclusive devotion, meditating on My transcendental being — to them I carry what they lack, and I preserve what they have.",
+      "context": {
+        "setting": "रथ पर — कृष्ण अनन्य भक्ति का फल बता रहे हैं",
+        "arjun_state": "अर्जुन को अपने और अपनों के भविष्य की चिंता सता रही है।",
+        "situation_hi": "अर्जुन भविष्य की अनिश्चितता से घबराए हैं। कृष्ण कहते हैं — जो निष्ठा से जुड़ा रहता है, उसके अभाव और रक्षा का दायित्व मैं लेता हूँ।"
+      },
+      "themes": [
+        "faith",
+        "surrender",
+        "provision",
+        "worry",
+        "devotion"
+      ],
+      "emotions": [
+        "anxiety",
+        "worry",
+        "insecurity",
+        "faith"
+      ],
+      "life_situations": [
+        "paiso ki tension",
+        "future ki chinta",
+        "sab sambhal jayega kya",
+        "faith nahi hai",
+        "bhagwan sunte hain kya",
+        "insecure feel ho raha",
+        "sab kuch khone ka dar",
+        "surrender kaise kare",
+        "bharosa kaise kare",
+        "chinta zyada hoti hai"
+      ],
+      "example_hi": "एक माँ बच्चों के भविष्य की चिंता में रात भर जागती है। चिंता करने से भविष्य नहीं सँभलता; निष्ठा और नियमित प्रयास से आँखों के आगे का एक कदम सँभलता है।",
+      "action_step_hi": "आज रात को सोने से पहले उस एक चिंता को लिखें और कागज़ को बंद करके यह कहें — “आज के लिए बस एक कदम।”",
+      "related": [
+        "4.7",
+        "18.66"
+      ],
+      "source_note": "श्रीमद्भगवद्गीता 9.22 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
+      "example_en": "A mother stays awake all night worrying about her children’s future. Worry does not secure the future; faith and steady effort hold the one step in front of your eyes.",
+      "action_step_en": "Before sleeping tonight, write down one worry, close the paper, and say: “Just one step for today.”"
+    }
+  ]
+}

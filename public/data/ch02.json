@@ -1,0 +1,487 @@
+{
+  "chapter": 2,
+  "title_hi": "सांख्य योग",
+  "title_en": "Sankhya Yoga",
+  "total_verses": 72,
+  "summary_hi": "अर्जुन के विषाद के उत्तर में श्रीकृष्ण आत्मा के अमरत्व, कर्म के अधिकार और समत्व भाव की शिक्षा देते हैं।",
+  "verses": [
+    {
+      "id": "2.14",
+      "chapter": 2,
+      "verse": 14,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः।\nआगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत॥१४॥",
+      "translit": "mātrā-sparśās tu kaunteya śītoṣṇa-sukha-duḥkha-dāḥ\nāgamāpāyino 'nityās tāṁs titikṣasva bhārata",
+      "words": [
+        {
+          "w": "मात्रास्पर्शाः",
+          "m": "इंद्रियों के विषय-संपर्क"
+        },
+        {
+          "w": "तु",
+          "m": "किंतु"
+        },
+        {
+          "w": "कौन्तेय",
+          "m": "हे कुन्तीपुत्र"
+        },
+        {
+          "w": "शीतोष्ण",
+          "m": "शीत और उष्ण"
+        },
+        {
+          "w": "सुखदुःखदाः",
+          "m": "सुख-दुःख देने वाले"
+        },
+        {
+          "w": "आगमापायिनः",
+          "m": "आने-जाने वाले"
+        },
+        {
+          "w": "अनित्याः",
+          "m": "अनित्य"
+        },
+        {
+          "w": "तान्",
+          "m": "उनको"
+        },
+        {
+          "w": "तितिक्षस्व",
+          "m": "सहन करो"
+        },
+        {
+          "w": "भारत",
+          "m": "हे भारतवंशी"
+        }
+      ],
+      "hindi": "हे कुन्तीपुत्र! शीत-उष्ण तथा सुख-दुःख देने वाले इंद्रिय-विषयों के संपर्क आते-जाते रहते हैं और वे अनित्य हैं। इसलिए हे भारत! उन्हें सहन करो।",
+      "english": "O son of Kunti, the contacts of the senses with their objects give cold and heat, pleasure and pain. They come and go and are impermanent; endure them, O descendant of Bharata.",
+      "context": {
+        "setting": "कुरुक्षेत्र का युद्धक्षेत्र, दोनों सेनाओं के बीच रथ पर",
+        "arjun_state": "अर्जुन अपनों को सामने देखकर व्याकुल हैं — शरीर काँप रहा है, धनुष हाथ से छूट रहा है।",
+        "situation_hi": "अर्जुन को लग रहा है कि यह क्षणभंगुर सुख-दुःख ही उनकी पूरी सच्चाई है। कृष्ण पहला पाठ समझाते हैं — ये भाव आते-जाते हैं, इन्हें सहना सीखो।"
+      },
+      "themes": [
+        "impermanence",
+        "endurance",
+        "equanimity",
+        "senses",
+        "sukh-dukh"
+      ],
+      "emotions": [
+        "overwhelm",
+        "pain",
+        "fear",
+        "restlessness"
+      ],
+      "life_situations": [
+        "mera mann bahut udas hai",
+        "dard ho raha hai",
+        "sab kuch badal raha hai",
+        "sukh dukh aate jaate hain",
+        "impatient feel ho raha hai",
+        "pain is temporary",
+        "sab kuch chhota lag raha hai",
+        "feeling low for no reason",
+        "emotional rollercoaster",
+        "kaise sahu is sabko"
+      ],
+      "example_hi": "परीक्षा में अच्छे अंक न आने का दुःख या नई नौकरी मिलने की खुशी — दोनों कुछ समय बाद बदल जाते हैं। जो भाव इस समय है, वही पूरा जीवन नहीं है।",
+      "action_step_hi": "आज जो भी अप्रिय भाव आए, तीन बार धीमी साँस लें और मन में कहें — “यह भी बीत जाएगा।”",
+      "related": [
+        "2.22",
+        "2.47",
+        "6.5"
+      ],
+      "source_note": "श्रीमद्भगवद्गीता 2.14 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
+      "example_en": "The disappointment of low exam marks or the joy of a new job — both change after some time. The feeling you have right now is not your whole life.",
+      "action_step_en": "Today, whenever an unpleasant feeling arises, take three slow breaths and tell yourself: “This too shall pass.”"
+    },
+    {
+      "id": "2.22",
+      "chapter": 2,
+      "verse": 22,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि।\nतथा शरीराणि विहाय जीर्णान्यन्यानि संयाति नवानि देही॥२२॥",
+      "translit": "vāsāṁsi jīrṇāni yathā vihāya navāni gṛhṇāti naro 'parāṇi\ntathā śarīrāṇi vihāya jīrṇāny anyāni saṁyāti navāni dehī",
+      "words": [
+        {
+          "w": "वासांसि",
+          "m": "वस्त्रों को"
+        },
+        {
+          "w": "जीर्णानि",
+          "m": "फटे-पुराने"
+        },
+        {
+          "w": "यथा",
+          "m": "जैसे"
+        },
+        {
+          "w": "विहाय",
+          "m": "त्यागकर"
+        },
+        {
+          "w": "नवानि",
+          "m": "नए"
+        },
+        {
+          "w": "गृह्णाति",
+          "m": "ग्रहण करता है"
+        },
+        {
+          "w": "नरः",
+          "m": "मनुष्य"
+        },
+        {
+          "w": "अपराणि",
+          "m": "अन्य"
+        },
+        {
+          "w": "तथा",
+          "m": "वैसे ही"
+        },
+        {
+          "w": "शरीराणि",
+          "m": "शरीरों को"
+        },
+        {
+          "w": "संयाति",
+          "m": "प्राप्त होता है"
+        },
+        {
+          "w": "देही",
+          "m": "देहधारी जीव"
+        }
+      ],
+      "hindi": "जैसे मनुष्य पुराने फटे वस्त्रों को त्यागकर नए वस्त्र धारण करता है, वैसे ही देहधारी जीवात्मा पुराने शरीरों को त्यागकर नए शरीर प्राप्त करता है।",
+      "english": "As a person casts off worn-out garments and puts on new ones, similarly the embodied soul casts off worn-out bodies and accepts new ones.",
+      "context": {
+        "setting": "रथ पर बैठे अर्जुन को कृष्ण आत्मा के स्वरूप की ओर ले जाते हैं",
+        "arjun_state": "अर्जुन को अपनों की मृत्यु का भय सता रहा है — “यदि ये मर गए तो?”",
+        "situation_hi": "अर्जुन शरीर को ही सब कुछ मान रहे हैं। कृष्ण समझाते हैं कि जीवात्मा शरीर बदलता है, जैसे हम कपड़े बदलते हैं।"
+      },
+      "themes": [
+        "death",
+        "soul",
+        "change",
+        "grief",
+        "rebirth"
+      ],
+      "emotions": [
+        "grief",
+        "loss",
+        "fear",
+        "sadness"
+      ],
+      "life_situations": [
+        "kisi ka death ho gaya",
+        "papa nahi rahe",
+        "kisi ka jaana",
+        "death ka dar",
+        "breakup se dost chala gaya",
+        "pet death",
+        "mera rishta toot gaya",
+        "change se dar lagta hai",
+        "apno ko khone ka darr",
+        "kisi ka bichhadna"
+      ],
+      "example_hi": "जब कोई अपना चला जाता है, तो लगता है सब खत्म हो गया। जैसे पुराने कपड़े बदलने से व्यक्ति नहीं बदलता, वैसे ही शरीर बदलने से जीव का अस्तित्व नहीं मिटता — यह दृष्टि दुःख को हल्का करती है।",
+      "action_step_hi": "उनकी एक याद कागज़ पर लिखें और उसके साथ एक अच्छी बात भी लिखें।",
+      "related": [
+        "2.14",
+        "2.47"
+      ],
+      "source_note": "श्रीमद्भगवद्गीता 2.22 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
+      "example_en": "When someone dear passes away, it feels like everything is over. Just as changing old clothes does not change the person, changing bodies does not end the soul — this view makes grief lighter.",
+      "action_step_en": "Write down one memory of them on paper, and next to it write one good thing they left behind."
+    },
+    {
+      "id": "2.47",
+      "chapter": 2,
+      "verse": 47,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥४७॥",
+      "translit": "karmaṇy evādhikāras te mā phaleṣu kadācana\nmā karma-phala-hetur bhūr mā te saṅgo 'stv akarmaṇi",
+      "words": [
+        {
+          "w": "कर्मणि",
+          "m": "कर्म में"
+        },
+        {
+          "w": "एव",
+          "m": "ही"
+        },
+        {
+          "w": "अधिकारः",
+          "m": "अधिकार"
+        },
+        {
+          "w": "ते",
+          "m": "तेरा"
+        },
+        {
+          "w": "मा",
+          "m": "नहीं"
+        },
+        {
+          "w": "फलेषु",
+          "m": "फलों में"
+        },
+        {
+          "w": "कदाचन",
+          "m": "कभी भी"
+        },
+        {
+          "w": "कर्मफलहेतुः",
+          "m": "फल की इच्छा से कर्म का कारण"
+        },
+        {
+          "w": "भूः",
+          "m": "हो"
+        },
+        {
+          "w": "सङ्गः",
+          "m": "आसक्ति"
+        },
+        {
+          "w": "अस्तु",
+          "m": "हो"
+        },
+        {
+          "w": "अकर्मणि",
+          "m": "कर्म न करने में"
+        }
+      ],
+      "hindi": "तेरा अधिकार केवल कर्म करने में है, उसके फलों में कभी नहीं। फल की इच्छा से कर्म मत करो, पर कर्म करने से भी विरत न होओ।",
+      "english": "You have a right to perform your prescribed duties, but you are not entitled to the fruits of your actions. Never consider yourself the cause of the results, nor be attached to inaction.",
+      "context": {
+        "setting": "युद्ध के पूर्व, रथ पर — कृष्ण कर्मयोग का सार बता रहे हैं",
+        "arjun_state": "अर्जुन युद्ध के परिणाम से डरकर कर्म छोड़ना चाहते हैं।",
+        "situation_hi": "अर्जुन परिणाम की चिंता में कर्म से भागना चाहते हैं। कृष्ण कहते हैं — कर्म तुम्हारा अधिकार है, परिणाम नहीं।"
+      },
+      "themes": [
+        "karma",
+        "work",
+        "results",
+        "detachment",
+        "action"
+      ],
+      "emotions": [
+        "anxiety",
+        "stress",
+        "confusion",
+        "pressure"
+      ],
+      "life_situations": [
+        "result ka tension hai",
+        "exam me top karna hai",
+        "promotion nahi mila",
+        "mehnat ka fal nahi mila",
+        "kya karu career me",
+        "business fail ho gaya",
+        "output nahi aa raha",
+        "kaam me man nahi lagta",
+        "deadline ka pressure",
+        "karm kaise kare"
+      ],
+      "example_hi": "एक छात्र परीक्षा की तैयारी तो पूरी करता है, पर रात-रात भर नतीजे की चिंता में नींद खो देता है। नींद और ध्यान उसके वश में हैं; नतीजा नहीं। कर्म पर ध्यान देने से चिंता घटती है और प्रदर्शन सुधरता है।",
+      "action_step_hi": "आज के लिए एक काम चुनें और 25 मिनट सिर्फ उस पर लगें; नतीजे को बाद के लिए छोड़ दें।",
+      "related": [
+        "2.14",
+        "2.63",
+        "3.35"
+      ],
+      "source_note": "श्रीमद्भगवद्गीता 2.47 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
+      "example_en": "A student prepares honestly for an exam but loses sleep night after night worrying about the result. Sleep and attention are in his control; the result is not. Focusing on the work lowers anxiety and improves performance.",
+      "action_step_en": "Choose one task for today and give it 25 uninterrupted minutes; leave the outcome for later."
+    },
+    {
+      "id": "2.62",
+      "chapter": 2,
+      "verse": 62,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते।\nसङ्गात्सञ्जायते कामः कामात्क्रोधोऽभिजायते॥६२॥",
+      "translit": "dhyāyato viṣayān puṁsaḥ saṅgas teṣūpajāyate\nsaṅgāt sañjāyate kāmaḥ kāmāt krodho 'bhijāyate",
+      "words": [
+        {
+          "w": "ध्यायतः",
+          "m": "चिंतन करते हुए"
+        },
+        {
+          "w": "विषयान्",
+          "m": "विषयों का"
+        },
+        {
+          "w": "पुंसः",
+          "m": "मनुष्य का"
+        },
+        {
+          "w": "सङ्गः",
+          "m": "आसक्ति"
+        },
+        {
+          "w": "तेषु",
+          "m": "उनमें"
+        },
+        {
+          "w": "उपजायते",
+          "m": "उत्पन्न होती है"
+        },
+        {
+          "w": "सङ्गात्",
+          "m": "आसक्ति से"
+        },
+        {
+          "w": "सञ्जायते",
+          "m": "उत्पन्न होती है"
+        },
+        {
+          "w": "कामः",
+          "m": "कामना"
+        },
+        {
+          "w": "कामात्",
+          "m": "कामना से"
+        },
+        {
+          "w": "क्रोधः",
+          "m": "क्रोध"
+        },
+        {
+          "w": "अभिजायते",
+          "m": "उत्पन्न होता है"
+        }
+      ],
+      "hindi": "मनुष्य के विषयों का चिंतन करने से उनमें आसक्ति उत्पन्न होती है, आसक्ति से कामना होती है और कामना से क्रोध उत्पन्न होता है।",
+      "english": "While contemplating the objects of the senses, a person develops attachment for them; from such attachment lust develops, and from lust anger arises.",
+      "context": {
+        "setting": "रथ पर, कृष्ण मन की गिरती सीढ़ी समझा रहे हैं",
+        "arjun_state": "अर्जुन का मन भी राग-द्वेष के बीच झूल रहा है।",
+        "situation_hi": "अर्जुन को अपने मोह का कारण समझना है। कृष्ण बताते हैं कि क्रोध अचानक नहीं आता — वह ध्यान से शुरू होकर आसक्ति और कामना से होकर आता है।"
+      },
+      "themes": [
+        "anger",
+        "attachment",
+        "desire",
+        "mind",
+        "habit"
+      ],
+      "emotions": [
+        "anger",
+        "irritation",
+        "craving",
+        "jealousy"
+      ],
+      "life_situations": [
+        "gussa control nahi hota",
+        "baat baat pe gussa aa jata hai",
+        "phone chhod nahi pa raha",
+        "scrolling zyada ho rahi",
+        "jealousy feel hota hai",
+        "shouting ho jati hai",
+        "patience khatam",
+        "irritation",
+        "chidchidapan",
+        "addiction phone ka"
+      ],
+      "example_hi": "रात को देर तक रील्स देखना शुरू होता है, फिर “बस एक और” की चाह बनती है, और जब कोई रोके तो चिढ़ निकल आती है। यही कड़ी है — ध्यान → आसक्ति → कामना → क्रोध।",
+      "action_step_hi": "आज एक ऐसा ट्रिगर पहचानें (समय, जगह, भाव) जिससे आसक्ति शुरू होती है और उसे 10 मिनट के लिए टालें।",
+      "related": [
+        "2.63",
+        "2.47",
+        "6.5"
+      ],
+      "source_note": "श्रीमद्भगवद्गीता 2.62 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
+      "example_en": "Late-night scrolling begins with “just five minutes”, becomes the craving for “one more”, and turns into irritation when someone interrupts. This is the chain: attention → attachment → craving → anger.",
+      "action_step_en": "Today, notice one trigger (time, place, feeling) where attachment begins and postpone it by ten minutes."
+    },
+    {
+      "id": "2.63",
+      "chapter": 2,
+      "verse": 63,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः।\nस्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति॥६३॥",
+      "translit": "krodhād bhavati sammohaḥ sammohāt smṛti-vibhramaḥ\nsmṛti-bhraṁśād buddhi-nāśo buddhi-nāśāt praṇaśyati",
+      "words": [
+        {
+          "w": "क्रोधात्",
+          "m": "क्रोध से"
+        },
+        {
+          "w": "भवति",
+          "m": "होता है"
+        },
+        {
+          "w": "सम्मोहः",
+          "m": "मोह"
+        },
+        {
+          "w": "सम्मोहात्",
+          "m": "मोह से"
+        },
+        {
+          "w": "स्मृतिविभ्रमः",
+          "m": "स्मृति का भ्रम"
+        },
+        {
+          "w": "स्मृतिभ्रंशात्",
+          "m": "स्मृति-नाश से"
+        },
+        {
+          "w": "बुद्धिनाशः",
+          "m": "बुद्धि का नाश"
+        },
+        {
+          "w": "बुद्धिनाशात्",
+          "m": "बुद्धि-नाश से"
+        },
+        {
+          "w": "प्रणश्यति",
+          "m": "नष्ट हो जाता है"
+        }
+      ],
+      "hindi": "क्रोध से मोह उत्पन्न होता है, मोह से स्मृति-विभ्रम होता है, स्मृति-भ्रंश से बुद्धि का नाश होता है और बुद्धि-नाश से मनुष्य नष्ट हो जाता है।",
+      "english": "From anger, complete delusion arises; from delusion, memory is bewildered; when memory is bewildered, intelligence is lost; and when intelligence is lost, one falls down again.",
+      "context": {
+        "setting": "रथ पर, कृष्ण क्रोध की श्रृंखला पूरी कर रहे हैं",
+        "arjun_state": "अर्जुन की बुद्धी मोह से आवृत है — वे यह तय नहीं कर पा रहे कि क्या उचित है।",
+        "situation_hi": "अर्जुन की स्मृति और विवेक भ्रमित हो रहे हैं। कृष्ण बताते हैं कि क्रोध के बाद मोह, फिर स्मृति-भ्रम, फिर विवेक का नाश — और अंत में पतन होता है।"
+      },
+      "themes": [
+        "anger",
+        "delusion",
+        "memory",
+        "decision",
+        "downfall"
+      ],
+      "emotions": [
+        "anger",
+        "regret",
+        "confusion",
+        "guilt"
+      ],
+      "life_situations": [
+        "gusse me kuch bol diya",
+        "baad me pachhtava hota hai",
+        "gussa control nahi hota",
+        "decision galat ho gaya",
+        "regret ho raha hai",
+        "gusse me relationship kharab",
+        "kya kar diya maine",
+        "baad me suffocation hota hai",
+        "gusse me cheen ta"
+      ],
+      "example_hi": "गुस्से में दोस्त को कड़वा संदेश भेज दिया; बाद में स्मृति और सोच दोनों भ्रमित रहती हैं और संबंध टूट जाता है। क्रोध की यह श्रृंखला रोकनी होती है, तो पहली कड़ी पर रोकना होता है।",
+      "action_step_hi": "आज गुस्से के पहले संकेत (जबड़ा तनना, साँस तेज़ होना) पर छह गिनकर साँस छोड़ें, फिर जवाब दें।",
+      "related": [
+        "2.62",
+        "2.47",
+        "6.5"
+      ],
+      "source_note": "श्रीमद्भगवद्गीता 2.63 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
+      "example_en": "In anger you send a bitter message to a friend; afterwards both memory and judgement stay clouded and the relationship breaks. The chain of anger has to be stopped at its first link.",
+      "action_step_en": "Today, at the first sign of anger (jaw tightening, faster breath), exhale for a count of six before you reply."
+    }
+  ]
+}

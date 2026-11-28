@@ -1,0 +1,203 @@
+{
+  "chapter": 6,
+  "title_hi": "ध्यान योग",
+  "title_en": "Dhyana Yoga",
+  "total_verses": 47,
+  "summary_hi": "मन को वश में करने का मार्ग — आत्म-संयम, ध्यान का अभ्यास और वैराग्य।",
+  "verses": [
+    {
+      "id": "6.5",
+      "chapter": 6,
+      "verse": 5,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत्।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥५॥",
+      "translit": "uddhared ātmanātmānaṁ nātmānam avasādayet\nātmaiva hy ātmano bandhur ātmaiva ripur ātmanaḥ",
+      "words": [
+        {
+          "w": "उद्धरेत्",
+          "m": "उद्धार करे"
+        },
+        {
+          "w": "आत्मना",
+          "m": "अपने मन से"
+        },
+        {
+          "w": "आत्मानम्",
+          "m": "अपने आत्मा को"
+        },
+        {
+          "w": "न",
+          "m": "नहीं"
+        },
+        {
+          "w": "अवसादयेत्",
+          "m": "पतित करे"
+        },
+        {
+          "w": "आत्मा",
+          "m": "मन"
+        },
+        {
+          "w": "एव",
+          "m": "ही"
+        },
+        {
+          "w": "हि",
+          "m": "क्योंकि"
+        },
+        {
+          "w": "आत्मनः",
+          "m": "जीव का"
+        },
+        {
+          "w": "बन्धुः",
+          "m": "मित्र"
+        },
+        {
+          "w": "रिपुः",
+          "m": "शत्रु"
+        }
+      ],
+      "hindi": "मनुष्य को अपने मन से ही अपना उद्धार करना चाहिए और अपने मन से अपना पतन नहीं करना चाहिए। मन ही जीव का मित्र है और मन ही उसका शत्रु है।",
+      "english": "Let a man lift himself by his own self; let him not degrade himself. For the self alone is the friend of the self, and the self alone the enemy of the self.",
+      "context": {
+        "setting": "रथ पर — कृष्ण ध्यानयोग की बात आरंभ कर रहे हैं",
+        "arjun_state": "अर्जुन खुद को दोषी और असहाय महसूस कर रहे हैं।",
+        "situation_hi": "अर्जुन को लगता है कि समस्या बाहर है। कृष्ण बताते हैं — मन ही मित्र भी है और शत्रु भी; इसे किस ओर पाला जाए, यह हमारे हाथ में है।"
+      },
+      "themes": [
+        "self-discipline",
+        "mind",
+        "self-talk",
+        "discipline",
+        "growth"
+      ],
+      "emotions": [
+        "self-doubt",
+        "motivation",
+        "guilt",
+        "discipline"
+      ],
+      "life_situations": [
+        "khud ko motivate nahi kar pata",
+        "self doubt hai",
+        "main kuch nahi hu",
+        "discipline nahi hai",
+        "apne baare me bura lagta hai",
+        "negative self talk",
+        "khud se naraz hu",
+        "kuch bhi start nahi hota",
+        "khud ko commit nahi kar pata",
+        "apni value nahi pata",
+        "akelapan feel ho raha hai",
+        "koi saath nahi hai",
+        "apne aap se dosti karna hai",
+        "khud ka sahara khud lena hai"
+      ],
+      "example_hi": "एक ही समय पर मन कहता है “आज छोड़ दो, कल करेंगे” और दूसरी ओर “तुम कर सकते हो”। दोनों आवाज़ें भीतर हैं; जिसे हम पोषण देते हैं, वही मित्र बन जाता है।",
+      "action_step_hi": "आज एक छोटा वादा खुद से करें (5 मिनट की सैर/पढ़ाई) और उसे निभाएँ — इससे मन धीरे-धीरे साथी बनता है।",
+      "related": [
+        "6.35",
+        "2.47"
+      ],
+      "source_note": "श्रीमद्भगवद्गीता 6.5 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
+      "example_en": "At the same moment the mind says “leave it today, do it tomorrow” and also “you can do it”. Both voices live inside you; the one you feed becomes your friend.",
+      "action_step_en": "Make one small promise to yourself today (a five-minute walk or study session) and keep it — this is how the mind slowly becomes an ally."
+    },
+    {
+      "id": "6.35",
+      "chapter": 6,
+      "verse": 35,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "असंशयं महाबाहो मनो दुर्निग्रहं चलम्।\nअभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते॥३५॥",
+      "translit": "asaṁśayaṁ mahā-bāho mano durnigrahaṁ calam\nabhyāsena tu kaunteya vairāgyeṇa ca gṛhyate",
+      "words": [
+        {
+          "w": "असंशयम्",
+          "m": "निःसंदेह"
+        },
+        {
+          "w": "महाबाहो",
+          "m": "हे महाबाहो"
+        },
+        {
+          "w": "मनः",
+          "m": "मन"
+        },
+        {
+          "w": "दुर्निग्रहम्",
+          "m": "दुर्निग्रह"
+        },
+        {
+          "w": "चलम्",
+          "m": "चंचल"
+        },
+        {
+          "w": "अभ्यासेन",
+          "m": "अभ्यास से"
+        },
+        {
+          "w": "तु",
+          "m": "किंतु"
+        },
+        {
+          "w": "कौन्तेय",
+          "m": "हे कुन्तीपुत्र"
+        },
+        {
+          "w": "वैराग्येण",
+          "m": "वैराग्य से"
+        },
+        {
+          "w": "च",
+          "m": "और"
+        },
+        {
+          "w": "गृह्यते",
+          "m": "वश में किया जाता है"
+        }
+      ],
+      "hindi": "हे महाबाहो! निःसंदेह मन चंचल और दुर्निग्रह है, परंतु हे कुन्तीपुत्र! अभ्यास और वैराग्य से इसे वश में किया जा सकता है।",
+      "english": "Lord Krishna said: O mighty-armed son of Kunti, it is undoubtedly very difficult to curb the restless mind, but it is possible by constant practice and by detachment.",
+      "context": {
+        "setting": "रथ पर — अर्जुन ने कहा कि मन को वश में करना हवा को पकड़ने जैसा कठिन है",
+        "arjun_state": "अर्जुन निराश हैं — “मन इतना चंचल है, इसे कैसे संभालूँ?”",
+        "situation_hi": "अर्जुन ने मन की चंचलता को स्वीकार किया और समाधान माँगा। कृष्ण दो साधन बताते हैं — अभ्यास और वैराग्य।"
+      },
+      "themes": [
+        "focus",
+        "mind",
+        "practice",
+        "meditation",
+        "discipline"
+      ],
+      "emotions": [
+        "restlessness",
+        "distraction",
+        "overwhelm",
+        "impatience"
+      ],
+      "life_situations": [
+        "focus nahi lag raha",
+        "padhai me mann nahi lagta",
+        "overthinking",
+        "mind bahut chanchal hai",
+        "meditation nahi hota",
+        "phone ka addiction",
+        "anxiety",
+        "soch zyada aati hai",
+        "concentration kam hai",
+        "dimag chalta rehta hai"
+      ],
+      "example_hi": "एक विद्यार्थी हर बार 10 मिनट बाद फोन देखने लगता है और खुद को दोष देता है। कृष्ण कहते हैं — मन ऐसा ही होता है; दोष देने से नहीं, रोज़ के अभ्यास और थोड़े वैराग्य से वश में आता है।",
+      "action_step_hi": "आज पढ़ाई/काम के समय फोन को दूसरे कमरे में रखें और 10 मिनट का टाइमर लगाएँ।",
+      "related": [
+        "6.5",
+        "2.62"
+      ],
+      "source_note": "श्रीमद्भगवद्गीता 6.35 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
+      "example_en": "A student looks at his phone every ten minutes and blames himself. Krishna says — the mind is like this; not through blame but through daily practice and a little detachment does it come under control.",
+      "action_step_en": "While studying or working today, keep the phone in another room and set a ten-minute timer."
+    }
+  ]
+}

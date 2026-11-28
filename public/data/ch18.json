@@ -1,0 +1,112 @@
+{
+  "chapter": 18,
+  "title_hi": "मोक्ष संन्यास योग",
+  "title_en": "Moksha Sannyasa Yoga",
+  "total_verses": 78,
+  "summary_hi": "गीता का सार — सभी धर्मों को त्यागकर भगवान की शरण, और कर्म-संन्यास का उपदेश।",
+  "verses": [
+    {
+      "id": "18.66",
+      "chapter": 18,
+      "verse": 66,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।\nअहं त्वां सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥६६॥",
+      "translit": "sarva-dharmān parityajya mām ekaṁ śaraṇaṁ vraja\nahaṁ tvāṁ sarva-pāpebhyo mokṣayiṣyāmi mā śucaḥ",
+      "words": [
+        {
+          "w": "सर्वधर्मान्",
+          "m": "सभी धर्मों को"
+        },
+        {
+          "w": "परित्यज्य",
+          "m": "त्यागकर"
+        },
+        {
+          "w": "माम्",
+          "m": "मेरी"
+        },
+        {
+          "w": "एकम्",
+          "m": "केवल एक"
+        },
+        {
+          "w": "शरणम्",
+          "m": "शरण"
+        },
+        {
+          "w": "व्रज",
+          "m": "आ जाओ"
+        },
+        {
+          "w": "अहम्",
+          "m": "मैं"
+        },
+        {
+          "w": "त्वाम्",
+          "m": "तुम्हें"
+        },
+        {
+          "w": "सर्वपापेभ्यः",
+          "m": "सभी पापों से"
+        },
+        {
+          "w": "मोक्षयिष्यामि",
+          "m": "मुक्त करूँगा"
+        },
+        {
+          "w": "मा",
+          "m": "नहीं"
+        },
+        {
+          "w": "शुचः",
+          "m": "शोक करो"
+        }
+      ],
+      "hindi": "सभी धर्मों को त्यागकर केवल मेरी शरण में आ जाओ। मैं तुम्हें सभी पापों से मुक्त कर दूँगा, शोक मत करो।",
+      "english": "Abandon all varieties of dharma and just surrender unto Me. I shall deliver you from all sinful reactions; do not fear.",
+      "context": {
+        "setting": "रथ पर — गीता का सार-श्लोक, अंतिम अध्याय में",
+        "arjun_state": "अर्जुन के मन में अभी भी अपराध-बोध और भार है।",
+        "situation_hi": "अर्जुन को लगता है कि उनके किए कर्मों का बोझ उन्हें उठाना होगा। कृष्ण अंतिम आश्वासन देते हैं — शरण में आओ, बोझ मैं लेता हूँ।"
+      },
+      "themes": [
+        "surrender",
+        "relief",
+        "forgiveness",
+        "burden",
+        "letting-go"
+      ],
+      "emotions": [
+        "guilt",
+        "exhaustion",
+        "burden",
+        "relief"
+      ],
+      "life_situations": [
+        "bojh utha nahi pa raha",
+        "guilt hai",
+        "sab kuch chhodna hai",
+        "thak gaya hu",
+        "shanti nahi hai",
+        "surrender karna hai",
+        "paap lagta hai",
+        "mujhe maaf kaise mile",
+        "overwhelbed",
+        "sab kuch akela sambhal raha hu",
+        "akela feel ho raha hai",
+        "koi samajh nahi pa raha",
+        "andar se thak chuka hu"
+      ],
+      "example_hi": "एक व्यक्ति बच्चों की गलतियों, नौकरी के दबाव और अपनी असफलताओं का पूरा बोझ अकेले उठाता है। यह श्लोक कहता है — सब कुछ अकेले सँभालने की ज़रूरत नहीं; एक बड़े भरोसे को शरण स्वीकार करना भी एक तरह का साहस है।",
+      "action_step_hi": "आज उस एक बोझ को पहचानें जो आपका नहीं है और उसे भीतर से छोड़ने का संकल्प करें।",
+      "related": [
+        "9.22",
+        "4.7",
+        "3.35"
+      ],
+      "source_note": "श्रीमद्भगवद्गीता 18.66 — प्रामाणिक संस्कृत पाठ व प्रचलित हिन्दी अर्थ।",
+      "example_en": "A person carries the whole weight of children’s mistakes, work pressure and his own failures alone. This verse says — you do not have to carry everything alone; accepting the shelter of a larger trust is also a kind of courage.",
+      "action_step_en": "Today, identify one burden that is not yours and resolve to put it down from within."
+    }
+  ]
+}

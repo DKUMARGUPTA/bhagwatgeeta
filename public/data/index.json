@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "content_version": "0.1.2",
+  "updated_at": "2026-11-28",
+  "verified": false,
+  "verification_note": "Sanskrit text and Hindi meanings in this sample dataset must be checked against a trusted edition (e.g. Gita Press, Gorakhpur) before public release. The engine never generates verse text.",
+  "source_attribution": "Shrimad Bhagavad Gita — 700 verses, 18 chapters. Public domain scripture text; this file only stores text and metadata.",
+  "total_verses": 700,
+  "available_chapters": [
+    2,
+    3,
+    4,
+    6,
+    9,
+    11,
+    18
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "title_hi": "अर्जुन विषाद योग",
+      "title_en": "Arjuna Vishada Yoga",
+      "total_verses": 47,
+      "file": "ch01.json",
+      "available": false,
+      "summary_hi": "अर्जुन युद्ध के प्रति विषाद व्यक्त करते हैं और अपने कर्तव्य पर प्रश्न उठाते हैं।"
+    },
+    {
+      "chapter": 2,
+      "title_hi": "सांख्य योग",
+      "title_en": "Sankhya Yoga",
+      "total_verses": 72,
+      "file": "ch02.json",
+      "available": true,
+      "summary_hi": "आत्मा के अमरत्व, समत्व भाव और निष्काम कर्म की शिक्षा।"
+    },
+    {
+      "chapter": 3,
+      "title_hi": "कर्म योग",
+      "title_en": "Karma Yoga",
+      "total_verses": 43,
+      "file": "ch03.json",
+      "available": true,
+      "summary_hi": "कर्म करने का सही भाव — फल की इच्छा के बिना निष्काम कर्म और स्वधर्म।"
+    },
+    {
+      "chapter": 4,
+      "title_hi": "ज्ञान योग",
+      "title_en": "Jnana Yoga",
+      "total_verses": 42,
+      "file": "ch04.json",
+      "available": true,
+      "summary_hi": "अवतार का उद्देश्य, कर्म की शुद्धता और ज्ञान की महिमा।"
+    },
+    {
+      "chapter": 5,
+      "title_hi": "कर्म संन्यास योग",
+      "title_en": "Karma Sannyasa Yoga",
+      "total_verses": 29,
+      "file": "ch05.json",
+      "available": false,
+      "summary_hi": "कर्म संन्यास और कर्मयोग — दोनों का समन्वय।"
+    },
+    {
+      "chapter": 6,
+      "title_hi": "ध्यान योग",
+      "title_en": "Dhyana Yoga",
+      "total_verses": 47,
+      "file": "ch06.json",
+      "available": true,
+      "summary_hi": "मन को वश में करने का मार्ग — आत्म-संयम, ध्यान और वैराग्य।"
+    },
+    {
+      "chapter": 7,
+      "title_hi": "ज्ञान विज्ञान योग",
+      "title_en": "Jnana Vijnana Yoga",
+      "total_verses": 30,
+      "file": "ch07.json",
+      "available": false,
+      "summary_hi": "ज्ञान और विज्ञान — भगवान की समस्त विभूतियों का बोध।"
+    },
+    {
+      "chapter": 8,
+      "title_hi": "अक्षर ब्रह्म योग",
+      "title_en": "Aksara Brahma Yoga",
+      "total_verses": 28,
+      "file": "ch08.json",
+      "available": false,
+      "summary_hi": "अक्षर ब्रह्म और मृत्यु के समय का उपासना-विधान।"
+    },
+    {
+      "chapter": 9,
+      "title_hi": "राज विद्या योग",
+      "title_en": "Raja Vidya Yoga",
+      "total_verses": 34,
+      "file": "ch09.json",
+      "available": true,
+      "summary_hi": "राजविद्या — अनन्य भक्ति और भगवान का अपने भक्तों से वचन।"
+    },
+    {
+      "chapter": 10,
+      "title_hi": "विभूति योग",
+      "title_en": "Vibhuti Yoga",
+      "total_verses": 42,
+      "file": "ch10.json",
+      "available": false,
+      "summary_hi": "भगवान की विभूतियों का वर्णन।"
+    },
+    {
+      "chapter": 11,
+      "title_hi": "विश्वरूप दर्शन योग",
+      "title_en": "Vishvarupa Darshana Yoga",
+      "total_verses": 55,
+      "file": "ch11.json",
+      "available": true,
+      "summary_hi": "अर्जुन को श्रीकृष्ण का विराट विश्वरूप दर्शन।"
+    },
+    {
+      "chapter": 12,
+      "title_hi": "भक्ति योग",
+      "title_en": "Bhakti Yoga",
+      "total_verses": 20,
+      "file": "ch12.json",
+      "available": false,
+      "summary_hi": "भक्ति योग — प्रेमपूर्ण भक्ति का महत्व।"
+    },
+    {
+      "chapter": 13,
+      "title_hi": "क्षेत्र क्षेत्रज्ञ विभाग योग",
+      "title_en": "Kshetra Kshetrajna Vibhaga Yoga",
+      "total_verses": 35,
+      "file": "ch13.json",
+      "available": false,
+      "summary_hi": "क्षेत्र और क्षेत्रज्ञ — प्रकृति और आत्मा का विवेचन।"
+    },
+    {
+      "chapter": 14,
+      "title_hi": "गुणत्रय विभाग योग",
+      "title_en": "Gunatraya Vibhaga Yoga",
+      "total_verses": 27,
+      "file": "ch14.json",
+      "available": false,
+      "summary_hi": "तीन गुणों — सत्त्व, रज और तम — की प्रकृति।"
+    },
+    {
+      "chapter": 15,
+      "title_hi": "पुरुषोत्तम योग",
+      "title_en": "Purushottama Yoga",
+      "total_verses": 20,
+      "file": "ch15.json",
+      "available": false,
+      "summary_hi": "पुरुषोत्तम — संसार वृक्ष और परम पुरुष।"
+    },
+    {
+      "chapter": 16,
+      "title_hi": "दैवासुर सम्पद विभाग योग",
+      "title_en": "Daivasura Sampada Vibhaga Yoga",
+      "total_verses": 24,
+      "file": "ch16.json",
+      "available": false,
+      "summary_hi": "दैवी और आसुरी सम्पदाओं का विभाजन।"
+    },
+    {
+      "chapter": 17,
+      "title_hi": "श्रद्धात्रय विभाग योग",
+      "title_en": "Shraddhatraya Vibhaga Yoga",
+      "total_verses": 28,
+      "file": "ch17.json",
+      "available": false,
+      "summary_hi": "श्रद्धा के तीन प्रकार और आहार-यज्ञ-तप के भेद।"
+    },
+    {
+      "chapter": 18,
+      "title_hi": "मोक्ष संन्यास योग",
+      "title_en": "Moksha Sannyasa Yoga",
+      "total_verses": 78,
+      "file": "ch18.json",
+      "available": true,
+      "summary_hi": "मोक्ष संन्यास योग — गीता का सार और शरणागति।"
+    }
+  ],
+  "aux_files": {
+    "synonyms": "synonyms.json",
+    "motifs": "motifs.json",
+    "templates": "templates.json",
+    "stories": "stories.json"
+  },
+  "files": {
+    "ch02.json": {
+      "sha256": "0d0c95806181d92461ecf34d649b7398c430a2b97676b2eac8a39e6b4068cf73",
+      "bytes": 24702
+    },
+    "ch03.json": {
+      "sha256": "486a07b3e60657dd918e6f24c45de415047bb39c293e196bc47d8a9319758c80",
+      "bytes": 5722
+    },
+    "ch04.json": {
+      "sha256": "b9af301b59f6883c3d0278534344e0e41e539e54ba198167e1823d9ae92b8da0",
+      "bytes": 5198
+    },
+    "ch06.json": {
+      "sha256": "4600efce883785c0f3df0f445be893167f066cf8c75760a737d06ea4f82217b9",
+      "bytes": 9756
+    },
+    "ch09.json": {
+      "sha256": "3ef8d1d18b446720d160ebcde4fa78feb1293ab6e7444ec2b082f94f9716d52b",
+      "bytes": 5197
+    },
+    "ch11.json": {
+      "sha256": "0b1fcbd3845db501795ab92a4ec22d7f3e9da1e636a9fbc26ef4ad6a63655d7c",
+      "bytes": 6092
+    },
+    "ch18.json": {
+      "sha256": "3a1363843c89e616b756d50e54a302b391e63511d63e88d9ea89ba0a54b2eaea",
+      "bytes": 5222
+    },
+    "motifs.json": {
+      "sha256": "bab99cead02d7ab10c2fd96950a2c8ed4b02e63a04326f0e52fd20d21d42d747",
+      "bytes": 4426
+    },
+    "stories.json": {
+      "sha256": "7dee4c8f566eb340945755bc91d379fa467749935dd1dd4d10f6af3cba1c9fa9",
+      "bytes": 10276
+    },
+    "synonyms.json": {
+      "sha256": "1313b3c635f8cf50a6f86907faf58ba4ae52016b7220d9bf6be8080caf4aa860",
+      "bytes": 20368
+    },
+    "templates.json": {
+      "sha256": "e470a32d2b31161dec294080ffff85d0c6d689db5bbd54a6b68a67613d53963a",
+      "bytes": 15057
+    }
+  },
+  "storage": {
+    "type": "text-json-only",
+    "note": "No images, fonts or media in the content DB. All art ships with the app bundle."
+  }
+}

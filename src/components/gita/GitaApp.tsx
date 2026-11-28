@@ -1,0 +1,128 @@
+"use client";
+
+import { useCallback, useEffect, useState } from "react";
+import { useTheme } from "next-themes";
+import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
+import { Header } from "./Header";
+import { Footer } from "./Footer";
+import { ContentProvider } from "./ContentProvider";
+import { HomeView } from "./HomeView";
+import { ChatView } from "./ChatView";
+import { ReadView } from "./ReadView";
+import { StoriesView } from "./StoriesView";
+import { SavedView } from "./SavedView";
+import { SettingsView } from "./SettingsView";
+import { VerseSheet, StorySheet } from "./Sheets";
+import type { View } from "./BottomNav";
+import { FONT_SCALE_PX, useGitaStore } from "@/lib/gita/store";
+import { requestChatSend } from "@/lib/gita/chatBridge";
+import { UI, useT } from "@/lib/gita/strings";
+import type { GitaStory } from "@/lib/gita/types";
+import { cn } from "@/lib/utils";
+
+export function GitaApp() {
+  const [view, setView] = useState<View>("home");
+  const [detailId, setDetailId] = useState<string | null>(null);
+  const [detailStory, setDetailStory] = useState<GitaStory | null>(null);
+  const [readChapter, setReadChapter] = useState<number | null>(null);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+
+  const { t } = useT();
+  const hydrated = useGitaStore((s) => s.hydrated);
+  const fontScale = useGitaStore((s) => s.fontScale);
+  const lang = useGitaStore((s) => s.lang);
+  const theme = useGitaStore((s) => s.theme);
+  const touchVisit = useGitaStore((s) => s.touchVisit);
+  const { setTheme } = useTheme();
+
+  useEffect(() => {
+    touchVisit();
+  }, [touchVisit]);
+
+  useEffect(() => {
+    setTheme(theme);
+  }, [theme, setTheme]);
+
+  useEffect(() => {
+    document.documentElement.style.fontSize = `${FONT_SCALE_PX[fontScale]}px`;
+  }, [fontScale]);
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+
+  const navigate = useCallback(
+    (next: View) => {
+      if (next === "read" && view !== "read") setReadChapter(null);
+      setView(next);
+    },
+    [view]
+  );
+
+  const openVerse = useCallback((id: string) => setDetailId(id), []);
+
+  const ask = useCallback((query: string) => {
+    requestChatSend(query);
+    setView("chat");
+  }, []);
+
+  return (
+    <ContentProvider>
+      <div className="flex h-dvh flex-col overflow-hidden bg-background text-foreground">
+        <Header onSettings={() => setSettingsOpen(true)} />
+
+        <main className="min-h-0 flex-1">
+          {/* Chat stays mounted so the conversation survives tab switches. */}
+          <div className={cn("flex h-full min-h-0 flex-col", view !== "chat" && "hidden")}>
+            <ChatView active={view === "chat"} onOpenVerse={openVerse} />
+          </div>
+
+          {view !== "chat" && (
+            <div className="h-full overflow-y-auto overscroll-contain">
+              {view === "home" && (
+                <HomeView
+                  onNavigate={navigate}
+                  onAsk={ask}
+                  onOpenVerse={openVerse}
+                  onOpenChapter={(chapter) => {
+                    setReadChapter(chapter);
+                    setView("read");
+                  }}
+                />
+              )}
+              {view === "read" && <ReadView initialChapter={readChapter} onOpenVerse={openVerse} />}
+              {view === "stories" && (
+                <StoriesView
+                  onOpenStory={(story) => setDetailStory(story)}
+                  onOpenVerse={openVerse}
+                />
+              )}
+              {view === "saved" && <SavedView onOpenVerse={openVerse} />}
+            </div>
+          )}
+        </main>
+
+        <Footer view={view} onChange={navigate} />
+      </div>
+
+      <VerseSheet verseId={detailId} onClose={() => setDetailId(null)} />
+      <StorySheet
+        story={detailStory}
+        onClose={() => setDetailStory(null)}
+        onOpenVerse={(id) => {
+          setDetailId(id);
+          setView("read");
+        }}
+      />
+
+      <Sheet open={settingsOpen} onOpenChange={setSettingsOpen}>
+        <SheetContent side="right" className="w-full gap-0 overflow-y-auto p-0 sm:max-w-lg" aria-describedby={undefined}>
+          <SheetHeader className="border-b border-border/70 px-4 py-4 text-left sm:px-6">
+            <SheetTitle className="text-base font-semibold">{t(UI.settings.title)}</SheetTitle>
+          </SheetHeader>
+          <SettingsView />
+        </SheetContent>
+      </Sheet>
+    </ContentProvider>
+  );
+}

@@ -1,0 +1,306 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import {
+  Bookmark,
+  BookmarkCheck,
+  ChevronDown,
+  ChevronUp,
+  Copy,
+  Languages,
+  Share2,
+  Square,
+  Volume2,
+} from "lucide-react";
+import { toast } from "sonner";
+import { Button } from "@/components/ui/button";
+import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
+import { LotusMark, OrnamentRule } from "./motifs";
+import { useGitaStore } from "@/lib/gita/store";
+import { UI, useT } from "@/lib/gita/strings";
+import { cancelSpeech, isSpeechSupported, speak, type SpeechLang } from "@/lib/gita/tts";
+import { verseRef } from "@/lib/gita/text";
+import type { GitaVerse } from "@/lib/gita/types";
+import { cn } from "@/lib/utils";
+
+export function ShlokaCard({
+  verse,
+  compact = false,
+  showContext = true,
+  initialWords = false,
+  onOpen,
+  className,
+}: {
+  verse: GitaVerse;
+  compact?: boolean;
+  showContext?: boolean;
+  initialWords?: boolean;
+  onOpen?: (verseId: string) => void;
+  className?: string;
+}) {
+  const { lang, t } = useT();
+  const ttsRate = useGitaStore((s) => s.ttsRate);
+  const ttsGender = useGitaStore((s) => s.ttsGender);
+  const isBookmarked = useGitaStore((s) => s.isBookmarked);
+  const toggleBookmark = useGitaStore((s) => s.toggleBookmark);
+
+  const [showEnglish, setShowEnglish] = useState(lang === "en");
+  const [showWords, setShowWords] = useState(initialWords);
+  const [speaking, setSpeaking] = useState(false);
+  const [ttsOpen, setTtsOpen] = useState(false);
+
+  useEffect(() => {
+    setShowEnglish(lang === "en");
+  }, [lang]);
+
+  const saved = isBookmarked(verse.id);
+  const sanskritLines = verse.sanskrit.split("\n").filter(Boolean);
+
+  async function handleListen(speechLang: SpeechLang) {
+    if (!isSpeechSupported()) {
+      toast.error(t(UI.chat.noVoice));
+      return;
+    }
+    setTtsOpen(false);
+    if (speaking) {
+      cancelSpeech();
+      setSpeaking(false);
+      return;
+    }
+    const text =
+      speechLang === "en" ? verse.english : speechLang === "hi" ? verse.hindi : verse.sanskrit;
+    setSpeaking(true);
+    try {
+      await speak(text, speechLang, { rate: ttsRate, gender: ttsGender });
+    } finally {
+      setSpeaking(false);
+    }
+  }
+
+  async function handleCopy() {
+    const payload = `${verse.sanskrit}\n\n${verse.hindi}\n\n— ${verseRef(verse, lang)}`;
+    try {
+      await navigator.clipboard.writeText(payload);
+      toast.success(t(UI.common.copied));
+    } catch {
+      toast.error(t(UI.common.error));
+    }
+  }
+
+  async function handleShare() {
+    const payload = `${verse.sanskrit}\n\n${verse.hindi}\n\n— ${verseRef(verse, lang)}`;
+    try {
+      if (navigator.share) {
+        await navigator.share({ title: verseRef(verse, lang), text: payload });
+      } else {
+        await navigator.clipboard.writeText(payload);
+        toast.success(t(UI.common.copied));
+      }
+    } catch {
+      /* user cancelled share sheet */
+    }
+  }
+
+  function handleSave() {
+    const nowSaved = toggleBookmark(verse.id);
+    toast.success(nowSaved ? t(UI.common.followupsSaved) : t(UI.common.followupsUnsaved));
+  }
+
+  return (
+    <article
+      className={cn(
+        "relative overflow-hidden rounded-2xl border border-border bg-card shadow-sm",
+        className
+      )}
+    >
+      <span className="saffron-rule absolute inset-x-0 top-0 h-[3px]" aria-hidden="true" />
+      <LotusMark
+        className="pointer-events-none absolute -bottom-6 -right-6 h-32 w-32 opacity-[0.06]"
+        aria-hidden
+      />
+
+      <div className={cn("relative", compact ? "p-4" : "p-5 sm:p-6")}>
+        <header className="flex items-start justify-between gap-3">
+          <div className="min-w-0">
+            <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-saffron">
+              {verse.speaker}
+            </p>
+            <p className="mt-0.5 text-sm font-semibold text-foreground">{verseRef(verse, lang)}</p>
+          </div>
+          <span className="shrink-0 rounded-full border border-border bg-muted/60 px-2.5 py-1 text-[11px] font-medium text-muted-foreground">
+            {lang === "hi"
+              ? `अध्याय ${verse.chapter}`
+              : `Chapter ${verse.chapter}`}{" "}
+            · {verse.verse}
+          </span>
+        </header>
+
+        <div className={cn("shloka-text mt-4 text-foreground", compact ? "text-[1.15rem]" : "text-[1.35rem] sm:text-[1.5rem]")}>
+          {sanskritLines.map((line, i) => (
+            <p key={i} className="reveal-line" style={{ animationDelay: `${i * 160}ms` }}>
+              {line}
+            </p>
+          ))}
+        </div>
+
+        <p className="mt-3 text-[13px] italic leading-relaxed text-muted-foreground">
+          {verse.translit.replace(/\n/g, " ")}
+        </p>
+
+        <OrnamentRule className="my-4" />
+
+        <div className="rounded-xl bg-muted/55 p-4">
+          <div className="mb-2 flex items-center justify-between gap-2">
+            <span className="text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
+              {showEnglish ? t(UI.read.englishMeaning) : t(UI.read.hindiMeaning)}
+            </span>
+            <button
+              type="button"
+              onClick={() => setShowEnglish((v) => !v)}
+              className="inline-flex items-center gap-1 rounded-full px-2 py-1 text-[11px] font-medium text-saffron transition-colors hover:bg-saffron/10"
+            >
+              <Languages className="h-3 w-3" />
+              {showEnglish ? "हिन्दी" : "English"}
+            </button>
+          </div>
+          <p className="text-[15px] leading-7 text-foreground/90">
+            {showEnglish ? verse.english : verse.hindi}
+          </p>
+        </div>
+
+        {(!compact || initialWords) && (
+          <div className="mt-3">
+            <button
+              type="button"
+              onClick={() => setShowWords((v) => !v)}
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground"
+              aria-expanded={showWords}
+            >
+              {showWords ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />}
+              {t(UI.read.wordMeanings)}
+            </button>
+            {showWords && (
+              <dl className="mt-3 grid grid-cols-1 gap-x-4 gap-y-2 rounded-xl border border-border/70 p-3 sm:grid-cols-2">
+                {verse.words.map((item) => (
+                  <div key={item.w} className="flex gap-2 text-[13px] leading-6">
+                    <dt className="shrink-0 font-medium text-saffron">{item.w}</dt>
+                    <dd className="text-muted-foreground">{item.m}</dd>
+                  </div>
+                ))}
+              </dl>
+            )}
+          </div>
+        )}
+
+        {!compact && showContext && (
+          <div className="mt-4 rounded-xl border border-dashed border-saffron/40 bg-saffron/[0.06] p-4">
+            <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-saffron">
+              {t(UI.read.context)}
+            </p>
+            <p className="mt-1.5 text-[13px] leading-6 text-muted-foreground">
+              {verse.context.setting}
+            </p>
+            <p className="mt-2 text-[13px] leading-6 text-muted-foreground">
+              {verse.context.situation_hi}
+            </p>
+          </div>
+        )}
+
+        <div className="mt-4 flex flex-wrap items-center gap-2">
+          <Popover open={ttsOpen} onOpenChange={setTtsOpen}>
+            <PopoverTrigger asChild>
+              <Button
+                variant="outline"
+                size="sm"
+                className="h-9 rounded-full px-3 text-xs"
+                onClick={() => {
+                  if (speaking) {
+                    cancelSpeech();
+                    setSpeaking(false);
+                  }
+                }}
+              >
+                {speaking ? <Square className="mr-1.5 h-3.5 w-3.5" /> : <Volume2 className="mr-1.5 h-3.5 w-3.5" />}
+                {speaking ? t(UI.common.stop) : t(UI.common.listen)}
+              </Button>
+            </PopoverTrigger>
+            <PopoverContent align="start" className="w-auto p-2">
+              <p className="px-2 pb-1.5 pt-1 text-[11px] font-medium text-muted-foreground">
+                {t(UI.chat.listenOptions)}
+              </p>
+              <div className="flex flex-col gap-1">
+                {(
+                  [
+                    { id: "sa", label: UI.common.sanskrit },
+                    { id: "hi", label: UI.common.hindi },
+                    { id: "en", label: UI.common.english },
+                  ] as const
+                ).map((opt) => (
+                  <Button
+                    key={opt.id}
+                    variant="ghost"
+                    size="sm"
+                    className="justify-start rounded-lg px-3 text-xs"
+                    onClick={() => handleListen(opt.id)}
+                  >
+                    <Volume2 className="mr-2 h-3.5 w-3.5 text-saffron" />
+                    {t(opt.label)}
+                  </Button>
+                ))}
+              </div>
+            </PopoverContent>
+          </Popover>
+
+          <Button
+            variant="outline"
+            size="sm"
+            className="h-9 rounded-full px-3 text-xs"
+            onClick={handleSave}
+            aria-pressed={saved}
+          >
+            {saved ? (
+              <BookmarkCheck className="mr-1.5 h-3.5 w-3.5 text-saffron" />
+            ) : (
+              <Bookmark className="mr-1.5 h-3.5 w-3.5" />
+            )}
+            {saved ? t(UI.chips.saved) : t(UI.chips.save)}
+          </Button>
+
+          <Button
+            variant="ghost"
+            size="sm"
+            className="h-9 rounded-full px-2.5 text-xs"
+            onClick={handleCopy}
+            aria-label={t(UI.common.copy)}
+          >
+            <Copy className="h-3.5 w-3.5" />
+          </Button>
+          <Button
+            variant="ghost"
+            size="sm"
+            className="h-9 rounded-full px-2.5 text-xs"
+            onClick={handleShare}
+            aria-label={t(UI.common.share)}
+          >
+            <Share2 className="h-3.5 w-3.5" />
+          </Button>
+
+          {onOpen && (
+            <Button
+              variant="ghost"
+              size="sm"
+              className="ml-auto h-9 rounded-full px-3 text-xs text-saffron"
+              onClick={() => onOpen(verse.id)}
+            >
+              {t(UI.home.tapToRead)}
+            </Button>
+          )}
+        </div>
+
+        {!compact && verse.source_note && (
+          <p className="mt-3 text-[11px] leading-5 text-muted-foreground/80">{verse.source_note}</p>
+        )}
+      </div>
+    </article>
+  );
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Gita Sarathi",
+  "short_name": "Gita Sarathi",
+  "description": "Bhagavad Gita life guidance — verse, story and modern example, fully on device.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf6ec",
+  "theme_color": "#7a201c",
+  "lang": "hi",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
