@@ -6,23 +6,15 @@ import type { GitaStory, GitaVerse, Synonyms, Templates } from "../src/lib/gita/
 import synonyms from "../public/data/synonyms.json";
 import templates from "../public/data/templates.json";
 import stories from "../public/data/stories.json";
-import ch02 from "../public/data/ch02.json";
-import ch03 from "../public/data/ch03.json";
-import ch04 from "../public/data/ch04.json";
-import ch06 from "../public/data/ch06.json";
-import ch09 from "../public/data/ch09.json";
-import ch11 from "../public/data/ch11.json";
-import ch18 from "../public/data/ch18.json";
+import { existsSync, readFileSync } from "node:fs";
 
-const verses: GitaVerse[] = [
-  ...ch02.verses,
-  ...ch03.verses,
-  ...ch04.verses,
-  ...ch06.verses,
-  ...ch09.verses,
-  ...ch11.verses,
-  ...ch18.verses,
-];
+const verses: GitaVerse[] = [];
+for (let c = 1; c <= 18; c++) {
+  const p = `../public/data/ch${String(c).padStart(2, "0")}.json`;
+  if (!existsSync(new URL(p, import.meta.url))) continue;
+  const ch = JSON.parse(readFileSync(new URL(p, import.meta.url), "utf8")) as { verses: GitaVerse[] };
+  verses.push(...ch.verses);
+}
 
 const index = new VerseSearchIndex(verses);
 
