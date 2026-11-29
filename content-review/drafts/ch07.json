@@ -1,1 +1,305 @@
-{}
+{
+  "7.1": {
+    "id": "7.1",
+    "themes": [
+      "devotion",
+      "surrender",
+      "knowledge"
+    ],
+    "emotions": [
+      "confusion",
+      "seeking"
+    ],
+    "life_situations": [
+      "life mein direction chahiye",
+      "bhagwan ko kaise jaane",
+      "asakti se kya matlab hai"
+    ],
+    "example_hi": "जब हम जीवन में राह नहीं ढूंढ पा रहे होते हैं और किसी भी चीज में अधिक लगे नहीं होते।",
+    "action_step_hi": "आज एक बार अपने जीवन के लक्ष्य पर विचार करते हुए ईश्वर से मदद मांगो।",
+    "example_en": "When we feel lost in life and are not deeply attached to anything.",
+    "action_step_en": "Today, take a moment to reflect on your life's purpose and ask for guidance.",
+    "context_hi": "यह श्लोक गीता के ज्ञान विज्ञान योग अध्याय की शुरुआत में है। आज के भटके हुए जीवन में, जब हम अपने लक्ष्य से उदासीन हो जाते हैं, तो यह श्लोक हमें यह समझाता है कि ईश्वर पर भरोसा करना ही सबसे बड़ी ज्ञान है।"
+  },
+  "7.2": {
+    "id": "7.2",
+    "themes": [
+      "knowledge",
+      "wisdom",
+      "truth"
+    ],
+    "emotions": [
+      "curiosity",
+      "longing"
+    ],
+    "life_situations": [
+      "sabhi janna ki koshish karte hain",
+      "gyan kya hai",
+      "truth kaise pata chalega"
+    ],
+    "example_hi": "जब हम सारी जानकारी इकट्ठी करने की कोशिश करते हैं लेकिन असली सत्य से दूर रहते हैं।",
+    "action_step_hi": "आज कोई एक बात जानकर उसके सार पर ध्यान दें।",
+    "example_en": "When we try to gather all information but remain distant from the ultimate truth.",
+    "action_step_en": "Today, learn one thing deeply rather than skimming through many topics.",
+    "context_hi": "श्रीकृष्ण अर्जुन को समग्र ज्ञान देने वाले हैं। आज के ज्ञान-भरे दौर में, जब हम बहुत सारी जानकारी इकट्ठा करते हैं, लेकिन उसका सार समझ नहीं पाते, तो यह श्लोक हमें यह बताता है कि सच्चाई क्या है।"
+  },
+  "7.3": {
+    "id": "7.3",
+    "themes": [
+      "spiritual journey",
+      "rarity of enlightenment",
+      "devotion"
+    ],
+    "emotions": [
+      "longing",
+      "humility"
+    ],
+    "life_situations": [
+      "spiritual path chalne ki koshish karte hain",
+      "sabhi moksha chahte hain",
+      "true devotee kaise hota hai"
+    ],
+    "example_hi": "जब हजारों लोग आध्यात्मिक यात्रा पर निकलते हैं लेकिन बहुत कम ही असली सिद्धि पाते हैं।",
+    "action_step_hi": "आज अपने आध्यात्मिक अभ्यास में एक नई गहराई जोड़ने की कोशिश करो।",
+    "example_en": "When thousands begin a spiritual journey but only a few achieve true enlightenment.",
+    "action_step_en": "Today, add depth to your spiritual practice rather than just going through the motions.",
+    "context_hi": "यह श्लोक बताता है कि आध्यात्मिक सिद्धि कितनी दुर्लभ है। आज के तेजी से जीवन में, जब हम तेजी से आगे बढ़ने की कोशिश करते हैं, तो यह याद रखना महत्वपूर्ण है कि असली सिद्धि केवल व्यक्तिगत और गहरे अनुभव से मिलती है।"
+  },
+  "7.4": {
+    "id": "7.4",
+    "themes": [
+      "cosmic order",
+      "elements of nature",
+      "maya"
+    ],
+    "emotions": [
+      "wonder",
+      "curiosity"
+    ],
+    "life_situations": [
+      "panchtatva kya hain",
+      "maya kya hai",
+      "universe kaise kaam karta hai"
+    ],
+    "example_hi": "जब हम पांच महाभूतों और अपने मन-बुद्धि के बारे में सोचते हैं और उनसे जुड़े रहते हैं।",
+    "action_step_hi": "आज प्रकृति के एक तत्व को देखकर उसके बारे में सोचें।",
+    "example_en": "When we think about the five elements and how they interact with our mind and intellect.",
+    "action_step_en": "Today, observe one element of nature and contemplate its role in your life.",
+    "context_hi": "श्रीकृष्ण अपनी प्रकृति के आठ भागों के बारे में बता रहे हैं। आज के वैज्ञानिक युग में, जब हम ब्रह्मांड के रहस्यों को समझने की कोशिश करते हैं, तो यह श्लोक हमें यह समझाता है कि प्रकृति कैसे काम करती है।"
+  },
+  "7.5": {
+    "id": "7.5",
+    "themes": [
+      "cosmic order",
+      "spiritual hierarchy",
+      "maya"
+    ],
+    "emotions": [
+      "wonder",
+      "humility"
+    ],
+    "life_situations": [
+      "par prakriti kya hai",
+      "jeev rupa kya hai",
+      "universe ko kaise dharta hai"
+    ],
+    "example_hi": "जब हम अपने जीवन को ब्रह्मांड के बड़े ढांचे में रखकर सोचते हैं।",
+    "action_step_hi": "आज एक बार यह सोचें कि आप कैसे ब्रह्मांड का हिस्सा हैं।",
+    "example_en": "When we try to understand our place in the cosmic order of existence.",
+    "action_step_en": "Today, reflect on how you are both a part of and separate from the universe.",
+    "context_hi": "श्रीकृष्ण अपरा और परा प्रकृति के बारे में बता रहे हैं। आज के जीवन में, जब हम अपनी छोटी-मोटी समस्याओं में उलझे रहते हैं, तो यह श्लोक हमें यह याद दिलाता है कि हम कितने बड़े ब्रह्मांड का हिस्सा हैं।"
+  },
+  "7.6": {
+    "id": "7.6",
+    "themes": [
+      "cosmic order",
+      "creation and destruction",
+      "divinity"
+    ],
+    "emotions": [
+      "wonder",
+      "humility"
+    ],
+    "life_situations": [
+      "universe ka nirman kaise hota hai",
+      "pralaya kya hai",
+      "bhagwan kya hai"
+    ],
+    "example_hi": "जब हम जीवन और मृत्यु के चक्र के बारे में सोचते हैं और उनसे जुड़े रहते हैं।",
+    "action_step_hi": "आज एक बार यह मानने की कोशिश करो कि हर चीज का एक उद्देश्य है।",
+    "example_en": "When we contemplate the cycles of creation and destruction in the universe.",
+    "action_step_en": "Today, accept that everything has a purpose, even things that end.",
+    "context_hi": "श्रीकृष्ण बता रहे हैं कि वे ही सम्पूर्ण ब्रह्मांड का स्रोत और विनाश हैं। आज के तकनीकी युग में, जब हम ब्रह्मांड के रहस्यों को समझने की कोशिश करते हैं, तो यह श्लोक हमें यह समझाता है कि ईश्वर कैसे ब्रह्मांड का संचालन करते हैं।"
+  },
+  "7.7": {
+    "id": "7.7",
+    "themes": [
+      "divinity",
+      "immanence"
+    ],
+    "emotions": [
+      "confusion",
+      "search"
+    ],
+    "life_situations": [
+      "duniya mein kya hai",
+      "allah ko dhundh rahe hain",
+      "is duniya ka kya matlab hai",
+      "kuchh bhi nahi mil raha"
+    ],
+    "example_hi": "जैसे अपने जीवन में कई चीजें अलग-अलग दिखती हैं, पर वास्तव में सबके पीछे एक ही सूत्र है।",
+    "action_step_hi": "आज एक ऐसी चीज पर ध्यान दें जो आपको अलग लगती है, और उसमें एक सामान्य तार्किकता ढूँढ़ें।",
+    "example_en": "Like seeing different apps on your phone, but knowing they all run on the same operating system.",
+    "action_step_en": "Today, find one common thread connecting seemingly unrelated things in your life.",
+    "context_hi": "यह श्लोक भगवान कृष्ण अर्जुन को बता रहे हैं कि संसार की सारी चीजें उन्हीं के भीतर निहित हैं, जैसे मणियाँ धागे में।"
+  },
+  "7.8": {
+    "id": "7.8",
+    "themes": [
+      "divinity",
+      "presence"
+    ],
+    "emotions": [
+      "wonder",
+      "gratitude"
+    ],
+    "life_situations": [
+      "nature dekh kar acha lagta hai",
+      "life mein energy chahiye",
+      "inspiration ki zaroorat hai"
+    ],
+    "example_hi": "जैसे जब आप पानी पीते हैं तो उसमें एक रस होता है, या जब आप चाँद को देखते हैं तो उसके प्रकाश में एक खास बात होती है।",
+    "action_step_hi": "आज किसी भी साधारण चीज़ को देखें और सोचें कि उसमें कोई विशेष शक्ति हो सकती है।",
+    "example_en": "Like tasting sweetness in water or feeling a special light in the moon's glow.",
+    "action_step_en": "Today, find the divine in one ordinary thing you experience.",
+    "context_hi": "भगवान कृष्ण अर्जुन को बता रहे हैं कि वे ही सब कुछ में विद्यमान हैं - जल में रस, चाँद-सूर्य में प्रकाश, वेदों में ओंकार, और मनुष्यों में पुरुषार्थ।"
+  },
+  "7.9": {
+    "id": "7.9",
+    "themes": [
+      "divinity",
+      "life_force"
+    ],
+    "emotions": [
+      "awe",
+      "connection"
+    ],
+    "life_situations": [
+      "life mein energy ki kami hai",
+      "burnout feel ho raha hai",
+      "nature se judna hai"
+    ],
+    "example_hi": "जैसे जब आप धरती पर एक खुशबू महसूस करते हैं, या आग की चमक देखते हैं, तो उसमें एक जीवन शक्ति महसूस होती है।",
+    "action_step_hi": "आज किसी पेड़-पौधे के पास जाकर कुछ देर रुकें और उसकी जीवन शक्ति को महसूस करें।",
+    "example_en": "Like smelling the fragrance of fresh earth or feeling the life force in a growing plant.",
+    "action_step_en": "Today, spend a moment connecting with nature's life force.",
+    "context_hi": "भगवान कृष्ण अर्जुन को बता रहे हैं कि वे ही पृथ्वी में पवित्र गंध, अग्नि में तेज, सभी जीवों में जीवन शक्ति, और तपस्वियों में तपस्या हैं।"
+  },
+  "7.10": {
+    "id": "7.10",
+    "themes": [
+      "divinity",
+      "wisdom"
+    ],
+    "emotions": [
+      "curiosity",
+      "seeking"
+    ],
+    "life_situations": [
+      "life ka seed kya hai",
+      "intelligence kahan se aati hai",
+      "talent ka source kya hai"
+    ],
+    "example_hi": "जैसे एक बीज से पूरा पेड़ निकलता है, या एक छोटी बुद्धि से बड़ी सफलता।",
+    "action_step_hi": "आज अपनी किसी क्षमता के स्रोत के बारे में सोचें और उसमें एक गहराई खोजें।",
+    "example_en": "Like how a tiny seed contains the potential for a whole tree.",
+    "action_step_en": "Today, reflect on the source of your own intelligence and talents.",
+    "context_hi": "भगवान कृष्ण अर्जुन को बता रहे हैं कि वे ही सभी जीवों का अनादि बीज, बुद्धिमानों की बुद्धि, और तेजस्वियों का तेज हैं।"
+  },
+  "7.11": {
+    "id": "7.11",
+    "themes": [
+      "divinity",
+      "dharma"
+    ],
+    "emotions": [
+      "desire",
+      "conflict"
+    ],
+    "life_situations": [
+      "life mein struggle hai",
+      "wrong desire control nahi ho rahi hai",
+      "right motivation nahi mil raha hai"
+    ],
+    "example_hi": "जैसे कभी-कभी हमें बहुत शक्ति होती है पर उसका उपयोग गले तरीके से करने का मन होता है।",
+    "action_step_hi": "आज किसी भी काम को करते समय अपने मोटिवेशन की जाँच करें कि वह सही राह पर है या नहीं।",
+    "example_en": "Like having great strength but using it for selfish purposes rather than good.",
+    "action_step_en": "Today, check if your actions are motivated by higher principles or just personal desires.",
+    "context_hi": "भगवान कृष्ण अर्जुन को बता रहे हैं कि वे ही बलवानों में लालच रहित बल, और सभी जीवों में धर्म के अनुसार काम हैं।"
+  },
+  "7.12": {
+    "id": "7.12",
+    "themes": [
+      "divinity",
+      "transcendence"
+    ],
+    "emotions": [
+      "confusion",
+      "clarity"
+    ],
+    "life_situations": [
+      "good bad mix hai",
+      "sattvic rajasic tamasic qualities",
+      "life mein confusion hai"
+    ],
+    "example_hi": "जैसे एक चाय में दूध, चीनी और पानी होता है, पर वह तीनों का मिश्रण होता है।",
+    "action_step_hi": "आज अपने विचारों और कार्यों को देखें और जाँचें कि उनमें कौन से गुण ज्यादा हैं।",
+    "example_en": "Like how a mixture contains different ingredients but remains one thing.",
+    "action_step_en": "Today, observe the different qualities (sattvic, rajasic, tamasic) in your thoughts and actions.",
+    "context_hi": "भगवान कृष्ण अर्जुन को बता रहे हैं कि सात्त्विक, राजस और तामस गुण उन्हीं से निकलते हैं, पर वे उनमें नहीं होते।"
+  },
+  "7.13": {
+    "id": "7.13",
+    "themes": [
+      "divinity",
+      "maya",
+      "illusion"
+    ],
+    "emotions": [
+      "delusion",
+      "confusion"
+    ],
+    "life_situations": [
+      "maya mein kho gaye hain",
+      "world confusing hai",
+      "truth nahi pata chal raha hai"
+    ],
+    "example_hi": "जैसे एक जादूगर के जादू से लोगों को भ्रम हो जाता है और वे वास्तविकता से भटक जाते हैं।",
+    "action_step_hi": "आज अपने विचारों को ध्यान से देखें और पूछें कि क्या यह सच है या भ्रम है।",
+    "example_en": "Like being mesmerized by a magic trick and forgetting what's real.",
+    "action_step_en": "Today, question whether your perceptions are based on reality or illusion.",
+    "context_hi": "भगवान कृष्ण अर्जुन को बता रहे हैं कि तीनों गुणों से मोहित यह संसार उनसे अलग अविनाशी भगवान को नहीं जानता।"
+  },
+  "7.14": {
+    "id": "7.14",
+    "themes": [
+      "divinity",
+      "maya",
+      "surrender"
+    ],
+    "emotions": [
+      "struggle",
+      "devotion"
+    ],
+    "life_situations": [
+      "maya se nikalne ki koshish kar rahe hain",
+      "life tough hai",
+      "divine help chahiye"
+    ],
+    "example_hi": "जैसे एक कठिन बाधा को पार करने के लिए हमें एक मजबूत सहारा चाहिए होता है।",
+    "action_step_hi": "आज किसी भी कठिनाई का सामना करते समय भगवान पर भरोसा करें और उनकी ओर देखें।",
+    "example_en": "Like needing a strong anchor to cross a difficult ocean.",
+    "action_step_en": "Today, surrender one small difficulty to a higher power.",
+    "context_hi": "भगवान कृष्ण अर्जुन को बता रहे हैं कि उनकी गुणमयी माया को पार करना मुश्किल है, पर जो उनके शरण आते हैं, वे इसे पार कर सकते हैं।"
+  }
+}

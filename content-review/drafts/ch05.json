@@ -578,5 +578,50 @@
     "example_en": "When working, you get distracted by outside noises and events.",
     "action_step_en": "Today, focus on your breath between your nostrils and gaze between your eyebrows.",
     "context_hi": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "5.28": {
+    "id": "5.28",
+    "themes": [
+      "detachment",
+      "liberation",
+      "control"
+    ],
+    "emotions": [
+      "desire",
+      "fear",
+      "anger"
+    ],
+    "life_situations": [
+      "इच्छा से परेशान हूँ",
+      "भय से घबरा रहा हूँ",
+      "क्रोध से नियंत्रण नहीं हो रहा"
+    ],
+    "example_hi": "ऑफिस में प्रमोशन की इच्छा से तनाव महसूस होता है।",
+    "action_step_hi": "आज इच्छा और भय को मानने के बजाय उसे देखें।",
+    "example_en": "Feeling anxious about career advancement and recognition.",
+    "action_step_en": "Today, observe your desires and fears without judgment.",
+    "context_hi": "यह श्लोक कर्म संन्यास योग में आता है। आज के जीवन में, हम अक्सर बाहरी सफलता की तलाश में इन्द्रियों के गुलाम बन जाते हैं।"
+  },
+  "5.29": {
+    "id": "5.29",
+    "themes": [
+      "bhakti",
+      "peace",
+      "surrender"
+    ],
+    "emotions": [
+      "devotion",
+      "gratitude"
+    ],
+    "life_situations": [
+      "अपने भाग्य से नाखुश हूँ",
+      "किसी भी स्थिति में शांति नहीं मिल रही",
+      "जीवन का उद्देश्य नहीं पता"
+    ],
+    "example_hi": "काम और धन की लालसा में शांति नहीं मिल रही है।",
+    "action_step_hi": "आज सभी प्राणियों के प्रति दया रखें और भगवान को अपना सबसे अच्छा मित्र मानें।",
+    "example_en": "Chasing material success but feeling empty inside.",
+    "action_step_en": "Today, see the divine as the ultimate friend of all beings.",
+    "context_hi": "यह श्लोक भक्ति योग का वर्णन करता है। आधुनिक जीवन में, हम अक्सर भगवान को एक न्यायाधीश की तरह सोचते हैं, जबकि वह हमारा सबसे अच्छा मित्र हैं।"
   }
 }

@@ -108,5 +108,740 @@
     "example_en": "Feeling at war with oneself, unable to overcome negative habits.",
     "action_step_en": "Identify one self-critical thought and transform it into self-encouragement.",
     "context_hi": "यह श्लोक ध्यान योग (Dhyana Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "6.7": {
+    "id": "6.7",
+    "themes": [
+      "self-mastery",
+      "equanimity",
+      "inner peace"
+    ],
+    "emotions": [
+      "impatience",
+      "frustration"
+    ],
+    "life_situations": [
+      "ठंड और गर्मी से परेशान हूँ",
+      "सराहना और आलोचना से प्रभावित होता हूँ",
+      "बाहरी तापमान में बदलाव से चिड़चिड़ापन महसूस होता है"
+    ],
+    "example_hi": "ऑफिस में बड़ों की तारीफ सुनकर खुशी होती है, आलोचना सुनकर नाराजगी।",
+    "action_step_hi": "आज अपने आप पर नियंत्रण करें और सभी अनुभवों में संतुलन बनाए रखें।",
+    "example_en": "Getting excited when praised and upset when criticized.",
+    "action_step_en": "Today, maintain balance in all situations, good or bad.",
+    "context_hi": "यह श्लोक ध्यान योग में आता है। आज के जीवन में, हम अक्सर बाहरी प्रतिक्रियाओं से अपना मूल्यांकन करते हैं, जबकि आंतरिक शांति बाहरी परिस्थितियों से स्वतंत्र होनी चाहिए।"
+  },
+  "6.8": {
+    "id": "6.8",
+    "themes": [
+      "contentment",
+      "non-attachment",
+      "self-realization"
+    ],
+    "emotions": [
+      "greed",
+      "envy"
+    ],
+    "life_situations": [
+      "धन की लालसा में परेशान हूँ",
+      "दूसरों की सफलति से जलता हूँ",
+      "वस्तुओं के प्रति लोभ महसूस होता है"
+    ],
+    "example_hi": "नए स्मार्टफोन को देखकर अपने पुराने फोन से नाखुश होना।",
+    "action_step_hi": "आज किसी भी वस्तु को देखें और सोचें कि उसकी सार्थकता क्या है।",
+    "example_en": "Feeling envious of others' possessions and always wanting more.",
+    "action_step_en": "Today, see the equal value in a stone and a gold piece.",
+    "context_hi": "यह श्लोक योगी की गुणा का वर्णन करता है। आधुनिक उपभोगवादी संसार में, हम अक्सर वस्तुओं के मूल्य को उनकी कीमत से मापते हैं, जबकि सत्य मूल्य उनके उपयोग में है।"
+  },
+  "6.9": {
+    "id": "6.9",
+    "themes": [
+      "equanimity",
+      "non-discrimination",
+      "compassion"
+    ],
+    "emotions": [
+      "partiality",
+      "prejudice"
+    ],
+    "life_situations": [
+      "दोस्तों के साथ अलग व्यवहार करता हूँ",
+      "शत्रुओं के प्रति द्वेष रखता हूँ",
+      "अपने और अन्य लोगों के बीच भेदभाव करता हूँ"
+    ],
+    "example_hi": "रिश्तेदारों के साथ मिलजुलकर रहता हूँ, अनजान लोगों के साथ उदासीन।",
+    "action_step_hi": "आज सभी लोगों के प्रति एक समान दृष्टिकोण अपनाएं।",
+    "example_en": "Treating friends kindly but being indifferent to strangers.",
+    "action_step_en": "Today, practice equal vision towards all people.",
+    "context_hi": "यह श्लोक समबुद्धि का वर्णन करता है। आज के जीवन में, हम अक्सर सामाजिक स्थिति और संबंधों के आधार पर लोगों को अलग-अलग देखते हैं, जबकि सभी प्राणियों में एक ही आत्मा है।"
+  },
+  "6.10": {
+    "id": "6.10",
+    "themes": [
+      "solitude",
+      "self-control",
+      "mindfulness"
+    ],
+    "emotions": [
+      "restlessness",
+      "distraction"
+    ],
+    "life_situations": [
+      "बार-बार फोन देखने की लत",
+      "एक जगह बैठकर भी चिंतित रहना",
+      "अनगिनत इच्छाओं से परेशान होना"
+    ],
+    "example_hi": "फोन न देखने की कोशिश करते हुए भी बार-बार उसे देखना।",
+    "action_step_hi": "आज 5 मिनट के लिए बिना किसी विचार के बैठें।",
+    "example_en": "Constantly checking social media despite wanting to focus.",
+    "action_step_en": "Today, sit in silence for just five minutes without distractions.",
+    "context_hi": "यह श्लोक ध्यान के लिए आवश्यक आंतरिक और बाहरी शर्तों का वर्णन करता है। आधुनिक जीवन में, हम अक्सर बाहरी उत्तेजनाओं से घिरे रहते हैं, जबकि आंतरिक शांति के लिए एकांत की आवश्यकता है।"
+  },
+  "6.11": {
+    "id": "6.11",
+    "themes": [
+      "preparation",
+      "environment",
+      "discipline"
+    ],
+    "emotions": [
+      "carelessness",
+      "disorganization"
+    ],
+    "life_situations": [
+      "काम करते समय बैठने की जगह नहीं चुनते",
+      "ध्यान करते समय आरामदायक आसन ढूंढते हैं",
+      "मानसिक शांति के लिए बाहरी वातावरण महत्वपूर्ण नहीं समझते"
+    ],
+    "example_hi": "बिना ध्यान रखे बैठकर काम करना और फिर शरीर दर्द से परेशान होना।",
+    "action_step_hi": "आज काम से पहले अपनी बैठने की जगह ध्यान से चुनें।",
+    "example_en": "Working in uncomfortable positions and then feeling physical strain.",
+    "action_step_en": "Today, create a clean, comfortable space for your work or meditation.",
+    "context_hi": "यह श्लोक ध्यान के लिए आसन की तैयारी का वर्णन करता है। आज के जीवन में, हम अक्सर शारीरिक सुविधाओं को नजरअंदाज करते हैं, जबकि मानसिक एकाग्रता के लिए शारीरिक सुविधा भी महत्वपूर्ण है।"
+  },
+  "6.12": {
+    "id": "6.12",
+    "themes": [
+      "concentration",
+      "focus",
+      "self-purification"
+    ],
+    "emotions": [
+      "distraction",
+      "restlessness"
+    ],
+    "life_situations": [
+      "किसी एक काम पर ध्यान नहीं लगा पा रहा",
+      "बार-बार विचार बदल रहे हैं",
+      "मन एक जगह पर नहीं लग पा रहा"
+    ],
+    "example_hi": "किताब पढ़ते समय बार-बार दूसरे विचार आना।",
+    "action_step_hi": "आज एक सामान्य गतिविधि में भी पूरा ध्यान दें।",
+    "example_en": "Trying to read but getting lost in random thoughts.",
+    "action_step_en": "Today, focus completely on one simple task without distraction.",
+    "context_hi": "यह श्लोक ध्यान के तकनीकी पहलू का वर्णन करता है। आधुनिक डिजिटल युग में, हम अक्सर एक साथ कई चीजों पर ध्यान देने की कोशिश करते हैं, जबकि गहन अवलोकन के लिए एकाग्रता आवश्यक है।"
+  },
+  "6.13": {
+    "id": "6.13",
+    "themes": [
+      "meditation",
+      "focus",
+      "posture"
+    ],
+    "emotions": [
+      "distraction",
+      "restlessness"
+    ],
+    "life_situations": [
+      "phone se dikkat ho rahi hai",
+      "office mein focus nahi ho raha",
+      "study mein aankhe phir rahi hain"
+    ],
+    "example_hi": "जब आप बैठकर काम करते हैं तो गला झुक जाता है और आप बार-बार दूसरी दिशाओं में देखने लगते हैं।",
+    "action_step_hi": "आज सीधे बैठें और अपनी नाक के नुकीले भाग पर ध्यान दें।",
+    "example_en": "When working at a desk, you find yourself slouching and frequently looking around instead of focusing.",
+    "action_step_en": "Today, sit up straight and gently focus your gaze on the tip of your nose.",
+    "context_hi": "यह श्लोक में श्रीकृष्ण योग की शारीरिक भंगिमा के बारे में बता रहे हैं। आज के डिजिटल जीवन में यह हमें बेहतर फोकस देने में मदद करता है।"
+  },
+  "6.14": {
+    "id": "6.14",
+    "themes": [
+      "inner peace",
+      "mind control",
+      "devotion"
+    ],
+    "emotions": [
+      "fear",
+      "anxiety"
+    ],
+    "life_situations": [
+      "kaam se darr lagta hai",
+      "future ki tension hai",
+      "bhagya par vishwas nahi hai"
+    ],
+    "example_hi": "काम करते समय आपको लगता है कि शायद नौकरी चल न जाए या बिजनेस फेल हो जाए।",
+    "action_step_hi": "आज एक बार मन में लिखें कि 'मैं अपने कर्मों पर भरोसा करता हूँ, परिणाम पर नहीं।'",
+    "example_en": "While working, you constantly worry about job security or business failure, unable to focus on the task at hand.",
+    "action_step_en": "Today, write down once: 'I trust my efforts, not the outcomes.'",
+    "context_hi": "श्रीकृष्ण यहाँ एक शांत मन और भयमुक्त जीवन के महत्व पर जोर दे रहे हैं। आज के तनावपूर्ण जीवन में यह बहुत उपयोगी है।"
+  },
+  "6.15": {
+    "id": "6.15",
+    "themes": [
+      "liberation",
+      "inner peace",
+      "self-realization"
+    ],
+    "emotions": [
+      "restlessness",
+      "dissatisfaction"
+    ],
+    "life_situations": [
+      "kamjor man hai",
+      "aaram nahi mil raha",
+      "life ki koi shanti nahi"
+    ],
+    "example_hi": "आप बार-बार अपने फोन पर झांकते रहते हैं, चाहे उसमें कुछ भी न हो।",
+    "action_step_hi": "आज 5 मिनट के लिए बैठें और बिना किसी लक्ष्य के सिर्फ अपनी सांसों पर ध्यान दें।",
+    "example_en": "You constantly check your phone, scrolling through apps even when there's nothing new to see.",
+    "action_step_en": "Today, sit for 5 minutes and focus only on your breath, without any goal.",
+    "context_hi": "यह श्लोक बताता है कि जब हम अपने मन को नियंत्रित करके अपने आत्मा पर ध्यान केंद्रित करते हैं तो वास्तविक शांति मिलती है।"
+  },
+  "6.16": {
+    "id": "6.16",
+    "themes": [
+      "moderation",
+      "discipline",
+      "lifestyle"
+    ],
+    "emotions": [
+      "impatience",
+      "excess"
+    ],
+    "life_situations": [
+      "bahut khana padta hai",
+      "sote hi nahi reh paate",
+      "rajma chawal se sone nahi aata"
+    ],
+    "example_hi": "आप रात भर नीटफ्लिक्स देखते हैं और सुबह जल्दी उठने में परेशानी होती है।",
+    "action_step_hi": "आज रात 10 बजे सोएं और सुबह 6 बजे उठें, बिना फोन के।",
+    "example_en": "You stay up late binge-watching shows and struggle to wake up early the next morning.",
+    "action_step_en": "Today, go to bed at 10 PM and wake up at 6 AM without checking your phone.",
+    "context_hi": "श्रीकृष्ण यहाँ बता रहे हैं कि जीवन के हर क्षेत्र में संतुलन बनाना ही योग है। आज की जीवनशैली में यह सीख बहुत जरूरी है।"
+  },
+  "6.17": {
+    "id": "6.17",
+    "themes": [
+      "moderation",
+      "balance",
+      "self-control"
+    ],
+    "emotions": [
+      "guilt",
+      "exhaustion"
+    ],
+    "life_situations": [
+      "overeating se guilt hai",
+      "kam khane se kamjor hone ka darr",
+      "bahut sone se thak jate hain"
+    ],
+    "example_hi": "आप रात को देर तक खाते हैं और सुबह उठने में मुश्किल करते हैं।",
+    "action_step_hi": "आज दोपहर का भोजन आधा कम करें और रात को एक घंटे पहले सोएं।",
+    "example_en": "You eat a heavy dinner late at night and struggle to wake up early in the morning.",
+    "action_step_en": "Today, reduce your lunch portion by half and go to sleep one hour earlier than usual.",
+    "context_hi": "यह श्लोक खाने, सोने और गतिविधियों में मात्रा के महत्व पर जोर देता है। आज के जीवन में यह स्वास्थ्य की नींव है।"
+  },
+  "6.18": {
+    "id": "6.18",
+    "themes": [
+      "self-realization",
+      "detachment",
+      "mind control"
+    ],
+    "emotions": [
+      "craving",
+      "desire"
+    ],
+    "life_situations": [
+      "shopping karne ka man karta hai",
+      "phone par jyada time lagta hai",
+      "social media se darr hai"
+    ],
+    "example_hi": "आप बार-बार अपने फोन चेक करते हैं, भले ही उसमें कुछ नया न हो।",
+    "action_step_hi": "आज 10 मिनट के लिए फोन को दूर रखकर सिर्फ बैठें और सोचें कि आपको वास्तव में क्या चाहिए।",
+    "example_en": "You constantly check your phone, even when you know there's nothing new to see.",
+    "action_step_en": "Today, put your phone away for 10 minutes and simply sit, thinking about what you truly need.",
+    "context_hi": "श्रीकृष्ण यहाँ बता रहे हैं कि जब हम अपेर इच्छाओं से मुक्त होकर अपने आत्मा पर ध्यान केंद्रित करते हैं तो हम योगी बन जाते हैं।"
+  },
+  "6.19": {
+    "id": "6.19",
+    "themes": [
+      "steady mind",
+      "meditation",
+      "inner calm"
+    ],
+    "emotions": [
+      "restlessness",
+      "distraction"
+    ],
+    "life_situations": [
+      "office mein kaam karne pe mind disturb hota hai",
+      "study mein aankhe phir rahi hain",
+      "family mein tension hai"
+    ],
+    "example_hi": "आप बार-बार अपने फोन चेक करते हैं, भले ही उसमें कुछ नया न हो।",
+    "action_step_hi": "आज एक दीया जलाएं और उसकी लौ पर 5 मिनट तक ध्यान दें, बिना आँखें हिलाए।",
+    "example_en": "You constantly check your phone, even when you know there's nothing new to see.",
+    "action_step_en": "Today, light a candle and focus on its flame for 5 minutes without moving your eyes.",
+    "context_hi": "श्रीकृष्ण यहाँ एक शांत दीपक की तरह स्थिर मन की उपमा दे रहे हैं। आज के भटकते हुए मन के लिए यह एक बेहतरीन उदाहरण है।"
+  },
+  "6.20": {
+    "id": "6.20",
+    "themes": [
+      "self-realization",
+      "inner peace",
+      "contentment"
+    ],
+    "emotions": [
+      "dissatisfaction",
+      "restlessness"
+    ],
+    "life_situations": [
+      "kamjor man hai",
+      "aaram nahi mil raha",
+      "life ki koi shanti nahi"
+    ],
+    "example_hi": "आप हमेशा कुछ न कुछ ढूंढते रहते हैं, चाहे वह पैसा, प्रसिद्धि या कोई वस्तु हो।",
+    "action_step_hi": "आज 5 मिनट के लिए बैठें और सोचें कि आप वर्तमान में जो हैं वही पूर्ण हैं।",
+    "example_en": "You are always searching for something more - more money, more recognition, more possessions.",
+    "action_step_en": "Today, sit for 5 minutes and reflect that you are complete just as you are right now.",
+    "context_hi": "यह श्लोक बताता है कि जब हम अपने आत्मा को जानते और समझते हैं तो हम आत्म-संतुष्टि पाते हैं। आज की भागदौड़ भरी जिंदगी में यह सीख बहुत मूल्यवान है।"
+  },
+  "6.21": {
+    "id": "6.21",
+    "themes": [
+      "meditation",
+      "bliss",
+      "detachment"
+    ],
+    "emotions": [
+      "anxiety",
+      "restlessness"
+    ],
+    "life_situations": [
+      "जीवन में सुख की तलाश में थक गए हैं",
+      "इंद्रियों की चंचलता से थक गए हैं",
+      "स्थिरता नहीं आ रही है"
+    ],
+    "example_hi": "जब भी आप कोई खुशी महसूस करते हैं, वह जल्दी ही खत्म हो जाती है। आप एक स्थायी खुशी की तलाश में हैं।",
+    "action_step_hi": "आज ध्यान करते समय ध्यान केंद्रित करें, जिससे आपको एक छोटी सी स्थिरता मिले।",
+    "example_en": "Every time you experience happiness, it's fleeting. You seek a more permanent source of joy.",
+    "action_step_en": "Today, during meditation, focus on one point to experience a moment of stillness.",
+    "context_hi": "यह श्लोक ध्यान योग के लाभों के बारे में बताता है। आज के जीवन में, जब हम लगातार बदलती भावनाओं से थक जाते हैं, तब यह स्थिर सुख की तलाश करते हैं।"
+  },
+  "6.29": {
+    "id": "6.29",
+    "themes": [
+      "oneness",
+      "yoga",
+      "self-realization"
+    ],
+    "emotions": [
+      "confusion",
+      "disconnection"
+    ],
+    "life_situations": [
+      "kisi se door mahsoos hota hai",
+      "duniya alag lag rahi hai",
+      "samajh nahi aata",
+      "main aur dusron mein fark kyun hai"
+    ],
+    "example_hi": "दोस्तों के बीच महसूस करते हैं कि हम अलग हैं, जबकि हम सब में एक ही आत्मा है।",
+    "action_step_hi": "आज एक व्यक्ति को देखकर सोचें कि वह मेरे अंदर भी है।",
+    "example_en": "Feeling disconnected from others despite being surrounded by people.",
+    "action_step_en": "Today, see the same essence in one person you meet.",
+    "context_hi": "यह श्लोक योग के माध्यम से सभी प्राणियों में एकता की दृष्टि के बारे में बताता है। आज के जीवन में, जहाँ हम अक्सर अपने और दूसरों के बीच अंतर महसूस करते हैं, यह दृष्टि एकता लाती है।"
+  },
+  "6.30": {
+    "id": "6.30",
+    "themes": [
+      "devotion",
+      "oneness",
+      "divine"
+    ],
+    "emotions": [
+      "longing",
+      "separation"
+    ],
+    "life_situations": [
+      "bhagwan se door lagta hai",
+      "kisi se door hone ka darr",
+      "ekatva khoj rahe hain"
+    ],
+    "example_hi": "जब भी अकेले महसूस होता है, तो भगवान से दूर होने का डर लगता है।",
+    "action_step_hi": "आज एक बार कोई काम करते समय सोचें कि यह भी भगवान की ही इच्छा है।",
+    "example_en": "Feeling separated from the divine when facing challenges alone.",
+    "action_step_en": "In one task today, see the divine presence in the action.",
+    "context_hi": "यह श्लोक यह बताता है कि जो भगवान को सब में देखता है, वह कभी भगवान से अलग नहीं होता। आज के जीवन में, जब हम चुनौतियों का सामना करते हैं, यह सोच हमें एकांत में भी अकेला नहीं महसूस करने देती।"
+  },
+  "6.31": {
+    "id": "6.31",
+    "themes": [
+      "devotion",
+      "unity",
+      "presence"
+    ],
+    "emotions": [
+      "devotion",
+      "peace"
+    ],
+    "life_situations": [
+      "aise jee rahe hain jaise kuchh bhi nahi",
+      "sarva karta hai par kya hai?",
+      "ekatva ki khoj"
+    ],
+    "example_hi": "काम और परिवार के बीच फंसकर महसूस होता है कि हम कहाँ हैं और क्या कर रहे हैं।",
+    "action_step_hi": "आज किसी भी काम करते समय सोचें कि यह भी ईश्वर की उपासना है।",
+    "example_en": "Feeling disconnected from your true self while juggling work and family.",
+    "action_step_en": "In one task today, see it as an offering to the divine.",
+    "context_hi": "यह श्लोक बताता है कि जो व्यक्ति सब में भगवान को देखता है और उनमें भगवान की उपासना करता है, वह सदा भगवान के साथ होता है। आज के जीवन में, जब हम अपने कर्तव्यों में इस एकता की भावना रखते हैं, तो हमें शांति मिलती है।"
+  },
+  "6.32": {
+    "id": "6.32",
+    "themes": [
+      "equanimity",
+      "self-realization",
+      "yoga"
+    ],
+    "emotions": [
+      "impartiality",
+      "peace"
+    ],
+    "life_situations": [
+      "sukh dukh mein thaka nahi jaana",
+      "pareshaniyon se sambandhit",
+      "sab kuchh same lagta hai"
+    ],
+    "example_hi": "जब कोई बड़ी उपलब्धि या निराशा होती है, तो उससे बेखबर रहने की कोशिश करते हैं।",
+    "action_step_hi": "आज एक अचानक आयी सफलता या असफलता का सामना करें और दोनों को समान देखें।",
+    "example_en": "Reacting to success and failure with equal detachment.",
+    "action_step_en": "Today, observe one success or failure with equanimity.",
+    "context_hi": "यह श्लोक योग को समझाता है जहाँ व्यक्ति सुख और दुख दोनों को समान देखता है। आज के जीवन में, जहाँ हम अक्सर उत्ताधिकारों के लिए जीते और हारते हैं, यह समता हमें शांति देती है।"
+  },
+  "6.33": {
+    "id": "6.33",
+    "themes": [
+      "mind-control",
+      "struggle",
+      "self-discipline"
+    ],
+    "emotions": [
+      "frustration",
+      "helplessness"
+    ],
+    "life_situations": [
+      "chanchal man ki pareshani",
+      "ek baad ek karib nahi aata",
+      "dhyan mein dhyan nahi laga pa rahe"
+    ],
+    "example_hi": "जब ध्यान करने की कोशिश करते हैं, तो मन ही मन चला जाता है और हम निराश हो जाते हैं।",
+    "action_step_hi": "आज 5 मिनट बैठकर ध्यान करें और जब मन भटके तो उसे शांत करें।",
+    "example_en": "Trying to focus but your mind keeps wandering to different thoughts.",
+    "action_step_en": "Today, sit for 5 minutes and gently bring back your focus when it wanders.",
+    "context_hi": "अर्जुन यह सवाल पूछते हैं कि चंचल मन को नियंत्रित करना कैसे संभव है। आज के जीवन में, जहाँ ध्यान और मनोवैज्ञानिक तनाव बढ़ रहा है, यह प्रश्न बहुत प्रासंगिक है।"
+  },
+  "6.34": {
+    "id": "6.34",
+    "themes": [
+      "mind-control",
+      "struggle",
+      "self-discipline"
+    ],
+    "emotions": [
+      "frustration",
+      "helplessness"
+    ],
+    "life_situations": [
+      "apni aapko niyantrit nahi kar pa rahe",
+      "man bahut jiddi hai",
+      "kuchh bhi thik se nahi ho raha"
+    ],
+    "example_hi": "जब नशा छोड़ने की कोशिश करते हैं, तो मन की जिद्दी इच्छा हमें वापस ले आती है।",
+    "action_step_hi": "आज एक छोटी बुरी आदत को जीतने की कोशिश करें।",
+    "example_en": "Trying to break a habit but your mind keeps pulling you back.",
+    "action_step_en": "Today, try to overcome one small negative habit.",
+    "context_hi": "अर्जुन यह स्वीकार करते हैं कि मन नियंत्रित करना बहुत कठिन है, जैसे वायु को नियंत्रित करना। आज के जीवन में, जब हम अपनी आदतों और इच्छाओं से लड़ते हैं, यह अनुभव बहुत परिचित है।"
+  },
+  "6.36": {
+    "id": "6.36",
+    "themes": [
+      "self-discipline",
+      "effort",
+      "attainment"
+    ],
+    "emotions": [
+      "determination",
+      "hope"
+    ],
+    "life_situations": [
+      "apni aapko niyantrit karne ki koshish",
+      "mehnat karne par bhi nahi ho raha",
+      "lagta hai sab kuchh mushkil hai"
+    ],
+    "example_hi": "जब भी नए सिखने की कोशिश करते हैं, तो मन ही मन टल जाता है और हार मान लेते हैं।",
+    "action_step_hi": "आज एक छोटी बात को लगातार 10 मिनट करें।",
+    "example_en": "Trying to learn something new but giving up when it gets difficult.",
+    "action_step_en": "Today, practice one small thing consistently for 10 minutes.",
+    "context_hi": "कृष्ण बताते हैं कि अनियंत्रित मन वाले व्यक्ति के लिए योग प्राप्त करना मुश्किल है, पर यदि व्यक्ति नियमित प्रयास करे तो योग प्राप्त कर सकता है। आज के जीवन में, जहाँ त्वरित परिणामों की तलाश होती है, यह संदेश एक उम्मीद देता है।"
+  },
+  "6.37": {
+    "id": "6.37",
+    "themes": [
+      "faith",
+      "perseverance",
+      "spiritual-journey"
+    ],
+    "emotions": [
+      "doubt",
+      "uncertainty"
+    ],
+    "life_situations": [
+      "shakti hai par siddhi nahi",
+      "dhyan mein dhyan nahi laga pa rahe",
+      "kya hoga agar yoga nahi ho paaye"
+    ],
+    "example_hi": "जब ध्यान की ओर आने की इच्छा हो पर मन लगातार भटकता रहे, तो सवाल उठता है कि यह क्या फल देगा।",
+    "action_step_hi": "आज एक बार ध्यान करें और जब मन भटके तो उसे शांत करें।",
+    "example_en": "Having faith in meditation but struggling to maintain focus.",
+    "action_step_en": "Today, attempt meditation once and gently return focus when it wanders.",
+    "context_hi": "अर्जुन यह जानना चाहते हैं कि जो व्यक्ति श्रद्धा रखता है पर मन नियंत्रित नहीं कर पाता, उसका क्या भविष्य है। आज के जीवन में, जब हम आध्यात्मिक यात्रा में आए बाधाओं का सामना करते हैं, यह सवाल बहुत प्रासंगिक है।"
+  },
+  "6.38": {
+    "id": "6.38",
+    "themes": [
+      "doubt",
+      "spiritual path",
+      "detachment"
+    ],
+    "emotions": [
+      "anxiety",
+      "confusion"
+    ],
+    "life_situations": [
+      "spiritual path chodna hai",
+      "dono taraf se fail",
+      "yoga se bahar aa gaya",
+      "kya saacha sadhana karna hai"
+    ],
+    "example_hi": "जो आध्यात्मिक रास्ते से विचलित हो गया है और दोनों ओर से भ्रमित है।",
+    "action_step_hi": "अपने संदेह को स्वीकार करें और उसे स्पष्ट करने के लिए मार्गदर्शन ढूंढें।",
+    "example_en": "Someone who has lost their spiritual footing and feels directionless.",
+    "action_step_en": "Acknowledge your confusion and seek guidance to clarify your doubts.",
+    "context_hi": "अर्जुन संदेह में हैं कि योग से विचलित हुए साधक का क्या होता है। यह आज के जीवन में भी लागू होता है जब हम आध्यात्मिक यात्रा में विफल होते हैं।"
+  },
+  "6.39": {
+    "id": "6.39",
+    "themes": [
+      "faith",
+      "guidance",
+      "doubt"
+    ],
+    "emotions": [
+      "confusion",
+      "seeking clarity"
+    ],
+    "life_situations": [
+      "doubt hai",
+      "sachcha dharmi kaun hai",
+      "kriya se nahi milega",
+      "guru ki zaroorat hai"
+    ],
+    "example_hi": "जब हमें अपने आध्यात्मिक संदेह दूर करने के लिए विश्वसनीय मार्गदर्शन की आवश्यकता होती है।",
+    "action_step_hi": "अपने संदेह को स्वीकार करें और उसे स्पष्ट करने के लिए एक विश्वसनीय स्रोत से परामर्श लें।",
+    "example_en": "When you need trustworthy guidance to resolve your spiritual uncertainties.",
+    "action_step_en": "Acknowledge your doubts and seek clarification from a reliable source.",
+    "context_hi": "अर्जुन कृष्ण से अपने संदेह को दूर करने के लिए कहते हैं। यह आज के जी�न में भी है जब हम अपने जीवन में संदेह का सामना करते हैं।"
+  },
+  "6.40": {
+    "id": "6.40",
+    "themes": [
+      "karma",
+      "destiny",
+      "hope"
+    ],
+    "emotions": [
+      "hope",
+      "optimism"
+    ],
+    "life_situations": [
+      "accha karma ka fal nahi mila",
+      "paap lag raha hai",
+      "mehnat waste ho rahi hai",
+      "karma ka fal kya hoga"
+    ],
+    "example_hi": "जब अच्छे काम करने के बाद भी फल नहीं मिलता तो निराशा होती है।",
+    "action_step_hi": "अपने अच्छे कर्मों पर विश्वास रखें और यह मानें कि उनका फल निश्चित रूप से मिलेगा।",
+    "example_en": "When good deeds don't seem to yield immediate results.",
+    "action_step_en": "Trust in your good karma and believe that its fruits will surely come.",
+    "context_hi": "कृष्ण अर्जुन को समझाते हैं कि अच्छे कर्म का कभी नुकसान नहीं होता। यह आज के जीवन में भी लागू होता है जब हम अपने प्रयासों के फल का इंतजार करते हैं।"
+  },
+  "6.41": {
+    "id": "6.41",
+    "themes": [
+      "rebirth",
+      "spiritual progress",
+      "purification"
+    ],
+    "emotions": [
+      "hope",
+      "patience"
+    ],
+    "life_situations": [
+      "spiritual path se hat gaya",
+      "phir se shuru karna hai",
+      "acche karmo ka fal",
+      "janma badalne ka dar"
+    ],
+    "example_hi": "जो आध्यात्मिक रास्ते से विचलित हो गया है और फिर से शुरू करना चाहता है।",
+    "action_step_hi": "अपनी गलतियों से सीखें और आध्यात्मिक रूप से उन्नति के लिए एक नए जीवन में दोबारा प्रयास करें।",
+    "example_en": "One who has strayed from their spiritual path and wishes to begin again.",
+    "action_step_en": "Learn from your mistakes and make a fresh start in a new life.",
+    "context_hi": "कृष्ण बताते हैं कि योग से विचलित हुआ व्यक्ति पुण्य के लोकों में जाता है और फिर शुद्ध परिवार में जन्म लेता है। यह आज के जीवन में भी है जब हम अपने गलत रास्ते से सीखकर फिर से शुरू करते हैं।"
+  },
+  "6.42": {
+    "id": "6.42",
+    "themes": [
+      "destiny",
+      "rare opportunity",
+      "spiritual heritage"
+    ],
+    "emotions": [
+      "gratitude",
+      "responsibility"
+    ],
+    "life_situations": [
+      "acche parivar mein paida hua",
+      "spiritual legacy",
+      "janma sukh ki baat hai",
+      "kya yeh janma mila hai"
+    ],
+    "example_hi": "जो एक आध्यात्मिक रूप से प्रभावशाली परिवार में पैदा होता है।",
+    "action_step_hi": "अपने आध्यात्मिक वंश का सम्मान करें और उसका लाभ उठाएं।",
+    "example_en": "Born into a spiritually influential family.",
+    "action_step_en": "Honor your spiritual heritage and make the most of it.",
+    "context_hi": "कृष्ण बताते हैं कि योग से विचलित हुआ व्यक्ति ज्ञानवान योगियों के परिवार में जन्म ले सकता है। यह आज के जीवन में भी है जब हम अपने पारिवारिक वंश का लाभ उठाते हैं।"
+  },
+  "6.43": {
+    "id": "6.43",
+    "themes": [
+      "past lives",
+      "continuity",
+      "spiritual practice"
+    ],
+    "emotions": [
+      "determination",
+      "continuity"
+    ],
+    "life_situations": [
+      "pichle janam ka saath",
+      "spiritual practice continue",
+      "inheritance of wisdom",
+      "yoga shuru karna"
+    ],
+    "example_hi": "जो अपने पिछले जीवन के अनुभवों का लाभ उठाकर आगे बढ़ता है।",
+    "action_step_hi": "अपने पिछले अनुभवों से सीखें और अपनी आध्यात्मिक यात्रा में आगे बढ़ें।",
+    "example_en": "One who builds upon experiences from past lives.",
+    "action_step_en": "Learn from your past experiences and continue your spiritual journey.",
+    "context_hi": "कृष्ण बताते हैं कि योग से विचलित हुआ व्यक्ति अपने पिछले जन्म के ज्ञान को लेकर फिर से योग का प्रयास करता है। यह आज के जीवन में भी है जब हम अपने पिछले अनुभवों से सीखते हैं।"
+  },
+  "6.44": {
+    "id": "6.44",
+    "themes": [
+      "inherent tendency",
+      "spiritual attraction",
+      "practice"
+    ],
+    "emotions": [
+      "attraction",
+      "compulsion"
+    ],
+    "life_situations": [
+      "spiritual attraction",
+      "practice ki zaroorat hai",
+      "accha sanskar banana",
+      "yoga mein aana"
+    ],
+    "example_hi": "जो अपने पिछले जन्म के अभ्यास के कारण आध्यात्मिक रूप से आकर्षित होता है।",
+    "action_step_hi": "अपनी आध्यात्मिक आकर्षण को पहचानें और उसका पालन करें।",
+    "example_en": "One who feels a spiritual pull due to past practices.",
+    "action_step_en": "Recognize your spiritual attraction and follow it.",
+    "context_hi": "कृष्ण बताते हैं कि योग से विचलित हुआ व्यक्ति अपने पिछले जन्म के अभ्यास के कारण आध्यात्मिक रूप से आकर्षित होता है। यह आज के जीवन में भी है जब हम अपने पिछले अनुभवों से प्रभावित होते हैं।"
+  },
+  "6.45": {
+    "id": "6.45",
+    "themes": [
+      "perseverance",
+      "purification",
+      "liberation"
+    ],
+    "emotions": [
+      "determination",
+      "fulfillment"
+    ],
+    "life_situations": [
+      "yoga karna hai",
+      "paap se mukt hona",
+      "acche karm karne",
+      "moksha ki taraf badhna"
+    ],
+    "example_hi": "जो लगातार प्रयास करता है और अपने पापों से मुक्त होना चाहता है।",
+    "action_step_hi": "अपने आध्यात्मिक यात्रा में लगातार प्रयास करें और अपने गुणों को शुद्ध करें।",
+    "example_en": "One who perseveres and seeks purification from sins.",
+    "action_step_en": "Persist in your spiritual efforts and purify yourself.",
+    "context_hi": "कृष्ण बताते हैं कि जो योगी लगातार प्रयास करता है और अपने पापों से मुक्त होता है, वह अंततः मोक्ष प्राप्त करता है। यह आज के जीवन में भी है जब हम अपने लक्ष्यों को प्राप्त करने के लिए लगातार प्रयास करते हैं।"
+  },
+  "6.46": {
+    "id": "6.46",
+    "themes": [
+      "yoga",
+      "spirituality",
+      "detachment"
+    ],
+    "emotions": [
+      "confusion",
+      "seeking"
+    ],
+    "life_situations": [
+      "spiritual path choose karne mein darr hai",
+      "sabhi sadhano mein se best kya hai",
+      "dhyan se tap tak kya farak hai"
+    ],
+    "example_hi": "जब हम तपस्या, ज्ञान और कर्म से ज्यादा ध्यान पर ध्यान देने के बारे में सोचते हैं।",
+    "action_step_hi": "आज एक मिनट मौन में बैठकर अपने फोन से दूर रहो।",
+    "example_en": "When we're confused about whether meditation, knowledge, or action is the best spiritual path.",
+    "action_step_en": "Take one minute today to sit in silence, away from your phone.",
+    "context_hi": "यह श्लोक महाभारत के युद्ध के समय अर्जुन को दिया गया है। आज के तेजी से जीवन में, जब हम बहुत सारे आध्यात्मिक और जीवन पद्धतियों में उलझे हुए होते हैं, तो यह हमें सबसे श्रेष्ठ मार्ग बताता है।"
+  },
+  "6.47": {
+    "id": "6.47",
+    "themes": [
+      "devotion",
+      "faith",
+      "yoga"
+    ],
+    "emotions": [
+      "devotion",
+      "longing"
+    ],
+    "life_situations": [
+      "bhakti karne mein shradha kya hai",
+      "dhyan mein dhyan kaise lagaayein",
+      "sabse bada yogi kaisa hota hai"
+    ],
+    "example_hi": "जब हम किसी भी आध्यात्मिक अभ्यास में पूरी श्रद्धा और लगन से काम करते हैं।",
+    "action_step_hi": "आज ईश्वर से कोई एक छोटी बात सीधे दिल से पूछने की कोशिश करो।",
+    "example_en": "When we practice any spiritual discipline with complete faith and devotion.",
+    "action_step_en": "Today, try asking one simple question directly from your heart to the divine.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि ध्यान योग में भी भक्ति सबसे श्रेष्ठ है। आज के जीवन में, जब हम तकनीकी रूप से सही ध्यान करने की कोशिश करते हैं, तो यह याद रखना महत्वपूर्ण है कि भक्ति ही सबसे बड़ी शक्ति है।"
   }
 }
