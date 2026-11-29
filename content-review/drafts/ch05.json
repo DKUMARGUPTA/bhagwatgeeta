@@ -21,5 +21,562 @@
     "example_en": "Arjuna is confused between renunciation of actions and performing actions through Yoga.",
     "action_step_en": "Choose one action today that aligns with your purpose.",
     "context_hi": "अर्जुन श्रीकृष्ण से पूछता है कि कर्मों का त्याग बेहतर है या कर्मयोग। आज के जीवन में भी लोग अक्सर यही भ्रम में रहते हैं कि क्या करें।"
+  },
+  "5.2": {
+    "id": "5.2",
+    "themes": [
+      "renunciation",
+      "action"
+    ],
+    "emotions": [
+      "confusion",
+      "doubt"
+    ],
+    "life_situations": [
+      "जीवन से संन्यास लेने का विचार करना",
+      "कर्म करते हुए भी मोक्ष की चाह होना",
+      "संन्यास और कर्म में भ्रम होना"
+    ],
+    "example_hi": "जब कोई व्यक्ति सोचता है कि उसे साधना के लिए घर छोड़ना चाहिए या घर में ही रहकर कर्म करना चाहिए।",
+    "action_step_hi": "आज के लिए अपने कर्म को ईश्वर की भक्ति के रूप में करें, संन्यास का विचार न करें।",
+    "example_en": "When you're torn between renouncing worldly life and performing your duties in the world.",
+    "action_step_en": "Today, perform your actions as if they are offerings to the divine, rather than renouncing them.",
+    "context_hi": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "5.3": {
+    "id": "5.3",
+    "themes": [
+      "equanimity",
+      "freedom"
+    ],
+    "emotions": [
+      "hatred",
+      "desire"
+    ],
+    "life_situations": [
+      "किसी से नफरत करना",
+      "किसी चीज की लालसा करना",
+      "जीवन के उतार-चढ़ाव से परेशान होना"
+    ],
+    "example_hi": "जब आप किसी व्यक्ति या स्थिति से नफरत करते हैं या उसकी तरफ आकर्षित होते हैं।",
+    "action_step_hi": "आज के लिए किसी भी व्यक्ति या स्थिति से न घृणा करें और न लालसा करें।",
+    "example_en": "When you find yourself either hating someone or desiring something intensely.",
+    "action_step_en": "Today, practice observing your reactions without judgment, neither hating nor desiring.",
+    "context_hi": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "5.4": {
+    "id": "5.4",
+    "themes": [
+      "unity",
+      "path",
+      "wisdom"
+    ],
+    "emotions": [
+      "confusion"
+    ],
+    "life_situations": [
+      "sankhya vs karma yoga ka confusion hai",
+      "dono path mein kya farak hai",
+      "ek se zyada tareeka try kar raha hun",
+      "sabse achhi kya rahegi"
+    ],
+    "example_hi": "एक व्यक्ति ध्यान और कर्म को अलग-अलग मानता है, जिससे उसे दोनों करने का दबाव रहता है।",
+    "action_step_hi": "आज कर्म करें लेकिन उसे ज्ञान के साथ जोड़कर देखें।",
+    "example_en": "A person believes meditation and action are separate paths, feeling pressured to do both.",
+    "action_step_en": "Today, perform action while connecting it with wisdom.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बताते हैं कि ज्ञान और कर्म दो अलग नहीं हैं; एक में अच्छे से स्थित रहकर दोनों का फल प्राप्त किया जा सकता है।"
+  },
+  "5.5": {
+    "id": "5.5",
+    "themes": [
+      "unity",
+      "perception",
+      "truth"
+    ],
+    "emotions": [
+      "clarity"
+    ],
+    "life_situations": [
+      "sankhya aur karma yoga mein farak nahi samajh aata",
+      "dono path mein kya sahi hai",
+      "ek path se zyada benefit kya hai"
+    ],
+    "example_hi": "एक व्यक्ति ज्ञान और कर्म को अलग-अलग देखकर उनमें से एक को चुनने में परेशान है।",
+    "action_step_hi": "ज्ञान और कर्म को एक ही मार्ग के रूप में देखने की कोशिश करें।",
+    "example_en": "A person struggles to choose between knowledge and action, seeing them as separate paths.",
+    "action_step_en": "Try to see knowledge and action as one and the same path.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि जो तत्व सांख्ययोगियों और कर्मयोगियों द्वारा प्राप्त किया जाता है, वह एक ही है; जो इन दोनों को एक देखता है, वह सच्चा देखता है।"
+  },
+  "5.6": {
+    "id": "5.6",
+    "themes": [
+      "path",
+      "renunciation",
+      "effort"
+    ],
+    "emotions": [
+      "frustration"
+    ],
+    "life_situations": [
+      "sanyas karne ka mann hai par kar nahi pa raha",
+      "hard work par farak nahi aa raha",
+      "mehnat ka phal nahi mil raha"
+    ],
+    "example_hi": "एक व्यक्ति संन्यास की इच्छा रखता है, लेकिन उसे लगता है कि बिना कर्मयोग के यह संभव नहीं है।",
+    "action_step_hi": "कर्मयोग का अभ्यास करें और धैर्य से संन्यास की ओर बढ़ें।",
+    "example_en": "A person desires renunciation but feels it's impossible without practicing karma yoga.",
+    "action_step_en": "Practice karma yoga with patience to move towards renunciation.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि संन्यास कर्मयोग के बिना कठिन है; जो कर्मयोग में स्थिर रहता है, वह शीघ्र ब्रह्म को प्राप्त करता है।"
+  },
+  "5.7": {
+    "id": "5.7",
+    "themes": [
+      "detachment",
+      "self-control",
+      "purity"
+    ],
+    "emotions": [
+      "peace"
+    ],
+    "life_situations": [
+      "कर्म करते समय लिप्त होना",
+      "इंद्रियों पर नियंत्रण न होना",
+      "कर्म के फल से चिंतित होना"
+    ],
+    "example_hi": "काम करते समय आप उससे लिप्त हो जाते हैं और उसके फल की चिंता करते हैं।",
+    "action_step_hi": "कर्म करें लेकिन उसमें से लिप्त रहें, जैसे कमल का पत्ता जल से अलग रहता है।",
+    "example_en": "While performing duties, you get attached to them and worry about their outcomes.",
+    "action_step_en": "Perform duties while staying detached, like a lotus leaf in water.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि जिसकी इंद्रियाँ वश में हैं, जिसका मन निर्मल है, और जो सभी प्राणियों में अपनी आत्मा को देखता है, वह कर्म करते हुए भी लिप्त नहीं होता।"
+  },
+  "5.8": {
+    "id": "5.8",
+    "themes": [
+      "awareness",
+      "non-attachment",
+      "self"
+    ],
+    "emotions": [
+      "calm"
+    ],
+    "life_situations": [
+      "कर्म करते समय मैं कौन हूँ?",
+      "हर क्रिया में आत्मा को कैसे जोड़ें?",
+      "इंद्रियों के काम से अलग कैसे रहें?"
+    ],
+    "example_hi": "आप देखते, सुनते और सोचते हैं, लेकिन इन क्रियाओं के पीछे कर्ता कौन है?",
+    "action_step_hi": "हर क्रिया में सोचें कि 'मैं नहीं, यह सिर्फ क्रिया है'।",
+    "example_en": "You see, hear, and act, but who is the doer behind these actions?",
+    "action_step_en": "In every action, remind yourself 'I am not the doer, this is just action.'",
+    "context_hi": "श्रीकृष्ण कहते हैं कि ज्ञानी व्यक्ति जब भी इंद्रियों के द्वारा कोई क्रिया करता है, तो वह समझता है कि 'मैं कुछ भी नहीं कर रहा हूँ'।"
+  },
+  "5.9": {
+    "id": "5.9",
+    "themes": [
+      "awareness",
+      "non-attachment",
+      "self"
+    ],
+    "emotions": [
+      "mindfulness"
+    ],
+    "life_situations": [
+      "बोलते समय मैं कौन हूँ?",
+      "इंद्रियों के काम से अलग कैसे रहें?",
+      "हर क्रिया में आत्मा को कैसे जोड़ें?"
+    ],
+    "example_hi": "जब आप बोलते हैं या आँखें खोलते हैं, तो सोचें कि यह सिर्फ इंद्रियों का काम है।",
+    "action_step_hi": "हर क्रिया के समय याद रखें कि 'मैं नहीं, यह सिर्फ क्रिया है'।",
+    "example_en": "When you speak or open your eyes, remember that it's just the senses acting.",
+    "action_step_en": "In every action, be aware that 'I am not the doer, it's just the senses.'",
+    "context_hi": "श्रीकृष्ण कहते हैं कि ज्ञानी व्यक्ति जब भी बोलता है, सुनता है, या कोई क्रिया करता है, तो वह समझता है कि इंद्रियाँ ही इन क्रियाओं को कर रही हैं।"
+  },
+  "5.10": {
+    "id": "5.10",
+    "themes": [
+      "dedication",
+      "purity",
+      "surrender"
+    ],
+    "emotions": [
+      "devotion"
+    ],
+    "life_situations": [
+      "कर्म करने पर पाप का डर",
+      "कर्म के फल से जुड़ना",
+      "कर्म को भगवान में अर्पण कैसे करें?"
+    ],
+    "example_hi": "आप किसी काम को करते हैं और उसके फल के लिए चिंतित रहते हैं।",
+    "action_step_hi": "आज किसी भी काम को भगवान को समर्पित करें और फल के बारे में न सोएं।",
+    "example_en": "You perform a task and worry about its outcome or whether it was sinful.",
+    "action_step_en": "Today, dedicate any task to a higher power and let go of the outcome.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि जो व्यक्ति कर्म को भगवान में अर्पण करके और आसक्ति त्यागकर करता है, वह पाप से लिप्त नहीं होता, जैसे कमल का पत्ता जल से अलग रहता है।"
+  },
+  "5.11": {
+    "id": "5.11",
+    "themes": [
+      "detachment",
+      "purification",
+      "self"
+    ],
+    "emotions": [
+      "clarity"
+    ],
+    "life_situations": [
+      "कर्म करने पर ममता आ जाती है",
+      "कर्म के फल से जुड़ना",
+      "आत्मा की शुद्धि कैसे करें?"
+    ],
+    "example_hi": "आप किसी काम को करते हैं और उसमें अपना मन लगा देते हैं, जिससे उससे जुड़ना होता है।",
+    "action_step_hi": "कर्म करें लेकिन उसमें अपनी ममता न लगाएं, बस आत्मा की शुद्धि के लिए करें।",
+    "example_en": "You perform a task and get emotionally attached to it, worrying about its outcome.",
+    "action_step_en": "Perform actions without attachment, focusing only on self-purification.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि कर्मयोगी आसक्ति त्यागकर शरीर, मन, बुद्धि और इंद्रियों के द्वारा केवल आत्मा की शुद्धि के लिए ही कर्म करते हैं।"
+  },
+  "5.12": {
+    "id": "5.12",
+    "themes": [
+      "detachment",
+      "karma"
+    ],
+    "emotions": [
+      "anxiety",
+      "attachment"
+    ],
+    "life_situations": [
+      "result ka tension hai",
+      "mein fal ki chinta karti hun",
+      "kam karne ke baad bhi aaram nahi milta",
+      "kaam karne ka matlab kya hai"
+    ],
+    "example_hi": "एक छात्र कठिप्पुर्ण परीक्षा के बाद अंकों की चिंता करता है।",
+    "action_step_hi": "कर्म करो, फल का त्याग करो।",
+    "example_en": "A student works hard for exams but remains anxious about results.",
+    "action_step_en": "Focus on effort, not outcome.",
+    "context_hi": "यह श्लोक कर्म और फल से जुड़े मोह के बारे में बताता है। आज के जीवन में हम अक्सर काम का फल चाहते हैं और उसकी चिंता करते हैं।"
+  },
+  "5.13": {
+    "id": "5.13",
+    "themes": [
+      "self-control",
+      "detachment"
+    ],
+    "emotions": [
+      "restlessness",
+      "desire"
+    ],
+    "life_situations": [
+      "bahut kaam hai, pareshan hun",
+      "mujhe sab kuch karna hai",
+      "sabse pehle ye kaam karna hai",
+      "mann vishvas mein nahi hai"
+    ],
+    "example_hi": "एक व्यक्ति अपने सभी कामों को एक साथ करने की कोशिश करता है।",
+    "action_step_hi": "सभी कर्मों को मन से त्याग करके शांति से जीओ।",
+    "example_en": "A person tries to do everything at once and feels overwhelmed.",
+    "action_step_en": "Mentally renounce all actions to find peace.",
+    "context_hi": "यह श्लोक इंद्रियों और मन पर नियंत्रण के महत्व को समझाता है। आज के जीवन में हमें बहुत सारे कामों में फंसने से बचना होता है।"
+  },
+  "5.14": {
+    "id": "5.14",
+    "themes": [
+      "divine order",
+      "nature"
+    ],
+    "emotions": [
+      "confusion",
+      "helplessness"
+    ],
+    "life_situations": [
+      "kyon yeh sab ho raha hai",
+      "karma ka fal kyun nahi mil raha",
+      "main kya karu ab",
+      "isse better kaise ho sakta hai"
+    ],
+    "example_hi": "एक व्यक्ति अपने प्रयासों के बावजूद असफल होता है।",
+    "action_step_hi": "समझो कि प्रकृति ही काम करती है, तुम नहीं।",
+    "example_en": "A person fails despite their best efforts.",
+    "action_step_en": "Accept that Nature drives actions, not you.",
+    "context_hi": "यह श्लोक ईश्वर और प्रकृति की भूमिका को समझाता है। आज के जीवन में हम अक्सर अपने फैसलों के परिणामों के लिए खुद को जिम्मेदार समझते हैं।"
+  },
+  "5.15": {
+    "id": "5.15",
+    "themes": [
+      "divine justice",
+      "ignorance"
+    ],
+    "emotions": [
+      "guilt",
+      "fear",
+      "confusion"
+    ],
+    "life_situations": [
+      "meri saza kyun hai",
+      "main paap nahi kar raha tha",
+      "kyun badla mil raha hai",
+      "sab kuch unfair hai"
+    ],
+    "example_hi": "एक व्यक्ति अपने बिना किए गए गलत कामों के लिए दोष ले रहा है।",
+    "action_step_hi": "समझो कि परमात्मा न तो पाप और न शुभ को ग्रहण करता है।",
+    "example_en": "A person feels guilty for things they didn't do wrong.",
+    "action_step_en": "Realize God neither punishes nor rewards for actions.",
+    "context_hi": "यह श्लोक अज्ञान और ज्ञान के बारे में बताता है। आज के जी�न में हम अक्सर अपने कर्मों के फल के लिए डरे रहते हैं।"
+  },
+  "5.16": {
+    "id": "5.16",
+    "themes": [
+      "self-realization",
+      "wisdom"
+    ],
+    "emotions": [
+      "confusion",
+      "clarity"
+    ],
+    "life_situations": [
+      "main kya samajh nahi pa raha hun",
+      "mere paas saari knowledge hai",
+      "kyun main kho gaya hun",
+      "meri raah kahan hai"
+    ],
+    "example_hi": "एक व्यक्ति जीवन के कई प्रश्नों के जवाब खोज रहा है।",
+    "action_step_hi": "ज्ञान के द्वारा अज्ञान को नष्ट करो।",
+    "example_en": "A person is searching for answers to life's questions.",
+    "action_step_en": "Use knowledge to dispel ignorance.",
+    "context_hi": "यह श्लोक ज्ञान की शक्ति को समझाता है। आज के जीवन में हमें अपने भीतर के ज्ञान को जागृत करना होता है।"
+  },
+  "5.17": {
+    "id": "5.17",
+    "themes": [
+      "self-realization",
+      "liberation"
+    ],
+    "emotions": [
+      "confusion",
+      "peace"
+    ],
+    "life_situations": [
+      "main kab tak yahi rehunga",
+      "isse aage kya hai",
+      "mujhe moksha chahiye",
+      "main yeh sab kyon kar raha hun"
+    ],
+    "example_hi": "एक व्यक्ति जीवन के अर्थ को समझने के लिए तप कर रहा है।",
+    "action_step_hi": "अपने आत्मा को जानो और उसमें स्थित रहो।",
+    "example_en": "A person is seeking life's meaning through spiritual practices.",
+    "action_step_en": "Absorb your intellect in the Self.",
+    "context_hi": "यह श्लोक आत्म-ज्ञान से मुक्ति की ओर ले जाने के बारे में बताता है। आज के जीवन में हमें अपने आत्म-साक्षात्कार की दिशा में बढ़ना होता है।"
+  },
+  "5.18": {
+    "id": "5.18",
+    "themes": [
+      "equality",
+      "wisdom"
+    ],
+    "emotions": [
+      "prejudice",
+      "discrimination"
+    ],
+    "life_situations": [
+      "logon mein kya antar hai",
+      "main akele hun yaha",
+      "logon se kyun alag hain",
+      "sabhi saman nahi hain"
+    ],
+    "example_hi": "लोग एक दूसरे को उनकी जाति या पैसे के आधार पर देखते हैं।",
+    "action_step_hi": "सभी को बराबर की दृष्टि से देखो।",
+    "example_en": "People judge others based on caste, wealth, or social status.",
+    "action_step_en": "See everyone with equal vision.",
+    "context_hi": "यह श्लोक सभी प्राणियों में समानता को समझाता है। आज के जीवन में हमें सभी के प्रति समान दृष्टिकोण रखना होता है।"
+  },
+  "5.19": {
+    "id": "5.19",
+    "themes": [
+      "self-realization",
+      "inner peace"
+    ],
+    "emotions": [
+      "restlessness",
+      "peace"
+    ],
+    "life_situations": [
+      "main kya kho gaya hun",
+      "mere mann mein shanti nahi hai",
+      "main kahan jaa raha hun",
+      "yeh sab kya hai"
+    ],
+    "example_hi": "एक व्यक्ति जीवन की चक्करदार दौड़ से थक गया है।",
+    "action_step_hi": "अपने अंतर्मन को समता में स्थित करो।",
+    "example_en": "A person is tired of the endless cycle of life's struggles.",
+    "action_step_en": "Rest your mind in equanimity.",
+    "context_hi": "यह श्लोक आंतरिक शांति के महत्व को समझाता है। आज के जीवन में हमें अपने भीतर की शांति को खोजना होता है।"
+  },
+  "5.20": {
+    "id": "5.20",
+    "themes": [
+      "detachment",
+      "brahman"
+    ],
+    "emotions": [
+      "anxiety",
+      "elation"
+    ],
+    "life_situations": [
+      "result ka tension hai",
+      "harsha mein kho ja rahe ho",
+      "success pe excited ho",
+      "failure pe disappointed ho"
+    ],
+    "example_hi": "जब आपका प्रोजेक्ट सफल होता है तो जश्न मनाते हैं और नाकाम होने पर निराश हो जाते हैं।",
+    "action_step_hi": "आज की सफलता या असफलता में एक समान रहें।",
+    "example_en": "When your project succeeds, you celebrate; when it fails, you get discouraged.",
+    "action_step_en": "Maintain equanimity in today's success or failure.",
+    "context_hi": "यह श्लोक श्रीकृष्ण अर्जुन को योगी के गुणों के बारे में बता रहे हैं। आज के जीवन में यह समझ आती है कि बाहरी परिणामों से न उत्साहित होना और न ही निराश होना सच्चे शांति की ओर ले जाता है।"
+  },
+  "5.21": {
+    "id": "5.21",
+    "themes": [
+      "inner peace",
+      "self-realization"
+    ],
+    "emotions": [
+      "contentment",
+      "dissatisfaction"
+    ],
+    "life_situations": [
+      "baharon se dukhi hai",
+      "material things se sukoon nahi milta",
+      "baharon ki talash mein kho gaye hain"
+    ],
+    "example_hi": "जब आप नए कपड़े खरीदते हैं तो कुछ दिनों के बाद उससे असंतुष्ट हो जाते हैं।",
+    "action_step_hi": "आज आत्मा में खोजें, बाहरी चीजों की नहीं।",
+    "example_en": "When you buy new clothes, you feel satisfied for a few days, then want more.",
+    "action_step_en": "Look for happiness within yourself today, not in external things.",
+    "context_hi": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "5.22": {
+    "id": "5.22",
+    "themes": [
+      "impermanence",
+      "wisdom"
+    ],
+    "emotions": [
+      "disappointment",
+      "craving"
+    ],
+    "life_situations": [
+      "temporary happiness ke liye pagal ho gaye hain",
+      "pleasures se akele ho gaye hain",
+      "jo mila uska kho ja raha hai"
+    ],
+    "example_hi": "जब आप नई कार खरीदते हैं तो शुरुआत में खुश रहते हैं, लेकिन कुछ समय बाद उससे ऊब जाते हैं।",
+    "action_step_hi": "आज इन्द्रियों की चाह में न डूबें, विवेक रखें।",
+    "example_en": "When you buy a new car, you're happy at first, but soon grow tired of it.",
+    "action_step_en": "Don't get lost in sensory desires today; use your wisdom.",
+    "context_hi": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "5.23": {
+    "id": "5.23",
+    "themes": [
+      "self-control",
+      "desire"
+    ],
+    "emotions": [
+      "anger",
+      "lust"
+    ],
+    "life_situations": [
+      "gussa aata hai",
+      "kama se pareshan hain",
+      "emotional control nahi ho raha hai"
+    ],
+    "example_hi": "जब कोई आपसे बुरा बरताव करता है तो आपको गुस्सा आ जाता है।",
+    "action_step_hi": "आज गुस्से और इच्छा के उद्वेग को नियंत्रित करने का अभ्यास करें।",
+    "example_en": "When someone treats you badly, you feel angry and want to react.",
+    "action_step_en": "Practice controlling impulses of anger and desire today.",
+    "context_hi": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "5.24": {
+    "id": "5.24",
+    "themes": [
+      "self-realization",
+      "liberation"
+    ],
+    "emotions": [
+      "inner joy",
+      "emptiness"
+    ],
+    "life_situations": [
+      "inner peace nahi hai",
+      "baharon se kho ja rahe hain",
+      "atma se door hain"
+    ],
+    "example_hi": "जब आप बाहरी सुखों की तलाश में रहते हैं तो भीतर से खाली महसूस करते हैं।",
+    "action_step_hi": "आज अपने अंदर ज्ञान की खोज करें, बाहरी चीजों की नहीं।",
+    "example_en": "When you seek external pleasures, you still feel empty inside.",
+    "action_step_en": "Turn inward to find knowledge and joy today.",
+    "context_hi": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "5.25": {
+    "id": "5.25",
+    "themes": [
+      "self-mastery",
+      "compassion"
+    ],
+    "emotions": [
+      "ego",
+      "attachment"
+    ],
+    "life_situations": [
+      "duniya se rishta todna hai",
+      "logon ka achha karne ka mann hai",
+      "sansay hain"
+    ],
+    "example_hi": "जब आप दूसरों के हित के लिए कुछ करने का विचार करते हैं लेकिन अपने लालच से रोक दिए जाते हैं।",
+    "action_step_hi": "आज अपने संदेह को मिटाकर किसी की मदद करें।",
+    "example_en": "When you want to help others but your selfishness stops you.",
+    "action_step_en": "Overcome your doubts and help someone today.",
+    "context_hi": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "5.26": {
+    "id": "5.26",
+    "themes": [
+      "self-control",
+      "liberation"
+    ],
+    "emotions": [
+      "desire",
+      "anger"
+    ],
+    "life_situations": [
+      "kama-krodh se chhutkar nahi pa rahe hain",
+      "mind control nahi ho raha hai",
+      "emotional balance nahi hai"
+    ],
+    "example_hi": "जब आपको कुछ चाहिए या गुस्सा आता है तो उसे नियंत्रित करना मुश्किल लगता है।",
+    "action_step_hi": "आज काम-क्रोध से रहित होकर अपने मन को शांत रखें।",
+    "example_en": "When you desire something or feel angry, it's hard to control yourself.",
+    "action_step_en": "Practice being free from desire and anger today.",
+    "context_hi": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "5.27": {
+    "id": "5.27",
+    "themes": [
+      "meditation",
+      "breath control"
+    ],
+    "emotions": [
+      "distraction",
+      "restlessness"
+    ],
+    "life_situations": [
+      "mind disturbed hai",
+      "concentration nahi ho rahi hai",
+      "baharon se distract ho rahe hain"
+    ],
+    "example_hi": "जब आप काम करते समय बाहर की आवाज़ों और घटनाओं में ध्यान खो देते हैं।",
+    "action_step_hi": "आज अपनी नाक के अंदर प्राणापान का ध्यान करें और आँखों को भौंहों के बीच लगाएं।",
+    "example_en": "When working, you get distracted by outside noises and events.",
+    "action_step_en": "Today, focus on your breath between your nostrils and gaze between your eyebrows.",
+    "context_hi": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
   }
 }

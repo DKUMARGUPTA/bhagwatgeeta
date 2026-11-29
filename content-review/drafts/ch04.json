@@ -790,5 +790,131 @@
     "example_en": "With the sword of knowledge, cut the doubt born of ignorance in your heart and stand firm in Yoga.",
     "action_step_en": "Resolve one doubt with knowledge today and take decisive action.",
     "context_hi": "श्रीकृष्ण अर्जुन को आदेश देते हैं कि वे ज्ञान से अपने संशय को दूर करें। आज के जीवन में भी ज्ञान ही हमें संशय से मुक्त करता है।"
+  },
+  "4.8": {
+    "id": "4.8",
+    "themes": [
+      "dharma",
+      "divine purpose"
+    ],
+    "emotions": [
+      "anxiety",
+      "confusion"
+    ],
+    "life_situations": [
+      "दुनिया में अन्याय देखकर नाराज़ी",
+      "अपने कर्मों का फल परेशानी से देखना",
+      "समाज में सद्गुणों की कमी देखना"
+    ],
+    "example_hi": "जब आप देखते हैं कि अच्छे लोगों को पीड़ा हो रही है और बुरे लोग फल पाने में जी रहे हैं।",
+    "action_step_hi": "आज के लिए यह सोचें कि आप केवल अपना कर्म करें, फल की चिंता न करें।",
+    "example_en": "When you see injustice in the world and wonder why good people suffer while evil prospers.",
+    "action_step_en": "Focus on doing your duty today without attachment to outcomes.",
+    "context_hi": "यह श्लोक ज्ञान कर्म संन्यास योग (Jnana Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "4.12": {
+    "id": "4.12",
+    "themes": [
+      "action",
+      "results"
+    ],
+    "emotions": [
+      "impatience",
+      "desire"
+    ],
+    "life_situations": [
+      "कामना करना कि जल्दी रिजल्ट मिले",
+      "किसी काम का फल चाहना",
+      "देवताओं से प्रार्थना करना"
+    ],
+    "example_hi": "जब कोई परीक्षा के नतीजे की तुरंत उम्मीद करता है या तुरंत सफलता चाहता है।",
+    "action_step_hi": "आज के लिए अपने कर्म पूरे ईमानदारी से करें, फल की उम्मीद न करें।",
+    "example_en": "When you expect immediate results from your efforts or pray for quick success in a project.",
+    "action_step_en": "Perform your actions diligently today without worrying about when the results will come.",
+    "context_hi": "यह श्लोक ज्ञान कर्म संन्यास योग (Jnana Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "4.14": {
+    "id": "4.14",
+    "themes": [
+      "detachment",
+      "self-realization"
+    ],
+    "emotions": [
+      "attachment",
+      "fear"
+    ],
+    "life_situations": [
+      "कर्मों के फल से जुड़ाव महसूस होना",
+      "भविष्य की चिंता करना",
+      "गलतियों के लिए पछताना"
+    ],
+    "example_hi": "जब आप अपने काम के फल पर इतना ध्यान देते हैं कि आप अपने कर्म को सही नहीं कर पाते।",
+    "action_step_hi": "आज के लिए अपने कर्म को बिना फल की चिंता किए करें, जैसे भगवान उसे कर रहे हैं।",
+    "example_en": "When you're so focused on the results of your work that you can't perform the action itself properly.",
+    "action_step_en": "Do your work today as an offering, without any attachment to the outcome.",
+    "context_hi": "यह श्लोक ज्ञान कर्म संन्यास योग (Jnana Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "4.16": {
+    "id": "4.16",
+    "themes": [
+      "wisdom",
+      "liberation"
+    ],
+    "emotions": [
+      "confusion",
+      "curiosity"
+    ],
+    "life_situations": [
+      "कर्म और अकर्म में भ्रम होना",
+      "जीवन का उद्देश्य न समझ पाना",
+      "सही और गलत कार्य का फैसला न कर पाना"
+    ],
+    "example_hi": "जब आप अपने काम को छोड़ने के बारे में सोचते हैं पर फिर भी उसे करने का मन करता है।",
+    "action_step_hi": "आज के लिए यह समझने की कोशिश करें कि आपका कर्म क्या है और उसे क्यों कर रहे हैं।",
+    "example_en": "When you're confused about whether to take action or remain still, wondering which path is right.",
+    "action_step_en": "Today, examine your motives behind your actions to understand true action versus inaction.",
+    "context_hi": "यह श्लोक ज्ञान कर्म संन्यास योग (Jnana Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "4.18": {
+    "id": "4.18",
+    "themes": [
+      "wisdom",
+      "yoga"
+    ],
+    "emotions": [
+      "delusion",
+      "clarity"
+    ],
+    "life_situations": [
+      "काम करते समय भी आराम महसूस होना",
+      "बैठे रहकर भी काम करना महसूस होना",
+      "कर्म और अकर्म की सीमा समझना"
+    ],
+    "example_hi": "जब आप एक बैठे हुए व्यक्ति को गहरी चिंता में देखते हैं और एक गतिशील व्यक्ति को शांत महसूस करते हैं।",
+    "action_step_hi": "आज के लिए अपने कर्मों को बिना मन के करें, जैसे आप बस एक उपकरण हैं।",
+    "example_en": "When you see someone physically inactive but mentally very active, and someone busy but at peace within.",
+    "action_step_en": "Today, perform your actions while maintaining inner stillness, as if you are the observer.",
+    "context_hi": "यह श्लोक ज्ञान कर्म संन्यास योग (Jnana Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "4.19": {
+    "id": "4.19",
+    "themes": [
+      "selfless action",
+      "knowledge"
+    ],
+    "emotions": [
+      "desire",
+      "attachment"
+    ],
+    "life_situations": [
+      "अपने काम में कामना और फल की चिंता करना",
+      "भोगवादी मन से काम करना",
+      "बिना इच्छा के काम करना"
+    ],
+    "example_hi": "जब कोई व्यक्ति अपने काम को बिना किसी इच्छा और फल की उम्मीद के करता है।",
+    "action_step_hi": "आज के लिए अपने काम को बिना किसी व्यक्तिगत लाभ की चिंता किए करें।",
+    "example_en": "When someone performs their duties without any personal desire or expectation of reward.",
+    "action_step_en": "Today, do one task purely for its own sake, without any personal attachment to the result.",
+    "context_hi": "यह श्लोक ज्ञान कर्म संन्यास योग (Jnana Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
   }
 }

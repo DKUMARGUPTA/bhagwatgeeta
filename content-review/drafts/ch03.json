@@ -795,5 +795,152 @@
     "example_en": "To overcome addiction, you must understand it with your intellect, then conquer it with your spirit.",
     "action_step_en": "Take one step today to break free from a limiting pattern by connecting with your deeper self.",
     "context_hi": "श्रीकृष्ण अर्जुन को समझा रहे हैं कि अपने आत्मा से जुड़कर ही वे इच्छा जैसे�त्रु को मार सकते हैं। आज के जीवन में, हमें अपनी आंतरिक शक्ति से जुड़ना है।"
+  },
+  "3.6": {
+    "id": "3.6",
+    "themes": [
+      "karma",
+      "detachment"
+    ],
+    "emotions": [
+      "delusion",
+      "hypocrisy"
+    ],
+    "life_situations": [
+      "बिना काम करे बैठे रहना",
+      "बाहरी शांति और भीतरी उत्साह",
+      "ध्यान करते हुए भी इच्छाएं न रोकना"
+    ],
+    "example_hi": "आप ध्यान कर रहे हैं पर मन में ऑफिस की बातें चल रही हैं।",
+    "action_step_hi": "बस बैठने के बजाय इंद्रियों को नियंत्रित करके कुछ निष्क्रिय करें।",
+    "example_en": "You're sitting in meditation but your mind is still at the office.",
+    "action_step_en": "Instead of just sitting, use your senses to do something detached.",
+    "context_hi": "यह श्लोक उन लोगों की निंदा करता है जो इंद्रियों को रोककर भी मन में इच्छाओं को नहीं मारते। आज के जीवन में यह उन्हें समझाता है जो बिना काम किए बैठे रहने का दिखावा करते हैं।"
+  },
+  "3.7": {
+    "id": "3.7",
+    "themes": [
+      "karma",
+      "detachment"
+    ],
+    "emotions": [
+      "clarity",
+      "focus"
+    ],
+    "life_situations": [
+      "काम से आपसी लाभ",
+      "बिना फर्जी रहे काम पूरा करना",
+      "मन को शांत करके काम करना"
+    ],
+    "example_hi": "आप ऑफिस जाते हैं पर मन घर की बातों में लगा रहता है।",
+    "action_step_hi": "आज एक काम पूरा करें जिसमें आप पूरी तरह समर्पित हों।",
+    "example_en": "You're at work but your mind is still worrying about home.",
+    "action_step_en": "Choose one task today and give it your full attention without attachment.",
+    "context_hi": "यह श्लोक अर्जुन को बताता है कि जो मन से इंद्रियों को नियंत्रित करके बिना लालच के काम करे वही श्रेष्ठ है। आज के जीवन में यह हमें एक-एक काम पूरा करने की शिक्षा देता है।"
+  },
+  "3.8": {
+    "id": "3.8",
+    "themes": [
+      "duty",
+      "action"
+    ],
+    "emotions": [
+      "procrastination",
+      "indecision"
+    ],
+    "life_situations": [
+      "नौकरी नहीं करना चाहते",
+      "घर का काम टालना",
+      "अपना कर्तव्य न समझना"
+    ],
+    "example_hi": "आप नौकरी छोड़ने पर विचार कर रहे हैं क्योंकि थक गए हैं।",
+    "action_step_hi": "आज का एक छोटा काम पूरा करें, चाहे थके हुए हों।",
+    "example_en": "You're thinking of quitting your job because you're tired.",
+    "action_step_en": "Do one small duty today, even if you feel exhausted.",
+    "context_hi": "यह श्लोक अर्जुन को युद्ध करने का आदेश देता है क्योंकि कर्म करना अकर्म करने से बेहतर है। आज के जीवन में यह हमें बिना काम किए बैठने के खिलाफ सचेत करता है।"
+  },
+  "3.9": {
+    "id": "3.9",
+    "themes": [
+      "detachment",
+      "duty"
+    ],
+    "emotions": [
+      "attachment",
+      "selfishness"
+    ],
+    "life_situations": [
+      "काम के लिए इनाम चाहना",
+      "बिना फर्जी रहे काम करना",
+      "अपने हित के लिए काम करना"
+    ],
+    "example_hi": "आप ऑफिस में अपने प्रमोशन के लिए काम कर रहे हैं।",
+    "action_step_hi": "आज किसी की मदद करें बिना किसी उम्मीद के।",
+    "example_en": "You're working at the office only for your promotion.",
+    "action_step_en": "Help someone today without expecting anything in return.",
+    "context_hi": "यह श्लोक अर्जुन को बताता है कि केवल यज्ञ (कर्तव्य) के लिए किया गया काम ही मुक्ति देता है। आज के जीवन में यह हमें लालच के बिना काम करने की शिक्षा देता है।"
+  },
+  "3.10": {
+    "id": "3.10",
+    "themes": [
+      "duty",
+      "sacrifice"
+    ],
+    "emotions": [
+      "generosity",
+      "gratitude"
+    ],
+    "life_situations": [
+      "अपने काम का फल नहीं देना",
+      "बिना देखे मांगना",
+      "दूसरों की सेवा न करना"
+    ],
+    "example_hi": "आप अपनी सफलता को सिर्फ अपनी मेहनत का फल समझते हैं।",
+    "action_step_hi": "आज अपने किसी काम का श्रेय किसी और को दें।",
+    "example_en": "You see your success as only the result of your own hard work.",
+    "action_step_en": "Give credit for your success to someone else today.",
+    "context_hi": "यह श्लोक बताता है कि ब्रह्मा ने मनुष्यों को यज्ञ के लिए बनाया था ताकि वे एक-दूसरे को बढ़ाएं। आज के जीवन में यह हमें साझा करने और देने की शिक्षा देता है।"
+  },
+  "3.11": {
+    "id": "3.11",
+    "themes": [
+      "sacrifice",
+      "mutual support"
+    ],
+    "emotions": [
+      "gratitude",
+      "community"
+    ],
+    "life_situations": [
+      "बिना लौटाए लेना",
+      "अकेले जीना",
+      "दूसरों की मदद न करना"
+    ],
+    "example_hi": "आप अपने माता-पिता की सेवा करते हैं पर उनकी बातों का ध्यान नहीं देते।",
+    "action_step_hi": "आज किसी की मदद करें और उनके आभार को स्वीकार करें।",
+    "example_en": "You help your parents but don't really listen to their concerns.",
+    "action_step_en": "Help someone today and genuinely appreciate their gratitude.",
+    "context_hi": "यह श्लोक बताता है कि देवता और मनुष्य एक-दूसरे को बढ़ाते हैं। आज के जीवन में यह हमें दूसरों की मदद करने और उनकी मदद को स्वीकार करने की शिक्षा देता है।"
+  },
+  "3.12": {
+    "id": "3.12",
+    "themes": [
+      "generosity",
+      "gratitude"
+    ],
+    "emotions": [
+      "greed",
+      "selfishness"
+    ],
+    "life_situations": [
+      "बिना देखे लेना",
+      "दूसरों की मदद करना",
+      "भगवान का कृतज्ञता से धन्यवाद करना"
+    ],
+    "example_hi": "आप अपनी सफलता को अपनी ही क्षमता का फल समझते हैं।",
+    "action_step_hi": "आज किसी की मदद करें और उनके धन्यवाद को स्वीकार करें।",
+    "example_en": "You see your success as only due to your own abilities.",
+    "action_step_en": "Do one selfless act today and accept thanks gracefully.",
+    "context_hi": "यह श्लोक बताता है कि जो भगवान से प्राप्त सुख का उपभोग बिना दूसरों को दिए करता है वह चोर है। आज के जीवन में यह हमें उपहारों का आभार जताने की शिक्षा देता है।"
   }
 }

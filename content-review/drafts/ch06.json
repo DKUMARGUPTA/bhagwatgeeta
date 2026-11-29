@@ -1,1 +1,112 @@
-{}
+{
+  "6.1": {
+    "id": "6.1",
+    "themes": [
+      "duty",
+      "detachment",
+      "action"
+    ],
+    "emotions": [
+      "confusion",
+      "doubt"
+    ],
+    "life_situations": [
+      "कर्म करने से बचना चाहता हूँ",
+      "कर्म के फल का डर है",
+      "सही कर्म क्या है यह नहीं पता"
+    ],
+    "example_hi": "कर्म के फल का डर होने के कारण अपनी जिम्मेदारी से बचना।",
+    "action_step_hi": "आज कोई एक कार्य फल की चिंता किए बिना करें।",
+    "example_en": "Avoiding responsibilities due to fear of outcomes.",
+    "action_step_en": "Perform one task today without worrying about its result.",
+    "context_hi": "यह श्लोक ध्यान योग (Dhyana Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "6.2": {
+    "id": "6.2",
+    "themes": [
+      "renunciation",
+      "yoga",
+      "mind control"
+    ],
+    "emotions": [
+      "restlessness",
+      "attachment"
+    ],
+    "life_situations": [
+      "बाहरी संसार से सन्यास लेना चाहते हैं",
+      "मन के विचार शांत नहीं हो रहे",
+      "योग करने का असली मतलब नहीं समझ आता"
+    ],
+    "example_hi": "बाहरी साधनाएँ करके आंतरिक शांति पाने की कोशिश करना।",
+    "action_step_hi": "आज किसी एक नकारात्मक विचार को स्वीकार करने से पहले उसे देखें।",
+    "example_en": "Trying to find peace through external renunciation while inner thoughts remain turbulent.",
+    "action_step_en": "Notice one negative thought today without acting on it.",
+    "context_hi": "यह श्लोक ध्यान योग (Dhyana Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "6.3": {
+    "id": "6.3",
+    "themes": [
+      "yoga",
+      "action",
+      "inaction"
+    ],
+    "emotions": [
+      "confusion",
+      "frustration"
+    ],
+    "life_situations": [
+      "कर्म करना है या न करना है यह निर्णय नहीं हो पा रहा",
+      "योग में प्रगति नहीं हो रही",
+      "जीवन में संतुलन नहीं मिल रहा"
+    ],
+    "example_hi": "योग साधना के लिए कर्म करना है या निष्क्रिय रहना है यह समझ न पाना।",
+    "action_step_hi": "आज एक छोटे कार्य को पूरा करके उसके बाद 5 मिनट ध्यान करें।",
+    "example_en": "Being confused about whether to act or remain inactive for spiritual progress.",
+    "action_step_en": "Balance action with stillness: do one task, then sit in silence for five minutes.",
+    "context_hi": "यह श्लोक ध्यान योग (Dhyana Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "6.4": {
+    "id": "6.4",
+    "themes": [
+      "detachment",
+      "yoga",
+      "mind control"
+    ],
+    "emotions": [
+      "attachment",
+      "craving"
+    ],
+    "life_situations": [
+      "भौतिक वस्तुओं से लगाव है",
+      "कर्म के प्रति आसक्ति है",
+      "मन के विचार शांत नहीं हो रहे"
+    ],
+    "example_hi": "इंद्रियों के भोगों और कर्मों से जुड़े रहकर भी योग में प्रगति करना।",
+    "action_step_hi": "आज किसी एक इंद्रिय विषय के प्रति लगाव को 5 मिनट के लिए देखें।",
+    "example_en": "Trying to progress in yoga while being attached to sensory pleasures and actions.",
+    "action_step_en": "Observe one attachment today without judgment for five minutes.",
+    "context_hi": "यह श्लोक ध्यान योग (Dhyana Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "6.6": {
+    "id": "6.6",
+    "themes": [
+      "self-mastery",
+      "inner conflict",
+      "self as friend/enemy"
+    ],
+    "emotions": [
+      "self-doubt",
+      "inner turmoil"
+    ],
+    "life_situations": [
+      "अपने आप से लड़ रहा हूँ",
+      "आत्म-विश्वास की कमी है",
+      "अपनी खुद की आदतों से नाखुश हूँ"
+    ],
+    "example_hi": "अपने नकारात्मक पक्षों से लड़ते हुए खुद को शत्रु समझना।",
+    "action_step_hi": "आज अपने एक ऐसे व्यवहार पर ध्यान दें जिससे आप खुद से नाखुश हैं।",
+    "example_en": "Feeling at war with oneself, unable to overcome negative habits.",
+    "action_step_en": "Identify one self-critical thought and transform it into self-encouragement.",
+    "context_hi": "यह श्लोक ध्यान योग (Dhyana Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  }
+}
