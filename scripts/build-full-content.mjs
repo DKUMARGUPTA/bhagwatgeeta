@@ -107,6 +107,14 @@ function cleanEnglish(s) {
   return t;
 }
 
+const DEV_RE = /[\u0900-\u097F]/;
+
+/** keep only roman lines of a transliteration (some dataset rows embed Devanagari) */
+function cleanTranslit(t) {
+  const lines = (t ?? "").split("\n").filter((ln) => ln.trim() && !DEV_RE.test(ln));
+  return lines.join("\n").trim();
+}
+
 function parseWords(wordMeanings) {
   if (!wordMeanings) return [];
   const out = [];
@@ -126,13 +134,24 @@ async function main() {
   const translations = JSON.parse(readFileSync(join(srcDir, "translation.json"), "utf8"));
 
   const ram = new Map();
+  const tej = new Map();
   const sivananda = new Map();
   for (const tr of translations) {
     if (tr.authorName === "Swami Ramsukhdas" && tr.lang === "hindi") ram.set(tr.verse_id, tr.description);
+    if (tr.authorName === "Swami Tejomayananda" && tr.lang === "hindi") tej.set(tr.verse_id, tr.description);
     if (tr.authorName === "Swami Sivananda" && tr.lang === "english") sivananda.set(tr.verse_id, tr.description);
   }
   if (ram.size < 700 || sivananda.size < 700) {
     throw new Error(`translation coverage incomplete: hindi=${ram.size} english=${sivananda.size}`);
+  }
+
+  /** Ramsukhdas Hindi, falling back to Tejomayananda when the row is a placeholder */
+  function hindiFor(id: number): string {
+    const primary = cleanHindi(ram.get(id) ?? "");
+    if (primary && !/No Translation/i.test(primary)) return primary;
+    const fallback = cleanHindi(tej.get(id) ?? "");
+    if (fallback && !/No Translation/i.test(fallback)) return fallback;
+    return primary;
   }
 
   // existing hand-authored verses (12) — preserve their reviewed metadata
@@ -170,16 +189,25 @@ async function main() {
       prevSpeaker = speaker;
 
       const old = existing.get(id);
+      const romanWm = (v.word_meanings ?? "").trim();
+      const hasDevInWm = romanWm && DEV_RE.test(romanWm);
+      const words = old && Array.isArray(old.words) && old.words.length > 0
+        ? old.words
+        : romanWm.includes("—")
+          ? parseWords(romanWm)
+          : [];
+      const translitClean = cleanTranslit(v.transliteration);
+      // dataset quirk (11.19): word_meanings holds roman translit, translit holds Devanagari
       const base = {
         id,
         chapter: c,
         verse: v.verse_number,
         speaker,
         sanskrit,
-        translit: (v.transliteration ?? "").trim(),
+        translit: translitClean || (hasDevInWm ? "" : romanWm),
         // hand-authored Hindi word meanings kept for reviewed verses; dataset word meanings otherwise
-        words: old && Array.isArray(old.words) && old.words.length > 0 ? old.words : parseWords(v.word_meanings),
-        hindi: cleanHindi(ram.get(v.id) ?? ""),
+        words,
+        hindi: hindiFor(v.id),
         english: cleanEnglish(sivananda.get(v.id) ?? ""),
         context: old?.context ?? "",
         themes: old?.themes ?? [],

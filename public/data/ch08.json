@@ -1,0 +1,2609 @@
+{
+  "chapter": 8,
+  "title_hi": "अक्षर ब्रह्म योग",
+  "title_en": "Akshara Brahma Yoga",
+  "total_verses": 28,
+  "summary_hi": "अंतिम क्षण के स्मरण, अक्षर ब्रह्म और भक्ति की दशा का विवरण इस अध्याय में है।",
+  "verses": [
+    {
+      "id": "8.1",
+      "chapter": 8,
+      "verse": 1,
+      "speaker": "अर्जुन",
+      "sanskrit": "अर्जुन उवाच\nकिं तद्ब्रह्म किमध्यात्मं किं कर्म पुरुषोत्तम।\nअधिभूतं च किं प्रोक्तमधिदैवं किमुच्यते\n॥१॥",
+      "translit": "arjuna uvācha\nkiṁ tad brahma kim adhyātmaṁ kiṁ karma puruṣhottama\nadhibhūtaṁ cha kiṁ proktam adhidaivaṁ kim uchyate",
+      "words": [
+        {
+          "w": "arjunaḥ uvācha",
+          "m": "Arjun said"
+        },
+        {
+          "w": "kim",
+          "m": "what"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "brahma",
+          "m": "Brahman"
+        },
+        {
+          "w": "kim",
+          "m": "what"
+        },
+        {
+          "w": "adhyātmam",
+          "m": "the individual soul"
+        },
+        {
+          "w": "kim",
+          "m": "what"
+        },
+        {
+          "w": "karma",
+          "m": "the principle of karma"
+        },
+        {
+          "w": "puruṣha-uttama",
+          "m": "Shree Krishna, the Supreme Divine Personality"
+        },
+        {
+          "w": "adhibhūtam",
+          "m": "the material manifestation"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "kim",
+          "m": "what"
+        },
+        {
+          "w": "proktam",
+          "m": "is called"
+        },
+        {
+          "w": "adhidaivam",
+          "m": "the Lord of the celestial gods"
+        },
+        {
+          "w": "kim",
+          "m": "what"
+        },
+        {
+          "w": "uchyate",
+          "m": "is called"
+        }
+      ],
+      "hindi": "।।8.1 -- 8.2।। अर्जुन बोले -- हे पुरुषोत्तम ! वह ब्रह्म क्या है? अध्यात्म क्या है? कर्म क्या है? अधिभूत किसको कहा गया है? और अधिदैव किसको कहा जाता है? यहाँ अधियज्ञ कौन है और वह इस देहमें कैसे है? हे मधूसूदन ! नियतात्मा (वशीभूत अंतःकरण वाले) मनुष्यके द्वारा अन्तकालमें आप कैसे जाननेमें आते हैं?",
+      "english": "Arjuna said, \"What is Brahman? What is Adhyatma? What is action, O best among men? What is Adhibhuta declared to be? And, what is Adhidaiva said to be?\"",
+      "context": "यह श्लोक अध्याय 8 (1) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.2",
+        "8.3",
+        "8.4"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.2",
+      "chapter": 8,
+      "verse": 2,
+      "speaker": "अर्जुन",
+      "sanskrit": "अधियज्ञः कथं कोऽत्र देहेऽस्मिन्मधुसूदन।\nप्रयाणकाले च कथं ज्ञेयोऽसि नियतात्मभिः\n॥२॥",
+      "translit": "adhiyajñaḥ kathaṁ ko ’tra dehe ’smin madhusūdana\nprayāṇa-kāle cha kathaṁ jñeyo ’si niyatātmabhiḥ",
+      "words": [
+        {
+          "w": "adhiyajñaḥ",
+          "m": "the Lord all sacrificial performances"
+        },
+        {
+          "w": "katham",
+          "m": "how"
+        },
+        {
+          "w": "kaḥ",
+          "m": "who"
+        },
+        {
+          "w": "atra",
+          "m": "here"
+        },
+        {
+          "w": "dehe",
+          "m": "in body"
+        },
+        {
+          "w": "asmin",
+          "m": "this"
+        },
+        {
+          "w": "madhusūdana",
+          "m": "Shree Krishna, the killer of the demon named Madhu"
+        },
+        {
+          "w": "prayāṇa-kāle",
+          "m": "at the time of death"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "katham",
+          "m": "how"
+        },
+        {
+          "w": "jñeyaḥ",
+          "m": "to be known"
+        },
+        {
+          "w": "asi",
+          "m": "are (you)"
+        },
+        {
+          "w": "niyata-ātmabhiḥ",
+          "m": "by those of steadfast mind"
+        }
+      ],
+      "hindi": "।।8.1 -- 8.2।। अर्जुन बोले -- हे पुरुषोत्तम ! वह ब्रह्म क्या है? अध्यात्म क्या है? कर्म क्या है? अधिभूत किसको कहा गया है? और अधिदैव किसको कहा जाता है? यहाँ अधियज्ञ कौन है और वह इस देहमें कैसे है? हे मधूसूदन ! नियतात्मा (वशीभूत अन्तःकरणवाले) मनुष्यके द्वारा अन्तकालमें आप कैसे जाननेमें आते हैं?",
+      "english": "Who and how is Adhiyajna here in this body, O destroyer of Madhu? And how, at the time of death, are You to be known by the self-controlled?",
+      "context": "यह श्लोक अध्याय 8 (2) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.1",
+        "8.3",
+        "8.4"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.3",
+      "chapter": 8,
+      "verse": 3,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "श्री भगवानुवाच\nअक्षरं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते।\nभूतभावोद्भवकरो विसर्गः कर्मसंज्ञितः\n॥३॥",
+      "translit": "śhrī bhagavān uvācha\nakṣharaṁ brahma paramaṁ svabhāvo ’dhyātmam uchyate\nbhūta-bhāvodbhava-karo visargaḥ karma-sanjñitaḥ",
+      "words": [
+        {
+          "w": "śhrī-bhagavān uvācha",
+          "m": "the Blessed Lord said"
+        },
+        {
+          "w": "akṣharam",
+          "m": "indestructible"
+        },
+        {
+          "w": "brahma",
+          "m": "Brahman"
+        },
+        {
+          "w": "paramam",
+          "m": "the Supreme"
+        },
+        {
+          "w": "svabhāvaḥ",
+          "m": "nature"
+        },
+        {
+          "w": "adhyātmam",
+          "m": "one’s own self"
+        },
+        {
+          "w": "uchyate",
+          "m": "is called"
+        },
+        {
+          "w": "bhūta-bhāva-udbhava-karaḥ",
+          "m": "Actions pertaining to the material personality of living beings, and its development"
+        },
+        {
+          "w": "visargaḥ",
+          "m": "creation"
+        },
+        {
+          "w": "karma",
+          "m": "fruitive activities"
+        },
+        {
+          "w": "sanjñitaḥ",
+          "m": "are called"
+        }
+      ],
+      "hindi": "श्रीभगवान् बोले -- परम अक्षर ब्रह्म है और जीवका अपना जो होनापन है, उसको अध्यात्म कहते हैं। प्राणियों का उद्भव (सत्ता को प्रकट) करनेवाला जो त्याग है उसको कर्म कहा जाता है।",
+      "english": "The Blessed Lord said, \"Brahman is the Imperishable, the Supreme; its essential nature is called Self-knowledge; the offering (to the gods) that causes the existence and manifestation of beings and sustains them is called action.\"",
+      "context": "यह श्लोक अध्याय 8 (3) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.2",
+        "8.4",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.4",
+      "chapter": 8,
+      "verse": 4,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अधिभूतं क्षरो भावः पुरुषश्चाधिदैवतम्।\nअधियज्ञोऽहमेवात्र देहे देहभृतां वर\n॥४॥",
+      "translit": "adhibhūtaṁ kṣharo bhāvaḥ puruṣhaśh chādhidaivatam\nadhiyajño ’ham evātra dehe deha-bhṛitāṁ vara",
+      "words": [
+        {
+          "w": "adhibhūtam",
+          "m": "the ever changing physical manifestation"
+        },
+        {
+          "w": "kṣharaḥ",
+          "m": "perishable"
+        },
+        {
+          "w": "bhāvaḥ",
+          "m": "nature"
+        },
+        {
+          "w": "puruṣhaḥ",
+          "m": "the cosmic personality of God, encompassing the material creation"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "adhidaivatam",
+          "m": "the Lord of the celestial gods"
+        },
+        {
+          "w": "adhiyajñaḥ",
+          "m": "the Lord of all sacrifices"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "atra",
+          "m": "here"
+        },
+        {
+          "w": "dehe",
+          "m": "in the body"
+        },
+        {
+          "w": "deha-bhṛitām",
+          "m": "of the embodied"
+        },
+        {
+          "w": "vara",
+          "m": "O best"
+        }
+      ],
+      "hindi": "हे देहधारियोंमें श्रेष्ठ अर्जुन ! क्षरभाव अर्थात् नाशवान् पदार्थको अधिभूत कहते हैं, पुरुष अर्थात् हिरण्यगर्भ ब्रह्माजी अधिदैव हैं और इस देहमें अन्तर्यामीरूपसे मैं ही अधियज्ञ हूँ।",
+      "english": "Adhibhuta—knowledge of the elements—pertains to My perishable nature, and the Purusha, or the Soul, is the Adhidaiva; I alone am the Adhiyajna here in this body, O best among the embodied.",
+      "context": "यह श्लोक अध्याय 8 (4) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.3",
+        "8.5",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.5",
+      "chapter": 8,
+      "verse": 5,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम्।\nयः प्रयाति स मद्भावं याति नास्त्यत्र संशयः\n॥५॥",
+      "translit": "anta-kāle cha mām eva smaran muktvā kalevaram\nyaḥ prayāti sa mad-bhāvaṁ yāti nāstyatra sanśhayaḥ",
+      "words": [
+        {
+          "w": "anta-kāle",
+          "m": "at the time of death"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "eva",
+          "m": "alone"
+        },
+        {
+          "w": "smaran",
+          "m": "remembering"
+        },
+        {
+          "w": "muktvā",
+          "m": "relinquish"
+        },
+        {
+          "w": "kalevaram",
+          "m": "the body"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "prayāti",
+          "m": "goes"
+        },
+        {
+          "w": "saḥ",
+          "m": "he"
+        },
+        {
+          "w": "mat-bhāvam",
+          "m": "Godlike nature"
+        },
+        {
+          "w": "yāti",
+          "m": "achieves"
+        },
+        {
+          "w": "na",
+          "m": "no"
+        },
+        {
+          "w": "asti",
+          "m": "there is"
+        },
+        {
+          "w": "atra",
+          "m": "here"
+        },
+        {
+          "w": "sanśhayaḥ",
+          "m": "doubt"
+        }
+      ],
+      "hindi": "जो मनुष्य अन्तकालमें भी मेरा स्मरण करते हुए शरीर छोड़कर जाता है, वह मेरे स्वरुप को ही प्राप्त होता है, इसमें सन्देह नहीं है।",
+      "english": "And whoever, leaving their body, goes forth remembering Me alone at the time of death, they will attain My Being; there is no doubt about this.",
+      "context": "यह श्लोक अध्याय 8 (5) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.4",
+        "8.6",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.6",
+      "chapter": 8,
+      "verse": 6,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम्।\nतं तमेवैति कौन्तेय सदा तद्भावभावितः\n॥६॥",
+      "translit": "yaṁ yaṁ vāpi smaran bhāvaṁ tyajatyante kalevaram\ntaṁ tam evaiti kaunteya sadā tad-bhāva-bhāvitaḥ",
+      "words": [
+        {
+          "w": "yam yam",
+          "m": "whatever"
+        },
+        {
+          "w": "vā",
+          "m": "or"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "smaran",
+          "m": "remembering"
+        },
+        {
+          "w": "bhāvam",
+          "m": "remembrance"
+        },
+        {
+          "w": "tyajati",
+          "m": "gives up"
+        },
+        {
+          "w": "ante",
+          "m": "in the end"
+        },
+        {
+          "w": "kalevaram",
+          "m": "the body"
+        },
+        {
+          "w": "tam",
+          "m": "to that"
+        },
+        {
+          "w": "tam",
+          "m": "to that"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "eti",
+          "m": "gets"
+        },
+        {
+          "w": "kaunteya",
+          "m": "Arjun, the son of Kunti"
+        },
+        {
+          "w": "sadā",
+          "m": "always"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "bhāva-bhāvitaḥ",
+          "m": "absorbed in contemplation"
+        }
+      ],
+      "hindi": "हे कुन्तीपुत्र अर्जुन ! मनुष्य अन्तकाल में जिस-जिस भी भावका स्मरण करते हुए शरीर छोड़ता है वह उस (अन्तकालके) भावसे सदा भावित होता हुआ उस-उसको ही प्राप्त होता है अर्थात् उस-उस योनिमें ही चला जाता है।",
+      "english": "Whoever at the end leaves the body, thinking of any being, to that being only does he go, O son of Kunti (Arjuna), due to his constant thought of that being.",
+      "context": "यह श्लोक अध्याय 8 (6) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.5",
+        "8.7",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.7",
+      "chapter": 8,
+      "verse": 7,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "तस्मात्सर्वेषु कालेषु मामनुस्मर युध्य च।\nमय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयम्\n॥७॥",
+      "translit": "tasmāt sarveṣhu kāleṣhu mām anusmara yudhya cha\nmayyarpita-mano-buddhir mām evaiṣhyasyasanśhayam",
+      "words": [
+        {
+          "w": "tasmāt",
+          "m": "therefore"
+        },
+        {
+          "w": "sarveṣhu",
+          "m": "in all"
+        },
+        {
+          "w": "kāleṣhu",
+          "m": "times"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "anusmara",
+          "m": "remember"
+        },
+        {
+          "w": "yudhya",
+          "m": "fight"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "mayi",
+          "m": "to me"
+        },
+        {
+          "w": "arpita",
+          "m": "surrender"
+        },
+        {
+          "w": "manaḥ",
+          "m": "mind"
+        },
+        {
+          "w": "buddhiḥ",
+          "m": "intellect"
+        },
+        {
+          "w": "mām",
+          "m": "to me"
+        },
+        {
+          "w": "eva",
+          "m": "surely"
+        },
+        {
+          "w": "eṣhyasi",
+          "m": "you shall attain"
+        },
+        {
+          "w": "asanśhayaḥ",
+          "m": "without a doubt"
+        }
+      ],
+      "hindi": "इसलिये तू सब समयमें मेरा स्मरण कर और युद्ध भी कर। मेरेमें मन और बुद्धि अर्पित करनेवाला तू निःसन्देह मेरेको ही प्राप्त होगा।",
+      "english": "Therefore, at all times, remember Me only and fight. With your mind and intellect fixed on Me, you will undoubtedly come to Me alone.",
+      "context": "यह श्लोक अध्याय 8 (7) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.6",
+        "8.8",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.8",
+      "chapter": 8,
+      "verse": 8,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अभ्यासयोगयुक्तेन चेतसा नान्यगामिना।\nपरमं पुरुषं दिव्यं याति पार्थानुचिन्तयन्\n॥८॥",
+      "translit": "abhyāsa-yoga-yuktena chetasā nānya-gāminā\nparamaṁ puruṣhaṁ divyaṁ yāti pārthānuchintayan",
+      "words": [
+        {
+          "w": "abhyāsa-yoga",
+          "m": "by practice of yog"
+        },
+        {
+          "w": "yuktena",
+          "m": "being constantly engaged in remembrance"
+        },
+        {
+          "w": "chetasā",
+          "m": "by the mind"
+        },
+        {
+          "w": "na anya-gāminā",
+          "m": "without deviating"
+        },
+        {
+          "w": "paramam puruṣham",
+          "m": "the Supreme Divine Personality"
+        },
+        {
+          "w": "divyam",
+          "m": "divine"
+        },
+        {
+          "w": "yāti",
+          "m": "one attains"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "anuchintayan",
+          "m": "constant remembrance"
+        }
+      ],
+      "hindi": "हे पृथानन्दन ! अभ्यासयोगसे युक्त और अन्यका चिन्तन न करनेवाले चित्तसे परम दिव्य पुरुषका चिन्तन करता हुआ (शरीर छोड़नेवाला मनुष्य) उसीको प्राप्त हो जाता है।",
+      "english": "With the mind not moving towards any other thing, made steadfast through the practice of habitual meditation, and constantly meditating, one goes to the Supreme Person, the Resplendent, O Arjuna.",
+      "context": "यह श्लोक अध्याय 8 (8) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.7",
+        "8.9",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.9",
+      "chapter": 8,
+      "verse": 9,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "कविं पुराणमनुशासितार\nमणोरणीयांसमनुस्मरेद्यः।\nसर्वस्य धातारमचिन्त्यरूप\nमादित्यवर्णं तमसः परस्तात्\n॥९॥",
+      "translit": "kaviṁ purāṇam anuśhāsitāram\naṇor aṇīyānsam anusmared yaḥ\nsarvasya dhātāram achintya-rūpam\nāditya-varṇaṁ tamasaḥ parastāt",
+      "words": [
+        {
+          "w": "kavim",
+          "m": "poet"
+        },
+        {
+          "w": "purāṇam",
+          "m": "ancient"
+        },
+        {
+          "w": "anuśhāsitāram",
+          "m": "the controller"
+        },
+        {
+          "w": "aṇoḥ",
+          "m": "than the atom"
+        },
+        {
+          "w": "aṇīyānsam",
+          "m": "smaller"
+        },
+        {
+          "w": "anusmaret",
+          "m": "always remembers"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "sarvasya",
+          "m": "of everything"
+        },
+        {
+          "w": "dhātāram",
+          "m": "the support"
+        },
+        {
+          "w": "achintya",
+          "m": "inconceivable"
+        },
+        {
+          "w": "rūpam",
+          "m": "divine form"
+        },
+        {
+          "w": "āditya-varṇam",
+          "m": "effulgent like the sun"
+        },
+        {
+          "w": "tamasaḥ",
+          "m": "to the darkness of ignorance"
+        },
+        {
+          "w": "parastāt",
+          "m": "beyond"
+        }
+      ],
+      "hindi": "जो सर्वज्ञ, पुराण, शासन करनेवाला, सूक्ष्म-से-सूक्ष्म, सबका धारण-पोषण करनेवाला, अज्ञानसे अत्यन्त परे, सूर्यकी तरह प्रकाशस्वरूप -- ऐसे अचिन्त्य स्वरूपका चिन्तन करता है।",
+      "english": "Whosoever meditates on the Omniscient, the Ancient, the Ruler of the whole world, minuter than an atom, the supporter of all, of inconceivable form, effulgent like the sun and beyond the darkness of ignorance.",
+      "context": "यह श्लोक अध्याय 8 (9) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.8",
+        "8.10",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.10",
+      "chapter": 8,
+      "verse": 10,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "प्रयाणकाले मनसाऽचलेन\nभक्त्या युक्तो योगबलेन चैव।\nभ्रुवोर्मध्ये प्राणमावेश्य सम्यक्\nस तं परं पुरुषमुपैति दिव्यम्\n॥१०॥",
+      "translit": "prayāṇa-kāle manasāchalena\nbhaktyā yukto yoga-balena chaiva\nbhruvor madhye prāṇam āveśhya samyak\nsa taṁ paraṁ puruṣham upaiti divyam",
+      "words": [
+        {
+          "w": "prayāṇa-kāle",
+          "m": "at the time of death"
+        },
+        {
+          "w": "manasā",
+          "m": "mind"
+        },
+        {
+          "w": "achalena",
+          "m": "steadily"
+        },
+        {
+          "w": "bhaktyā",
+          "m": "remembering with great devotion"
+        },
+        {
+          "w": "yuktaḥ",
+          "m": "united"
+        },
+        {
+          "w": "yoga-balena",
+          "m": "through the power of yog"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "bhruvoḥ",
+          "m": "the two eyebrows"
+        },
+        {
+          "w": "madhye",
+          "m": "between"
+        },
+        {
+          "w": "prāṇam",
+          "m": "life airs"
+        },
+        {
+          "w": "āveśhya",
+          "m": "fixing"
+        },
+        {
+          "w": "samyak",
+          "m": "completely"
+        },
+        {
+          "w": "saḥ",
+          "m": "he"
+        },
+        {
+          "w": "tam",
+          "m": "him"
+        },
+        {
+          "w": "param puruṣham",
+          "m": "the Supreme Divine Lord"
+        },
+        {
+          "w": "upaiti",
+          "m": "attains"
+        },
+        {
+          "w": "divyam",
+          "m": "divine"
+        }
+      ],
+      "hindi": "वह भक्तियुक्त मनुष्य अन्तसमयमें अचल मनसे और योगबलके द्वारा भृकुटीके मध्यमें प्राणोंको अच्छी तरहसे प्रविष्ट करके (शरीर छोड़नेपर) उस परम दिव्य पुरुषको ही प्राप्त होता है।",
+      "english": "At the time of death, with an unwavering mind, endowed with devotion, by the power of Yoga, fixing the whole life-breath in the middle of the two eyebrows, he reaches that resplendent Supreme Person.",
+      "context": "यह श्लोक अध्याय 8 (10) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.9",
+        "8.11",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.11",
+      "chapter": 8,
+      "verse": 11,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यदक्षरं वेदविदो वदन्ति\nविशन्ति यद्यतयो वीतरागाः।\nयदिच्छन्तो ब्रह्मचर्यं चरन्ति\nतत्ते पदं संग्रहेण प्रवक्ष्ये\n॥११॥",
+      "translit": "yad akṣharaṁ veda-vido vadanti\nviśhanti yad yatayo vīta-rāgāḥ\nyad ichchhanto brahmacharyaṁ charanti\ntat te padaṁ saṅgraheṇa pravakṣhye",
+      "words": [
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "akṣharam",
+          "m": "Imperishable"
+        },
+        {
+          "w": "veda-vidaḥ",
+          "m": "scholars of the Vedas"
+        },
+        {
+          "w": "vadanti",
+          "m": "describe"
+        },
+        {
+          "w": "viśhanti",
+          "m": "enter"
+        },
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "yatayaḥ",
+          "m": "great ascetics"
+        },
+        {
+          "w": "vīta-rāgāḥ",
+          "m": "free from attachment"
+        },
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "ichchhantaḥ",
+          "m": "desiring"
+        },
+        {
+          "w": "brahmacharyam",
+          "m": "celibacy"
+        },
+        {
+          "w": "charanti",
+          "m": "practice"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "te",
+          "m": "to you"
+        },
+        {
+          "w": "padam",
+          "m": "goal"
+        },
+        {
+          "w": "saṅgraheṇa",
+          "m": "briefly"
+        },
+        {
+          "w": "pravakṣhye",
+          "m": "I shall explain"
+        }
+      ],
+      "hindi": "वेदवेत्ता लोग जिसको अक्षर कहते हैं, वीतराग यति जिसको प्राप्त करते हैं और साधक जिसकी प्राप्तिकी इच्छा करते हुए ब्रह्मचर्यका पालन करते हैं, वह पद मैं तेरे लिये संक्षेपसे कहूँगा।",
+      "english": "That which is declared to be Imperishable by those who know the Vedas, that which the self-controlled (ascetics or Sannyasins) and passion-free enter, that goal, desiring which celibacy is practised, I will declare to thee in brief.",
+      "context": "यह श्लोक अध्याय 8 (11) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.10",
+        "8.12",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.12",
+      "chapter": 8,
+      "verse": 12,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च।\nमूर्ध्न्याधायात्मनः प्राणमास्थितो योगधारणाम्\n॥१२॥",
+      "translit": "sarva-dvārāṇi sanyamya mano hṛidi nirudhya cha\nmūrdhnyādhāyātmanaḥ prāṇam āsthito yoga-dhāraṇām",
+      "words": [
+        {
+          "w": "sarva-dvārāṇi",
+          "m": "all gates"
+        },
+        {
+          "w": "sanyamya",
+          "m": "restraining"
+        },
+        {
+          "w": "manaḥ",
+          "m": "the mind"
+        },
+        {
+          "w": "hṛidi",
+          "m": "in the heart region"
+        },
+        {
+          "w": "nirudhya",
+          "m": "confining"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "mūrdhni",
+          "m": "in the head"
+        },
+        {
+          "w": "ādhāya",
+          "m": "establish"
+        },
+        {
+          "w": "ātmanaḥ",
+          "m": "of the self"
+        },
+        {
+          "w": "prāṇam",
+          "m": "the life breath"
+        },
+        {
+          "w": "āsthitaḥ",
+          "m": "situated (in)"
+        },
+        {
+          "w": "yoga-dhāraṇām",
+          "m": "the yogic concentration"
+        }
+      ],
+      "hindi": "।।8.12 -- 8.13।। (इन्द्रियोंके) सम्पूर्ण द्वारोंको रोककर मनका हृदयमें निरोध करके और अपने प्राणोंको मस्तकमें स्थापित करके योगधारणामें सम्यक् प्रकारसे स्थित हुआ जो 'ऊँ' इस एक अक्षर ब्रह्मका उच्चारण और मेरा स्मरण करता हुआ शरीरको छोड़कर जाता है, वह परमगतिको प्राप्त होता है।",
+      "english": "Having closed all the gates, confined the mind in the heart, and fixed the life-breath in the head, engage in the practice of concentration.",
+      "context": "यह श्लोक अध्याय 8 (12) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.11",
+        "8.13",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.13",
+      "chapter": 8,
+      "verse": 13,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "ओमित्येकाक्षरं ब्रह्म व्याहरन्मामनुस्मरन्।\nयः प्रयाति त्यजन्देहं स याति परमां गतिम्\n॥१३॥",
+      "translit": "oṁ ityekākṣharaṁ brahma vyāharan mām anusmaran\nyaḥ prayāti tyajan dehaṁ sa yāti paramāṁ gatim",
+      "words": [
+        {
+          "w": "om",
+          "m": "sacred syllable representing the formless aspect of God"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "eka-akṣharam",
+          "m": "one syllabled"
+        },
+        {
+          "w": "brahma",
+          "m": "the Absolute Truth"
+        },
+        {
+          "w": "vyāharan",
+          "m": "chanting"
+        },
+        {
+          "w": "mām",
+          "m": "me (Shree Krishna)"
+        },
+        {
+          "w": "anusmaran",
+          "m": "remembering"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "prayāti",
+          "m": "departs"
+        },
+        {
+          "w": "tyajan",
+          "m": "quitting"
+        },
+        {
+          "w": "deham",
+          "m": "the body"
+        },
+        {
+          "w": "saḥ",
+          "m": "he"
+        },
+        {
+          "w": "yāti",
+          "m": "attains"
+        },
+        {
+          "w": "paramām",
+          "m": "the supreme"
+        },
+        {
+          "w": "gatim",
+          "m": "goal"
+        }
+      ],
+      "hindi": "।।8.12 -- 8.13।। (इन्द्रियोंके) सम्पूर्ण द्वारोंको रोककर मनका हृदयमें निरोध करके और अपने प्राणोंको मस्तकमें स्थापित करके योगधारणामें सम्यक् प्रकारसे स्थित हुआ जो साधक 'ऊँ' इस एक अक्षर ब्रह्मका उच्चारण और मेरा स्मरण करता हुआ शरीरको छोड़कर जाता है, वह परमगतिको प्राप्त होता है।",
+      "english": "Uttering the one-syllabled Om, the Brahman, and remembering Me, he who departs, leaving the body, attains the Supreme Goal.",
+      "context": "यह श्लोक अध्याय 8 (13) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.12",
+        "8.14",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.14",
+      "chapter": 8,
+      "verse": 14,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अनन्यचेताः सततं यो मां स्मरति नित्यशः।\nतस्याहं सुलभः पार्थ नित्ययुक्तस्य योगिनः\n॥१४॥",
+      "translit": "ananya-chetāḥ satataṁ yo māṁ smarati nityaśhaḥ\ntasyāhaṁ sulabhaḥ pārtha nitya-yuktasya yoginaḥ",
+      "words": [
+        {
+          "w": "ananya-chetāḥ",
+          "m": "without deviation of the mind"
+        },
+        {
+          "w": "satatam",
+          "m": "always"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "smarati",
+          "m": "remembers"
+        },
+        {
+          "w": "nityaśhaḥ",
+          "m": "regularly"
+        },
+        {
+          "w": "tasya",
+          "m": "to him"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "su-labhaḥ",
+          "m": "easily attainable"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "nitya",
+          "m": "constantly"
+        },
+        {
+          "w": "yuktasya",
+          "m": "engaged"
+        },
+        {
+          "w": "yoginaḥ",
+          "m": "of the yogis"
+        }
+      ],
+      "hindi": "हे पृथानन्दन ! अनन्यचित्तवाला जो मनुष्य मेरा नित्य-निरन्तर स्मरण करता है, उस नित्ययुक्त योगीके लिये मैं सुलभ हूँ अर्थात् उसको सुलभतासे प्राप्त हो जाता हूँ।",
+      "english": "I am easily attainable by that ever-steadfast yogi who constantly and daily remembers me for a long time, not thinking of anything else with a single-minded or one-pointed focus, O Partha.",
+      "context": "यह श्लोक अध्याय 8 (14) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.13",
+        "8.15",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.15",
+      "chapter": 8,
+      "verse": 15,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम्।\nनाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः\n॥१५॥",
+      "translit": "mām upetya punar janma duḥkhālayam aśhāśhvatam\nnāpnuvanti mahātmānaḥ sansiddhiṁ paramāṁ gatāḥ",
+      "words": [
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "upetya",
+          "m": "having attained"
+        },
+        {
+          "w": "punaḥ",
+          "m": "again"
+        },
+        {
+          "w": "janma",
+          "m": "birth"
+        },
+        {
+          "w": "duḥkha-ālayam",
+          "m": "place full of miseries"
+        },
+        {
+          "w": "aśhāśhvatam",
+          "m": "temporary"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "āpnuvanti",
+          "m": "attain"
+        },
+        {
+          "w": "mahā-ātmānaḥ",
+          "m": "the great souls"
+        },
+        {
+          "w": "sansiddhim",
+          "m": "perfection"
+        },
+        {
+          "w": "paramām",
+          "m": "highest"
+        },
+        {
+          "w": "gatāḥ",
+          "m": "having achieved"
+        }
+      ],
+      "hindi": "महात्मालोग मुझे प्राप्त करके दुःखालय और अशाश्वत पुनर्जन्मको प्राप्त नहीं होते; क्योंकि वे परमसिद्धिको प्राप्त हो गये हैं अर्थात् उनको परम प्रेमकी प्राप्ति हो गयी है।",
+      "english": "Having attained Me, these great souls do not take birth again here—a place of pain and impermanence—but have reached the highest perfection of liberation.",
+      "context": "यह श्लोक अध्याय 8 (15) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.14",
+        "8.16",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.16",
+      "chapter": 8,
+      "verse": 16,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन।\nमामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते\n॥१६॥",
+      "translit": "ā-brahma-bhuvanāl lokāḥ punar āvartino ’rjuna\nmām upetya tu kaunteya punar janma na vidyate",
+      "words": [
+        {
+          "w": "ā-brahma-bhuvanāt",
+          "m": "up to the abode of Brahma"
+        },
+        {
+          "w": "lokāḥ",
+          "m": "worlds"
+        },
+        {
+          "w": "punaḥ āvartinaḥ",
+          "m": "subject to rebirth"
+        },
+        {
+          "w": "arjuna",
+          "m": "Arjun"
+        },
+        {
+          "w": "mām",
+          "m": "mine"
+        },
+        {
+          "w": "upetya",
+          "m": "having attained"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "kaunteya",
+          "m": "Arjun, the son of Kunti"
+        },
+        {
+          "w": "punaḥ janma",
+          "m": "rebirth"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "vidyate",
+          "m": "is"
+        }
+      ],
+      "hindi": "हे अर्जुन ! ब्रह्मलोकतक सभी लोक पुनरावर्ती है; परन्तु हे कौन्तेय ! मुझे प्राप्त होनेपर पुनर्जन्म नहीं होता।",
+      "english": "All the worlds, including the world of Brahma, are subject to return again, O Arjuna; but he who reaches Me, O son of Kunti, has no rebirth.",
+      "context": "यह श्लोक अध्याय 8 (16) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.15",
+        "8.17",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.17",
+      "chapter": 8,
+      "verse": 17,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो विदुः।\nरात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाः\n॥१७॥",
+      "translit": "sahasra-yuga-paryantam ahar yad brahmaṇo viduḥ\nrātriṁ yuga-sahasrāntāṁ te ’ho-rātra-vido janāḥ",
+      "words": [
+        {
+          "w": "sahasra",
+          "m": "one thousand"
+        },
+        {
+          "w": "yuga",
+          "m": "age"
+        },
+        {
+          "w": "paryantam",
+          "m": "until"
+        },
+        {
+          "w": "ahaḥ",
+          "m": "one day"
+        },
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "brahmaṇaḥ",
+          "m": "of Brahma"
+        },
+        {
+          "w": "viduḥ",
+          "m": "know"
+        },
+        {
+          "w": "rātrim",
+          "m": "night"
+        },
+        {
+          "w": "yuga-sahasra-antām",
+          "m": "lasts one thousand yugas"
+        },
+        {
+          "w": "te",
+          "m": "they"
+        },
+        {
+          "w": "ahaḥ-rātra-vidaḥ",
+          "m": "those who know his day and night"
+        },
+        {
+          "w": "janāḥ",
+          "m": "people"
+        }
+      ],
+      "hindi": "जो मनुष्य ब्रह्माके एक हज़ार चतुर्युगीवाले एक दिनको और सहस्त्र चतुर्युगीपर्यन्त एक रातको जानते हैं, वे मनुष्य ब्रह्माके दिन और रातको जाननेवाले हैं।",
+      "english": "Those who know the day of Brahma, which lasts a thousand Yugas, and the night, which also lasts a thousand Yugas, know day and night.",
+      "context": "यह श्लोक अध्याय 8 (17) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.16",
+        "8.18",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.18",
+      "chapter": 8,
+      "verse": 18,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अव्यक्ताद्व्यक्तयः सर्वाः प्रभवन्त्यहरागमे।\nरात्र्यागमे प्रलीयन्ते तत्रैवाव्यक्तसंज्ञके\n॥१८॥",
+      "translit": "avyaktād vyaktayaḥ sarvāḥ prabhavantyahar-āgame\nrātryāgame pralīyante tatraivāvyakta-sanjñake",
+      "words": [
+        {
+          "w": "avyaktāt",
+          "m": "from the unmanifested"
+        },
+        {
+          "w": "vyaktayaḥ",
+          "m": "the manifested"
+        },
+        {
+          "w": "sarvāḥ",
+          "m": "all"
+        },
+        {
+          "w": "prabhavanti",
+          "m": "emanate"
+        },
+        {
+          "w": "ahaḥ-āgame",
+          "m": "at the advent of Brahma’s day"
+        },
+        {
+          "w": "rātri-āgame",
+          "m": "at the fall of Brahma’s night"
+        },
+        {
+          "w": "pralīyante",
+          "m": "they dissolve"
+        },
+        {
+          "w": "tatra",
+          "m": "into that"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "avyakta-sanjñake",
+          "m": "in that which is called the unmanifest"
+        }
+      ],
+      "hindi": "ब्रह्माजीके दिनके आरम्भकालमें अव्यक्त- (ब्रह्माजीके सूक्ष्म-शरीर-) से सम्पूर्ण प्राणी पैदा होते हैं और ब्रह्माजीकी रातके आरम्भकालमें उसी अव्यक्तमें सम्पूर्ण प्राणी लीन हो जाते हैं।",
+      "english": "From the Unmanifested, all the manifested worlds proceed upon the arrival of the 'day'; upon the arrival of the 'night', they dissolve indeed into that which is known as the Unmanifested.",
+      "context": "यह श्लोक अध्याय 8 (18) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.17",
+        "8.19",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.19",
+      "chapter": 8,
+      "verse": 19,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते।\nरात्र्यागमेऽवशः पार्थ प्रभवत्यहरागमे\n॥१९॥",
+      "translit": "bhūta-grāmaḥ sa evāyaṁ bhūtvā bhūtvā pralīyate\nrātryāgame ’vaśhaḥ pārtha prabhavatyahar-āgame",
+      "words": [
+        {
+          "w": "bhūta-grāmaḥ",
+          "m": "the multitude of beings"
+        },
+        {
+          "w": "saḥ",
+          "m": "these"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "ayam",
+          "m": "this"
+        },
+        {
+          "w": "bhūtvā bhūtvā",
+          "m": "repeatedly taking birth"
+        },
+        {
+          "w": "pralīyate",
+          "m": "dissolves"
+        },
+        {
+          "w": "rātri-āgame",
+          "m": "with the advent of night"
+        },
+        {
+          "w": "avaśhaḥ",
+          "m": "helpless"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "prabhavati",
+          "m": "become manifest"
+        },
+        {
+          "w": "ahaḥ-āgame",
+          "m": "with the advent of day"
+        }
+      ],
+      "hindi": "हे पार्थ ! वही यह प्राणिसमुदाय उत्पन्न हो-होकर प्रकृतिके परवश हुआ ब्रह्माके दिनके समय उत्पन्न होता है और ब्रह्माकी रात्रिके समय लीन होता है।",
+      "english": "This same multitude of beings, being born again and again, helplessly dissolves, O Arjuna, into the Unmanifested at the coming of the night and comes forth at the coming of the day.",
+      "context": "यह श्लोक अध्याय 8 (19) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.18",
+        "8.20",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.20",
+      "chapter": 8,
+      "verse": 20,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "परस्तस्मात्तु भावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः।\nयः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति\n॥२०॥",
+      "translit": "paras tasmāt tu bhāvo ’nyo ’vyakto ’vyaktāt sanātanaḥ\nyaḥ sa sarveṣhu bhūteṣhu naśhyatsu na vinaśhyati",
+      "words": [
+        {
+          "w": "paraḥ",
+          "m": "transcendental"
+        },
+        {
+          "w": "tasmāt",
+          "m": "than that"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "bhāvaḥ",
+          "m": "creation"
+        },
+        {
+          "w": "anyaḥ",
+          "m": "another"
+        },
+        {
+          "w": "avyaktaḥ",
+          "m": "unmanifest"
+        },
+        {
+          "w": "avyaktāt",
+          "m": "to the unmanifest"
+        },
+        {
+          "w": "sanātanaḥ",
+          "m": "eternal"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "saḥ",
+          "m": "that"
+        },
+        {
+          "w": "sarveṣhu",
+          "m": "all"
+        },
+        {
+          "w": "bhūteṣhu",
+          "m": "in beings"
+        },
+        {
+          "w": "naśhyatsu",
+          "m": "cease to exist"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "vinaśhyati",
+          "m": "is annihilated"
+        }
+      ],
+      "hindi": "परन्तु उस अव्यक्त- (ब्रह्माजीके सूक्ष्म-शरीर-) से अन्य अनादि सर्वश्रेष्ठ भावरूप जो अव्यक्त है, उसका सम्पूर्ण प्राणियोंके नष्ट होनेपर भी नाश नहीं होता।",
+      "english": "But verily, there exists higher than this Unmanifested, another Unmanifested Eternal, which is not destroyed even when all beings are destroyed.",
+      "context": "यह श्लोक अध्याय 8 (20) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.19",
+        "8.21",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.21",
+      "chapter": 8,
+      "verse": 21,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अव्यक्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम्।\nयं प्राप्य न निवर्तन्ते तद्धाम परमं मम\n॥२१॥",
+      "translit": "avyakto ’kṣhara ityuktas tam āhuḥ paramāṁ gatim\nyaṁ prāpya na nivartante tad dhāma paramaṁ mama",
+      "words": [
+        {
+          "w": "avyaktaḥ",
+          "m": "unmanifest"
+        },
+        {
+          "w": "akṣharaḥ",
+          "m": "imperishable"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "uktaḥ",
+          "m": "is said"
+        },
+        {
+          "w": "tam",
+          "m": "that"
+        },
+        {
+          "w": "āhuḥ",
+          "m": "is called"
+        },
+        {
+          "w": "paramām",
+          "m": "the supreme"
+        },
+        {
+          "w": "gatim",
+          "m": "destination"
+        },
+        {
+          "w": "yam",
+          "m": "which"
+        },
+        {
+          "w": "prāpya",
+          "m": "having reached"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "nivartante",
+          "m": "come back"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "dhāma",
+          "m": "abode"
+        },
+        {
+          "w": "paramam",
+          "m": "the supreme"
+        },
+        {
+          "w": "mama",
+          "m": "my"
+        }
+      ],
+      "hindi": "उसीको अव्यक्त और अक्षर कहा गया है और उसीको परमगति कहा गया है तथा जिसको प्राप्त होनेपर जीव फिर लौटकर नहीं आते, वह मेरा परमधाम है।",
+      "english": "What is known as the Unmanifested and the Imperishable, That is said to be the highest goal. Those who reach It do not return (to this Samsara). That is My supreme abode (place or state).",
+      "context": "यह श्लोक अध्याय 8 (21) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.20",
+        "8.22",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.22",
+      "chapter": 8,
+      "verse": 22,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "पुरुषः स परः पार्थ भक्त्या लभ्यस्त्वनन्यया।\nयस्यान्तःस्थानि भूतानि येन सर्वमिदं ततम्\n॥२२॥",
+      "translit": "puruṣhaḥ sa paraḥ pārtha bhaktyā labhyas tvananyayā\nyasyāntaḥ-sthāni bhūtāni yena sarvam idaṁ tatam",
+      "words": [
+        {
+          "w": "puruṣhaḥ",
+          "m": "the Supreme Divine Personality"
+        },
+        {
+          "w": "saḥ",
+          "m": "he"
+        },
+        {
+          "w": "paraḥ",
+          "m": "greatest"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "bhaktyā",
+          "m": "through devotion"
+        },
+        {
+          "w": "labhyaḥ",
+          "m": "is attainable"
+        },
+        {
+          "w": "tu",
+          "m": "indeed"
+        },
+        {
+          "w": "ananyayā",
+          "m": "without another"
+        },
+        {
+          "w": "yasya",
+          "m": "of whom"
+        },
+        {
+          "w": "antaḥ-sthāni",
+          "m": "situated within"
+        },
+        {
+          "w": "bhūtāni",
+          "m": "beings"
+        },
+        {
+          "w": "yena",
+          "m": "by whom"
+        },
+        {
+          "w": "sarvam",
+          "m": "all"
+        },
+        {
+          "w": "idam",
+          "m": "this"
+        },
+        {
+          "w": "tatam",
+          "m": "is pervaded"
+        }
+      ],
+      "hindi": "हे पृथानन्दन अर्जुन ! सम्पूर्ण प्राणी जिसके अन्तर्गत हैं और जिससे यह सम्पूर्ण संसार व्याप्त है, वह परम पुरुष परमात्मा तो अनन्यभक्तिसे प्राप्त होनेयोग्य है।",
+      "english": "That highest Purusha, O Arjuna, is attainable by unswerving devotion to Him alone, within Whom all beings dwell and by Whom all this is pervaded.",
+      "context": "यह श्लोक अध्याय 8 (22) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.21",
+        "8.23",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.23",
+      "chapter": 8,
+      "verse": 23,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः।\nप्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ\n॥२३॥",
+      "translit": "yatra kāle tvanāvṛittim āvṛittiṁ chaiva yoginaḥ\nprayātā yānti taṁ kālaṁ vakṣhyāmi bharatarṣhabha",
+      "words": [
+        {
+          "w": "yatra",
+          "m": "where"
+        },
+        {
+          "w": "kāle",
+          "m": "time"
+        },
+        {
+          "w": "tu",
+          "m": "certainly"
+        },
+        {
+          "w": "anāvṛittim",
+          "m": "no return"
+        },
+        {
+          "w": "āvṛittim",
+          "m": "return"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "yoginaḥ",
+          "m": "a yogi"
+        },
+        {
+          "w": "prayātāḥ",
+          "m": "having departed"
+        },
+        {
+          "w": "yānti",
+          "m": "attain"
+        },
+        {
+          "w": "tam",
+          "m": "that"
+        },
+        {
+          "w": "kālam",
+          "m": "time"
+        },
+        {
+          "w": "vakṣhyāmi",
+          "m": "I shall describe"
+        },
+        {
+          "w": "bharata-ṛiṣhabha",
+          "m": "Arjun, the best of the Bharatas"
+        }
+      ],
+      "hindi": "हे भरतवंशियोंमें श्रेष्ठ अर्जुन ! जिस काल अर्थात् मार्गमें शरीर छोड़कर गये हुए योगी अनावृत्तिको प्राप्त होते हैं अर्थात् पीछे लौटकर नहीं आते और (जिस मार्गमें गये हुए) आवृत्तिको प्राप्त होते हैं अर्थात् पीछे लौटकर आते हैं, उस कालको अर्थात् दोनों मार्गोंको मैं कहूँगा।",
+      "english": "Now I will tell you, O chief of the Bharatas, the times of departure at which the Yogis will return or not return.",
+      "context": "यह श्लोक अध्याय 8 (23) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.22",
+        "8.24",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.24",
+      "chapter": 8,
+      "verse": 24,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम्।\nतत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः\n॥२४॥",
+      "translit": "agnir jyotir ahaḥ śhuklaḥ ṣhaṇ-māsā uttarāyaṇam\ntatra prayātā gachchhanti brahma brahma-vido janāḥ",
+      "words": [
+        {
+          "w": "agniḥ",
+          "m": "fire"
+        },
+        {
+          "w": "jyotiḥ",
+          "m": "light"
+        },
+        {
+          "w": "ahaḥ",
+          "m": "day"
+        },
+        {
+          "w": "śhuklaḥ",
+          "m": "the bright fortnight of the moon"
+        },
+        {
+          "w": "ṣhaṭ-māsāḥ",
+          "m": "six months"
+        },
+        {
+          "w": "uttara-ayanam",
+          "m": "the sun’s northern course"
+        },
+        {
+          "w": "tatra",
+          "m": "there"
+        },
+        {
+          "w": "prayātāḥ",
+          "m": "departed"
+        },
+        {
+          "w": "gachchhanti",
+          "m": "go"
+        },
+        {
+          "w": "brahma",
+          "m": "Brahman"
+        },
+        {
+          "w": "brahma-vidaḥ",
+          "m": "those who know the Brahman"
+        },
+        {
+          "w": "janāḥ",
+          "m": "persons"
+        }
+      ],
+      "hindi": "जिस मार्गमें प्रकाशस्वरूप अग्निका अधिपति देवता, दिनका अधिपति देवता, शुक्लपक्षका अधिपति देवता, और छः महीनोंवाले उत्तरायणका अधिपति देवता है, शरीर छोड़कर उस मार्गसे गये हुए ब्रह्मवेत्ता पुरुष (पहले ब्रह्मलोकको प्राप्त होकर पीछे ब्रह्माजीके साथ) ब्रह्मको प्राप्त हो जाते हैं।",
+      "english": "Fire, light, daytime, the bright fortnight, the six months of the northern path of the sun (the northern solstice) departing, then men who know Brahman go to Brahman.",
+      "context": "यह श्लोक अध्याय 8 (24) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.23",
+        "8.25",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.25",
+      "chapter": 8,
+      "verse": 25,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम्।\nतत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते\n॥२५॥",
+      "translit": "dhūmo rātris tathā kṛiṣhṇaḥ ṣhaṇ-māsā dakṣhiṇāyanam\ntatra chāndramasaṁ jyotir yogī prāpya nivartate",
+      "words": [
+        {
+          "w": "dhūmaḥ",
+          "m": "smoke"
+        },
+        {
+          "w": "rātriḥ",
+          "m": "night"
+        },
+        {
+          "w": "tathā",
+          "m": "and"
+        },
+        {
+          "w": "kṛiṣhṇaḥ",
+          "m": "the dark fortnight of the moon"
+        },
+        {
+          "w": "ṣhaṭ-māsāḥ",
+          "m": "six months"
+        },
+        {
+          "w": "dakṣhiṇa-ayanam",
+          "m": "the sun’s southern course"
+        },
+        {
+          "w": "tatra",
+          "m": "there"
+        },
+        {
+          "w": "chāndra-masam",
+          "m": "lunar"
+        },
+        {
+          "w": "jyotiḥ",
+          "m": "light"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "prāpya",
+          "m": "attain"
+        },
+        {
+          "w": "nivartate",
+          "m": "comes back"
+        }
+      ],
+      "hindi": "जिस मार्गमें धूमका अधिपति देवता, रात्रिका अधिपति देवता, कृष्णपक्षका अधिपति देवता और छः महीनोंवाले दक्षिणायनका अधिपति देवता है, शरीर छोड़कर उस मार्गसे गया हुआ योगी (सकाम मनुष्य) चन्द्रमाकी ज्योतिको प्राप्त होकर लौट आता है अर्थात् जन्म-मरणको प्राप्त होता है।",
+      "english": "Attaining the lunar light through smoke, night time, the dark fortnight, and the six months of the southern path of the sun (the southern solstice), the yogi returns.",
+      "context": "यह श्लोक अध्याय 8 (25) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.24",
+        "8.26",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.26",
+      "chapter": 8,
+      "verse": 26,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते।\nएकया यात्यनावृत्तिमन्ययाऽऽवर्तते पुनः\n॥२६॥",
+      "translit": "śhukla-kṛiṣhṇe gatī hyete jagataḥ śhāśhvate mate\nekayā yātyanāvṛittim anyayāvartate punaḥ",
+      "words": [
+        {
+          "w": "śhukla",
+          "m": "bright"
+        },
+        {
+          "w": "kṛiṣhṇe",
+          "m": "dark"
+        },
+        {
+          "w": "gatī",
+          "m": "paths"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "ete",
+          "m": "these"
+        },
+        {
+          "w": "jagataḥ",
+          "m": "of the material world"
+        },
+        {
+          "w": "śhāśhvate",
+          "m": "eternal"
+        },
+        {
+          "w": "mate",
+          "m": "opinion"
+        },
+        {
+          "w": "ekayā",
+          "m": "by one"
+        },
+        {
+          "w": "yāti",
+          "m": "goes"
+        },
+        {
+          "w": "anāvṛittim",
+          "m": "to non return"
+        },
+        {
+          "w": "anyayā",
+          "m": "by the other"
+        },
+        {
+          "w": "āvartate",
+          "m": "comes back"
+        },
+        {
+          "w": "punaḥ",
+          "m": "again"
+        }
+      ],
+      "hindi": "क्योंकि शुक्ल और कृष्ण -- ये दोनों गतियाँ अनादिकालसे जगत्-(प्राणिमात्र-) के साथ सम्बन्ध रखनेवाली मानी गई हैं। इनमेंसे एक गतिमें जानेवालेको लौटना नहीं पड़ता और दूसरी गतिमें जानेवालेको लौटना पड़ता है।",
+      "english": "The bright and dark paths of the world are thought to be eternal; one leads to no return, and the other leads to return.",
+      "context": "यह श्लोक अध्याय 8 (26) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.25",
+        "8.27",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.27",
+      "chapter": 8,
+      "verse": 27,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "नैते सृती पार्थ जानन्योगी मुह्यति कश्चन।\nतस्मात्सर्वेषु कालेषु योगयुक्तो भवार्जुन\n॥२७॥",
+      "translit": "naite sṛitī pārtha jānan yogī muhyati kaśhchana\ntasmāt sarveṣhu kāleṣhu yoga-yukto bhavārjuna",
+      "words": [
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "ete",
+          "m": "these two"
+        },
+        {
+          "w": "sṛitī",
+          "m": "paths"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "jānan",
+          "m": "knowing"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "muhyati",
+          "m": "bewildered"
+        },
+        {
+          "w": "kaśhchana",
+          "m": "any"
+        },
+        {
+          "w": "tasmāt",
+          "m": "therefore"
+        },
+        {
+          "w": "sarveṣhu kāleṣhu",
+          "m": "always"
+        },
+        {
+          "w": "yoga-yuktaḥ",
+          "m": "situated in Yog"
+        },
+        {
+          "w": "bhava",
+          "m": "be"
+        },
+        {
+          "w": "arjuna",
+          "m": "Arjun"
+        }
+      ],
+      "hindi": "हे पृथानन्दन ! इन दोनों मार्गोंको जाननेवाला कोई भी योगी मोहित नहीं होता। अतः हे अर्जुन ! तू सब समयमें योगयुक्त हो जा।",
+      "english": "Knowing these paths, O Arjuna, no yogi is deluded; therefore, at all times, be steadfast in yoga.",
+      "context": "यह श्लोक अध्याय 8 (27) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.26",
+        "8.28",
+        "8.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "8.28",
+      "chapter": 8,
+      "verse": 28,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "वेदेषु यज्ञेषु तपःसु चैव\nदानेषु यत्पुण्यफलं प्रदिष्टम्।\nअत्येति तत्सर्वमिदं विदित्वा\nयोगी परं स्थानमुपैति चाद्यम्\n॥२८॥",
+      "translit": "vedeṣhu yajñeṣhu tapaḥsu chaiva\ndāneṣhu yat puṇya-phalaṁ pradiṣhṭam\natyeti tat sarvam idaṁ viditvā\nyogī paraṁ sthānam upaiti chādyam",
+      "words": [
+        {
+          "w": "vedeṣhu",
+          "m": "in the study of the Vedas"
+        },
+        {
+          "w": "yajñeṣhu",
+          "m": "in performance of sacrifices"
+        },
+        {
+          "w": "tapaḥsu",
+          "m": "in austerities"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "dāneṣhu",
+          "m": "in giving charities"
+        },
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "puṇya-phalam",
+          "m": "fruit of merit"
+        },
+        {
+          "w": "pradiṣhṭam",
+          "m": "is gained"
+        },
+        {
+          "w": "atyeti",
+          "m": "surpasses"
+        },
+        {
+          "w": "tat sarvam",
+          "m": "all"
+        },
+        {
+          "w": "idam",
+          "m": "this"
+        },
+        {
+          "w": "viditvā",
+          "m": "having known"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "param",
+          "m": "Supreme"
+        },
+        {
+          "w": "sthānam",
+          "m": "Abode"
+        },
+        {
+          "w": "upaiti",
+          "m": "achieves"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "ādyam",
+          "m": "original"
+        }
+      ],
+      "hindi": "योगी इसको (शुक्ल और कृष्णमार्गके रहस्यको) जानकर वेदोंमें, यज्ञोंमें, तपोंमें तथा दानमें जो-जो पुण्यफल कहे गये हैं, उन सभी पुण्यफलोंका अतिक्रमण कर जाता है और आदिस्थान परमात्माको प्राप्त हो जाता है।",
+      "english": "Whatever fruit of merit is declared (in the scriptures) to accrue from (the study of) the Vedas, (the performance of) sacrifices, (the practice of) austerities, and gifts, beyond all this goes the Yogi, having known this; and he attains to the Supreme, Primeval (first or ancient) Abode.",
+      "context": "यह श्लोक अध्याय 8 (28) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "devotion",
+        "remembrance",
+        "impermanence"
+      ],
+      "emotions": [
+        "fear",
+        "longing"
+      ],
+      "life_situations": [
+        "ant samay kya yaad rakhein",
+        "maut ke baad kya hota hai",
+        "yaad aur shraddha kaise bane",
+        "bandhan chhodne ka dar"
+      ],
+      "example_hi": "ant samay kya yaad rakhein — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "ant samay kya yaad rakhein — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "8.27",
+        "8.1",
+        "8.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    }
+  ]
+}

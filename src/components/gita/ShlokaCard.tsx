@@ -195,7 +195,7 @@ export function ShlokaCard({
           </p>
         </div>
 
-        {(!compact || initialWords) && (
+        {(!compact || initialWords) && verse.words.length > 0 && (
           <div className="mt-3">
             <button
               type="button"

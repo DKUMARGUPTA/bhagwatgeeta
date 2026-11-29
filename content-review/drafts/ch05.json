@@ -1,1 +1,25 @@
-{}
+{
+  "5.1": {
+    "id": "5.1",
+    "themes": [
+      "renunciation",
+      "yoga",
+      "duty"
+    ],
+    "emotions": [
+      "confusion",
+      "curiosity"
+    ],
+    "life_situations": [
+      "confused between action and renunciation",
+      "what is right path",
+      "dharma vs sannyas",
+      "life purpose"
+    ],
+    "example_hi": "अर्जुन जैसा सोचता है कि त्याग करना बेहतर है या कर्म करना बेहतर है।",
+    "action_step_hi": "आज अपने जीवन के लिए कर्म करने और त्याग करने के बीच से एक मार्ग चुनें।",
+    "example_en": "Arjuna is confused between renunciation of actions and performing actions through Yoga.",
+    "action_step_en": "Choose one action today that aligns with your purpose.",
+    "context_hi": "अर्जुन श्रीकृष्ण से पूछता है कि कर्मों का त्याग बेहतर है या कर्मयोग। आज के जीवन में भी लोग अक्सर यही भ्रम में रहते हैं कि क्या करें।"
+  }
+}

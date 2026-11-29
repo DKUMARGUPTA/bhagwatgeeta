@@ -47,5 +47,748 @@
     "example_en": "Many ancient healing practices were lost over time but are now being rediscovered for their value.",
     "action_step_en": "Share one piece of traditional wisdom with someone younger today to keep it alive.",
     "context_hi": "श्रीकृष्ण बता रहे हैं कि योग का ज्ञान समय के साथ लुप्त हो गया है। आज के जीवन में, हमें अपनी सांस्कृतिक विरासत को फिर से जानने और बचाने की जरूरत है।"
+  },
+  "4.3": {
+    "id": "4.3",
+    "themes": [
+      "devotion",
+      "friendship",
+      "secrets"
+    ],
+    "emotions": [
+      "confusion"
+    ],
+    "life_situations": [
+      "main kya karoon",
+      "dosti aur bhakti mein fark kya hai",
+      "koi mujhse secret nahi batata"
+    ],
+    "example_hi": "जब आप अपने दोस्त से कोई गहरा राज शेयर करते हैं।",
+    "action_step_hi": "आज अपने एक प्रिय व्यक्ति से अपने दिल की बात करें।",
+    "example_en": "When you share a deep secret with your closest friend.",
+    "action_step_en": "Share something personal with someone you trust today.",
+    "context_hi": "यह श्लोक कृष्ण और अर्जुन के बीच गहरी दोस्ती और भक्ति के संबंध को दर्शाता है। आज के जीवन में यह समझ आती है कि असली मित्रता में विश्वास और गहरा संबंध होता है।"
+  },
+  "4.4": {
+    "id": "4.4",
+    "themes": [
+      "time",
+      "past",
+      "questioning"
+    ],
+    "emotions": [
+      "doubt",
+      "curiosity"
+    ],
+    "life_situations": [
+      "past mein kya hua tha",
+      "history yaad nahi aati",
+      "bade log kaise jaante sab kuch"
+    ],
+    "example_hi": "जब आप बड़ों से पूछते हैं कि आपने बचपन में क्या किया था।",
+    "action_step_hi": "आज अपने बुजुर्गों से उनके बचपन की कोई एक कहानी सुनें।",
+    "example_en": "When you ask elders about events from their childhood that you don't remember.",
+    "action_step_en": "Ask a family member about a memory from their past.",
+    "context_hi": "अर्जुन कृष्ण के जन्म के बारे में पूछते हैं क्योंकि वे समझ नहीं पा रहे हैं कि कृष्ण जितने पुराने हैं। यह हमारे जीवन में भी होता है जब हम अपने पूर्वजों और इतिहास के बारे में उत्सुक होते हैं।"
+  },
+  "4.5": {
+    "id": "4.5",
+    "themes": [
+      "reincarnation",
+      "knowledge",
+      "past"
+    ],
+    "emotions": [
+      "wonder",
+      "ignorance"
+    ],
+    "life_situations": [
+      "main kabhi pehle bhi yahan tha",
+      "janam janam ki yad na aati",
+      "koi to sab jaanta hai"
+    ],
+    "example_hi": "जब आप किसी जगह आकर लगता है कि मैं यहाँ पहले भी आया था।",
+    "action_step_hi": "आज किसी नई जगह पर जाकर उससे जुड़ा कोई एक सवाल पूछें।",
+    "example_en": "When you visit a place and feel like you've been there before.",
+    "action_step_en": "Visit a new place today and ask about its history.",
+    "context_hi": "कृष्ण अर्जुन को बताते हैं कि उनके और अर्जुन के कई जन्म हो चुके हैं। हमारे जीवन में भी कभी-कभी हमें ऐसा महसूस होता है कि हमने इस जीवन से पहले भी कुछ जाना था, लेकिन हम उसे याद नहीं कर पाते।"
+  },
+  "4.6": {
+    "id": "4.6",
+    "themes": [
+      "divinity",
+      "maya",
+      "birth"
+    ],
+    "emotions": [
+      "awe",
+      "confusion"
+    ],
+    "life_situations": [
+      "kaise ho sakta hai",
+      "main kabhi paida hi nahi hua",
+      "kuch alag hai"
+    ],
+    "example_hi": "जब कोई व्यक्ति बिना किसी काम के बदलाव लाता है।",
+    "action_step_hi": "आज अपने भीतर की शक्ति को समझने की कोशिश करें।",
+    "example_en": "When someone creates change without apparent effort.",
+    "action_step_en": "Observe how small actions can create big changes.",
+    "context_hi": "कृष्ण बताते हैं कि वे अजन्मे हैं और फिर भी जन्म लेते हैं। हमारे जीवन में भी हम देखते हैं कि कुछ लोगों में ऐसी शक्ति होती है जो उन्हें बदलाव लाने में मदद करती है।"
+  },
+  "4.9": {
+    "id": "4.9",
+    "themes": [
+      "divine birth",
+      "liberation",
+      "knowledge"
+    ],
+    "emotions": [
+      "enlightenment",
+      "freedom"
+    ],
+    "life_situations": [
+      "janam mrityu se mukta kaise hoon",
+      "jeevan ka matlab kya hai",
+      "moksha kaise paaye"
+    ],
+    "example_hi": "जब कोई व्यक्ति बीमारी से जीवन बदल लेता है।",
+    "action_step_hi": "आज अपने जीवन के उद्देश्य पर ध्यान दें।",
+    "example_en": "When someone transforms their life after a serious illness.",
+    "action_step_en": "Reflect on what truly matters in your life today.",
+    "context_hi": "कृष्ण बताते हैं कि जो उनके दिव्य जन्म और कर्म को सही ढंग से समझ लेता है, वह मुक्त हो जाता है। हमारे जीवन में भी जब हम जीवन की सच्चाई को समझ लेते हैं, तो हम आजाद महसूस करते हैं।"
+  },
+  "4.10": {
+    "id": "4.10",
+    "themes": [
+      "devotion",
+      "purification",
+      "liberation"
+    ],
+    "emotions": [
+      "peace",
+      "detachment"
+    ],
+    "life_situations": [
+      "raag bhay krodh se chhutkar",
+      "sachchai se jeena",
+      "gyan se pavitra hona"
+    ],
+    "example_hi": "जब कोई व्यक्ति अपनी गलतियों को स्वीकार करता है।",
+    "action_step_hi": "आज किसी भी भावना से मुक्त होकर काम करें।",
+    "example_en": "When someone admits their mistakes and seeks forgiveness.",
+    "action_step_en": "Let go of one negative emotion today.",
+    "context_hi": "कृष्ण कहते हैं कि जो राग, भय और क्रोध से मुक्त होकर उनकी शरण लेते हैं, वे ज्ञान से पवित्र हो जाते हैं। हमारे जीवन में भी जब हम अपनी नकारात्मक भावनाओं को छोड़ देते हैं, तो हम शांति महसूस करते हैं।"
+  },
+  "4.11": {
+    "id": "4.11",
+    "themes": [
+      "paths",
+      "devotion",
+      "acceptance"
+    ],
+    "emotions": [
+      "inclusivity",
+      "understanding"
+    ],
+    "life_situations": [
+      "har raaz ka ek alfaaz",
+      "sabki alag alag manzil",
+      "kisi bhi tarike se pahunch sakte hain"
+    ],
+    "example_hi": "जब कोई शिक्षक अपने छात्रों को अलग-अल तरीकों से पढ़ाता है।",
+    "action_step_hi": "आज किसी भी व्यक्ति के दृष्टिकोण को समझने की कोशिश करें।",
+    "example_en": "When a teacher adapts their methods for different students.",
+    "action_step_en": "Try to understand someone else's perspective today.",
+    "context_hi": "कृष्ण कहते हैं कि जो भी लोग उनसे जुड़ने की कोशिश करते हैं, वे उन्हें उसी तरह से प्रतिदान देते हैं। हमारे जीवन में भी हम देखते हैं कि हर व्यक्ति के अपने तरीके होते हैं और सभी मार्ग मुक्ति की ओर ले जा सकते हैं।"
+  },
+  "4.13": {
+    "id": "4.13",
+    "themes": [
+      "duty",
+      "detachment"
+    ],
+    "emotions": [
+      "confusion"
+    ],
+    "life_situations": [
+      "apni jagah samajh nahi aati",
+      "sabhi ko alag alag dharma hai",
+      "society ka pressure hai",
+      "kya sahi hai kya galat hai"
+    ],
+    "example_hi": "समाज में अपनी जगह और जिम्मेदारी समझने में परेशानी।",
+    "action_step_hi": "अपनी योग्यता के अनुसार कर्म करो।",
+    "example_en": "Feeling confused about your role and responsibilities in society.",
+    "action_step_en": "Perform your duties according to your nature today.",
+    "context_hi": "यह श्लोक ज्ञान कर्म संन्यास योग (Jnana Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "4.15": {
+    "id": "4.15",
+    "themes": [
+      "duty",
+      "tradition"
+    ],
+    "emotions": [
+      "indecision"
+    ],
+    "life_situations": [
+      "aise hi karte aaye hain",
+      "yeh sahi hai ya galat",
+      "baap dada ne kiya hai",
+      "naye tareeke se karna hai"
+    ],
+    "example_hi": "पुराने रास्तों पर चलने का दबाव महसूस करना।",
+    "action_step_hi": "आज अपने पूर्वजों की तरह कर्म करो।",
+    "example_en": "Feeling pressured to follow traditions without questioning.",
+    "action_step_en": "Follow the path of your ancestors in your actions today.",
+    "context_hi": "यह श्लोक ज्ञान कर्म संन्यास योग (Jnana Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "4.17": {
+    "id": "4.17",
+    "themes": [
+      "knowledge",
+      "duty"
+    ],
+    "emotions": [
+      "confusion"
+    ],
+    "life_situations": [
+      "kya karu kya na karu",
+      "sab kuch samajh nahi aata",
+      "life mein direction nahi hai",
+      "dharma adharma samajh nahi aata"
+    ],
+    "example_hi": "कर्म, अकर्म और विकर्म को समझने में असमर्थ होना।",
+    "action_step_hi": "आज एक कर्म को गहराई से समझने की कोशिश करो।",
+    "example_en": "Struggling to understand the difference between right, wrong, and inaction.",
+    "action_step_en": "Reflect deeply on one action you took today to understand its nature.",
+    "context_hi": "यह श्लोक ज्ञान कर्म संन्यास योग (Jnana Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "4.20": {
+    "id": "4.20",
+    "themes": [
+      "detachment",
+      "karma",
+      "contentment"
+    ],
+    "emotions": [
+      "anxiety",
+      "attachment"
+    ],
+    "life_situations": [
+      "result ka tension hai",
+      "kaam karne par bhi kya milega",
+      "fal ki ichha hai",
+      "kuch na karne ka mann kar raha hai"
+    ],
+    "example_hi": "आप नौकरी कर रहे हैं लेकिन पदोन्नति की चिंता से तनाव में हैं।",
+    "action_step_hi": "आज कर्म करें लेकिन उसके फल पर ध्यान न दें।",
+    "example_en": "You're working hard but anxious about promotion results.",
+    "action_step_en": "Focus on the action, not the outcome today.",
+    "context_hi": "यह श्लोक कर्म योग के संदर्भ में आता है। आज के जीवन में, जब हम किसी काम के लिए प्रेरित होते हैं तो हम उसके परिणाम पर अधिक ध्यान देते हैं, जो तनाव और चिंता का कारण बनता है।"
+  },
+  "4.21": {
+    "id": "4.21",
+    "themes": [
+      "self-control",
+      "detachment",
+      "sin"
+    ],
+    "emotions": [
+      "fear",
+      "guilt"
+    ],
+    "life_situations": [
+      "paap se dar lagta hai",
+      "kuch karne se gussa aata hai",
+      "mana nahi lagta hai",
+      "karma karne par paap laga"
+    ],
+    "example_hi": "आप चाहते हैं कि स्वभाव से शांत रहें लेकिन कभी-कभी गुस्सा आ जाता है।",
+    "action_step_hi": "आज शरीर और मन को वश में करने की कोशिश करें।",
+    "example_en": "You want to stay calm but anger often takes over.",
+    "action_step_en": "Practice controlling your reactions today.",
+    "context_hi": "यह श्लोक आत्म-नियंत्रण के महत्व पर जोर देता है। आधुनिक जीवन में, हम अक्सर अपने भावनात्मक प्रतिक्रियाओं को नियंत्रित करने में असमर्थ होते हैं, जिससे अहितकर कर्म होते हैं।"
+  },
+  "4.22": {
+    "id": "4.22",
+    "themes": [
+      "equanimity",
+      "detachment",
+      "contentment"
+    ],
+    "emotions": [
+      "envy",
+      "disappointment"
+    ],
+    "life_situations": [
+      "success failure ka darr hai",
+      "dusra acha kar raha hai to gussa aata hai",
+      "kuch milne par hi khush rena hai",
+      "kuch na mile to dukh hai"
+    ],
+    "example_hi": "आप अपने काम के परिणाम पर अत्यधिक ध्यान देते हैं और असफलता से निराश हो जाते हैं।",
+    "action_step_hi": "आज सफलता और असफलता दोनों को समान रूप से स्वीकार करें।",
+    "example_en": "You're overly focused on results and get disappointed by failures.",
+    "action_step_en": "Accept success and failure with equal detachment today.",
+    "context_hi": "यह श्लोक समता और संतुष्टि के महत्व को बताता है। आज के जीवन में, हम अक्सर जीत और हार के बीच झूलते रहते हैं, जो मानसिक शांति को नष्ट करता है।"
+  },
+  "4.23": {
+    "id": "4.23",
+    "themes": [
+      "detachment",
+      "sacrifice",
+      "knowledge"
+    ],
+    "emotions": [
+      "attachment",
+      "desire"
+    ],
+    "life_situations": [
+      "sang se nahi chod pa rahe",
+      "karna hi karna hai par nahi karna hai",
+      "fal ke liye kaam karna hai",
+      "parayavaran ke liye karna hai"
+    ],
+    "example_hi": "आप चाहते हैं कि आपका काम समाज के लिए हो लेकिन फल की चिंता रहती है।",
+    "action_step_hi": "आज कोई काम बिना फल की चिंता के करें।",
+    "example_en": "You want to work for society but worry about recognition.",
+    "action_step_en": "Do one selfless action today without expecting reward.",
+    "context_hi": "यह श्लोक निष्क्रियता के भ्रम को दूर करता है। आज के जीवन में, जब हम किसी काम को निष्क्रियता समझकर छोड़ देते हैं, तो वास्तव में वह अहितकर हो सकता है।"
+  },
+  "4.24": {
+    "id": "4.24",
+    "themes": [
+      "spirituality",
+      "sacrifice",
+      "unity"
+    ],
+    "emotions": [
+      "confusion",
+      "doubt"
+    ],
+    "life_situations": [
+      "dharma ki chinta hai",
+      "pooja mein kya karna hai",
+      "karma aur bhagwan ka sambandh",
+      "sacrifice ka matlab kya hai"
+    ],
+    "example_hi": "आप धर्मिक कर्म करते हैं लेकिन उसकी गहरी अर्थ समझ नहीं पाते।",
+    "action_step_hi": "आज किसी काम को ब्रह्म के रूप में समझें।",
+    "example_en": "You perform religious rituals but don't understand their deeper meaning.",
+    "action_step_en": "See the divine in your ordinary actions today.",
+    "context_hi": "यह श्लोक यज्ञ के रूपक के माध्यम से जीवन के सार को समझाता है। आज के जीवन में, हम अक्सर बाहरी रूप को महत्व देते हैं और आंतरिक अर्थ को भूल जाते हैं।"
+  },
+  "4.25": {
+    "id": "4.25",
+    "themes": [
+      "spirituality",
+      "sacrifice",
+      "self-realization"
+    ],
+    "emotions": [
+      "confusion",
+      "search"
+    ],
+    "life_situations": [
+      "bhagwan ko kaise paaye",
+      "atma ko samjho",
+      "yoga kaise seekhe",
+      "spiritual path kya hai"
+    ],
+    "example_hi": "आप भगवान की प्राप्ति के लिए अलग-अलग तरीके ढूंढ रहे हैं।",
+    "action_step_hi": "आज अपने को ईश्वर के लिए अर्पित करें।",
+    "example_en": "You're searching for different ways to connect with the divine.",
+    "action_step_en": "Offer yourself as a sacrifice to the divine within today.",
+    "context_hi": "यह श्लोक भक्ति और ज्ञान के दो मार्गों का वर्णन करता है। आज के जीवन में, हम अक्सर आध्यात्मिक यात्रा में इन दोनों मार्गों के बीच उलझन में पड़ जाते हैं।"
+  },
+  "4.26": {
+    "id": "4.26",
+    "themes": [
+      "self-control",
+      "senses",
+      "discipline"
+    ],
+    "emotions": [
+      "distraction",
+      "restlessness"
+    ],
+    "life_situations": [
+      "buddhi chalne nahi deti",
+      "senses control nahi ho pa rahi hai",
+      "social media se dikkat hai",
+      "kuch focus nahi ho pa raha hai"
+    ],
+    "example_hi": "आपकी इंद्रियाँ आपको एक जगह ध्यान नहीं देने देती।",
+    "action_step_hi": "आज कुछ समय इंद्रियों के नियंत्रण पर ध्यान दें।",
+    "example_en": "Your senses keep distracting you from focusing.",
+    "action_step_en": "Practice restraining your senses for a short period today.",
+    "context_hi": "यह श्लोक इंद्रियों के नियंत्रण के महत्व पर जोर देता है। आज के जीवन में, डिजिटल विक्षेपण और अत्यधिक उत्तेजना हमें अपनी इंद्रियों का नियंत्रण खोने के लिए मजबूर कर रही है।"
+  },
+  "4.27": {
+    "id": "4.27",
+    "themes": [
+      "self-control",
+      "knowledge",
+      "discipline"
+    ],
+    "emotions": [
+      "restlessness",
+      "distraction"
+    ],
+    "life_situations": [
+      "pranayama karna hai",
+      "mind control karna hai",
+      "yoga se shanti chahiye",
+      "apne aap ko sambhalna hai"
+    ],
+    "example_hi": "आप चाहते हैं कि आपका मन शांत रहे लेकिन वह लगातार घूमता रहता है।",
+    "action_step_hi": "आज ज्ञान से प्रेरित होकर श्वास पर ध्यान दें।",
+    "example_en": "You want a calm mind but it constantly wanders.",
+    "action_step_en": "Practice mindful breathing with knowledge today.",
+    "context_hi": "यह श्लोक आत्म-संयम और ज्ञान के महत्व को बताता है। आज के जीवन में, मानसिक शांति पाने के लिए आत्म-नियंत्रण और ज्ञान की आवश्यकता है।"
+  },
+  "4.28": {
+    "id": "4.28",
+    "themes": [
+      "sacrifice",
+      "spiritual practices",
+      "self-discipline"
+    ],
+    "emotions": [
+      "confusion",
+      "seeking"
+    ],
+    "life_situations": [
+      "kya sahi sadhana hai",
+      "bahut tarike hai kya karna chahiye",
+      "dharma ka dhyan karna hai",
+      "spirituality mein rahkar kya karna chahiye"
+    ],
+    "example_hi": "किसी ने धन दान किया, किसी ने तप किया, किसी ने वेद पढ़े। सब यज्ञ ही हैं।",
+    "action_step_hi": "आज अपने एक काम को यज्ञ के रूप में करें।",
+    "example_en": "Some donate money, some practice austerity, some study scriptures. All are forms of sacrifice.",
+    "action_step_en": "Today, perform one action with full devotion as if it's a sacrifice.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि यज्ञ कई रूपों में होता है। आज हम भी अपने काम को यज्ञ की तरह कर सकते हैं।"
+  },
+  "4.29": {
+    "id": "4.29",
+    "themes": [
+      "breath control",
+      "yoga",
+      "self-regulation"
+    ],
+    "emotions": [
+      "restlessness",
+      "stress"
+    ],
+    "life_situations": [
+      "pareshani se chutkarne ki zaroorat hai",
+      "dimag kharab hai",
+      "acchai ki kami hai",
+      "kabu mein nahi hai"
+    ],
+    "example_hi": "जैसे कोई तेज़ भागता है, फिर रुककर सांस लेता है। यही प्राणायाम है।",
+    "action_step_hi": "आज 5 मिनट सिर्फ सांस लेने पर ध्यान दें।",
+    "example_en": "Like someone running fast, then stopping to catch their breath. This is breath control.",
+    "action_step_en": "Today, take 5 minutes to focus solely on your breathing.",
+    "context_hi": "श्रीकृष्ण अर्जुन को प्राणायाम के महत्व के बारे में बता रहे हैं। आज हमारे जीवन में तनाव दूर करने के लिए यह बहुत उपयोगी है।"
+  },
+  "4.30": {
+    "id": "4.30",
+    "themes": [
+      "discipline",
+      "diet control",
+      "sacrifice"
+    ],
+    "emotions": [
+      "lack of control",
+      "guilt"
+    ],
+    "life_situations": [
+      "bhookh kabhi nahi miti hai",
+      "acchai kharab hai",
+      "zayada khaya-paya",
+      "food addiction hai"
+    ],
+    "example_hi": "जैसे कोई नियम से खाता है, शरीर को ऊर्जा देता है। यह भी एक तरह का यज्ञ है।",
+    "action_step_hi": "आज एक बार ज्यादा न खाएं। सामान्य से कम।",
+    "example_en": "Like someone eating moderately, giving energy to the body. This is also a form of sacrifice.",
+    "action_step_en": "Today, eat one meal less than usual.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि नियमित आहार भी एक तरह का यज्ञ है। आज हमारी खान-पान की आदतें भी हमारे यज्ञ का हिस्सा हैं।"
+  },
+  "4.31": {
+    "id": "4.31",
+    "themes": [
+      "sacrifice",
+      "spiritual nourishment",
+      "eternal truth"
+    ],
+    "emotions": [
+      "disconnection",
+      "emptiness"
+    ],
+    "life_situations": [
+      "life meaningless hai",
+      "kuch nahi mil raha hai",
+      "loneliness feel hoti hai",
+      "success se sukha nahi milta"
+    ],
+    "example_hi": "जैसे कोई अपने काम का फल अपने गुरु को देकर उनकी बातों से प्रेरित होता है।",
+    "action_step_hi": "आज किसी की मदद करें और उनका आशीर्वाद लें।",
+    "example_en": "Like someone giving the fruits of their work to their teacher and getting inspired by their wisdom.",
+    "action_step_en": "Today, help someone and receive their blessings.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि यज्ञ का फल खाने से हम परमात्मा को प्राप्त करते हैं। आज हमारे जीवन में भी अपने काम का फल दूसरों के कल्याण के लिए देना बहुत फलदायी है।"
+  },
+  "4.32": {
+    "id": "4.32",
+    "themes": [
+      "knowledge",
+      "liberation",
+      "self-realization"
+    ],
+    "emotions": [
+      "confusion",
+      "seeking clarity"
+    ],
+    "life_situations": [
+      "kya sahi hai galat hai",
+      "zindagi ka matlab kya hai",
+      "duniya samjhna mushkil hai",
+      "kya karna chahiye"
+    ],
+    "example_hi": "जैसे कोई बहुत सारे नियम पढ़ता है, लेकिन सबका मतलब समझता है तो आजाद हो जाता है।",
+    "action_step_hi": "आज किसी एक नियम को अपने जीवन में लागू करें।",
+    "example_en": "Like someone reading many rules but understanding their meaning, becoming free from confusion.",
+    "action_step_en": "Today, apply one principle you've learned to your life.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि सभी यज्ञों को समझने से हम कर्मबंधन से मुक्त हो जाते हैं। आज हमारे जीवन में भी ज्ञान ही हमें सच्ची आजादी देता है।"
+  },
+  "4.33": {
+    "id": "4.33",
+    "themes": [
+      "wisdom",
+      "sacrifice",
+      "action"
+    ],
+    "emotions": [
+      "disillusionment",
+      "seeking purpose"
+    ],
+    "life_situations": [
+      "sab kuch karne ke baad bhi khali lagta hai",
+      "material success se satisfaction nahi milta",
+      "kya matlab hai ye saara kaam"
+    ],
+    "example_hi": "जैसे कोई बहुत सारे पैसे कमाता है, लेकिन ज्ञान से खुशी को समझता है।",
+    "action_step_hi": "आज अपने काम का मकसद सोचें, सिर्फ पैसे के लिए नहीं।",
+    "example_en": "Like someone earning a lot of money but finding true happiness through wisdom.",
+    "action_step_en": "Today, find purpose in your actions beyond material gain.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि ज्ञानयज्ञ सबसे बेहतर है। आज हमारे जीवन में भी ज्ञान ही हमें सब कुछ समझने में मदद करता है।"
+  },
+  "4.34": {
+    "id": "4.34",
+    "themes": [
+      "seeking knowledge",
+      "humility",
+      "service"
+    ],
+    "emotions": [
+      "arrogance",
+      "ignorance"
+    ],
+    "life_situations": [
+      "nahi jaata kya sahi hai",
+      "expert se puchna nahi aata",
+      "ego ka problem hai",
+      "guide chahiye"
+    ],
+    "example_hi": "जैसे कोई गुरु के पास जाकर पूछता है और सीखता है। गुरु उसे समझाते हैं।",
+    "action_step_hi": "आज किसी बड़े या अनुभवी से कोई सवाल पूछें।",
+    "example_en": "Like someone going to a teacher, asking questions, and learning. The teacher explains.",
+    "action_step_en": "Today, ask someone experienced a question you've been wondering about.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि ज्ञानी गुरु से पूछकर ही मिलता है। आज हमारे जीवन में भी गुरु की तलाश करना और उनसे सीखना बहुत जरूरी है।"
+  },
+  "4.35": {
+    "id": "4.35",
+    "themes": [
+      "self-realization",
+      "unity",
+      "delusion"
+    ],
+    "emotions": [
+      "separation",
+      "doubt"
+    ],
+    "life_situations": [
+      "log alag lagte hai",
+      "duniya mein akela feel hota hai",
+      "kya sach hai kya jhoot",
+      "bhagwan kaha hai"
+    ],
+    "example_hi": "जैसे कोई एक नदी में डूबता है, तो उसे नदी और उसका पानी एक ही लगता है।",
+    "action_step_hi": "आज किसी व्यक्ति में भगवान को देखने की कोशिश करें।",
+    "example_en": "Like someone drowning in a river, feeling one with the water and the river.",
+    "action_step_en": "Today, try to see the divine in someone you meet.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि ज्ञान पाने के बाद हम सब कुछ एक में देखेंगे। आज हमारे जीवन में भी सभी लोगों और प्राणियों में एकता देखने से हमारा दृष्टिकोण बदल जाएगा।"
+  },
+  "4.36": {
+    "id": "4.36",
+    "themes": [
+      "knowledge",
+      "liberation",
+      "sin"
+    ],
+    "emotions": [
+      "guilt",
+      "hope"
+    ],
+    "life_situations": [
+      "paap se pareshan hai",
+      "galat kiye huye kaam",
+      "past mistakes",
+      "kuch bhi sudhar nahi raha"
+    ],
+    "example_hi": "कभी गलतियाँ की हों तो भी ज्ञान नौका बनाकर पापों के सागर को पार कर सकते हैं।",
+    "action_step_hi": "आज ज्ञान की ओर एक कदम बढ़िये।",
+    "example_en": "Even after making mistakes, you can cross the ocean of sins with the raft of knowledge.",
+    "action_step_en": "Take one step toward knowledge today.",
+    "context_hi": "यह श्लोक अर्जुन को दोषों से मुक्ति का रास्ता दिखाता है। आज की जीवन में भी जो भी गलतियाँ हों, ज्ञान से उन्हें पार किया जा सकता है।"
+  },
+  "4.37": {
+    "id": "4.37",
+    "themes": [
+      "knowledge",
+      "transformation"
+    ],
+    "emotions": [
+      "empowerment",
+      "clarity"
+    ],
+    "life_situations": [
+      "bad habits",
+      "addiction",
+      "negative thoughts",
+      "old patterns"
+    ],
+    "example_hi": "जैसे आग ईंधन को राख बना देती है, वैसे ज्ञान भी कर्मों को भस्म कर देता है।",
+    "action_step_hi": "आज ज्ञान की आग जलाकर एक बुरी आदत को खत्म करें।",
+    "example_en": "Just as fire turns fuel to ash, knowledge burns away all actions.",
+    "action_step_en": "Use knowledge to burn away one negative habit today.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बताते हैं कि ज्ञान कितना शक्तिशाली है। आज के जीवन में भी ज्ञान हमारी बुरी आदतों और कर्मों को नष्ट कर सकता है।"
+  },
+  "4.38": {
+    "id": "4.38",
+    "themes": [
+      "knowledge",
+      "purity",
+      "self-realization"
+    ],
+    "emotions": [
+      "inspiration",
+      "peace"
+    ],
+    "life_situations": [
+      "search for purity",
+      "spiritual journey",
+      "inner peace",
+      "self-discovery"
+    ],
+    "example_hi": "इस संसार में ज्ञान से बड़ा कोई शुद्धिकारक नहीं है।",
+    "action_step_hi": "आज अपने आत्म-ज्ञान की ओर एक कदम बढ़िये।",
+    "example_en": "There is no greater purifier in this world than knowledge.",
+    "action_step_en": "Take one step toward self-realization today.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि ज्ञान सबसे बड़ा शुद्धिकारक है। आज के जीवन में भी ज्ञान ही हमें आंतरिक शुद्धि और शांति देता है।"
+  },
+  "4.39": {
+    "id": "4.39",
+    "themes": [
+      "faith",
+      "self-control",
+      "peace"
+    ],
+    "emotions": [
+      "faith",
+      "calmness"
+    ],
+    "life_situations": [
+      "stressful life",
+      "seeking peace",
+      "lack of focus",
+      "distractions"
+    ],
+    "example_hi": "जो इंद्रियों पर विजय पाकर श्रद्धा रखता है, वह ज्ञान पाकर तुरंत शांति पाता है।",
+    "action_step_hi": "आज कम से कम एक बार मन को शांत करके ध्यान करें।",
+    "example_en": "With faith, self-control, and devotion, one gains knowledge and attains supreme peace.",
+    "action_step_en": "Practice stillness for a few minutes to find peace today.",
+    "context_hi": "श्रीकृष्ण बताते हैं कि ज्ञान कैसे पाया जाता है। आज के जीवन में भी श्रद्धा और इंद्रिय नियंत्रण हमें शांति देता है।"
+  },
+  "4.40": {
+    "id": "4.40",
+    "themes": [
+      "doubt",
+      "faith",
+      "destruction"
+    ],
+    "emotions": [
+      "fear",
+      "confusion"
+    ],
+    "life_situations": [
+      "doubt in decisions",
+      "lack of confidence",
+      "confused mind",
+      "no direction in life"
+    ],
+    "example_hi": "अज्ञानी, अविश्वासी और संशयी व्यक्ति नष्ट हो जाता है। उसे न यही लोक है, न परलोक।",
+    "action_step_hi": "आज अपने संशयों पर विजय पाने के लिए एक कदम उठाएं।",
+    "example_en": "The ignorant, faithless, and doubting person is destroyed; they find no happiness in any world.",
+    "action_step_en": "Challenge one doubt you have today with knowledge.",
+    "context_hi": "श्रीकृष्ण संशय के खतरे को बताते हैं। आज के जीवन में भी संशयी मन व्यक्ति को निरुद्ध रखता है और उसे निराश करता है।"
+  },
+  "4.41": {
+    "id": "4.41",
+    "themes": [
+      "yoga",
+      "detachment",
+      "self-realization"
+    ],
+    "emotions": [
+      "freedom",
+      "clarity"
+    ],
+    "life_situations": [
+      "bound by actions",
+      "seeking freedom",
+      "overwhelmed by duties",
+      "wanting liberation"
+    ],
+    "example_hi": "जो योग से कर्मों का त्याग कर चुका है और ज्ञान से संशय दूर कर चुका है, वह कर्मों से बंधा नहीं है।",
+    "action_step_hi": "आज अपने किसी एक कर्म को बिना फल की चिंता किए करें।",
+    "example_en": "He who has renounced actions through Yoga and dispelled doubts with knowledge is not bound by actions.",
+    "action_step_en": "Perform one action today without attachment to the outcome.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बताते हैं कि ज्ञान और योग से कर्मों से मुक्ति कैसे मिलती है। आज के जीवन में भी यही समाधान है।"
+  },
+  "4.42": {
+    "id": "4.42",
+    "themes": [
+      "knowledge",
+      "doubt",
+      "action"
+    ],
+    "emotions": [
+      "determination",
+      "courage"
+    ],
+    "life_situations": [
+      "confused in life",
+      "unable to decide",
+      "stuck in indecision",
+      "seeking clarity"
+    ],
+    "example_hi": "ज्ञान की तलवार से हृदय में बसे संशय को काटकर योग में खड़े हो जाओ।",
+    "action_step_hi": "आज अपने किसी एक संशय को ज्ञान से सुलझाने की कोशिश करें।",
+    "example_en": "With the sword of knowledge, cut the doubt born of ignorance in your heart and stand firm in Yoga.",
+    "action_step_en": "Resolve one doubt with knowledge today and take decisive action.",
+    "context_hi": "श्रीकृष्ण अर्जुन को आदेश देते हैं कि वे ज्ञान से अपने संशय को दूर करें। आज के जीवन में भी ज्ञान ही हमें संशय से मुक्त करता है।"
   }
 }

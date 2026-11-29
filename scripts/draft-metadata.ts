@@ -43,7 +43,7 @@ const draftSchema = z.object({
   id: z.string().regex(/^\d+\.\d+$/),
   themes: z.array(z.string().min(2).max(30)).min(2).max(6),
   emotions: z.array(z.string().min(2).max(30)).min(1).max(4),
-  life_situations: z.array(z.string().min(6).max(90)).min(4).max(8),
+  life_situations: z.array(z.string().min(6).max(90)).min(3).max(8),
   example_hi: z.string().min(40).max(320),
   action_step_hi: z.string().min(15).max(150),
   example_en: z.string().min(40).max(320),

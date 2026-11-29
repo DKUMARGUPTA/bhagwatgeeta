@@ -1,6 +1,702 @@
-verse_id,field,draft,status,issues
-2.14,themes,"impermanence | detachment | senses | patience",ok,
-2.14,emotions,"anxiety | desire | aversion",ok,
-2.14,life_situations,"sab kuchh badal raha hai | result ka tension hai | kya log kahenge | sukh dukh ka cycle hai | isse achha wala mil jayega | yeh temporary hai",ok,
-2.14,example_hi,"किसी नौकरी पर निर्भरता करते हुए चिंतित होना। अचानक आने वाली सफलता या असफलता से उत्साह या निराशा महसूस करना।",ok,
-2.14,action_step_hi,"आज किसी भी अनुभव को जबरदस्ती न बदलने की कोशिश करें, उसे बस देखें और इस बात का ध्यान रखें कि यह बदलता रहेगा।",ok,
+verse_id,status,themes,issues
+1.1,drafted,"duty | conflict",
+1.2,drafted,"strategy | leadership",
+1.3,drafted,"respect | acknowledgment",
+1.4,drafted,"power | capability",
+1.5,drafted,"alliance | strength in numbers",
+1.6,drafted,"legacy | family bonds",
+1.7,drafted,"duty | leadership",
+1.8,drafted,"strength | warriors",
+1.9,drafted,"sacrifice | dedication",
+1.10,drafted,"strategy | leadership",
+1.11,drafted,"strategy | unity",
+1.12,drafted,"motivation | inspiration",
+1.13,drafted,"duty | preparation | war",
+1.14,drafted,"leadership | divine presence | focus",
+1.15,drafted,"individuality | strength | destiny",
+1.16,drafted,"righteousness | legacy | family",
+1.17,drafted,"alliance | valor | support",
+1.18,drafted,"divine connection | individual purpose | collective effort",
+1.19,drafted,"conflict | consequences | sound",
+1.20,drafted,"duty | preparation | conflict",
+1.21,drafted,"awareness | conflict | dilemma",
+1.22,drafted,"awareness | conflict | dilemma",
+1.23,drafted,"conflict | relationships | duty",
+1.24,drafted,"guidance | awareness | perspective",
+1.25,drafted,"duty | family | conflict",
+1.26,drafted,"family | relationships | responsibility",
+1.27,drafted,"conflict | relationships | duty",
+1.28,drafted,"fear | doubt | overwhelm",
+1.29,drafted,"fear | physical reaction | anxiety",
+1.30,drafted,"doubt | fear | indecision",
+1.31,drafted,"duty | conflict",
+1.32,drafted,"desire | attachment",
+1.33,drafted,"attachment | sacrifice",
+1.34,drafted,"family | duty",
+1.35,drafted,"ethics | sacrifice",
+1.36,drafted,"ethics | consequences",
+1.37,drafted,"duty | family",
+1.38,drafted,"greed | wisdom",
+1.39,drafted,"wisdom | sin",
+1.40,drafted,"tradition | consequences",
+1.41,drafted,"morality | social order",
+1.42,drafted,"consequences | ancestral duty",
+1.43,drafted,"tradition | destruction",
+1.44,drafted,"consequences | afterlife",
+1.45,drafted,"greed | conflict | family",
+1.46,drafted,"self-respect | pride | duty",
+1.47,drafted,"sorrow | grief | inaction",
+2.1,drafted,"compassion | despair | dilemma",
+2.2,drafted,"cowardice | duty | fear",
+2.3,drafted,"strength | courage | determination",
+2.4,drafted,"respect | duty | loyalty",
+2.5,drafted,"consequences | ethics | sacrifice",
+2.6,drafted,"duty | confusion",
+2.7,drafted,"duty | confusion",
+2.8,drafted,"detachment | suffering",
+2.9,drafted,"duty | confusion",
+2.10,drafted,"guidance | compassion",
+2.11,drafted,"impermanence | wisdom",
+2.12,drafted,"impermanence | eternity",
+2.13,drafted,"impermanence | detachment",
+2.14,hand,"impermanence | endurance | equanimity | senses | sukh-dukh",
+2.15,drafted,"detachment | impermanence",
+2.16,drafted,"impermanence | reality",
+2.17,drafted,"imperishable | eternal",
+2.18,drafted,"duty | imperishable",
+2.19,drafted,"imperishable | ignorance",
+2.20,drafted,"eternal | imperishable",
+2.21,drafted,"duty | imperishable",
+2.22,hand,"death | soul | change | grief | rebirth",
+2.23,drafted,"imperishable | eternal",
+2.24,drafted,"imperishable | eternal",
+2.25,drafted,"impermanence | detachment",
+2.26,drafted,"impermanence | detachment",
+2.27,drafted,"impermanence | acceptance",
+2.28,drafted,"impermanence | cycle of life",
+2.29,drafted,"mystery of existence | self-knowledge",
+2.30,fallback,"karma | soul | equanimity","no valid draft"
+2.31,drafted,"duty | righteousness",
+2.32,drafted,"duty | destiny",
+2.33,drafted,"duty | consequences",
+2.34,drafted,"reputation | social_pressure",
+2.35,drafted,"social_perception | self_worth",
+2.36,drafted,"criticism | self_doubt",
+2.37,drafted,"detachment | purpose",
+2.38,drafted,"equanimity | detachment",
+2.39,drafted,"wisdom | action",
+2.40,drafted,"effort | spiritual knowledge",
+2.41,drafted,"detachment | focus",
+2.42,drafted,"attachment | superficiality",
+2.43,drafted,"desire | attachment",
+2.44,drafted,"detachment | focus",
+2.45,drafted,"detachment | inner peace",
+2.46,drafted,"wisdom | detachment",
+2.47,hand,"karma | work | results | detachment | action",
+2.48,drafted,"detachment | equanimity",
+2.49,drafted,"detachment | wisdom",
+2.50,drafted,"karma | detachment | wisdom",
+2.51,drafted,"detachment | liberation",
+2.52,drafted,"delusion | wisdom",
+2.53,drafted,"self-realization | stability",
+2.54,drafted,"self-realization | steady wisdom",
+2.55,drafted,"self-satisfaction | detachment",
+2.56,drafted,"equanimity | detachment",
+2.57,drafted,"detachment | equanimity",
+2.58,drafted,"sense control | inner peace",
+2.59,drafted,"detachment | senses | supreme",
+2.60,drafted,"self-control | senses | wisdom",
+2.61,drafted,"self-control | focus | devotion",
+2.62,hand,"anger | attachment | desire | mind | habit",
+2.63,hand,"anger | delusion | memory | decision | downfall",
+2.64,drafted,"detachment | peace | self-control",
+2.65,drafted,"peace | suffering | tranquility",
+2.66,drafted,"peace | self-knowledge | meditation",
+2.67,drafted,"mind | senses | discrimination",
+2.68,drafted,"self-control | knowledge | restraint",
+2.69,drafted,"detachment | perspective | wisdom",
+2.70,drafted,"desire | peace | contentment",
+2.71,drafted,"detachment | ego | peace",
+2.72,drafted,"liberation | enlightenment | eternal peace",
+3.1,drafted,"duty | knowledge vs action",
+3.2,drafted,"clarity | purpose | decision",
+3.3,drafted,"path | knowledge | action",
+3.4,drafted,"action | renunciation | perfection",
+3.5,drafted,"karma | duty | detachment",
+3.6,fallback,"karma | duty | discipline","no valid draft"
+3.7,fallback,"karma | duty | discipline","no valid draft"
+3.8,fallback,"karma | duty | discipline","no valid draft"
+3.9,fallback,"karma | duty | discipline","no valid draft"
+3.10,fallback,"karma | duty | discipline","no valid draft"
+3.11,fallback,"karma | duty | discipline","no valid draft"
+3.12,fallback,"karma | duty | discipline","no valid draft"
+3.13,drafted,"karma | detachment | sacrifice",
+3.14,drafted,"interconnectedness | karma | sacrifice",
+3.15,drafted,"dharma | eternal truth | sacrifice",
+3.16,drafted,"duty | self-discipline | righteousness",
+3.17,drafted,"self-contentment | inner peace | detachment",
+3.18,drafted,"detachment | self-realization | freedom",
+3.19,drafted,"detachment | selfless action | spiritual growth",
+3.20,drafted,"selfless service | leadership | duty",
+3.21,drafted,"leadership | example | karma",
+3.22,drafted,"duty | selflessness | purpose",
+3.23,drafted,"responsibility | leadership | consequence",
+3.24,drafted,"consequence | order | responsibility",
+3.25,drafted,"detachment | selflessness | wisdom",
+3.26,drafted,"guidance | wisdom | compassion",
+3.27,drafted,"ego | self | illusion",
+3.28,drafted,"understanding | detachment | nature",
+3.29,drafted,"karma | ignorance | detachment",
+3.30,drafted,"surrender | duty | detachment",
+3.31,drafted,"faith | discipline",
+3.32,drafted,"faith | discernment",
+3.33,drafted,"nature | self-awareness",
+3.34,drafted,"desire | detachment",
+3.35,hand,"duty | authenticity | comparison | career | self-worth",
+3.36,drafted,"impulse | self-control",
+3.37,drafted,"desire | anger | self-control",
+3.38,drafted,"attachment | ignorance | karma yoga",
+3.39,drafted,"desire | attachment | wisdom",
+3.40,drafted,"senses | mind | intellect | delusion",
+3.41,drafted,"self-control | discipline | conquering desire",
+3.42,drafted,"hierarchy of consciousness | self-mastery | inner conquest",
+3.43,drafted,"self-realization | conquering desire | inner strength",
+4.1,drafted,"tradition | wisdom transmission | imperishable knowledge",
+4.2,drafted,"loss of wisdom | time | tradition | rediscovery",
+4.3,fallback,"knowledge | karma | dharma","no valid draft"
+4.4,fallback,"knowledge | karma | dharma","no valid draft"
+4.5,fallback,"knowledge | karma | dharma","no valid draft"
+4.6,fallback,"knowledge | karma | dharma","no valid draft"
+4.7,hand,"hope | dharma | justice | renewal | purpose",
+4.8,fallback,"knowledge | karma | dharma","no valid draft"
+4.9,fallback,"knowledge | karma | dharma","no valid draft"
+4.10,fallback,"knowledge | karma | dharma","no valid draft"
+4.11,fallback,"knowledge | karma | dharma","no valid draft"
+4.12,fallback,"knowledge | karma | dharma","no valid draft"
+4.13,drafted,"duty | detachment",
+4.14,fallback,"knowledge | karma | dharma","no valid draft"
+4.15,drafted,"duty | tradition",
+4.16,fallback,"knowledge | karma | dharma","no valid draft"
+4.17,drafted,"knowledge | duty",
+4.18,fallback,"knowledge | karma | dharma","no valid draft"
+4.19,fallback,"knowledge | karma | dharma","no valid draft"
+4.20,drafted,"detachment | karma | contentment",
+4.21,drafted,"self-control | detachment | sin",
+4.22,drafted,"equanimity | detachment | contentment",
+4.23,drafted,"detachment | sacrifice | knowledge",
+4.24,drafted,"spirituality | sacrifice | unity",
+4.25,drafted,"spirituality | sacrifice | self-realization",
+4.26,drafted,"self-control | senses | discipline",
+4.27,drafted,"self-control | knowledge | discipline",
+4.28,drafted,"sacrifice | spiritual practices | self-discipline",
+4.29,drafted,"breath control | yoga | self-regulation",
+4.30,drafted,"discipline | diet control | sacrifice",
+4.31,drafted,"sacrifice | spiritual nourishment | eternal truth",
+4.32,drafted,"knowledge | liberation | self-realization",
+4.33,fallback,"knowledge | karma | dharma","no valid draft"
+4.34,drafted,"seeking knowledge | humility | service",
+4.35,drafted,"self-realization | unity | delusion",
+4.36,drafted,"knowledge | liberation | sin",
+4.37,drafted,"knowledge | transformation",
+4.38,drafted,"knowledge | purity | self-realization",
+4.39,drafted,"faith | self-control | peace",
+4.40,drafted,"doubt | faith | destruction",
+4.41,drafted,"yoga | detachment | self-realization",
+4.42,drafted,"knowledge | doubt | action",
+5.1,drafted,"renunciation | yoga | duty",
+5.2,fallback,"renunciation | karma | equanimity","no valid draft"
+5.3,fallback,"renunciation | karma | equanimity","no valid draft"
+5.4,fallback,"renunciation | karma | equanimity","no valid draft"
+5.5,fallback,"renunciation | karma | equanimity","no valid draft"
+5.6,fallback,"renunciation | karma | equanimity","no valid draft"
+5.7,fallback,"renunciation | karma | equanimity","no valid draft"
+5.8,fallback,"renunciation | karma | equanimity","no valid draft"
+5.9,fallback,"renunciation | karma | equanimity","no valid draft"
+5.10,fallback,"renunciation | karma | equanimity","no valid draft"
+5.11,fallback,"renunciation | karma | equanimity","no valid draft"
+5.12,fallback,"renunciation | karma | equanimity","no valid draft"
+5.13,fallback,"renunciation | karma | equanimity","no valid draft"
+5.14,fallback,"renunciation | karma | equanimity","no valid draft"
+5.15,fallback,"renunciation | karma | equanimity","no valid draft"
+5.16,fallback,"renunciation | karma | equanimity","no valid draft"
+5.17,fallback,"renunciation | karma | equanimity","no valid draft"
+5.18,fallback,"renunciation | karma | equanimity","no valid draft"
+5.19,fallback,"renunciation | karma | equanimity","no valid draft"
+5.20,fallback,"renunciation | karma | equanimity","no valid draft"
+5.21,fallback,"renunciation | karma | equanimity","no valid draft"
+5.22,fallback,"renunciation | karma | equanimity","no valid draft"
+5.23,fallback,"renunciation | karma | equanimity","no valid draft"
+5.24,fallback,"renunciation | karma | equanimity","no valid draft"
+5.25,fallback,"renunciation | karma | equanimity","no valid draft"
+5.26,fallback,"renunciation | karma | equanimity","no valid draft"
+5.27,fallback,"renunciation | karma | equanimity","no valid draft"
+5.28,fallback,"renunciation | karma | equanimity","no valid draft"
+5.29,fallback,"renunciation | karma | equanimity","no valid draft"
+6.1,fallback,"meditation | mind | discipline","no valid draft"
+6.2,fallback,"meditation | mind | discipline","no valid draft"
+6.3,fallback,"meditation | mind | discipline","no valid draft"
+6.4,fallback,"meditation | mind | discipline","no valid draft"
+6.5,hand,"self-discipline | mind | self-talk | discipline | growth",
+6.6,fallback,"meditation | mind | discipline","no valid draft"
+6.7,fallback,"meditation | mind | discipline","no valid draft"
+6.8,fallback,"meditation | mind | discipline","no valid draft"
+6.9,fallback,"meditation | mind | discipline","no valid draft"
+6.10,fallback,"meditation | mind | discipline","no valid draft"
+6.11,fallback,"meditation | mind | discipline","no valid draft"
+6.12,fallback,"meditation | mind | discipline","no valid draft"
+6.13,fallback,"meditation | mind | discipline","no valid draft"
+6.14,fallback,"meditation | mind | discipline","no valid draft"
+6.15,fallback,"meditation | mind | discipline","no valid draft"
+6.16,fallback,"meditation | mind | discipline","no valid draft"
+6.17,fallback,"meditation | mind | discipline","no valid draft"
+6.18,fallback,"meditation | mind | discipline","no valid draft"
+6.19,fallback,"meditation | mind | discipline","no valid draft"
+6.20,fallback,"meditation | mind | discipline","no valid draft"
+6.21,fallback,"meditation | mind | discipline","no valid draft"
+6.22,fallback,"meditation | mind | discipline","no valid draft"
+6.23,fallback,"meditation | mind | discipline","no valid draft"
+6.24,fallback,"meditation | mind | discipline","no valid draft"
+6.25,fallback,"meditation | mind | discipline","no valid draft"
+6.26,fallback,"meditation | mind | discipline","no valid draft"
+6.27,fallback,"meditation | mind | discipline","no valid draft"
+6.28,fallback,"meditation | mind | discipline","no valid draft"
+6.29,fallback,"meditation | mind | discipline","no valid draft"
+6.30,fallback,"meditation | mind | discipline","no valid draft"
+6.31,fallback,"meditation | mind | discipline","no valid draft"
+6.32,fallback,"meditation | mind | discipline","no valid draft"
+6.33,fallback,"meditation | mind | discipline","no valid draft"
+6.34,fallback,"meditation | mind | discipline","no valid draft"
+6.35,hand,"focus | mind | practice | meditation | discipline",
+6.36,fallback,"meditation | mind | discipline","no valid draft"
+6.37,fallback,"meditation | mind | discipline","no valid draft"
+6.38,fallback,"meditation | mind | discipline","no valid draft"
+6.39,fallback,"meditation | mind | discipline","no valid draft"
+6.40,fallback,"meditation | mind | discipline","no valid draft"
+6.41,fallback,"meditation | mind | discipline","no valid draft"
+6.42,fallback,"meditation | mind | discipline","no valid draft"
+6.43,fallback,"meditation | mind | discipline","no valid draft"
+6.44,fallback,"meditation | mind | discipline","no valid draft"
+6.45,fallback,"meditation | mind | discipline","no valid draft"
+6.46,fallback,"meditation | mind | discipline","no valid draft"
+6.47,fallback,"meditation | mind | discipline","no valid draft"
+7.1,fallback,"knowledge | devotion | maya","no valid draft"
+7.2,fallback,"knowledge | devotion | maya","no valid draft"
+7.3,fallback,"knowledge | devotion | maya","no valid draft"
+7.4,fallback,"knowledge | devotion | maya","no valid draft"
+7.5,fallback,"knowledge | devotion | maya","no valid draft"
+7.6,fallback,"knowledge | devotion | maya","no valid draft"
+7.7,fallback,"knowledge | devotion | maya","no valid draft"
+7.8,fallback,"knowledge | devotion | maya","no valid draft"
+7.9,fallback,"knowledge | devotion | maya","no valid draft"
+7.10,fallback,"knowledge | devotion | maya","no valid draft"
+7.11,fallback,"knowledge | devotion | maya","no valid draft"
+7.12,fallback,"knowledge | devotion | maya","no valid draft"
+7.13,fallback,"knowledge | devotion | maya","no valid draft"
+7.14,fallback,"knowledge | devotion | maya","no valid draft"
+7.15,fallback,"knowledge | devotion | maya","no valid draft"
+7.16,fallback,"knowledge | devotion | maya","no valid draft"
+7.17,fallback,"knowledge | devotion | maya","no valid draft"
+7.18,fallback,"knowledge | devotion | maya","no valid draft"
+7.19,fallback,"knowledge | devotion | maya","no valid draft"
+7.20,fallback,"knowledge | devotion | maya","no valid draft"
+7.21,fallback,"knowledge | devotion | maya","no valid draft"
+7.22,fallback,"knowledge | devotion | maya","no valid draft"
+7.23,fallback,"knowledge | devotion | maya","no valid draft"
+7.24,fallback,"knowledge | devotion | maya","no valid draft"
+7.25,fallback,"knowledge | devotion | maya","no valid draft"
+7.26,fallback,"knowledge | devotion | maya","no valid draft"
+7.27,fallback,"knowledge | devotion | maya","no valid draft"
+7.28,fallback,"knowledge | devotion | maya","no valid draft"
+7.29,fallback,"knowledge | devotion | maya","no valid draft"
+7.30,fallback,"knowledge | devotion | maya","no valid draft"
+8.1,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.2,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.3,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.4,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.5,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.6,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.7,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.8,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.9,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.10,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.11,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.12,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.13,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.14,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.15,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.16,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.17,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.18,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.19,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.20,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.21,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.22,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.23,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.24,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.25,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.26,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.27,fallback,"devotion | remembrance | impermanence","no valid draft"
+8.28,fallback,"devotion | remembrance | impermanence","no valid draft"
+9.1,fallback,"devotion | grace | equality","no valid draft"
+9.2,fallback,"devotion | grace | equality","no valid draft"
+9.3,fallback,"devotion | grace | equality","no valid draft"
+9.4,fallback,"devotion | grace | equality","no valid draft"
+9.5,fallback,"devotion | grace | equality","no valid draft"
+9.6,fallback,"devotion | grace | equality","no valid draft"
+9.7,fallback,"devotion | grace | equality","no valid draft"
+9.8,fallback,"devotion | grace | equality","no valid draft"
+9.9,fallback,"devotion | grace | equality","no valid draft"
+9.10,fallback,"devotion | grace | equality","no valid draft"
+9.11,fallback,"devotion | grace | equality","no valid draft"
+9.12,fallback,"devotion | grace | equality","no valid draft"
+9.13,fallback,"devotion | grace | equality","no valid draft"
+9.14,fallback,"devotion | grace | equality","no valid draft"
+9.15,fallback,"devotion | grace | equality","no valid draft"
+9.16,fallback,"devotion | grace | equality","no valid draft"
+9.17,fallback,"devotion | grace | equality","no valid draft"
+9.18,fallback,"devotion | grace | equality","no valid draft"
+9.19,fallback,"devotion | grace | equality","no valid draft"
+9.20,fallback,"devotion | grace | equality","no valid draft"
+9.21,fallback,"devotion | grace | equality","no valid draft"
+9.22,hand,"faith | surrender | provision | worry | devotion",
+9.23,fallback,"devotion | grace | equality","no valid draft"
+9.24,fallback,"devotion | grace | equality","no valid draft"
+9.25,fallback,"devotion | grace | equality","no valid draft"
+9.26,fallback,"devotion | grace | equality","no valid draft"
+9.27,fallback,"devotion | grace | equality","no valid draft"
+9.28,fallback,"devotion | grace | equality","no valid draft"
+9.29,fallback,"devotion | grace | equality","no valid draft"
+9.30,fallback,"devotion | grace | equality","no valid draft"
+9.31,fallback,"devotion | grace | equality","no valid draft"
+9.32,fallback,"devotion | grace | equality","no valid draft"
+9.33,fallback,"devotion | grace | equality","no valid draft"
+9.34,fallback,"devotion | grace | equality","no valid draft"
+10.1,fallback,"glory | devotion | gratitude","no valid draft"
+10.2,fallback,"glory | devotion | gratitude","no valid draft"
+10.3,fallback,"glory | devotion | gratitude","no valid draft"
+10.4,fallback,"glory | devotion | gratitude","no valid draft"
+10.5,fallback,"glory | devotion | gratitude","no valid draft"
+10.6,fallback,"glory | devotion | gratitude","no valid draft"
+10.7,fallback,"glory | devotion | gratitude","no valid draft"
+10.8,fallback,"glory | devotion | gratitude","no valid draft"
+10.9,fallback,"glory | devotion | gratitude","no valid draft"
+10.10,fallback,"glory | devotion | gratitude","no valid draft"
+10.11,fallback,"glory | devotion | gratitude","no valid draft"
+10.12,fallback,"glory | devotion | gratitude","no valid draft"
+10.13,fallback,"glory | devotion | gratitude","no valid draft"
+10.14,fallback,"glory | devotion | gratitude","no valid draft"
+10.15,fallback,"glory | devotion | gratitude","no valid draft"
+10.16,fallback,"glory | devotion | gratitude","no valid draft"
+10.17,fallback,"glory | devotion | gratitude","no valid draft"
+10.18,fallback,"glory | devotion | gratitude","no valid draft"
+10.19,fallback,"glory | devotion | gratitude","no valid draft"
+10.20,fallback,"glory | devotion | gratitude","no valid draft"
+10.21,fallback,"glory | devotion | gratitude","no valid draft"
+10.22,fallback,"glory | devotion | gratitude","no valid draft"
+10.23,fallback,"glory | devotion | gratitude","no valid draft"
+10.24,fallback,"glory | devotion | gratitude","no valid draft"
+10.25,fallback,"glory | devotion | gratitude","no valid draft"
+10.26,fallback,"glory | devotion | gratitude","no valid draft"
+10.27,fallback,"glory | devotion | gratitude","no valid draft"
+10.28,fallback,"glory | devotion | gratitude","no valid draft"
+10.29,fallback,"glory | devotion | gratitude","no valid draft"
+10.30,fallback,"glory | devotion | gratitude","no valid draft"
+10.31,fallback,"glory | devotion | gratitude","no valid draft"
+10.32,fallback,"glory | devotion | gratitude","no valid draft"
+10.33,fallback,"glory | devotion | gratitude","no valid draft"
+10.34,fallback,"glory | devotion | gratitude","no valid draft"
+10.35,fallback,"glory | devotion | gratitude","no valid draft"
+10.36,fallback,"glory | devotion | gratitude","no valid draft"
+10.37,fallback,"glory | devotion | gratitude","no valid draft"
+10.38,fallback,"glory | devotion | gratitude","no valid draft"
+10.39,fallback,"glory | devotion | gratitude","no valid draft"
+10.40,fallback,"glory | devotion | gratitude","no valid draft"
+10.41,fallback,"glory | devotion | gratitude","no valid draft"
+10.42,fallback,"glory | devotion | gratitude","no valid draft"
+11.1,fallback,"vision | time | surrender","no valid draft"
+11.2,fallback,"vision | time | surrender","no valid draft"
+11.3,fallback,"vision | time | surrender","no valid draft"
+11.4,fallback,"vision | time | surrender","no valid draft"
+11.5,fallback,"vision | time | surrender","no valid draft"
+11.6,fallback,"vision | time | surrender","no valid draft"
+11.7,fallback,"vision | time | surrender","no valid draft"
+11.8,fallback,"vision | time | surrender","no valid draft"
+11.9,fallback,"vision | time | surrender","no valid draft"
+11.10,fallback,"vision | time | surrender","no valid draft"
+11.11,fallback,"vision | time | surrender","no valid draft"
+11.12,fallback,"vision | time | surrender","no valid draft"
+11.13,fallback,"vision | time | surrender","no valid draft"
+11.14,fallback,"vision | time | surrender","no valid draft"
+11.15,fallback,"vision | time | surrender","no valid draft"
+11.16,fallback,"vision | time | surrender","no valid draft"
+11.17,fallback,"vision | time | surrender","no valid draft"
+11.18,fallback,"vision | time | surrender","no valid draft"
+11.19,fallback,"vision | time | surrender","no valid draft"
+11.20,fallback,"vision | time | surrender","no valid draft"
+11.21,fallback,"vision | time | surrender","no valid draft"
+11.22,fallback,"vision | time | surrender","no valid draft"
+11.23,fallback,"vision | time | surrender","no valid draft"
+11.24,fallback,"vision | time | surrender","no valid draft"
+11.25,fallback,"vision | time | surrender","no valid draft"
+11.26,fallback,"vision | time | surrender","no valid draft"
+11.27,fallback,"vision | time | surrender","no valid draft"
+11.28,fallback,"vision | time | surrender","no valid draft"
+11.29,fallback,"vision | time | surrender","no valid draft"
+11.30,fallback,"vision | time | surrender","no valid draft"
+11.31,fallback,"vision | time | surrender","no valid draft"
+11.32,hand,"time | mortality | destiny | courage | surrender",
+11.33,fallback,"vision | time | surrender","no valid draft"
+11.34,fallback,"vision | time | surrender","no valid draft"
+11.35,fallback,"vision | time | surrender","no valid draft"
+11.36,fallback,"vision | time | surrender","no valid draft"
+11.37,fallback,"vision | time | surrender","no valid draft"
+11.38,fallback,"vision | time | surrender","no valid draft"
+11.39,fallback,"vision | time | surrender","no valid draft"
+11.40,fallback,"vision | time | surrender","no valid draft"
+11.41,fallback,"vision | time | surrender","no valid draft"
+11.42,fallback,"vision | time | surrender","no valid draft"
+11.43,fallback,"vision | time | surrender","no valid draft"
+11.44,fallback,"vision | time | surrender","no valid draft"
+11.45,fallback,"vision | time | surrender","no valid draft"
+11.46,fallback,"vision | time | surrender","no valid draft"
+11.47,fallback,"vision | time | surrender","no valid draft"
+11.48,fallback,"vision | time | surrender","no valid draft"
+11.49,fallback,"vision | time | surrender","no valid draft"
+11.50,fallback,"vision | time | surrender","no valid draft"
+11.51,fallback,"vision | time | surrender","no valid draft"
+11.52,fallback,"vision | time | surrender","no valid draft"
+11.53,fallback,"vision | time | surrender","no valid draft"
+11.54,fallback,"vision | time | surrender","no valid draft"
+11.55,fallback,"vision | time | surrender","no valid draft"
+12.1,fallback,"devotion | qualities | practice","no valid draft"
+12.2,fallback,"devotion | qualities | practice","no valid draft"
+12.3,fallback,"devotion | qualities | practice","no valid draft"
+12.4,fallback,"devotion | qualities | practice","no valid draft"
+12.5,fallback,"devotion | qualities | practice","no valid draft"
+12.6,fallback,"devotion | qualities | practice","no valid draft"
+12.7,fallback,"devotion | qualities | practice","no valid draft"
+12.8,fallback,"devotion | qualities | practice","no valid draft"
+12.9,fallback,"devotion | qualities | practice","no valid draft"
+12.10,fallback,"devotion | qualities | practice","no valid draft"
+12.11,fallback,"devotion | qualities | practice","no valid draft"
+12.12,fallback,"devotion | qualities | practice","no valid draft"
+12.13,fallback,"devotion | qualities | practice","no valid draft"
+12.14,fallback,"devotion | qualities | practice","no valid draft"
+12.15,fallback,"devotion | qualities | practice","no valid draft"
+12.16,fallback,"devotion | qualities | practice","no valid draft"
+12.17,fallback,"devotion | qualities | practice","no valid draft"
+12.18,fallback,"devotion | qualities | practice","no valid draft"
+12.19,fallback,"devotion | qualities | practice","no valid draft"
+12.20,fallback,"devotion | qualities | practice","no valid draft"
+13.1,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.2,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.3,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.4,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.5,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.6,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.7,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.8,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.9,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.10,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.11,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.12,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.13,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.14,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.15,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.16,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.17,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.18,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.19,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.20,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.21,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.22,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.23,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.24,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.25,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.26,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.27,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.28,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.29,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.30,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.31,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.32,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.33,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.34,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+13.35,fallback,"self-knowledge | detachment | wisdom","no valid draft"
+14.1,fallback,"qualities | detachment | transcendence","no valid draft"
+14.2,fallback,"qualities | detachment | transcendence","no valid draft"
+14.3,fallback,"qualities | detachment | transcendence","no valid draft"
+14.4,fallback,"qualities | detachment | transcendence","no valid draft"
+14.5,fallback,"qualities | detachment | transcendence","no valid draft"
+14.6,fallback,"qualities | detachment | transcendence","no valid draft"
+14.7,fallback,"qualities | detachment | transcendence","no valid draft"
+14.8,fallback,"qualities | detachment | transcendence","no valid draft"
+14.9,fallback,"qualities | detachment | transcendence","no valid draft"
+14.10,fallback,"qualities | detachment | transcendence","no valid draft"
+14.11,fallback,"qualities | detachment | transcendence","no valid draft"
+14.12,fallback,"qualities | detachment | transcendence","no valid draft"
+14.13,fallback,"qualities | detachment | transcendence","no valid draft"
+14.14,fallback,"qualities | detachment | transcendence","no valid draft"
+14.15,fallback,"qualities | detachment | transcendence","no valid draft"
+14.16,fallback,"qualities | detachment | transcendence","no valid draft"
+14.17,fallback,"qualities | detachment | transcendence","no valid draft"
+14.18,fallback,"qualities | detachment | transcendence","no valid draft"
+14.19,fallback,"qualities | detachment | transcendence","no valid draft"
+14.20,fallback,"qualities | detachment | transcendence","no valid draft"
+14.21,fallback,"qualities | detachment | transcendence","no valid draft"
+14.22,fallback,"qualities | detachment | transcendence","no valid draft"
+14.23,fallback,"qualities | detachment | transcendence","no valid draft"
+14.24,fallback,"qualities | detachment | transcendence","no valid draft"
+14.25,fallback,"qualities | detachment | transcendence","no valid draft"
+14.26,fallback,"qualities | detachment | transcendence","no valid draft"
+14.27,fallback,"qualities | detachment | transcendence","no valid draft"
+15.1,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.2,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.3,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.4,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.5,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.6,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.7,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.8,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.9,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.10,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.11,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.12,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.13,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.14,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.15,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.16,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.17,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.18,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.19,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+15.20,fallback,"ultimate-reality | detachment | wisdom","no valid draft"
+16.1,fallback,"virtues | anger | ego","no valid draft"
+16.2,fallback,"virtues | anger | ego","no valid draft"
+16.3,fallback,"virtues | anger | ego","no valid draft"
+16.4,fallback,"virtues | anger | ego","no valid draft"
+16.5,fallback,"virtues | anger | ego","no valid draft"
+16.6,fallback,"virtues | anger | ego","no valid draft"
+16.7,fallback,"virtues | anger | ego","no valid draft"
+16.8,fallback,"virtues | anger | ego","no valid draft"
+16.9,fallback,"virtues | anger | ego","no valid draft"
+16.10,fallback,"virtues | anger | ego","no valid draft"
+16.11,fallback,"virtues | anger | ego","no valid draft"
+16.12,fallback,"virtues | anger | ego","no valid draft"
+16.13,fallback,"virtues | anger | ego","no valid draft"
+16.14,fallback,"virtues | anger | ego","no valid draft"
+16.15,fallback,"virtues | anger | ego","no valid draft"
+16.16,fallback,"virtues | anger | ego","no valid draft"
+16.17,fallback,"virtues | anger | ego","no valid draft"
+16.18,fallback,"virtues | anger | ego","no valid draft"
+16.19,fallback,"virtues | anger | ego","no valid draft"
+16.20,fallback,"virtues | anger | ego","no valid draft"
+16.21,fallback,"virtues | anger | ego","no valid draft"
+16.22,fallback,"virtues | anger | ego","no valid draft"
+16.23,fallback,"virtues | anger | ego","no valid draft"
+16.24,fallback,"virtues | anger | ego","no valid draft"
+17.1,fallback,"faith | discipline | purity","no valid draft"
+17.2,fallback,"faith | discipline | purity","no valid draft"
+17.3,fallback,"faith | discipline | purity","no valid draft"
+17.4,fallback,"faith | discipline | purity","no valid draft"
+17.5,fallback,"faith | discipline | purity","no valid draft"
+17.6,fallback,"faith | discipline | purity","no valid draft"
+17.7,fallback,"faith | discipline | purity","no valid draft"
+17.8,fallback,"faith | discipline | purity","no valid draft"
+17.9,fallback,"faith | discipline | purity","no valid draft"
+17.10,fallback,"faith | discipline | purity","no valid draft"
+17.11,fallback,"faith | discipline | purity","no valid draft"
+17.12,fallback,"faith | discipline | purity","no valid draft"
+17.13,fallback,"faith | discipline | purity","no valid draft"
+17.14,fallback,"faith | discipline | purity","no valid draft"
+17.15,fallback,"faith | discipline | purity","no valid draft"
+17.16,fallback,"faith | discipline | purity","no valid draft"
+17.17,fallback,"faith | discipline | purity","no valid draft"
+17.18,fallback,"faith | discipline | purity","no valid draft"
+17.19,fallback,"faith | discipline | purity","no valid draft"
+17.20,fallback,"faith | discipline | purity","no valid draft"
+17.21,fallback,"faith | discipline | purity","no valid draft"
+17.22,fallback,"faith | discipline | purity","no valid draft"
+17.23,fallback,"faith | discipline | purity","no valid draft"
+17.24,fallback,"faith | discipline | purity","no valid draft"
+17.25,fallback,"faith | discipline | purity","no valid draft"
+17.26,fallback,"faith | discipline | purity","no valid draft"
+17.27,fallback,"faith | discipline | purity","no valid draft"
+17.28,fallback,"faith | discipline | purity","no valid draft"
+18.1,fallback,"duty | surrender | freedom","no valid draft"
+18.2,fallback,"duty | surrender | freedom","no valid draft"
+18.3,fallback,"duty | surrender | freedom","no valid draft"
+18.4,fallback,"duty | surrender | freedom","no valid draft"
+18.5,fallback,"duty | surrender | freedom","no valid draft"
+18.6,fallback,"duty | surrender | freedom","no valid draft"
+18.7,fallback,"duty | surrender | freedom","no valid draft"
+18.8,fallback,"duty | surrender | freedom","no valid draft"
+18.9,fallback,"duty | surrender | freedom","no valid draft"
+18.10,fallback,"duty | surrender | freedom","no valid draft"
+18.11,fallback,"duty | surrender | freedom","no valid draft"
+18.12,fallback,"duty | surrender | freedom","no valid draft"
+18.13,fallback,"duty | surrender | freedom","no valid draft"
+18.14,fallback,"duty | surrender | freedom","no valid draft"
+18.15,fallback,"duty | surrender | freedom","no valid draft"
+18.16,fallback,"duty | surrender | freedom","no valid draft"
+18.17,fallback,"duty | surrender | freedom","no valid draft"
+18.18,fallback,"duty | surrender | freedom","no valid draft"
+18.19,fallback,"duty | surrender | freedom","no valid draft"
+18.20,fallback,"duty | surrender | freedom","no valid draft"
+18.21,fallback,"duty | surrender | freedom","no valid draft"
+18.22,fallback,"duty | surrender | freedom","no valid draft"
+18.23,fallback,"duty | surrender | freedom","no valid draft"
+18.24,fallback,"duty | surrender | freedom","no valid draft"
+18.25,fallback,"duty | surrender | freedom","no valid draft"
+18.26,fallback,"duty | surrender | freedom","no valid draft"
+18.27,fallback,"duty | surrender | freedom","no valid draft"
+18.28,fallback,"duty | surrender | freedom","no valid draft"
+18.29,fallback,"duty | surrender | freedom","no valid draft"
+18.30,fallback,"duty | surrender | freedom","no valid draft"
+18.31,fallback,"duty | surrender | freedom","no valid draft"
+18.32,fallback,"duty | surrender | freedom","no valid draft"
+18.33,fallback,"duty | surrender | freedom","no valid draft"
+18.34,fallback,"duty | surrender | freedom","no valid draft"
+18.35,fallback,"duty | surrender | freedom","no valid draft"
+18.36,fallback,"duty | surrender | freedom","no valid draft"
+18.37,fallback,"duty | surrender | freedom","no valid draft"
+18.38,fallback,"duty | surrender | freedom","no valid draft"
+18.39,fallback,"duty | surrender | freedom","no valid draft"
+18.40,fallback,"duty | surrender | freedom","no valid draft"
+18.41,fallback,"duty | surrender | freedom","no valid draft"
+18.42,fallback,"duty | surrender | freedom","no valid draft"
+18.43,fallback,"duty | surrender | freedom","no valid draft"
+18.44,fallback,"duty | surrender | freedom","no valid draft"
+18.45,fallback,"duty | surrender | freedom","no valid draft"
+18.46,fallback,"duty | surrender | freedom","no valid draft"
+18.47,fallback,"duty | surrender | freedom","no valid draft"
+18.48,fallback,"duty | surrender | freedom","no valid draft"
+18.49,fallback,"duty | surrender | freedom","no valid draft"
+18.50,fallback,"duty | surrender | freedom","no valid draft"
+18.51,fallback,"duty | surrender | freedom","no valid draft"
+18.52,fallback,"duty | surrender | freedom","no valid draft"
+18.53,fallback,"duty | surrender | freedom","no valid draft"
+18.54,fallback,"duty | surrender | freedom","no valid draft"
+18.55,fallback,"duty | surrender | freedom","no valid draft"
+18.56,fallback,"duty | surrender | freedom","no valid draft"
+18.57,fallback,"duty | surrender | freedom","no valid draft"
+18.58,fallback,"duty | surrender | freedom","no valid draft"
+18.59,fallback,"duty | surrender | freedom","no valid draft"
+18.60,fallback,"duty | surrender | freedom","no valid draft"
+18.61,fallback,"duty | surrender | freedom","no valid draft"
+18.62,fallback,"duty | surrender | freedom","no valid draft"
+18.63,fallback,"duty | surrender | freedom","no valid draft"
+18.64,fallback,"duty | surrender | freedom","no valid draft"
+18.65,fallback,"duty | surrender | freedom","no valid draft"
+18.66,hand,"surrender | relief | forgiveness | burden | letting-go",
+18.67,fallback,"duty | surrender | freedom","no valid draft"
+18.68,fallback,"duty | surrender | freedom","no valid draft"
+18.69,fallback,"duty | surrender | freedom","no valid draft"
+18.70,fallback,"duty | surrender | freedom","no valid draft"
+18.71,fallback,"duty | surrender | freedom","no valid draft"
+18.72,fallback,"duty | surrender | freedom","no valid draft"
+18.73,fallback,"duty | surrender | freedom","no valid draft"
+18.74,fallback,"duty | surrender | freedom","no valid draft"
+18.75,fallback,"duty | surrender | freedom","no valid draft"
+18.76,fallback,"duty | surrender | freedom","no valid draft"
+18.77,fallback,"duty | surrender | freedom","no valid draft"
+18.78,fallback,"duty | surrender | freedom","no valid draft"

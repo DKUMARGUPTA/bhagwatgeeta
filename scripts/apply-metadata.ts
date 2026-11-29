@@ -143,7 +143,7 @@ async function main() {
         verse.action_step_hi = fb.action_step_hi;
         verse.example_en = fb.example_en;
         verse.action_step_en = fb.action_step_en;
-        verse.context = fb.context_hi;
+        verse.context = fb.context;
         stats.fallback += 1;
         rows.push(`${verse.id},fallback,"${fb.themes.join(" | ")}","no valid draft"`);
       }
@@ -152,9 +152,11 @@ async function main() {
     chapters.push({ file, data });
   }
 
-  // pass 2: compute related
+  // pass 2: compute related (hand-authored lists are preserved)
   for (const { data } of chapters) {
     for (const verse of data.verses) {
+      const existingRelated = Array.isArray(verse.related) ? (verse.related as string[]) : [];
+      if (existingRelated.length > 0) continue;
       const computed = computeRelated(
         { id: verse.id, chapter: verse.chapter, verse: verse.verse, themes: verse.themes, emotions: verse.emotions },
         allVerses

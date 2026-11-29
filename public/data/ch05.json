@@ -1,0 +1,2735 @@
+{
+  "chapter": 5,
+  "title_hi": "कर्म संन्यास योग",
+  "title_en": "Karma Sannyasa Yoga",
+  "total_verses": 29,
+  "summary_hi": "श्रीकृष्ण स्पष्ट करते हैं कि असंग के साथ कर्म करता हुआ व्यक्ति संन्यासी जैसा ही शुद्ध रहता है।",
+  "verses": [
+    {
+      "id": "5.1",
+      "chapter": 5,
+      "verse": 1,
+      "speaker": "अर्जुन",
+      "sanskrit": "अर्जुन उवाच\nसंन्यासं कर्मणां कृष्ण पुनर्योगं च शंससि।\nयच्छ्रेय एतयोरेकं तन्मे ब्रूहि सुनिश्िचतम्\n॥१॥",
+      "translit": "arjuna uvācha\nsannyāsaṁ karmaṇāṁ kṛiṣhṇa punar yogaṁ cha śhansasi\nyach chhreya etayor ekaṁ tan me brūhi su-niśhchitam",
+      "words": [
+        {
+          "w": "arjunaḥ uvācha",
+          "m": "Arjun said"
+        },
+        {
+          "w": "sanyāsam",
+          "m": "renunciation"
+        },
+        {
+          "w": "karmaṇām",
+          "m": "of actions"
+        },
+        {
+          "w": "kṛiṣhṇa",
+          "m": "Shree Krishna"
+        },
+        {
+          "w": "punaḥ",
+          "m": "again"
+        },
+        {
+          "w": "yogam",
+          "m": "about karm yog"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "śhansasi",
+          "m": "you praise"
+        },
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "śhreyaḥ",
+          "m": "more beneficial"
+        },
+        {
+          "w": "etayoḥ",
+          "m": "of the two"
+        },
+        {
+          "w": "ekam",
+          "m": "one"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "me",
+          "m": "unto me"
+        },
+        {
+          "w": "brūhi",
+          "m": "please tell"
+        },
+        {
+          "w": "su-niśhchitam",
+          "m": "conclusively"
+        }
+      ],
+      "hindi": "अर्जुन बोले -- हे कृष्ण ! आप कर्मोंका स्वरूपसे त्याग करनेकी और फिर कर्मयोगकी प्रशंसा करते हैं। अतः इन दोनों साधनोंमें जो एक निश्चितरूपसे कल्याणकारक हो, उसको मेरे लिये कहिये।",
+      "english": "Arjuna said, \"O Krishna, you praise renunciation of actions and also yoga. Please tell me conclusively which is better of the two.\"",
+      "context": "अर्जुन श्रीकृष्ण से पूछता है कि कर्मों का त्याग बेहतर है या कर्मयोग। आज के जीवन में भी लोग अक्सर यही भ्रम में रहते हैं कि क्या करें।",
+      "themes": [
+        "renunciation",
+        "yoga",
+        "duty"
+      ],
+      "emotions": [
+        "confusion",
+        "curiosity"
+      ],
+      "life_situations": [
+        "confused between action and renunciation",
+        "what is right path",
+        "dharma vs sannyas",
+        "life purpose"
+      ],
+      "example_hi": "अर्जुन जैसा सोचता है कि त्याग करना बेहतर है या कर्म करना बेहतर है।",
+      "action_step_hi": "आज अपने जीवन के लिए कर्म करने और त्याग करने के बीच से एक मार्ग चुनें।",
+      "example_en": "Arjuna is confused between renunciation of actions and performing actions through Yoga.",
+      "action_step_en": "Choose one action today that aligns with your purpose.",
+      "related": [
+        "5.2",
+        "1.1",
+        "1.7"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.2",
+      "chapter": 5,
+      "verse": 2,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "श्री भगवानुवाच\nसंन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ।\nतयोस्तु कर्मसंन्यासात्कर्मयोगो विशिष्यते\n॥२॥",
+      "translit": "śhrī bhagavān uvācha\nsannyāsaḥ karma-yogaśh cha niḥśhreyasa-karāvubhau\ntayos tu karma-sannyāsāt karma-yogo viśhiṣhyate",
+      "words": [
+        {
+          "w": "śhrī-bhagavān uvācha",
+          "m": "the Supreme Lord said"
+        },
+        {
+          "w": "sanyāsaḥ",
+          "m": "renunciation"
+        },
+        {
+          "w": "karma-yogaḥ",
+          "m": "working in devotion"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "niḥśhreyasa-karau",
+          "m": "lead to the supreme goal"
+        },
+        {
+          "w": "ubhau",
+          "m": "both"
+        },
+        {
+          "w": "tayoḥ",
+          "m": "of the two"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "karma-sanyāsāt",
+          "m": "renunciation of actions"
+        },
+        {
+          "w": "karma-yogaḥ",
+          "m": "working in devotion"
+        },
+        {
+          "w": "viśhiṣhyate",
+          "m": "is superior"
+        }
+      ],
+      "hindi": "श्रीभगवान् बोले -- संन्यास (सांख्ययोग) और कर्मयोग दोनों ही कल्याण करनेवाले हैं। परन्तु उन दोनोंमें भी कर्मसंन्यास- (सांख्ययोग-) से कर्मयोग श्रेष्ठ है।",
+      "english": "The Blessed Lord said, \"Renunciation and the Yoga of action both lead to the highest bliss; but of the two, the Yoga of action is superior to the renunciation of action.\"",
+      "context": "यह श्लोक अध्याय 5 (2) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.3",
+        "5.4",
+        "5.5"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.3",
+      "chapter": 5,
+      "verse": 3,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "ज्ञेयः स नित्यसंन्यासी यो न द्वेष्टि न काङ्क्षति।\nनिर्द्वन्द्वो हि महाबाहो सुखं बन्धात्प्रमुच्यते\n॥३॥",
+      "translit": "jñeyaḥ sa nitya-sannyāsī yo na dveṣhṭi na kāṅkṣhati\nnirdvandvo hi mahā-bāho sukhaṁ bandhāt pramuchyate",
+      "words": [
+        {
+          "w": "jñeyaḥ",
+          "m": "should be considered"
+        },
+        {
+          "w": "saḥ",
+          "m": "that person"
+        },
+        {
+          "w": "nitya",
+          "m": "always"
+        },
+        {
+          "w": "sanyāsī",
+          "m": "practising renunciation"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "dveṣhṭi",
+          "m": "hate"
+        },
+        {
+          "w": "na",
+          "m": "nor"
+        },
+        {
+          "w": "kāṅkṣhati",
+          "m": "desire"
+        },
+        {
+          "w": "nirdvandvaḥ",
+          "m": "free from all dualities"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "mahā-bāho",
+          "m": "mighty-armed one"
+        },
+        {
+          "w": "sukham",
+          "m": "easily"
+        },
+        {
+          "w": "bandhāt",
+          "m": "from bondage"
+        },
+        {
+          "w": "pramuchyate",
+          "m": "is liberated"
+        }
+      ],
+      "hindi": "हे महाबाहो ! जो मनुष्य न किसीसे द्वेष करता है और न किसीकी आकाङ्क्षा करता है; वह (कर्मयोगी) सदा संन्यासी समझनेयोग्य है; क्योंकि द्वन्द्वोंसे रहित मनुष्य सुखपूर्वक संसार-बन्धनसे मुक्त हो जाता है।",
+      "english": "He should be known as a perpetual Sannyasi who neither hates nor desires; for, free from the pairs of opposites, O mighty-armed Arjuna, he is easily freed from bondage.",
+      "context": "यह श्लोक अध्याय 5 (3) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.2",
+        "5.4",
+        "5.5"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.4",
+      "chapter": 5,
+      "verse": 4,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सांख्ययोगौ पृथग्बालाः प्रवदन्ति न पण्डिताः।\nएकमप्यास्थितः सम्यगुभयोर्विन्दते फलम्\n॥४॥",
+      "translit": "sānkhya-yogau pṛithag bālāḥ pravadanti na paṇḍitāḥ\nekamapyāsthitaḥ samyag ubhayor vindate phalam",
+      "words": [
+        {
+          "w": "sānkhya",
+          "m": "renunciation of actions"
+        },
+        {
+          "w": "yogau",
+          "m": "karm yog"
+        },
+        {
+          "w": "pṛithak",
+          "m": "different"
+        },
+        {
+          "w": "bālāḥ",
+          "m": "the ignorant"
+        },
+        {
+          "w": "pravadanti",
+          "m": "say"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "paṇḍitāḥ",
+          "m": "the learned"
+        },
+        {
+          "w": "ekam",
+          "m": "in one"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "āsthitaḥ",
+          "m": "being situated"
+        },
+        {
+          "w": "samyak",
+          "m": "completely"
+        },
+        {
+          "w": "ubhayoḥ",
+          "m": "of both"
+        },
+        {
+          "w": "vindate",
+          "m": "achieve"
+        },
+        {
+          "w": "phalam",
+          "m": "the result"
+        }
+      ],
+      "hindi": "बेसमझ लोग सांख्ययोग और कर्मयोगको अलग-अलग फलवाले कहते हैं, न कि पण्डितजन; क्योंकि इन दोनोंमेंसे एक साधनमें भी अच्छी तरहसे स्थित मनुष्य दोनोंके फलरूप परमात्माको प्राप्त कर लेता है।",
+      "english": "Children, not the wise, speak of knowledge and the Yoga of action, or the performance of action, as though they are distinct and different; he who is truly established in one, obtains the fruits of both.",
+      "context": "यह श्लोक अध्याय 5 (4) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.3",
+        "5.5",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.5",
+      "chapter": 5,
+      "verse": 5,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यत्सांख्यैः प्राप्यते स्थानं तद्योगैरपि गम्यते।\nएकं सांख्यं च योगं च यः पश्यति स पश्यति\n॥५॥",
+      "translit": "yat sānkhyaiḥ prāpyate sthānaṁ tad yogair api gamyate\nekaṁ sānkhyaṁ cha yogaṁ cha yaḥ paśhyati sa paśhyati",
+      "words": [
+        {
+          "w": "yat",
+          "m": "what"
+        },
+        {
+          "w": "sānkhyaiḥ",
+          "m": "by means of karm sanyās"
+        },
+        {
+          "w": "prāpyate",
+          "m": "is attained"
+        },
+        {
+          "w": "sthānam",
+          "m": "place"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "yogaiḥ",
+          "m": "by working in devotion"
+        },
+        {
+          "w": "api",
+          "m": "also"
+        },
+        {
+          "w": "gamyate",
+          "m": "is attained"
+        },
+        {
+          "w": "ekam",
+          "m": "one"
+        },
+        {
+          "w": "sānkhyam",
+          "m": "renunciation of actions"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "yogam",
+          "m": "karm yog"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "paśhyati",
+          "m": "sees"
+        },
+        {
+          "w": "saḥ",
+          "m": "that person"
+        },
+        {
+          "w": "paśhyati",
+          "m": "actually sees"
+        }
+      ],
+      "hindi": "सांख्ययोगियोंके द्वारा जो तत्त्व प्राप्त किया जाता है, कर्मयोगियोंके द्वारा भी वही प्राप्त किया जाता है। अतः जो मनुष्य सांख्ययोग और कर्मयोगको (फलरूपमें) एक देखता है, वही ठीक देखता है।",
+      "english": "That place which is reached by the Sankhyas or the Jnanis is also reached by the Yogis (Karma Yogis). He who sees knowledge and the performance of action (Karma Yoga) as one, sees truly.",
+      "context": "यह श्लोक अध्याय 5 (5) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.4",
+        "5.6",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.6",
+      "chapter": 5,
+      "verse": 6,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः।\nयोगयुक्तो मुनिर्ब्रह्म नचिरेणाधिगच्छति\n॥६॥",
+      "translit": "sannyāsas tu mahā-bāho duḥkham āptum ayogataḥ\nyoga-yukto munir brahma na chireṇādhigachchhati",
+      "words": [
+        {
+          "w": "sanyāsaḥ",
+          "m": "renunciation"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "mahā-bāho",
+          "m": "mighty-armed one"
+        },
+        {
+          "w": "duḥkham",
+          "m": "distress"
+        },
+        {
+          "w": "āptum",
+          "m": "attains"
+        },
+        {
+          "w": "ayogataḥ",
+          "m": "without karm yog"
+        },
+        {
+          "w": "yoga-yuktaḥ",
+          "m": "one who is adept in karm yog"
+        },
+        {
+          "w": "muniḥ",
+          "m": "a sage"
+        },
+        {
+          "w": "brahma",
+          "m": "Brahman"
+        },
+        {
+          "w": "na chireṇa",
+          "m": "quickly"
+        },
+        {
+          "w": "adhigachchhati",
+          "m": "goes"
+        }
+      ],
+      "hindi": "परन्तु हे महाबाहो ! कर्मयोगके बिना संन्यास सिद्ध होना कठिन है। मननशील कर्मयोगी शीघ्र ही ब्रह्मको प्राप्त हो जाता है।",
+      "english": "But, O mighty-armed Arjuna, renunciation is hard to attain without Yoga; the sage who is in harmony with Yoga quickly goes to Brahman.",
+      "context": "यह श्लोक अध्याय 5 (6) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.5",
+        "5.7",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.7",
+      "chapter": 5,
+      "verse": 7,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "योगयुक्तो विशुद्धात्मा विजितात्मा जितेन्द्रियः।\nसर्वभूतात्मभूतात्मा कुर्वन्नपि न लिप्यते\n॥७॥",
+      "translit": "yoga-yukto viśhuddhātmā vijitātmā jitendriyaḥ\nsarva-bhūtātma-bhūtātmā kurvann api na lipyate",
+      "words": [
+        {
+          "w": "yoga-yuktaḥ",
+          "m": "united in consciousness with God"
+        },
+        {
+          "w": "viśhuddha-ātmā",
+          "m": "one with purified intellect"
+        },
+        {
+          "w": "vijita-ātmā",
+          "m": "one who has conquered the mind"
+        },
+        {
+          "w": "jita-indriyaḥ",
+          "m": "having conquered the senses"
+        },
+        {
+          "w": "sarva-bhūta-ātma-bhūta-ātmā",
+          "m": "one who sees the Soul of all souls in every living being"
+        },
+        {
+          "w": "kurvan",
+          "m": "performing"
+        },
+        {
+          "w": "api",
+          "m": "although"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "lipyate",
+          "m": "entangled"
+        }
+      ],
+      "hindi": "जिसकी इन्द्रियाँ अपने वशमें हैं, जिसका अन्तःकरण निर्मल है, जिसका शरीर अपने वशमें है और सम्पूर्ण प्राणियोंकी आत्मा ही जिसकी आत्मा है, ऐसा कर्मयोगी कर्म करते हुए भी लिप्त नहीं होता।",
+      "english": "He who is devoted to the path of action, whose mind is pure, who has conquered the self, who has subdued his senses, and who realizes his Self as the Self in all beings, though acting, is not tainted.",
+      "context": "यह श्लोक अध्याय 5 (7) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.6",
+        "5.8",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.8",
+      "chapter": 5,
+      "verse": 8,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "नैव किंचित्करोमीति युक्तो मन्येत तत्त्ववित्।\nपश्यन् श्रृणवन्स्पृशञ्जिघ्रन्नश्नन्गच्छन्स्वपन् श्वसन्\n॥८॥",
+      "translit": "naiva kiñchit karomīti yukto manyeta tattva-vit\npaśhyañ śhṛiṇvan spṛiśhañjighrann aśhnangachchhan svapañśhvasan\n pralapan visṛijan gṛihṇann unmiṣhan nimiṣhann api\nindriyāṇīndriyārtheṣhu vartanta iti dhārayan",
+      "words": [
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "kiñchit",
+          "m": "anything"
+        },
+        {
+          "w": "karomi",
+          "m": "I do"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "yuktaḥ",
+          "m": "steadfast in karm yog"
+        },
+        {
+          "w": "manyeta",
+          "m": "thinks"
+        },
+        {
+          "w": "tattva-vit",
+          "m": "one who knows the truth"
+        },
+        {
+          "w": "paśhyan",
+          "m": "seeing"
+        },
+        {
+          "w": "śhṛiṇvan",
+          "m": "hearing"
+        },
+        {
+          "w": "spṛiśhan",
+          "m": "touching"
+        },
+        {
+          "w": "jighran",
+          "m": "smelling"
+        },
+        {
+          "w": "aśhnan",
+          "m": "eating"
+        },
+        {
+          "w": "gachchhan",
+          "m": "moving"
+        },
+        {
+          "w": "svapan",
+          "m": "sleeping"
+        },
+        {
+          "w": "śhvasan",
+          "m": "breathing"
+        },
+        {
+          "w": "pralapan",
+          "m": "talking"
+        },
+        {
+          "w": "visṛijan",
+          "m": "giving up"
+        },
+        {
+          "w": "gṛihṇan",
+          "m": "accepting"
+        },
+        {
+          "w": "unmiṣhan",
+          "m": "opening (the eyes)"
+        },
+        {
+          "w": "nimiṣhan",
+          "m": "closing (the eyes)"
+        },
+        {
+          "w": "api",
+          "m": "although"
+        },
+        {
+          "w": "indriyāṇi",
+          "m": "the senses"
+        },
+        {
+          "w": "indriya-artheṣhu",
+          "m": "in sense-objects"
+        },
+        {
+          "w": "vartante",
+          "m": "moving"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "dhārayan",
+          "m": "convinced"
+        }
+      ],
+      "hindi": "।।5.8 -- 5.9।। तत्त्वको जाननेवाला सांख्ययोगी देखता, सुनता, छूता, सूँघता, खाता, चलता, ग्रहण करता, बोलता, मल-मूत्र का त्याग करता, सोता, श्वास लेता तथा आँखें खोलता और मूँदता भी सम्पूर्ण इन्द्रियाँ इन्द्रियोंके विषयोंमें बरत रही हैं' -- ऐसा समझकर 'मैं (स्वयं) कुछ भी नहीं करता हूँ' -- ऐसा माने।",
+      "english": "I do nothing at all,\" thus would the harmonized knower of Truth think, seeing, hearing, touching, smelling, eating, going, sleeping, and breathing.",
+      "context": "यह श्लोक अध्याय 5 (8) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.7",
+        "5.9",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.9",
+      "chapter": 5,
+      "verse": 9,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "प्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि।\nइन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन्\n॥९॥",
+      "translit": "pralapan visṛjan gṛhṇann unmiṣan nimiṣann api indriyāṇīndriyārtheṣu vartanta iti dhārayan",
+      "words": [
+        {
+          "w": "pralapan",
+          "m": "by talking"
+        },
+        {
+          "w": "visṛjan",
+          "m": "by giving up"
+        },
+        {
+          "w": "gṛhṇan",
+          "m": "by accepting"
+        },
+        {
+          "w": "unmiṣan",
+          "m": "opening"
+        },
+        {
+          "w": "nimiṣan",
+          "m": "closing"
+        },
+        {
+          "w": "api",
+          "m": "in spite of"
+        },
+        {
+          "w": "indriyāṇi",
+          "m": "the senses"
+        },
+        {
+          "w": "indriya-artheṣu",
+          "m": "in sense gratification"
+        },
+        {
+          "w": "vartante",
+          "m": "let    them be so engaged"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "dhārayan",
+          "m": "considering."
+        }
+      ],
+      "hindi": "।।5.8 -- 5.9।। तत्त्वको जाननेवाला सांख्ययोगी देखता, सुनता, छूता, सूँघता, खाता, चलता, ग्रहण करता, बोलता, मल-मूत्र का त्याग करता, सोता हुआ, श्वास लेता तथा आँखें खोलता और मूँदता हुआ भी 'सम्पूर्ण इन्द्रियाँ इन्द्रियोंके विषयोंमें बरत रही हैं' -- ऐसा समझकर 'मैं (स्वयं) कुछ भी नहीं करता हूँ' -- ऐसा माने।",
+      "english": "Speaking, letting go, seizing, opening, and closing the eyes, one should be convinced that the senses move among the sense-objects.",
+      "context": "यह श्लोक अध्याय 5 (9) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.8",
+        "5.10",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.10",
+      "chapter": 5,
+      "verse": 10,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः।\nलिप्यते न स पापेन पद्मपत्रमिवाम्भसा\n॥१०॥",
+      "translit": "brahmaṇyādhāya karmāṇi saṅgaṁ tyaktvā karoti yaḥ\nlipyate na sa pāpena padma-patram ivāmbhasā",
+      "words": [
+        {
+          "w": "brahmaṇi",
+          "m": "to God"
+        },
+        {
+          "w": "ādhāya",
+          "m": "dedicating"
+        },
+        {
+          "w": "karmāṇi",
+          "m": "all actions"
+        },
+        {
+          "w": "saṅgam",
+          "m": "attachment"
+        },
+        {
+          "w": "tyaktvā",
+          "m": "abandoning"
+        },
+        {
+          "w": "karoti",
+          "m": "performs"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "lipyate",
+          "m": "is affected"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "saḥ",
+          "m": "that person"
+        },
+        {
+          "w": "pāpena",
+          "m": "by sin"
+        },
+        {
+          "w": "padma-patram",
+          "m": "a lotus leaf"
+        },
+        {
+          "w": "iva",
+          "m": "like"
+        },
+        {
+          "w": "ambhasā",
+          "m": "by water"
+        }
+      ],
+      "hindi": "जो (भक्तियोगी) सम्पूर्ण कर्मोंको भगवान् में अर्पण करके और आसक्तिका त्याग करके कर्म करता है, वह जलसे कमलके पत्तेकी तरह पापसे लिप्त नहीं होता।",
+      "english": "He who does actions, offering them to Brahman and abandoning attachment, is not tainted by sin, just as a lotus leaf is not tainted by water.",
+      "context": "यह श्लोक अध्याय 5 (10) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.9",
+        "5.11",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.11",
+      "chapter": 5,
+      "verse": 11,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "कायेन मनसा बुद्ध्या केवलैरिन्द्रियैरपि।\nयोगिनः कर्म कुर्वन्ति सङ्गं त्यक्त्वाऽऽत्मशुद्धये\n॥११॥",
+      "translit": "kāyena manasā buddhyā kevalair indriyair api\nyoginaḥ karma kurvanti saṅgaṁ tyaktvātma-śhuddhaye",
+      "words": [
+        {
+          "w": "kāyena",
+          "m": "with the body"
+        },
+        {
+          "w": "manasā",
+          "m": "with the mind"
+        },
+        {
+          "w": "buddhyā",
+          "m": "with the intellect"
+        },
+        {
+          "w": "kevalaiḥ",
+          "m": "only"
+        },
+        {
+          "w": "indriyaiḥ",
+          "m": "with the senses"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "yoginaḥ",
+          "m": "the yogis"
+        },
+        {
+          "w": "karma",
+          "m": "actions"
+        },
+        {
+          "w": "kurvanti",
+          "m": "perform"
+        },
+        {
+          "w": "saṅgam",
+          "m": "attachment"
+        },
+        {
+          "w": "tyaktvā",
+          "m": "giving up"
+        },
+        {
+          "w": "ātma",
+          "m": "of the self"
+        },
+        {
+          "w": "śhuddhaye",
+          "m": "for the purification"
+        }
+      ],
+      "hindi": "कर्मयोगी आसक्तिका त्याग करके केवल (ममतारहित) इन्द्रियाँ-शरीर-मन-बुद्धि के द्वारा केवल अन्तःकरणकी शुद्धिके लिये ही कर्म करते हैं।",
+      "english": "Yogis, having abandoned attachment, perform actions only through the body, mind, intellect, and even the senses, for the purification of the self.",
+      "context": "यह श्लोक अध्याय 5 (11) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.10",
+        "5.12",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.12",
+      "chapter": 5,
+      "verse": 12,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "युक्तः कर्मफलं त्यक्त्वा शान्तिमाप्नोति नैष्ठिकीम्।\nअयुक्तः कामकारेण फले सक्तो निबध्यते\n॥१२॥",
+      "translit": "yuktaḥ karma-phalaṁ tyaktvā śhāntim āpnoti naiṣhṭhikīm\nayuktaḥ kāma-kāreṇa phale sakto nibadhyate",
+      "words": [
+        {
+          "w": "yuktaḥ",
+          "m": "one who is united in consciousness with God"
+        },
+        {
+          "w": "karma-phalam",
+          "m": "the results of all activities"
+        },
+        {
+          "w": "tyaktvā",
+          "m": "giving up"
+        },
+        {
+          "w": "śhāntim",
+          "m": "peace"
+        },
+        {
+          "w": "āpnoti",
+          "m": "attains"
+        },
+        {
+          "w": "naiṣhṭhikīm",
+          "m": "everlasting"
+        },
+        {
+          "w": "ayuktaḥ",
+          "m": "one who is not united with God in consciousness"
+        },
+        {
+          "w": "kāma-kāreṇa",
+          "m": "impelled by desires"
+        },
+        {
+          "w": "phale",
+          "m": "in the result"
+        },
+        {
+          "w": "saktaḥ",
+          "m": "attached"
+        },
+        {
+          "w": "nibadhyate",
+          "m": "becomes entangled"
+        }
+      ],
+      "hindi": "कर्मयोगी कर्मफलका त्याग करके नैष्ठिकी शान्तिको प्राप्त होता है। परन्तु सकाम मनुष्य कामनाके कारण फलमें आसक्त होकर बँध जाता है।",
+      "english": "The one who is united (the well-poised or harmonized) having abandoned the fruit of action attains eternal peace; whereas the one who is not united (the unsteady or unbalanced), impelled by desire and attached to the fruit, is bound.",
+      "context": "यह श्लोक अध्याय 5 (12) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.11",
+        "5.13",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.13",
+      "chapter": 5,
+      "verse": 13,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशी।\nनवद्वारे पुरे देही नैव कुर्वन्न कारयन्\n॥१३॥",
+      "translit": "sarva-karmāṇi manasā sannyasyāste sukhaṁ vaśhī\nnava-dvāre pure dehī naiva kurvan na kārayan",
+      "words": [
+        {
+          "w": "sarva",
+          "m": "all"
+        },
+        {
+          "w": "karmāṇi",
+          "m": "activities"
+        },
+        {
+          "w": "manasā",
+          "m": "by the mind"
+        },
+        {
+          "w": "sannyasya",
+          "m": "having renounced"
+        },
+        {
+          "w": "āste",
+          "m": "remains"
+        },
+        {
+          "w": "sukham",
+          "m": "happily"
+        },
+        {
+          "w": "vaśhī",
+          "m": "the self-controlled"
+        },
+        {
+          "w": "nava-dvāre",
+          "m": "of nine gates"
+        },
+        {
+          "w": "pure",
+          "m": "in the city"
+        },
+        {
+          "w": "dehī",
+          "m": "the embodied being"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "kurvan",
+          "m": "doing anything"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "kārayan",
+          "m": "causing to be done"
+        }
+      ],
+      "hindi": "जिसकी इन्द्रियाँ और मन वशमें हैं, ऐसा देहधारी पुरुष नौ द्वारोंवाले शरीररूपी पुरमें सम्पूर्ण कर्मोंका विवेकपूर्वक मनसे त्याग करके निःसन्देह न करता हुआ और न करवाता हुआ सुखपूर्वक (अपने स्वरूपमें) स्थित रहता है।",
+      "english": "Mentally renouncing all actions and being self-controlled, the embodied one happily rests in the nine-gated city, neither acting nor causing others (body and senses) to act.",
+      "context": "यह श्लोक अध्याय 5 (13) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.12",
+        "5.14",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.14",
+      "chapter": 5,
+      "verse": 14,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "न कर्तृत्वं न कर्माणि लोकस्य सृजति प्रभुः।\nन कर्मफलसंयोगं स्वभावस्तु प्रवर्तते\n॥१४॥",
+      "translit": "na kartṛitvaṁ na karmāṇi lokasya sṛijati prabhuḥ\nna karma-phala-saṅyogaṁ svabhāvas tu pravartate",
+      "words": [
+        {
+          "w": "na",
+          "m": "neither"
+        },
+        {
+          "w": "kartṛitvam",
+          "m": "sense of doership"
+        },
+        {
+          "w": "na",
+          "m": "nor"
+        },
+        {
+          "w": "karmāṇi",
+          "m": "actions"
+        },
+        {
+          "w": "lokasya",
+          "m": "of the people"
+        },
+        {
+          "w": "sṛijati",
+          "m": "creates"
+        },
+        {
+          "w": "prabhuḥ",
+          "m": "God"
+        },
+        {
+          "w": "na",
+          "m": "nor"
+        },
+        {
+          "w": "karma-phala",
+          "m": "fruits of actions"
+        },
+        {
+          "w": "sanyogam",
+          "m": "connection"
+        },
+        {
+          "w": "svabhāvaḥ",
+          "m": "one’s nature"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "pravartate",
+          "m": "is enacted"
+        }
+      ],
+      "hindi": "परमेश्वर मनुष्योंके न कर्तापनकी, न कर्मोंकी और न कर्मफलके साथ संयोगकी रचना करते हैं; किन्तु स्वभाव ही बरत रहा है।",
+      "english": "Neither does the Lord create agency nor actions for the world, nor union with the fruits of actions; rather, it is Nature that acts.",
+      "context": "यह श्लोक अध्याय 5 (14) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.13",
+        "5.15",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.15",
+      "chapter": 5,
+      "verse": 15,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "नादत्ते कस्यचित्पापं न चैव सुकृतं विभुः।\nअज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति जन्तवः\n॥१५॥",
+      "translit": "nādatte kasyachit pāpaṁ na chaiva sukṛitaṁ vibhuḥ\najñānenāvṛitaṁ jñānaṁ tena muhyanti jantavaḥ",
+      "words": [
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "ādatte",
+          "m": "accepts"
+        },
+        {
+          "w": "kasyachit",
+          "m": "anyone’s"
+        },
+        {
+          "w": "pāpam",
+          "m": "sin"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "su-kṛitam",
+          "m": "virtuous deeds"
+        },
+        {
+          "w": "vibhuḥ",
+          "m": "the omnipresent God"
+        },
+        {
+          "w": "ajñānena",
+          "m": "by ignorance"
+        },
+        {
+          "w": "āvṛitam",
+          "m": "covered"
+        },
+        {
+          "w": "jñānam",
+          "m": "knowledge"
+        },
+        {
+          "w": "tena",
+          "m": "by that"
+        },
+        {
+          "w": "muhyanti",
+          "m": "are deluded"
+        },
+        {
+          "w": "jantavaḥ",
+          "m": "the living entities"
+        }
+      ],
+      "hindi": "सर्वव्यापी परमात्मा न किसीके पापकर्मको और न शुभकर्मको ही ग्रहण करता है; किन्तु अज्ञानसे ज्ञान ढका हुआ है, उसीसे सब जीव मोहित हो रहे हैं।",
+      "english": "The Lord takes neither the demerit nor the merit of any; knowledge is enveloped by ignorance, and beings are deluded.",
+      "context": "यह श्लोक अध्याय 5 (15) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.14",
+        "5.16",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.16",
+      "chapter": 5,
+      "verse": 16,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "ज्ञानेन तु तदज्ञानं येषां नाशितमात्मनः।\nतेषामादित्यवज्ज्ञानं प्रकाशयति तत्परम्\n॥१६॥",
+      "translit": "jñānena tu tad ajñānaṁ yeṣhāṁ nāśhitam ātmanaḥ\nteṣhām āditya-vaj jñānaṁ prakāśhayati tat param",
+      "words": [
+        {
+          "w": "jñānena",
+          "m": "by divine knowledge"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "ajñānam",
+          "m": "ignorance"
+        },
+        {
+          "w": "yeṣhām",
+          "m": "whose"
+        },
+        {
+          "w": "nāśhitam",
+          "m": "has been destroyed"
+        },
+        {
+          "w": "ātmanaḥ",
+          "m": "of the self"
+        },
+        {
+          "w": "teṣhām",
+          "m": "their"
+        },
+        {
+          "w": "āditya-vat",
+          "m": "like the sun"
+        },
+        {
+          "w": "jñānam",
+          "m": "knowledge"
+        },
+        {
+          "w": "prakāśhayati",
+          "m": "illumines"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "param",
+          "m": "Supreme Entity"
+        }
+      ],
+      "hindi": "परन्तु जिन्होंने अपने जिस ज्ञान-(विवक-) के द्वारा उस अज्ञानका नाश कर दिया है, उनका वह ज्ञान सूर्यकी तरह परमतत्त्व परमात्माको प्रकाशित कर देता है।",
+      "english": "But to those whose ignorance is destroyed by knowledge of the Self, like the sun, knowledge reveals the Supreme Brahman.",
+      "context": "यह श्लोक अध्याय 5 (16) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.15",
+        "5.17",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.17",
+      "chapter": 5,
+      "verse": 17,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "तद्बुद्धयस्तदात्मानस्तन्निष्ठास्तत्परायणाः।\nगच्छन्त्यपुनरावृत्तिं ज्ञाननिर्धूतकल्मषाः\n॥१७॥",
+      "translit": "tad-buddhayas tad-ātmānas tan-niṣhṭhās tat-parāyaṇāḥ\ngachchhantyapunar-āvṛittiṁ jñāna-nirdhūta-kalmaṣhāḥ",
+      "words": [
+        {
+          "w": "tat-buddhayaḥ",
+          "m": "those whose intellect is directed toward God"
+        },
+        {
+          "w": "tat-ātmānaḥ",
+          "m": "those whose heart (mind and intellect) is solely absorbed in God"
+        },
+        {
+          "w": "tat-niṣhṭhāḥ",
+          "m": "those whose intellect has firm faith in God"
+        },
+        {
+          "w": "tat-parāyaṇāḥ",
+          "m": "those who strive after God as the supreme goal and refuge"
+        },
+        {
+          "w": "gachchhanti",
+          "m": "go"
+        },
+        {
+          "w": "apunaḥ-āvṛittim",
+          "m": "not returning"
+        },
+        {
+          "w": "jñāna",
+          "m": "by knowledge"
+        },
+        {
+          "w": "nirdhūta",
+          "m": "dispelled"
+        },
+        {
+          "w": "kalmaṣhāḥ",
+          "m": "sins"
+        }
+      ],
+      "hindi": "जिनकी बुद्धि तदाकार हो रही है, जिनका मन तदाकार हो रहा है, जिनकी स्थिति परमात्मतत्वमें है, ऐसे परमात्मपरायण साधक ज्ञानके द्वारा पापरहित होकर अपुनरावृत्ति (परमगति) को प्राप्त होते हैं।",
+      "english": "Their intellect absorbed in That, their self being That, established in That, with That as their supreme goal, they go whence there is no return, their sins dispelled by knowledge.",
+      "context": "यह श्लोक अध्याय 5 (17) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.16",
+        "5.18",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.18",
+      "chapter": 5,
+      "verse": 18,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "विद्याविनयसंपन्ने ब्राह्मणे गवि हस्तिनि।\nशुनि चैव श्वपाके च पण्डिताः समदर्शिनः\n॥१८॥",
+      "translit": "vidyā-vinaya-sampanne brāhmaṇe gavi hastini\nśhuni chaiva śhva-pāke cha paṇḍitāḥ sama-darśhinaḥ",
+      "words": [
+        {
+          "w": "vidyā",
+          "m": "divine knowledge"
+        },
+        {
+          "w": "vinaya",
+          "m": "humbleness"
+        },
+        {
+          "w": "sampanne",
+          "m": "equipped with"
+        },
+        {
+          "w": "brāhmaṇe",
+          "m": "a Brahmin"
+        },
+        {
+          "w": "gavi",
+          "m": "a cow"
+        },
+        {
+          "w": "hastini",
+          "m": "an elephant"
+        },
+        {
+          "w": "śhuni",
+          "m": "a dog"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "śhva-pāke",
+          "m": "a dog-eater"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "paṇḍitāḥ",
+          "m": "the learned"
+        },
+        {
+          "w": "sama-darśhinaḥ",
+          "m": "see with equal vision"
+        }
+      ],
+      "hindi": "ज्ञानी महापुरुष विद्या-विनययुक्त ब्राह्मणमें और चाण्डालमें तथा गाय, हाथी एवं कुत्तेमें भी समरूप परमात्माको देखनेवाले होते हैं।",
+      "english": "Sages look with an equal eye on a Brahmana endowed with learning and humility, on a cow, an elephant, a dog, and even an outcaste.",
+      "context": "यह श्लोक अध्याय 5 (18) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.17",
+        "5.19",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.19",
+      "chapter": 5,
+      "verse": 19,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "इहैव तैर्जितः सर्गो येषां साम्ये स्थितं मनः।\nनिर्दोषं हि समं ब्रह्म तस्माद्ब्रह्मणि ते स्थिताः\n॥१९॥",
+      "translit": "ihaiva tair jitaḥ sargo yeṣhāṁ sāmye sthitaṁ manaḥ\nnirdoṣhaṁ hi samaṁ brahma tasmād brahmaṇi te sthitāḥ",
+      "words": [
+        {
+          "w": "iha eva",
+          "m": "in this very life"
+        },
+        {
+          "w": "taiḥ",
+          "m": "by them"
+        },
+        {
+          "w": "jitaḥ",
+          "m": "conquer"
+        },
+        {
+          "w": "sargaḥ",
+          "m": "the creation"
+        },
+        {
+          "w": "yeṣhām",
+          "m": "whose"
+        },
+        {
+          "w": "sāmye",
+          "m": "in equanimity"
+        },
+        {
+          "w": "sthitam",
+          "m": "situated"
+        },
+        {
+          "w": "manaḥ",
+          "m": "mind"
+        },
+        {
+          "w": "nirdoṣham",
+          "m": "flawless"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "samam",
+          "m": "in equality"
+        },
+        {
+          "w": "brahma",
+          "m": "God"
+        },
+        {
+          "w": "tasmāt",
+          "m": "therefore"
+        },
+        {
+          "w": "brahmaṇi",
+          "m": "in the Absolute Truth"
+        },
+        {
+          "w": "te",
+          "m": "they"
+        },
+        {
+          "w": "sthitāḥ",
+          "m": "are seated"
+        }
+      ],
+      "hindi": "जिनका अन्तःकरण समतामें स्थित है, उन्होंने इस जीवित-अवस्थामें ही सम्पूर्ण संसारको जीत लिया है; ब्रह्म निर्दोष और सम है, इसलिये वे ब्रह्ममें ही स्थित हैं।",
+      "english": "Even here in this world, those whose minds rest in reality overcome birth; Brahman is indeed spotless and real; therefore they are established in Brahman.",
+      "context": "यह श्लोक अध्याय 5 (19) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.18",
+        "5.20",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.20",
+      "chapter": 5,
+      "verse": 20,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम्।\nस्थिरबुद्धिरसम्मूढो ब्रह्मविद्ब्रह्मणि स्थितः\n॥२०॥",
+      "translit": "na prahṛiṣhyet priyaṁ prāpya nodvijet prāpya chāpriyam\nsthira-buddhir asammūḍho brahma-vid brahmaṇi sthitaḥ",
+      "words": [
+        {
+          "w": "na",
+          "m": "neither"
+        },
+        {
+          "w": "prahṛiṣhyet",
+          "m": "rejoice"
+        },
+        {
+          "w": "priyam",
+          "m": "the pleasant"
+        },
+        {
+          "w": "prāpya",
+          "m": "obtaining"
+        },
+        {
+          "w": "na",
+          "m": "nor"
+        },
+        {
+          "w": "udvijet",
+          "m": "become disturbed"
+        },
+        {
+          "w": "prāpya",
+          "m": "attaining"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "apriyam",
+          "m": "the unpleasant"
+        },
+        {
+          "w": "sthira-buddhiḥ",
+          "m": "steady intellect"
+        },
+        {
+          "w": "asammūḍhaḥ",
+          "m": "firmly situated"
+        },
+        {
+          "w": "brahma-vit",
+          "m": "having a firm understanding of divine knowledge"
+        },
+        {
+          "w": "brahmaṇi",
+          "m": "established in God"
+        },
+        {
+          "w": "sthitaḥ",
+          "m": "situated"
+        }
+      ],
+      "hindi": "जो प्रियको प्राप्त होकर हर्षित न हो और अप्रियको प्राप्त होकर उद्विग्न न हो, वह स्थिर बुद्धिवाला, मूढ़तारहित तथा ब्रह्मको जाननेवाला मनुष्य ब्रह्ममें स्थित है।",
+      "english": "Resting in Brahman, with a steady intellect and undeluded, the knower of Brahman neither rejoices upon obtaining what is pleasant nor grieves upon obtaining what is unpleasant.",
+      "context": "यह श्लोक अध्याय 5 (20) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.19",
+        "5.21",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.21",
+      "chapter": 5,
+      "verse": 21,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "बाह्यस्पर्शेष्वसक्तात्मा विन्दत्यात्मनि यत्सुखम्।\nस ब्रह्मयोगयुक्तात्मा सुखमक्षयमश्नुते\n॥२१॥",
+      "translit": "bāhya-sparśheṣhvasaktātmā vindatyātmani yat sukham\nsa brahma-yoga-yuktātmā sukham akṣhayam aśhnute",
+      "words": [
+        {
+          "w": "bāhya-sparśheṣhu",
+          "m": "external sense pleasure"
+        },
+        {
+          "w": "asakta-ātmā",
+          "m": "those who are unattached"
+        },
+        {
+          "w": "vindati",
+          "m": "find"
+        },
+        {
+          "w": "ātmani",
+          "m": "in the self"
+        },
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "sukham",
+          "m": "bliss"
+        },
+        {
+          "w": "saḥ",
+          "m": "that person"
+        },
+        {
+          "w": "brahma-yoga yukta-ātmā",
+          "m": "those who are united with God through yog"
+        },
+        {
+          "w": "sukham",
+          "m": "happiness"
+        },
+        {
+          "w": "akṣhayam",
+          "m": "unlimited"
+        },
+        {
+          "w": "aśhnute",
+          "m": "experiences"
+        }
+      ],
+      "hindi": "बाह्यस्पर्शमें आसक्तिरहित अन्तःकरणवाला साधक आत्मामें जो सुख है, उसको प्राप्त होता है। फिर वह ब्रह्ममें अभिन्नभावसे स्थित मनुष्य अक्षय सुखका अनुभव करता है।",
+      "english": "With the self unattached to external contacts, he finds happiness in the Self; with the self engaged in the meditation of Brahman, he attains endless happiness.",
+      "context": "यह श्लोक अध्याय 5 (21) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.20",
+        "5.22",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.22",
+      "chapter": 5,
+      "verse": 22,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "ये हि संस्पर्शजा भोगा दुःखयोनय एव ते।\nआद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः\n॥२२॥",
+      "translit": "ye hi sansparśha-jā bhogā duḥkha-yonaya eva te\nādyantavantaḥ kaunteya na teṣhu ramate budhaḥ",
+      "words": [
+        {
+          "w": "ye",
+          "m": "which"
+        },
+        {
+          "w": "hi",
+          "m": "verily"
+        },
+        {
+          "w": "sansparśha-jāḥ",
+          "m": "born of contact with the sense objects"
+        },
+        {
+          "w": "bhogāḥ",
+          "m": "pleasures"
+        },
+        {
+          "w": "duḥkha",
+          "m": "misery"
+        },
+        {
+          "w": "yonayaḥ",
+          "m": "source of"
+        },
+        {
+          "w": "eva",
+          "m": "verily"
+        },
+        {
+          "w": "te",
+          "m": "they are"
+        },
+        {
+          "w": "ādya-antavantaḥ",
+          "m": "having beginning and end"
+        },
+        {
+          "w": "kaunteya",
+          "m": "Arjun, the son of Kunti"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "teṣhu",
+          "m": "in those"
+        },
+        {
+          "w": "ramate",
+          "m": "takes delight"
+        },
+        {
+          "w": "budhaḥ",
+          "m": "the wise"
+        }
+      ],
+      "hindi": "क्योंकि हे कुन्तीनन्दन ! जो इन्द्रियों और विषयोंके संयोगसे पैदा होनेवाले भोग (सुख) हैं, वे आदि-अन्तवाले और दुःखके ही कारण हैं। अतः विवेकशील मनुष्य उनमें रमण नहीं करता।",
+      "english": "The enjoyments that arise from contact are only sources of pain, for they have a beginning and an end, O Arjuna; the wise do not rejoice in them.",
+      "context": "यह श्लोक अध्याय 5 (22) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.21",
+        "5.23",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.23",
+      "chapter": 5,
+      "verse": 23,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "शक्नोतीहैव यः सोढुं प्राक्शरीरविमोक्षणात्।\nकामक्रोधोद्भवं वेगं स युक्तः स सुखी नरः\n॥२३॥",
+      "translit": "śhaknotīhaiva yaḥ soḍhuṁ prāk śharīra-vimokṣhaṇāt\nkāma-krodhodbhavaṁ vegaṁ sa yuktaḥ sa sukhī naraḥ",
+      "words": [
+        {
+          "w": "śhaknoti",
+          "m": "is able"
+        },
+        {
+          "w": "iha eva",
+          "m": "in the present body"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "soḍhum",
+          "m": "to withstand"
+        },
+        {
+          "w": "prāk",
+          "m": "before"
+        },
+        {
+          "w": "śharīra",
+          "m": "the body"
+        },
+        {
+          "w": "vimokṣhaṇāt",
+          "m": "giving up"
+        },
+        {
+          "w": "kāma",
+          "m": "desire"
+        },
+        {
+          "w": "krodha",
+          "m": "anger"
+        },
+        {
+          "w": "udbhavam",
+          "m": "generated from"
+        },
+        {
+          "w": "vegam",
+          "m": "forces"
+        },
+        {
+          "w": "saḥ",
+          "m": "that person"
+        },
+        {
+          "w": "yuktaḥ",
+          "m": "yogi"
+        },
+        {
+          "w": "saḥ",
+          "m": "that person"
+        },
+        {
+          "w": "sukhī",
+          "m": "happy"
+        },
+        {
+          "w": "naraḥ",
+          "m": "person"
+        }
+      ],
+      "hindi": "इस मनुष्य-शरीरमें जो कोई (मनुष्य) शरीर छूटनेसे पहले ही काम-क्रोधसे उत्पन्न होनेवाले वेगको सहन करनेमें समर्थ होता है, वह नर योगी है और वही सुखी है।",
+      "english": "He who is able, while still here in this world, to withstand the impulse born out of desire and anger before the liberation from the body, he is a Yogi, and he is a happy man.",
+      "context": "यह श्लोक अध्याय 5 (23) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.22",
+        "5.24",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.24",
+      "chapter": 5,
+      "verse": 24,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "योऽन्तःसुखोऽन्तरारामस्तथान्तर्ज्योतिरेव यः।\nस योगी ब्रह्मनिर्वाणं ब्रह्मभूतोऽधिगच्छति\n॥२४॥",
+      "translit": "yo 'ntaḥ-sukho 'ntar-ārāmas tathāntar-jyotir eva yaḥ\nsa yogī brahma-nirvāṇaṁ brahma-bhūto 'dhigachchhati",
+      "words": [
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "antaḥ-sukhaḥ",
+          "m": "happy within the self"
+        },
+        {
+          "w": "antaḥ-ārāmaḥ",
+          "m": "enjoying within the self"
+        },
+        {
+          "w": "antaḥ-jyotiḥ",
+          "m": "illumined by the inner light"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "yogī",
+          "m": "yogi"
+        },
+        {
+          "w": "brahma-nirvāṇam",
+          "m": "liberation from material existence"
+        },
+        {
+          "w": "brahmabhūtaḥ",
+          "m": "united with the Lord"
+        },
+        {
+          "w": "adhigachchhati",
+          "m": "attains"
+        }
+      ],
+      "hindi": "जो मनुष्य केवल परमात्मामें सुखवाला है और केवल परमात्मामें रमण करनेवाला है तथा जो केवल परमात्मामें ज्ञानवाला है, वह ब्रह्ममें अपनी स्थितिका अनुभव करनेवाला सांख्ययोगी निर्वाण ब्रह्मको प्राप्त होता है।",
+      "english": "He who is happy within, who rejoices within, and who is illuminated within, that Yogi attains absolute freedom, or Moksha, becoming Brahman himself.",
+      "context": "यह श्लोक अध्याय 5 (24) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.23",
+        "5.25",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.25",
+      "chapter": 5,
+      "verse": 25,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "लभन्ते ब्रह्मनिर्वाणमृषयः क्षीणकल्मषाः।\nछिन्नद्वैधा यतात्मानः सर्वभूतहिते रताः\n॥२५॥",
+      "translit": "labhante brahma-nirvāṇam ṛiṣhayaḥ kṣhīṇa-kalmaṣhāḥ\nchhinna-dvaidhā yatātmānaḥ sarva-bhūta-hite ratāḥ",
+      "words": [
+        {
+          "w": "labhante",
+          "m": "achieve"
+        },
+        {
+          "w": "brahma-nirvāṇam",
+          "m": "liberation from material existence"
+        },
+        {
+          "w": "ṛiṣhayaḥ",
+          "m": "holy persons"
+        },
+        {
+          "w": "kṣhīṇa-kalmaṣhāḥ",
+          "m": "whose sins have been purged"
+        },
+        {
+          "w": "chhinna",
+          "m": "annihilated"
+        },
+        {
+          "w": "dvaidhāḥ",
+          "m": "doubts"
+        },
+        {
+          "w": "yata-ātmānaḥ",
+          "m": "whose minds are disciplined"
+        },
+        {
+          "w": "sarva-bhūta",
+          "m": "for all living entities"
+        },
+        {
+          "w": "hite",
+          "m": "in welfare work"
+        },
+        {
+          "w": "ratāḥ",
+          "m": "rejoice"
+        }
+      ],
+      "hindi": "जिनका शरीर मन-बुद्धि-इन्द्रियोंसहित वशमें है, जो सम्पूर्ण प्राणियोंके हितमें रत हैं, जिनके सम्पूर्ण संशय मिट गये हैं, जिनके सम्पूर्ण कल्मष (दोष) नष्ट हो गये हैं, वे विवेकी साधक निर्वाण ब्रह्मको प्राप्त होते हैं।",
+      "english": "The sages obtain absolute freedom or Moksha when their sins have been destroyed, their dualities have been torn asunder, they are self-controlled, and they are intent on the welfare of all beings.",
+      "context": "यह श्लोक अध्याय 5 (25) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.24",
+        "5.26",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.26",
+      "chapter": 5,
+      "verse": 26,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "कामक्रोधवियुक्तानां यतीनां यतचेतसाम्।\nअभितो ब्रह्मनिर्वाणं वर्तते विदितात्मनाम्\n॥२६॥",
+      "translit": "kāma-krodha-viyuktānāṁ yatīnāṁ yata-chetasām\nabhito brahma-nirvāṇaṁ vartate viditātmanām",
+      "words": [
+        {
+          "w": "kāma",
+          "m": "desires"
+        },
+        {
+          "w": "krodha",
+          "m": "anger"
+        },
+        {
+          "w": "vimuktānām",
+          "m": "of those who are liberated"
+        },
+        {
+          "w": "yatīnām",
+          "m": "of the saintly persons"
+        },
+        {
+          "w": "yata-chetasām",
+          "m": "those self-realized persons who have subdued their mind"
+        },
+        {
+          "w": "abhitaḥ",
+          "m": "from every side"
+        },
+        {
+          "w": "brahma",
+          "m": "spiritual"
+        },
+        {
+          "w": "nirvāṇam",
+          "m": "liberation from material existence"
+        },
+        {
+          "w": "vartate",
+          "m": "exists"
+        },
+        {
+          "w": "vidita-ātmanām",
+          "m": "of those who are self-realized"
+        }
+      ],
+      "hindi": "काम-क्रोधसे सर्वथा रहित, जीते हुए मनवाले और स्वरूपका साक्षात्कार किये हुए सांख्ययोगियोंके लिये दोनों ओरसे--शरीरके रहते हुए अथवा शरीर छूटनेके बाद) निर्वाण ब्रह्म परिपूर्ण है।",
+      "english": "Absolute freedom exists on all sides for those self-controlled ascetics who are free from desire and anger, who have controlled their thoughts, and who have realized the Self.",
+      "context": "यह श्लोक अध्याय 5 (26) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.25",
+        "5.27",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.27",
+      "chapter": 5,
+      "verse": 27,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "स्पर्शान्कृत्वा बहिर्बाह्यांश्चक्षुश्चैवान्तरे भ्रुवोः।\nप्राणापानौ समौ कृत्वा नासाभ्यन्तरचारिणौ\n॥२७॥",
+      "translit": "sparśhān kṛitvā bahir bāhyānśh chakṣhuśh chaivāntare bhruvoḥ\nprāṇāpānau samau kṛitvā nāsābhyantara-chāriṇau\n yatendriya-mano-buddhir munir mokṣha-parāyaṇaḥ\nvigatechchhā-bhaya-krodho yaḥ sadā mukta eva saḥ",
+      "words": [
+        {
+          "w": "sparśhān",
+          "m": "contacts (through senses)"
+        },
+        {
+          "w": "kṛitvā",
+          "m": "keeping"
+        },
+        {
+          "w": "bahiḥ",
+          "m": "outside"
+        },
+        {
+          "w": "bāhyān",
+          "m": "external"
+        },
+        {
+          "w": "chakṣhuḥ",
+          "m": "eyes"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "antare",
+          "m": "between"
+        },
+        {
+          "w": "bhruvoḥ",
+          "m": "of the eyebrows"
+        },
+        {
+          "w": "prāṇa-apānau",
+          "m": "the outgoing and incoming breaths"
+        },
+        {
+          "w": "samau",
+          "m": "equal"
+        },
+        {
+          "w": "kṛitvā",
+          "m": "keeping"
+        },
+        {
+          "w": "nāsa-abhyantara",
+          "m": "within the nostrils"
+        },
+        {
+          "w": "chāriṇau",
+          "m": "moving"
+        },
+        {
+          "w": "yata",
+          "m": "controlled"
+        },
+        {
+          "w": "indriya",
+          "m": "senses"
+        },
+        {
+          "w": "manaḥ",
+          "m": "mind"
+        },
+        {
+          "w": "buddhiḥ",
+          "m": "intellect"
+        },
+        {
+          "w": "muniḥ",
+          "m": "the sage"
+        },
+        {
+          "w": "mokṣha",
+          "m": "liberation"
+        },
+        {
+          "w": "parāyaṇaḥ",
+          "m": "dedicated"
+        },
+        {
+          "w": "vigata",
+          "m": "free"
+        },
+        {
+          "w": "ichchhā",
+          "m": "desires"
+        },
+        {
+          "w": "bhaya",
+          "m": "fear"
+        },
+        {
+          "w": "krodhaḥ",
+          "m": "anger"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "sadā",
+          "m": "always"
+        },
+        {
+          "w": "muktaḥ",
+          "m": "liberated"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "saḥ",
+          "m": "that person"
+        }
+      ],
+      "hindi": "।।5.27 -- 5.28।। बाह्य पदार्थोंको बाहर ही छोड़कर और नेत्रोंकी दृष्टिको भौंहोंके बीचमें स्थित करके तथा नासिकामें विचरनेवाले प्राण और अपान वायुको सम करके जिसकी इन्द्रियाँ, मन और बुद्धि अपने वशमें हैं, जो मोक्ष-परायण है तथा जो इच्छा, भय और क्रोधसे सर्वथा रहित है, वह मुनि सदा मुक्त ही है।",
+      "english": "Shutting out all external contacts and fixing the gaze between the eyebrows, realizing the outgoing and incoming breaths moving within the nostrils.",
+      "context": "यह श्लोक अध्याय 5 (27) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.26",
+        "5.28",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.28",
+      "chapter": 5,
+      "verse": 28,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यतेन्द्रियमनोबुद्धिर्मुनिर्मोक्षपरायणः।\nविगतेच्छाभयक्रोधो यः सदा मुक्त एव सः\n॥२८॥",
+      "translit": "yatendriya-mano-buddhir  munir   mokṣa-parāyaṇaḥ vigatecchā-bhaya-krodho yaḥ sadā    mukta   eva saḥ",
+      "words": [
+        {
+          "w": "yata",
+          "m": "controlled"
+        },
+        {
+          "w": "indriya",
+          "m": "senses"
+        },
+        {
+          "w": "manaḥ",
+          "m": "mind"
+        },
+        {
+          "w": "buddhiḥ",
+          "m": "intelligence"
+        },
+        {
+          "w": "muniḥ",
+          "m": "the   transcendentalist"
+        },
+        {
+          "w": "mokṣa",
+          "m": "liberation"
+        },
+        {
+          "w": "parāyaṇaḥ",
+          "m": "being so  destined"
+        },
+        {
+          "w": "vigata",
+          "m": "discarded"
+        },
+        {
+          "w": "icchā",
+          "m": "wishes"
+        },
+        {
+          "w": "bhaya",
+          "m": "fear"
+        },
+        {
+          "w": "krodhaḥ",
+          "m": "anger"
+        },
+        {
+          "w": "yaḥ",
+          "m": "one who"
+        },
+        {
+          "w": "sadā",
+          "m": "always"
+        },
+        {
+          "w": "muktaḥ",
+          "m": "liberated"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "saḥ",
+          "m": "he  is"
+        }
+      ],
+      "hindi": "।।5.27 -- 5.28।। बाह्य पदार्थोंको बाहर ही छोड़कर और नेत्रोंकी दृष्टिको भौंहोंके बीचमें स्थित करके तथा नासिकामें विचरनेवाले प्राण और अपान वायुको सम करके जिसकी इन्द्रियाँ, मन और बुद्धि अपने वशमें हैं, जो मोक्ष-परायण है तथा जो इच्छा, भय और क्रोधसे सर्वथा रहित है, वह मुनि सदा मुक्त ही है।",
+      "english": "With the senses, mind, and intellect ever controlled, having liberation as their supreme goal, free from desire, fear, and anger, the sage is truly liberated forever.",
+      "context": "यह श्लोक अध्याय 5 (28) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.27",
+        "5.29",
+        "5.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "5.29",
+      "chapter": 5,
+      "verse": 29,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "भोक्तारं यज्ञतपसां सर्वलोकमहेश्वरम्।\nसुहृदं सर्वभूतानां ज्ञात्वा मां शान्तिमृच्छति\n॥२९॥",
+      "translit": "bhoktāraṁ yajña-tapasāṁ sarva-loka-maheśhvaram\nsuhṛidaṁ sarva-bhūtānāṁ jñātvā māṁ śhāntim ṛichchhati",
+      "words": [
+        {
+          "w": "bhoktāram",
+          "m": "the enjoyer"
+        },
+        {
+          "w": "yajña",
+          "m": "sacrifices"
+        },
+        {
+          "w": "tapasām",
+          "m": "austerities"
+        },
+        {
+          "w": "sarva-loka",
+          "m": "of all worlds"
+        },
+        {
+          "w": "mahā-īśhvaram",
+          "m": "the Supreme Lord"
+        },
+        {
+          "w": "su-hṛidam",
+          "m": "the selfless Friend"
+        },
+        {
+          "w": "sarva",
+          "m": "of all"
+        },
+        {
+          "w": "bhūtānām",
+          "m": "the living beings"
+        },
+        {
+          "w": "jñātvā",
+          "m": "having realized"
+        },
+        {
+          "w": "mām",
+          "m": "me (Lord Krishna)"
+        },
+        {
+          "w": "śhāntim",
+          "m": "peace"
+        },
+        {
+          "w": "ṛichchhati",
+          "m": "attains"
+        }
+      ],
+      "hindi": "भक्त मुझे सब यज्ञों और तपोंका भोक्ता, सम्पूर्ण लोकोंका महान् ईश्वर तथा सम्पूर्ण प्राणियोंका सुहृद् (स्वार्थरहित दयालु और प्रेमी) जानकर शान्तिको प्राप्त हो जाता है।",
+      "english": "He who knows Me as the enjoyer of sacrifices and austerities, the great Lord of all the worlds, and the friend of all beings, attains peace.",
+      "context": "यह श्लोक अध्याय 5 (29) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "themes": [
+        "renunciation",
+        "karma",
+        "equanimity"
+      ],
+      "emotions": [
+        "confusion",
+        "restlessness"
+      ],
+      "life_situations": [
+        "sannyas ya karma, kya chunu",
+        "kaam karte hue shanti kaise",
+        "doosron se ladai aur andar shanti",
+        "result se juda hoke bhi kaise kaam karu"
+      ],
+      "example_hi": "sannyas ya karma, kya chunu — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
+      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
+      "example_en": "sannyas ya karma, kya chunu — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
+      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "related": [
+        "5.28",
+        "5.2",
+        "5.3"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    }
+  ]
+}
