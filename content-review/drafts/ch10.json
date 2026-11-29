@@ -1,1 +1,624 @@
-{}
+{
+  "10.1": {
+    "id": "10.1",
+    "themes": [
+      "divine love",
+      "wisdom",
+      "revelation"
+    ],
+    "emotions": [
+      "curiosity",
+      "longing"
+    ],
+    "life_situations": [
+      "life ka purpose kya hai",
+      "bhagwan se baat karna chahta hoon",
+      "gyan chahiye par kahan se milega",
+      "isse zyada kya possible hai"
+    ],
+    "example_hi": "एक भक्त भगवान से ज्ञान प्राप्त करने के लिए उत्सुक है।",
+    "action_step_hi": "आज अपने जीवन के उद्देश्य के बारे में सोचें और उसे जानने की इच्छा रखें।",
+    "example_en": "A devotee is eager to receive divine knowledge.",
+    "action_step_en": "Today, reflect on your life's purpose and cultivate a desire to understand it.",
+    "context_hi": "कृष्ण अर्जुन को अपने श्रेष्ठ ज्ञान को बताने के लिए कह रहे हैं, क्योंकि अर्जुन उनके प्रिय भक्त हैं। आज के जीवन में, यह हमें याद दिलाता है कि जब हम किसी उद्देश्य से प्यार करते हैं, तो उसे गहराई से समझने का अवसर मिलता है।"
+  },
+  "10.2": {
+    "id": "10.2",
+    "themes": [
+      "divine origin",
+      "supremacy",
+      "mystery"
+    ],
+    "emotions": [
+      "wonder",
+      "humility"
+    ],
+    "life_situations": [
+      "bhagwan ka aagya kya hai",
+      "isse pehle kya tha",
+      "ultimate truth kya hai",
+      "isse bada aur kya ho sakta hai"
+    ],
+    "example_hi": "एक वैज्ञानिक ब्रह्मांड के उद्गम के बारे में चिंतित है।",
+    "action_step_hi": "आज उस बात पर विचार करें कि आपके जीवन का कोई अंतिम स्रोत है जो सब कुछ से पहले था।",
+    "example_en": "A scientist is pondering the origin of the universe.",
+    "action_step_en": "Today, consider that there may be a source to your existence that predates everything.",
+    "context_hi": "कृष्ण अपने अनंत और अजन्मे स्वरूप का प्रकट कर रहे हैं। आधुनिक युग में, जहाँ लोग विज्ञान और तर्क की तलाश में हैं, यह श्लोक हमें यह समझाता है कि कुछ सत्य ऐसे हैं जो हमारी समझ से परे हैं और वे भी एक उच्च शक्ति से उत्पन्न हुए हैं।"
+  },
+  "10.3": {
+    "id": "10.3",
+    "themes": [
+      "divine knowledge",
+      "liberation",
+      "truth"
+    ],
+    "emotions": [
+      "confusion",
+      "clarity"
+    ],
+    "life_situations": [
+      "paap se nikaalna hai",
+      "life mein dhyaan nahi lagta",
+      "bhagwan ko sahi se samajhna nahi aata",
+      "sansar se tired ho gaya hoon"
+    ],
+    "example_hi": "एक व्यक्ति गलत कर्मों से मुक्ति चाहता है और सही ज्ञान की तलाश कर रहा है।",
+    "action_step_hi": "आज भगवान को अजन्मा और सर्वव्यापी मानें, भले ही यह समझ में न आए।",
+    "example_en": "A person seeks liberation from past mistakes and true knowledge.",
+    "action_step_en": "Today, try to see the divine as unborn and all-pervading, even if it's hard to grasp.",
+    "context_hi": "कृष्ण अर्जुन को बता रहे हैं कि जो भी उन्हें अजन्मा और सर्वशक्तिमान मानता है, वह पापों से मुक्त हो जाता है। आज के जीवन में, जहाँ लोग गलतियों से पछताते हैं, यह श्लोक हमें यह दिलाता है कि सही ज्ञान ही मुक्ति दे सकता है।"
+  },
+  "10.4": {
+    "id": "10.4",
+    "themes": [
+      "divine qualities",
+      "creation",
+      "duality"
+    ],
+    "emotions": [
+      "duality",
+      "confusion"
+    ],
+    "life_situations": [
+      "life mein sukh dukh hai",
+      "mind bahut chalta hai",
+      "bhagwan kya dekhte hain",
+      "life mein kya karna hai"
+    ],
+    "example_hi": "एक व्यक्ति अपने जीवन में सुख और दुख के बीच झगड़ता है।",
+    "action_step_hi": "आज अपने भावों को स्वीकारें और समझें कि वे भी एक उच्च स्रोत से आते हैं।",
+    "example_en": "A person struggles with the duality of happiness and sadness in life.",
+    "action_step_en": "Today, acknowledge your conflicting emotions and see them as part of a larger divine play.",
+    "context_hi": "कृष्ण अपने दैवीय स्वरूप के बारे में बता रहे हैं, जो सभी भावों और गुणों का स्रोत है। आधुनिक जीवन में, जहाँ लोग अपने भावों से लड़ते हैं, यह श्लोक हमें यह समझाता है कि ये भाव भी एक बड़े योजना का हिस्सा हैं।"
+  },
+  "10.5": {
+    "id": "10.5",
+    "themes": [
+      "divine qualities",
+      "virtues",
+      "humanity"
+    ],
+    "emotions": [
+      "inspiration",
+      "aspiration"
+    ],
+    "life_situations": [
+      "achieve goodness",
+      "control your anger",
+      "be kind to others",
+      "live a simple life"
+    ],
+    "example_hi": "कोई व्यक्ति अहिंसा और समता का अभ्यास करना चाहता है।",
+    "action_step_hi": "आज किसी एक गुण, जैसे क्षमा, पर ध्यान केंद्रित करें।",
+    "example_en": "A person wants to practice non-violence and equanimity in daily life.",
+    "action_step_en": "Today, focus on cultivating one divine quality, such as forgiveness.",
+    "context_hi": "कृष्ण बता रहे हैं कि सभी अच्छे गुणों का स्रोत वे ही हैं। आज के जीवन में, जहां नकारात्मकता फैली हुई है, यह श्लोक हमें प्रेरित करता है कि हम में अच्छे गुणों को पालन कर सकते हैं क्योंकि वे भी भगवान के ही हिस्से हैं।"
+  },
+  "10.6": {
+    "id": "10.6",
+    "themes": [
+      "divinity",
+      "creation",
+      "devotion"
+    ],
+    "emotions": [
+      "awe",
+      "gratitude"
+    ],
+    "life_situations": [
+      "जीवन का उद्देश्य क्या है",
+      "कर्म का फल नहीं मिल रहा",
+      "भगवान से जुड़ना चाहते हैं"
+    ],
+    "example_hi": "जैसे कोई गुरु अपने शिष्यों को बताता है कि सब कुछ उसी से निकला है।",
+    "action_step_hi": "आज एक बार सोचें कि आपकी सब की सब गतिविधियों का मूल स्रोत कौन है।",
+    "example_en": "Like a teacher explaining to students that all knowledge comes from the source.",
+    "action_step_en": "Today, reflect on what is the ultimate source of all your actions.",
+    "context_hi": "यह श्लोक कहता है कि सभी ऋषि, मनु और देवता भगवान के मन से उत्पन्न हुए हैं। आज के जीवन में, हम सभी का जन्म एक ही स्रोत से होता है।"
+  },
+  "10.7": {
+    "id": "10.7",
+    "themes": [
+      "yoga",
+      "faith",
+      "knowledge"
+    ],
+    "emotions": [
+      "doubt",
+      "clarity"
+    ],
+    "life_situations": [
+      "जीवन में अनिश्चितता है",
+      "अपने विश्वास पर सवाल उठ रहे हैं",
+      "सही राह दिख नहीं रही है"
+    ],
+    "example_hi": "जैसे कोई योगी जो गुरु के शब्दों पूर्ण विश्वास रखता है।",
+    "action_step_hi": "आज एक बार अपने विश्वास को मजबूत करें कि भगवान ही सब का साक्षी है।",
+    "example_en": "Like a yogi who has unwavering faith in their guru's teachings.",
+    "action_step_en": "Today, strengthen your faith that the Divine is the ultimate witness.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि जो उनके विभूतियों और योग को सच्चाई से समझता है, वह अविचल योग में स्थित हो जाता है।"
+  },
+  "10.9": {
+    "id": "10.9",
+    "themes": [
+      "devotion",
+      "enlightenment",
+      "community"
+    ],
+    "emotions": [
+      "joy",
+      "connection"
+    ],
+    "life_situations": [
+      "अकेलापन महसूस हो रहा है",
+      "भगवान के गुणों को दूसरों से साझा करना चाहते हैं",
+      "आंतरिक शांति नहीं है"
+    ],
+    "example_hi": "जैसे भक्त जो मंदिर में मिलकर भगवान के गुणों का वर्णन करते हैं।",
+    "action_step_hi": "आज किसी से भगवान के एक गुण के बारे में बात करें।",
+    "example_en": "Like devotees in a temple sharing stories of the Divine's qualities.",
+    "action_step_en": "Today, share one quality of the Divine with someone.",
+    "context_hi": "भगवान कहते हैं कि जो लोग उनमें चित्त लगाकर रहते हैं, वे एक-दूसरे को उनके गुणों से प्रबुद्ध करते रहते हैं और निरंतर उनकी चर्चा करते हैं।"
+  },
+  "10.10": {
+    "id": "10.10",
+    "themes": [
+      "grace",
+      "devotion",
+      "discrimination"
+    ],
+    "emotions": [
+      "longing",
+      "gratitude"
+    ],
+    "life_situations": [
+      "भगवान से प्राप्ति का इंतजार है",
+      "अपने प्रयासों का फल नहीं मिल रहा है",
+      "आध्यात्मिक ज्ञान चाहते हैं"
+    ],
+    "example_hi": "जैसे छात्र जो गुरु के पास निरंतर जाता है तो गुरु उसे विशेष ज्ञान देते हैं।",
+    "action_step_hi": "आज भगवान से एक बार अपने हृदय से प्रार्थना करें।",
+    "example_en": "Like a student who goes to the teacher daily and receives special knowledge.",
+    "action_step_en": "Today, make a heartfelt request to the Divine.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि वे जिन भक्तों को निरंतर अपनी भक्ति करते हैं, उन्हें बुद्धियोग देते हैं जिससे वे उनकी प्राप्ति कर सकते हैं।"
+  },
+  "10.11": {
+    "id": "10.11",
+    "themes": [
+      "compassion",
+      "knowledge",
+      "liberation"
+    ],
+    "emotions": [
+      "hope",
+      "relief"
+    ],
+    "life_situations": [
+      "अंधकार में जी रहे हैं",
+      "अज्ञान से पीड़ित हैं",
+      "ज्ञान की तलाश है"
+    ],
+    "example_hi": "जैसे दीया जो अंधेरे कमरे को रोशन कर देता है।",
+    "action_step_hi": "आज ज्ञान के लिए एक छोटा कदम उठाएं, कोई पुस्तपढ़ें।",
+    "example_en": "Like a lamp that illuminates a dark room.",
+    "action_step_en": "Today, take one small step toward knowledge, read a verse.",
+    "context_hi": "भगवान कहते हैं कि अपने भक्तों के कल्याण के लिए वे उनके अंदर बसकर उनके अज्ञान का अंधकार ज्ञान के दीपक से नष्ट कर देते हैं।"
+  },
+  "10.12": {
+    "id": "10.12",
+    "themes": [
+      "divinity",
+      "supremacy",
+      "reverence"
+    ],
+    "emotions": [
+      "reverence",
+      "wonder"
+    ],
+    "life_situations": [
+      "जीवन का उद्देश्य जानना चाहते हैं",
+      "सत्य की तलाश है",
+      "भगवान का स्वरूप समझना चाहते हैं"
+    ],
+    "example_hi": "जैसे विद्यार्थी जो अपने गुरु को परम ब्रह्म मानता है।",
+    "action_step_hi": "आज भगवान के एक गुण को अपने जीवन में देखने की कोशिश करें।",
+    "example_en": "Like a student who considers their teacher as the ultimate truth.",
+    "action_step_en": "Today, try to see one divine quality in your life.",
+    "context_hi": "अर्जुन श्रीकृष्ण को परम ब्रह्म, परम धाम और शाश्वत दिव्य पुरुष कहते हैं, जो आदिदेव और अजन्मा हैं।"
+  },
+  "10.13": {
+    "id": "10.13",
+    "themes": [
+      "scripture",
+      "authority",
+      "tradition"
+    ],
+    "emotions": [
+      "faith",
+      "certainty"
+    ],
+    "life_situations": [
+      "शंकाओं से जूझ रहे हैं",
+      "गुरुवाणियों पर विश्वास करना चाहते हैं",
+      "आध्यात्मिक मार्गदर्शन चाहते हैं"
+    ],
+    "example_hi": "जैसे छात्र जो कई गुरुओं द्वारा कही गई बातों पर विश्वास करता है।",
+    "action_step_hi": "आज गीता के किसी एक श्लोक पर ध्यान दें।",
+    "example_en": "Like a student who believes teachings from multiple gurus.",
+    "action_step_en": "Today, focus on one verse of the Gita.",
+    "context_hi": "अर्जुन कहते हैं कि सभी ऋषि, देवर्षि और व्यास श्रीकृष्ण को परम ब्रह्म मानते हैं, और अब वे स्वयं भी यही कह रहे हैं।"
+  },
+  "10.14": {
+    "id": "10.14",
+    "themes": [
+      "divinity",
+      "faith",
+      "omnipresence"
+    ],
+    "emotions": [
+      "awe",
+      "faith"
+    ],
+    "life_situations": [
+      "kisi cheez par yaqeen nahi hai",
+      "kisi ki baat mein shak hai",
+      "kisi ko samajh nahi aa raha",
+      "kisi ke sachai par dhyan nahi de pa rahe"
+    ],
+    "example_hi": "जब आप किसी बात पर पूरा विश्वास नहीं कर पा रहे हों।",
+    "action_step_hi": "आज एक बात पर पूरा भरोसा रखें चाहे वह आपको समझ में न आए।",
+    "example_en": "When you struggle to believe in something you can't fully understand.",
+    "action_step_en": "Today, trust in one thing beyond your complete understanding.",
+    "context_hi": "अर्जुन कृष्ण की बातों पर पूरा विश्वास करते हैं। यह आज भी हमारे जीवन में उपयोगी है जब हम किसी बात पर भरोसा करने में झिझकते हैं।"
+  },
+  "10.15": {
+    "id": "10.15",
+    "themes": [
+      "self-realization",
+      "divinity",
+      "omniscience"
+    ],
+    "emotions": [
+      "reverence",
+      "curiosity"
+    ],
+    "life_situations": [
+      "kisi ko samajh nahi aa raha",
+      "apne aap ko samajhna mushkil hai",
+      "kisi ki sachchi pehchan karni hai",
+      "atma gyan ki khoj hai"
+    ],
+    "example_hi": "जब आप अपने आप समझने की कोशिश कर रहे हैं।",
+    "action_step_hi": "आज अपने आप पर एक गहरा चिंतन करें, बाहरी बातों की बजाय।",
+    "example_en": "When you're trying to understand your own true nature.",
+    "action_step_en": "Today, spend time in introspection to understand yourself better.",
+    "context_hi": "कृष्ण अपने आप को जानते हैं। यह आज हमें अपनी आत्मा को समझने के लिए प्रेरित करता है।"
+  },
+  "10.16": {
+    "id": "10.16",
+    "themes": [
+      "divine power",
+      "omnipresence",
+      "glory"
+    ],
+    "emotions": [
+      "wonder",
+      "humility"
+    ],
+    "life_situations": [
+      "duniya mein kya hai ye jaanna hai",
+      "kisi ke saamaney mein kya hai",
+      "sansar ki saari cheezen kya hai",
+      "kisi ki saari taqat kya hai"
+    ],
+    "example_hi": "जब आप चाहते हैं कि आप जानें कि इस दुनिया में क्या-क्या है।",
+    "action_step_hi": "आज एक बात की खोज करें जो आपको आश्चर्यचकित करे।",
+    "example_en": "When you want to understand the vastness of the universe.",
+    "action_step_en": "Today, explore one aspect of nature that amazes you.",
+    "context_hi": "अर्जुन कृष्ण के विभूतियों के बारे में जानना चाहते हैं। यह हमें भी प्रेरित करता है कि हम भी दुनिया की विशालता को समझें।"
+  },
+  "10.17": {
+    "id": "10.17",
+    "themes": [
+      "spiritual knowledge",
+      "meditation",
+      "divine forms"
+    ],
+    "emotions": [
+      "confusion",
+      "seeking"
+    ],
+    "life_situations": [
+      "kisi ko samajh nahi aa raha",
+      "kisi cheez ko kis tareeke se samajhe",
+      "kisi ko kis bhaav mein dekhe",
+      "dhyaan mein kaise soche"
+    ],
+    "example_hi": "जब आप नहीं समझ पा रहे कि किसे कैसे समझना है।",
+    "action_step_hi": "आज एक चीज़ को अलग-अलग रूपों से सोचें।",
+    "example_en": "When you're confused about how to understand something complex.",
+    "action_step_en": "Today, try to see one thing from multiple perspectives.",
+    "context_hi": "अर्जुन कृष्ण के बारे में कैसे सोचें यह नहीं जानते। यह हमें भी प्रेरित करता है कि हम भी जटिल बातों को अलग-अलग दृष्टिकोणों से देखें।"
+  },
+  "10.18": {
+    "id": "10.18",
+    "themes": [
+      "divine speech",
+      "spiritual hunger",
+      "devotion"
+    ],
+    "emotions": [
+      "longing",
+      "thirst"
+    ],
+    "life_situations": [
+      "kisi baat ki kami lag rahi hai",
+      "kisi ki baat sun kar bhi thak nahi gaye",
+      "kisi ki baat mein aur sunna hai",
+      "kisi ke baaron se pyaar hai"
+    ],
+    "example_hi": "जब आप किसी की बातों को सुनकर भी नहीं थक पा रहे हैं।",
+    "action_step_hi": "आज किसी बात को फिर से सुनें और उसमें नई बातें ढूंढें।",
+    "example_en": "When you can't get enough of someone's inspiring words.",
+    "action_step_en": "Today, listen to a speech or podcast again to find new insights.",
+    "context_hi": "अर्जुन कृष्ण के वचनों को सुनकर भी नहीं थक रहे हैं। यह हमें भी प्रेरित करता है कि हम भी किसी बात को फिर से सुनें और उसमें नई समझ लाएं।"
+  },
+  "10.19": {
+    "id": "10.19",
+    "themes": [
+      "divine glories",
+      "infinite nature",
+      "spiritual teaching"
+    ],
+    "emotions": [
+      "curiosity",
+      "humility"
+    ],
+    "life_situations": [
+      "kisi ki baat mein bahut hai par thoda hai",
+      "kisi ki saari taqat nahi jaanti",
+      "kisi ke gunon ki poori jaankar nahi hai",
+      "kisi ki baat mein aur panna hai"
+    ],
+    "example_hi": "जब आप किसी के गुणों को पूरी तरह से नहीं जान पा रहे हैं।",
+    "action_step_hi": "आज किसी के एक गुण पर ध्यान केंद्रित करें।",
+    "example_en": "When you realize someone has more qualities than you initially thought.",
+    "action_step_en": "Today, focus on learning one new quality of someone you admire.",
+    "context_hi": "कृष्ण अपनी विभूतियों का विस्तार से वर्णन करने के लिए तैयार हैं। यह हमें भी प्रेरित करता है कि हम किसी व्यक्ति की विशेषताओं को गहराई से समझें।"
+  },
+  "10.20": {
+    "id": "10.20",
+    "themes": [
+      "universal self",
+      "omnipresence",
+      "divinity within"
+    ],
+    "emotions": [
+      "peace",
+      "connection"
+    ],
+    "life_situations": [
+      "apne andar kya hai",
+      "har cheez mein kya hai",
+      "sab mein ek hai kya",
+      "duniya mein kya hai"
+    ],
+    "example_hi": "जब आप महसूस करते हैं कि सब कुछ एक से जुड़ा है।",
+    "action_step_hi": "आज एक क्षण के लिए चुप रहकर अपने अंदर की खोज करें।",
+    "example_en": "When you feel connected to everything around you.",
+    "action_step_en": "Today, take a moment to feel your connection with everything around you.",
+    "context_hi": "कृष्ण बताते हैं कि वे सब के अंदर हैं। यह आज हमें भी प्रेरित करता है कि हम भी सब कुछ से जुड़े हुए हैं।"
+  },
+  "10.21": {
+    "id": "10.21",
+    "themes": [
+      "divine manifestations",
+      "cosmic order",
+      "divine hierarchy"
+    ],
+    "emotions": [
+      "wonder",
+      "reverence"
+    ],
+    "life_situations": [
+      "duniya kaise chalti hai",
+      "surya chand kya hai",
+      "kya duniya mein sab kuch ek hi hai",
+      "sansar ki saazish kaise hai"
+    ],
+    "example_hi": "जब आप प्रकृति की चीजों की सुंदरता देखते हैं।",
+    "action_step_hi": "आज प्रकाश और अंधकार के बारे में सोचें।",
+    "example_en": "When you marvel at the beauty of natural elements like the sun and moon.",
+    "action_step_en": "Today, observe how light and darkness interact in your environment.",
+    "context_hi": "कृष्ण अपनी विभूतियों के रूप में सूर्य और चंद्रमा का उल्लेख करते हैं। यह हमें भी प्रेरित करता है कि हम प्रकृति की चीजों में भगवान को देखें।"
+  },
+  "10.22": {
+    "id": "10.22",
+    "themes": [
+      "divine omnipresence",
+      "spirituality"
+    ],
+    "emotions": [
+      "wonder",
+      "awe"
+    ],
+    "life_situations": [
+      "अपने अस्तित्व पर सवाल उठ रहे हैं",
+      "जीवन का गहरा अर्थ जानना चाहते हैं",
+      "दैवीय शक्ति की तलाश है",
+      "आत्मा की खोज में हैं"
+    ],
+    "example_hi": "जब तुम मन में एक विचार सत्र बैठकर अपनी इंद्रियों पर नियंत्रण करते हो।",
+    "action_step_hi": "आज अपनी सोच और बोलने की शक्ति पर ध्यान दो।",
+    "example_en": "When you sit in meditation, trying to control your thoughts and senses.",
+    "action_step_en": "Today, focus on controlling your thoughts and speech.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि वह सब कुछ में व्याप्त है। यह आज के जीवन में भी लागू है जब हम अपनी आंतरिक शक्तियों और बाहरी दुनिया के बीच संबंध समझने की कोशिश करते हैं।"
+  },
+  "10.23": {
+    "id": "10.23",
+    "themes": [
+      "divine supremacy",
+      "power"
+    ],
+    "emotions": [
+      "respect",
+      "fear"
+    ],
+    "life_situations": [
+      "बुराई से डर रहे हैं",
+      "शक्तिशाली लोगों का सामना कर रहे हैं",
+      "अपनी आंतरिक शक्ति जानना चाहते हैं"
+    ],
+    "example_hi": "जब किसी शक्तिशाली व्यक्ति या परिस्थिति का सामना करते हो और अपनी भीति का सामना करना चाहते हो।",
+    "action_step_hi": "आज अपनी आंतरिक शक्ति पर भरोसा करो और डर को दूर करो।",
+    "example_en": "When facing a powerful person or situation and trying to overcome your fear.",
+    "action_step_en": "Today, trust your inner strength and face your fears.",
+    "context_hi": "यह श्लोक भगवान की विभिन्न रूपों में श्रेष्ठता को दर्शाता है। आज के जीवन में, यह हमें याद दिलाता है कि हमारी भीति और चुनौतियों के पीछे एक बड़ी शक्ति है जिसे हम पाने की कोशिश कर सकते हैं।"
+  },
+  "10.24": {
+    "id": "10.24",
+    "themes": [
+      "leadership",
+      "wisdom"
+    ],
+    "emotions": [
+      "inspiration",
+      "responsibility"
+    ],
+    "life_situations": [
+      "टीम का नेतृत्व कर रहे हैं",
+      "अपने कार्य में उत्कृष्टता चाहते हैं",
+      "बड़े जिम्मेदारियों का सामना कर रहे हैं"
+    ],
+    "example_hi": "जब तुम एक टीम का नेतृत्व करते हो और सभी को सही दिशा देने की जिम्मेदारी लेते हो।",
+    "action_step_hi": "आज अपने कार्य में उत्कृष्टता की ओर ध्यान दो और दूसरों की मदद करें।",
+    "example_en": "When leading a team and guiding others towards success.",
+    "action_step_en": "Today, focus on excellence in your work and help others succeed.",
+    "context_hi": "श्रीकृष्ण अपने विभूतियों के रूप में नेताओं और गुरुओं का उल्लेख कर रहे हैं। आज के जीवन में, यह हमें याद दिलाता है कि सफल नेतृत्व और ज्ञान हमेशा मूल्यवान होते हैं।"
+  },
+  "10.25": {
+    "id": "10.25",
+    "themes": [
+      "spirituality",
+      "sacred knowledge"
+    ],
+    "emotions": [
+      "peace",
+      "devotion"
+    ],
+    "life_situations": [
+      "आध्यात्मिक खोज में हैं",
+      "जीवन का गहरा अर्थ जानना चाहते हैं",
+      "शांति और आंतरिक शांति की तलाश है"
+    ],
+    "example_hi": "जब तुम ध्यान करते हो या ओम का जप करते हो और आंतरिक शांति का अनुभव करते हो।",
+    "action_step_hi": "आज कम से कम 5 मिनट ध्यान या जप करके आंतरिक शांति प्राप्त करें।",
+    "example_en": "When you meditate or chant Om and experience inner peace.",
+    "action_step_en": "Today, spend at least 5 minutes in meditation or chanting for inner peace.",
+    "context_hi": "यह श्लोक आध्यात्मिक ज्ञान और पवित्रता को दर्शाता है। आज के जीवन में, यह हमें याद दिलाता है कि सबसे बड़ी पहाड़ी की तरह, आंतरिक शांति सबसे ऊंची पहुंच है जिसे हम प्राप्त कर सकते हैं।"
+  },
+  "10.26": {
+    "id": "10.26",
+    "themes": [
+      "divine manifestations",
+      "excellence"
+    ],
+    "emotions": [
+      "admiration",
+      "inspiration"
+    ],
+    "life_situations": [
+      "उत्कृष्टता चाहते हैं",
+      "अपने क्षेत्र में सर्वश्रेष्ठ बनना चाहते हैं",
+      "आध्यात्मिक गुरु की तलाश है"
+    ],
+    "example_hi": "जब तुम किसी भी क्षेत्र में अपनी क्षमता को अधिकतम करने की कोशिश करते हो।",
+    "action_step_hi": "आज अपने काम में उत्कृष्टता की ओर ध्यान दें और एक नए कौशल को सीखें।",
+    "example_en": "When you strive to excel in your field and reach your full potential.",
+    "action_step_en": "Today, focus on excellence in your work and learn a new skill.",
+    "context_hi": "भगवान विभिन्न श्रेष्ठ रूपों में अपनी उपस्थिति बता रहे हैं। आज के जीवन में, यह हमें प्रेरित करता है कि हम भी अपने क्षेत्र में श्रेष्ठ बनने की कोशिश करें।"
+  },
+  "10.27": {
+    "id": "10.27",
+    "themes": [
+      "divine power",
+      "royalty"
+    ],
+    "emotions": [
+      "majesty",
+      "power"
+    ],
+    "life_situations": [
+      "अपनी शक्ति का उपयोग करने के बारे में सोच रहे हैं",
+      "अपने क्षेत्र में प्रभावशाली बनना चाहते हैं",
+      "जीवन के बड़े चुनौतियों का सामना कर रहे हैं"
+    ],
+    "example_hi": "जब तुम अपनी शक्ति और प्रभाव का उपयोग करके दूसरों की मदद करते हो।",
+    "action_step_hi": "आज अपनी शक्ति का उपयोग करके किसी की मदद करें।",
+    "example_en": "When you use your power and influence to help others.",
+    "action_step_en": "Today, use your strength to help someone in need.",
+    "context_hi": "यह श्लोक श्रीकृष्ण की शक्तिशाली और शानदार विभूतियों का वर्णन करता है। आज के जीवन में, यह हमें याद दिलाता है कि सच्ची शक्ति का उपयोग दूसरों की मदद के लिए किया जाना चाहिए।"
+  },
+  "10.28": {
+    "id": "10.28",
+    "themes": [
+      "divine abundance",
+      "creation"
+    ],
+    "emotions": [
+      "gratitude",
+      "generosity"
+    ],
+    "life_situations": [
+      "भगवान से वरदान मांग रहे हैं",
+      "दूसरों की मदद करने की इच्छा रखते हैं",
+      "जीवन में अधिक संपत्ति चाहते हैं"
+    ],
+    "example_hi": "जब तुम अपनी सफलता का श्रेय दूसरों के साथ साझा करते हो।",
+    "action_step_hi": "आज किसी जरूरतमंद व्यक्ति को दान दें या मदद करें।",
+    "example_en": "When you share your success and blessings with others.",
+    "action_step_en": "Today, donate to someone in need or help someone in their work.",
+    "context_hi": "श्रीकृष्ण संपत्ति, सृजन और समृद्धि के देवता के रूप में अपनी विभूतियों का उल्लेख कर रहे हैं। आज के जीवन में, यह हमें याद दिलाता है कि सच्ची समृद्धि दूसरों के साथ साझा करने से आती है।"
+  },
+  "10.29": {
+    "id": "10.29",
+    "themes": [
+      "divine order",
+      "cosmic balance"
+    ],
+    "emotions": [
+      "respect",
+      "discipline"
+    ],
+    "life_situations": [
+      "जीवन में संतुलन बनाने की कोशिश कर रहे हैं",
+      "कर्तव्यों का पालन कर रहे हैं",
+      "न्याय और नियमों का सम्मान कर रहे हैं"
+    ],
+    "example_hi": "जब तुम किसी नियम या कानून का पालन करते हो और समाज में व्यवस्था बनाए रखने में योगदान देते हो।",
+    "action_step_hi": "आज अपने दैनिक कर्तव्यों को निष्ठापूर्वक पूरा करें।",
+    "example_en": "When you follow rules and regulations to maintain order in society.",
+    "action_step_en": "Today, fulfill your daily duties with sincerity and discipline.",
+    "context_hi": "यह श्लोक विश्व के शासकों और नियमों के रखवालों के रूप में भगवान की विभूतियों का वर्णन करता है। आज के जीवन में, यह हमें याद दिलाता है कि व्यक्तिगत और सामाजिक व्यवस्था के लिए नियमों का पालन करना महत्वपूर्ण है।"
+  }
+}
