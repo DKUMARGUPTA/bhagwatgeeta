@@ -70,8 +70,8 @@ export const UI = {
     reflections: { hi: "प्रतिबिंब", en: "reflections" },
     chaptersTitle: { hi: "गीता एक नज़र में", en: "The Gita at a glance" },
     chaptersBody: {
-      hi: "18 अध्याय · 700 श्लोक। इस चरण में 7 अध्यायों के चुने हुए श्लोक उपलब्ध हैं।",
-      en: "18 chapters · 700 verses. This phase ships selected verses from 7 chapters.",
+      hi: "18 अध्याय · 701 श्लोक। सभी अध्याय आपकी डिवाइस पर उपलब्ध हैं।",
+      en: "18 chapters · 701 verses. Every chapter is available on your device.",
     },
     offlineBadge: { hi: "डिवाइस पर · ऑफ़लाइन", en: "On device · Offline" },
     tapToRead: { hi: "पढ़ने के लिए टैप करें", en: "Tap to read" },

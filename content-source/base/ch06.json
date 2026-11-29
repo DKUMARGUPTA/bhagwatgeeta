@@ -1,0 +1,3641 @@
+{
+  "chapter": 6,
+  "title_hi": "ध्यान योग",
+  "title_en": "Dhyana Yoga",
+  "total_verses": 47,
+  "summary_hi": "मन के नियमन, ध्यान की विधि और अभ्यास-वैराग्य द्वारा आत्मनिग्रह का मार्ग बताया गया है।",
+  "verses": [
+    {
+      "id": "6.1",
+      "chapter": 6,
+      "verse": 1,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "श्री भगवानुवाच\nअनाश्रितः कर्मफलं कार्यं कर्म करोति यः।\nस संन्यासी च योगी च न निरग्निर्न चाक्रियः\n॥१॥",
+      "translit": "śhrī bhagavān uvācha\nanāśhritaḥ karma-phalaṁ kāryaṁ karma karoti yaḥ\nsa sannyāsī cha yogī cha na niragnir na chākriyaḥ",
+      "words": [
+        {
+          "w": "śhrī-bhagavān uvācha",
+          "m": "the Supreme Lord said"
+        },
+        {
+          "w": "anāśhritaḥ",
+          "m": "not desiring"
+        },
+        {
+          "w": "karma-phalam",
+          "m": "results of actions"
+        },
+        {
+          "w": "kāryam",
+          "m": "obligatory"
+        },
+        {
+          "w": "karma",
+          "m": "work"
+        },
+        {
+          "w": "karoti",
+          "m": "perform"
+        },
+        {
+          "w": "yaḥ",
+          "m": "one who"
+        },
+        {
+          "w": "saḥ",
+          "m": "that person"
+        },
+        {
+          "w": "sanyāsī",
+          "m": "in the renounced order"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "yogī",
+          "m": "yogi"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "niḥ",
+          "m": "without"
+        },
+        {
+          "w": "agniḥ",
+          "m": "fire"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "akriyaḥ",
+          "m": "without activity"
+        }
+      ],
+      "hindi": "श्रीभगवान् बोले -- कर्मफलका आश्रय न लेकर जो कर्तव्यकर्म करता है, वही संन्यासी तथा योगी है; और केवल अग्निका त्याग करनेवाला संन्यासी नहीं होता तथा केवल क्रियाओंका त्याग करनेवाला योगी नहीं होता।",
+      "english": "The Blessed Lord said: He who performs his bounden duty without depending on the fruits of his actions—he is a sannyasi and a yogi, not he who is without fire and without action.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.2",
+      "chapter": 6,
+      "verse": 2,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यं संन्यासमिति प्राहुर्योगं तं विद्धि पाण्डव।\nन ह्यसंन्यस्तसङ्कल्पो योगी भवति कश्चन\n॥२॥",
+      "translit": "yaṁ sannyāsam iti prāhur yogaṁ taṁ viddhi pāṇḍava\nna hyasannyasta-saṅkalpo yogī bhavati kaśhchana",
+      "words": [
+        {
+          "w": "yam",
+          "m": "what"
+        },
+        {
+          "w": "sanyāsam",
+          "m": "renunciation"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "prāhuḥ",
+          "m": "they say"
+        },
+        {
+          "w": "yogam",
+          "m": "yog"
+        },
+        {
+          "w": "tam",
+          "m": "that"
+        },
+        {
+          "w": "viddhi",
+          "m": "know"
+        },
+        {
+          "w": "pāṇḍava",
+          "m": "Arjun, the son of Pandu"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "asannyasta",
+          "m": "without giving up"
+        },
+        {
+          "w": "saṅkalpaḥ",
+          "m": "desire"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "bhavati",
+          "m": "becomes"
+        },
+        {
+          "w": "kaśhchana",
+          "m": "anyone"
+        }
+      ],
+      "hindi": "हे अर्जुन ! लोग जिसको संन्यास कहते हैं, उसीको तुम योग समझो; क्योंकि संकल्पोंका त्याग किये बिना मनुष्य कोई-सा भी योगी नहीं हो सकता।",
+      "english": "Do you, O Arjuna, know that Yoga is what they call renunciation; no one indeed becomes a Yogi who has not renounced their thoughts.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.3",
+      "chapter": 6,
+      "verse": 3,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "आरुरुक्षोर्मुनेर्योगं कर्म कारणमुच्यते।\nयोगारूढस्य तस्यैव शमः कारणमुच्यते\n॥३॥",
+      "translit": "ārurukṣhor muner yogaṁ karma kāraṇam uchyate\nyogārūḍhasya tasyaiva śhamaḥ kāraṇam uchyate",
+      "words": [
+        {
+          "w": "ārurukṣhoḥ",
+          "m": "a beginner"
+        },
+        {
+          "w": "muneḥ",
+          "m": "of a sage"
+        },
+        {
+          "w": "yogam",
+          "m": "Yog"
+        },
+        {
+          "w": "karma",
+          "m": "working without attachment"
+        },
+        {
+          "w": "kāraṇam",
+          "m": "the cause"
+        },
+        {
+          "w": "uchyate",
+          "m": "is said"
+        },
+        {
+          "w": "yoga ārūḍhasya",
+          "m": "of those who are elevated in Yog"
+        },
+        {
+          "w": "tasya",
+          "m": "their"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "śhamaḥ",
+          "m": "meditation"
+        },
+        {
+          "w": "kāraṇam",
+          "m": "the cause"
+        },
+        {
+          "w": "uchyate",
+          "m": "is said"
+        }
+      ],
+      "hindi": "जो योग-(समता-) में आरूढ़ होना चाहता है, ऐसे मननशील योगीके लिये कर्तव्य-कर्म करना कारण कहा गया है और उसी योगारूढ़ मनुष्यका शम (शान्ति) परमात्मप्राप्तिमें कारण कहा गया है।",
+      "english": "For a sage who wishes to attain to Yoga, action is said to be the means; for the same sage who has attained Yoga, inaction is said to be the means.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.4",
+      "chapter": 6,
+      "verse": 4,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यदा हि नेन्द्रियार्थेषु न कर्मस्वनुषज्जते।\nसर्वसङ्कल्पसंन्यासी योगारूढस्तदोच्यते\n॥४॥",
+      "translit": "yadā hi nendriyārtheṣhu na karmasv-anuṣhajjate\nsarva-saṅkalpa-sannyāsī yogārūḍhas tadochyate",
+      "words": [
+        {
+          "w": "yadā",
+          "m": "when"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "indriya-artheṣhu",
+          "m": "for sense-objects"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "karmasu",
+          "m": "to actions"
+        },
+        {
+          "w": "anuṣhajjate",
+          "m": "is attachment"
+        },
+        {
+          "w": "sarva-saṅkalpa",
+          "m": "all desires for the fruits of actions"
+        },
+        {
+          "w": "sanyāsī",
+          "m": "renouncer"
+        },
+        {
+          "w": "yoga-ārūḍhaḥ",
+          "m": "elevated in the science of Yog"
+        },
+        {
+          "w": "tadā",
+          "m": "at that time"
+        },
+        {
+          "w": "uchyate",
+          "m": "is said"
+        }
+      ],
+      "hindi": "जिस समय न इन्द्रियोंके भोगोंमें तथा न कर्मोंमें ही आसक्त होता है, उस समय वह सम्पूर्ण संकल्पोंका त्यागी मनुष्य योगारूढ़ कहा जाता है।",
+      "english": "When a person is not attached to the sense-objects or to actions, having renounced all thoughts, then they are said to have attained Yoga.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.5",
+      "chapter": 6,
+      "verse": 5,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "उद्धरेदात्मनाऽऽत्मानं नात्मानमवसादयेत्।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः\n॥५॥",
+      "translit": "uddhared ātmanātmānaṁ nātmānam avasādayet\nātmaiva hyātmano bandhur ātmaiva ripur ātmanaḥ",
+      "words": [
+        {
+          "w": "उद्धरेत्",
+          "m": "उद्धार करे"
+        },
+        {
+          "w": "आत्मना",
+          "m": "अपने मन से"
+        },
+        {
+          "w": "आत्मानम्",
+          "m": "अपने आत्मा को"
+        },
+        {
+          "w": "न",
+          "m": "नहीं"
+        },
+        {
+          "w": "अवसादयेत्",
+          "m": "पतित करे"
+        },
+        {
+          "w": "आत्मा",
+          "m": "मन"
+        },
+        {
+          "w": "एव",
+          "m": "ही"
+        },
+        {
+          "w": "हि",
+          "m": "क्योंकि"
+        },
+        {
+          "w": "आत्मनः",
+          "m": "जीव का"
+        },
+        {
+          "w": "बन्धुः",
+          "m": "मित्र"
+        },
+        {
+          "w": "रिपुः",
+          "m": "शत्रु"
+        }
+      ],
+      "hindi": "अपने द्वारा अपना उद्धार करे, अपना पतन न करे; क्योंकि आप ही अपना मित्र है और आप ही अपना शत्रु है।",
+      "english": "One should raise oneself by one's own self alone; let not one lower oneself; for the self alone is one's own friend, and the self alone is one's own enemy.",
+      "context": {
+        "setting": "रथ पर — कृष्ण ध्यानयोग की बात आरंभ कर रहे हैं",
+        "arjun_state": "अर्जुन खुद को दोषी और असहाय महसूस कर रहे हैं।",
+        "situation_hi": "अर्जुन को लगता है कि समस्या बाहर है। कृष्ण बताते हैं — मन ही मित्र भी है और शत्रु भी; इसे किस ओर पाला जाए, यह हमारे हाथ में है।"
+      },
+      "themes": [
+        "self-discipline",
+        "mind",
+        "self-talk",
+        "discipline",
+        "growth"
+      ],
+      "emotions": [
+        "self-doubt",
+        "motivation",
+        "guilt",
+        "discipline"
+      ],
+      "life_situations": [
+        "khud ko motivate nahi kar pata",
+        "self doubt hai",
+        "main kuch nahi hu",
+        "discipline nahi hai",
+        "apne baare me bura lagta hai",
+        "negative self talk",
+        "khud se naraz hu",
+        "kuch bhi start nahi hota",
+        "khud ko commit nahi kar pata",
+        "apni value nahi pata",
+        "akelapan feel ho raha hai",
+        "koi saath nahi hai",
+        "apne aap se dosti karna hai",
+        "khud ka sahara khud lena hai",
+        "doston ne group se nikal diya",
+        "apni pehchan nahi hai",
+        "koi meri value nahi karta",
+        "khud ko akela sambhalna hai"
+      ],
+      "example_hi": "एक ही समय पर मन कहता है “आज छोड़ दो, कल करेंगे” और दूसरी ओर “तुम कर सकते हो”। दोनों आवाज़ें भीतर हैं; जिसे हम पोषण देते हैं, वही मित्र बन जाता है।",
+      "action_step_hi": "आज एक छोटा वादा खुद से करें (5 मिनट की सैर/पढ़ाई) और उसे निभाएँ — इससे मन धीरे-धीरे साथी बनता है।",
+      "example_en": "At the same moment the mind says “leave it today, do it tomorrow” and also “you can do it”. Both voices live inside you; the one you feed becomes your friend.",
+      "action_step_en": "Make one small promise to yourself today (a five-minute walk or study session) and keep it — this is how the mind slowly becomes an ally.",
+      "related": [
+        "6.35",
+        "2.47"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "scene": {
+        "template": "contrast",
+        "mood": "wisdom",
+        "cast": [],
+        "props": [
+          "diya"
+        ],
+        "beats": [
+          {
+            "at": 0,
+            "do": "fadeIn",
+            "target": "sky",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 0.3,
+            "do": "fadeIn",
+            "target": "moon",
+            "duration": 1.2,
+            "ease": "ease-out"
+          },
+          {
+            "at": 0.5,
+            "do": "fadeIn",
+            "target": "ground",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.2,
+            "do": "fadeIn",
+            "target": "dark-half",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.5,
+            "do": "fadeIn",
+            "target": "light-half",
+            "duration": 1.6,
+            "ease": "ease-out"
+          },
+          {
+            "at": 1.8,
+            "do": "reveal",
+            "target": "line-0",
+            "duration": 0.9,
+            "ease": "ease-out"
+          },
+          {
+            "at": 2.6,
+            "do": "fadeIn",
+            "target": "motif-0",
+            "duration": 1,
+            "ease": "ease-out"
+          },
+          {
+            "at": 3,
+            "do": "glow",
+            "target": "motif-0",
+            "value": 1.45,
+            "duration": 2
+          },
+          {
+            "at": 3.2,
+            "do": "reveal",
+            "target": "line-1",
+            "duration": 0.9,
+            "ease": "ease-out"
+          },
+          {
+            "at": 3.8,
+            "do": "particles",
+            "target": "particles",
+            "value": 14,
+            "duration": 2.2
+          },
+          {
+            "at": 4.8,
+            "do": "camera.zoom",
+            "target": "stage",
+            "value": 1.06,
+            "duration": 2.2,
+            "ease": "ease-in-out"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6.6",
+      "chapter": 6,
+      "verse": 6,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "बन्धुरात्माऽऽत्मनस्तस्य येनात्मैवात्मना जितः।\nअनात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत्\n॥६॥",
+      "translit": "bandhur ātmātmanas tasya yenātmaivātmanā jitaḥ\nanātmanas tu śhatrutve vartetātmaiva śhatru-vat",
+      "words": [
+        {
+          "w": "bandhuḥ",
+          "m": "friend"
+        },
+        {
+          "w": "ātmā",
+          "m": "the mind"
+        },
+        {
+          "w": "ātmanaḥ",
+          "m": "for the person"
+        },
+        {
+          "w": "tasya",
+          "m": "of him"
+        },
+        {
+          "w": "yena",
+          "m": "by whom"
+        },
+        {
+          "w": "ātmā",
+          "m": "the mind"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "ātmanā",
+          "m": "for the person"
+        },
+        {
+          "w": "jitaḥ",
+          "m": "conquered"
+        },
+        {
+          "w": "anātmanaḥ",
+          "m": "of those with unconquered mind"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "śhatrutve",
+          "m": "for an enemy"
+        },
+        {
+          "w": "varteta",
+          "m": "remains"
+        },
+        {
+          "w": "ātmā",
+          "m": "the mind"
+        },
+        {
+          "w": "eva",
+          "m": "as"
+        },
+        {
+          "w": "śhatru-vat",
+          "m": "like an enemy"
+        }
+      ],
+      "hindi": "जिसने अपने-आपसे अपने-आपको जीत लिया है, उसके लिये आप ही अपना बन्धु है और जिसने अपने-आपको नहीं जीता है, ऐसे अनात्माका आत्मा ही शत्रुतामें शत्रुकी तरह बर्ताव करता है।",
+      "english": "The Self is the friend of the self of him by whom the Self has been conquered; but to the unconquered self, this Self stands in the position of an enemy, like an external foe.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.7",
+      "chapter": 6,
+      "verse": 7,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "जितात्मनः प्रशान्तस्य परमात्मा समाहितः।\nशीतोष्णसुखदुःखेषु तथा मानापमानयोः\n॥७॥",
+      "translit": "jitātmanaḥ praśhāntasya paramātmā samāhitaḥ\nśhītoṣhṇa-sukha-duḥkheṣhu tathā mānāpamānayoḥ",
+      "words": [
+        {
+          "w": "jita-ātmanaḥ",
+          "m": "one who has conquered one’s mind"
+        },
+        {
+          "w": "praśhāntasya",
+          "m": "of the peaceful"
+        },
+        {
+          "w": "parama-ātmā",
+          "m": "God"
+        },
+        {
+          "w": "samāhitaḥ",
+          "m": "steadfast"
+        },
+        {
+          "w": "śhīta",
+          "m": "in cold"
+        },
+        {
+          "w": "uṣhṇa",
+          "m": "heat"
+        },
+        {
+          "w": "sukha",
+          "m": "happiness"
+        },
+        {
+          "w": "duḥkheṣhu",
+          "m": "and distress"
+        },
+        {
+          "w": "tathā",
+          "m": "also"
+        },
+        {
+          "w": "māna",
+          "m": "in honor"
+        },
+        {
+          "w": "apamānayoḥ",
+          "m": "and dishonor"
+        }
+      ],
+      "hindi": "जिसने अपने-आपपर अपनी विजय कर ली है, उस शीत-उष्ण (अनुकूलता-प्रतिकूलता) सुख-दुःख तथा मान-अपमानमें निर्विकार मनुष्यको परमात्मा नित्यप्राप्त हैं।",
+      "english": "The Supreme Self of him who is self-controlled and peaceful remains balanced in cold and heat, pleasure and pain, as well as in honor and dishonor.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.8",
+      "chapter": 6,
+      "verse": 8,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "ज्ञानविज्ञानतृप्तात्मा कूटस्थो विजितेन्द्रियः।\nयुक्त इत्युच्यते योगी समलोष्टाश्मकाञ्चनः\n॥८॥",
+      "translit": "jñāna-vijñāna-tṛiptātmā kūṭa-stho vijitendriyaḥ\nyukta ityuchyate yogī sama-loṣhṭāśhma-kāñchanaḥ",
+      "words": [
+        {
+          "w": "jñāna",
+          "m": "knowledge"
+        },
+        {
+          "w": "vijñāna",
+          "m": "realized knowledge, wisdom from within"
+        },
+        {
+          "w": "tṛipta ātmā",
+          "m": "one fully satisfied"
+        },
+        {
+          "w": "kūṭa-sthaḥ",
+          "m": "undisturbed"
+        },
+        {
+          "w": "vijita-indriyaḥ",
+          "m": "one who has conquered the senses"
+        },
+        {
+          "w": "yuktaḥ",
+          "m": "one who is in constant communion with the Supreme"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "uchyate",
+          "m": "is said"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "sama",
+          "m": "looks equally"
+        },
+        {
+          "w": "loṣhṭra",
+          "m": "pebbles"
+        },
+        {
+          "w": "aśhma",
+          "m": "stone"
+        },
+        {
+          "w": "kāñchanaḥ",
+          "m": "gold"
+        }
+      ],
+      "hindi": "जिसका अन्तःकरण ज्ञान-विज्ञानसे तृप्त है, जो कूटकी तरह निर्विकार है, जितेन्द्रिय है और मिट्टीके ढेले, पत्थर तथा स्वर्णमें समबुद्धिवाला है -- ऐसा योगी युक्त (योगारूढ़) कहा जाता है।",
+      "english": "The Yogi who is satisfied with the knowledge and wisdom of the Self, who has conquered the senses, and to whom a clod of earth, a piece of stone, and gold are all the same, is said to have attained Nirvikalpa Samadhi.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.9",
+      "chapter": 6,
+      "verse": 9,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु।\nसाधुष्वपि च पापेषु समबुद्धिर्विशिष्यते\n॥९॥",
+      "translit": "suhṛin-mitrāryudāsīna-madhyastha-dveṣhya-bandhuṣhu\nsādhuṣhvapi cha pāpeṣhu sama-buddhir viśhiṣhyate",
+      "words": [
+        {
+          "w": "su-hṛit",
+          "m": "toward the well-wishers"
+        },
+        {
+          "w": "mitra",
+          "m": "friends"
+        },
+        {
+          "w": "ari",
+          "m": "enemies"
+        },
+        {
+          "w": "udāsīna",
+          "m": "neutral persons"
+        },
+        {
+          "w": "madhya-stha",
+          "m": "mediators"
+        },
+        {
+          "w": "dveṣhya",
+          "m": "the envious"
+        },
+        {
+          "w": "bandhuṣhu",
+          "m": "relatives"
+        },
+        {
+          "w": "sādhuṣhu",
+          "m": "pious"
+        },
+        {
+          "w": "api",
+          "m": "as well as"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "pāpeṣhu",
+          "m": "the sinners"
+        },
+        {
+          "w": "sama-buddhiḥ",
+          "m": "of impartial intellect"
+        },
+        {
+          "w": "viśhiṣhyate",
+          "m": "is distinguished"
+        }
+      ],
+      "hindi": "सुहृद्, मित्र, वैरी, उदासीन, मध्यस्थ, द्वेष्य और सम्बन्धियोंमें तथा साधु-आचरण करनेवालोंमें और पाप-आचरण करनेवालोंमें भी समबुद्धिवाला मनुष्य श्रेष्ठ है।",
+      "english": "He who is of the same mind towards the good-hearted, friends, enemies, the indifferent, the neutral, the hateful, the relatives, the righteous, and the unrighteous, excels.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.10",
+      "chapter": 6,
+      "verse": 10,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "योगी युञ्जीत सततमात्मानं रहसि स्थितः।\nएकाकी यतचित्तात्मा निराशीरपरिग्रहः\n॥१०॥",
+      "translit": "yogī yuñjīta satatam ātmānaṁ rahasi sthitaḥ\nekākī yata-chittātmā nirāśhīr aparigrahaḥ",
+      "words": [
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "yuñjīta",
+          "m": "should remain engaged in meditation"
+        },
+        {
+          "w": "satatam",
+          "m": "constantly"
+        },
+        {
+          "w": "ātmānam",
+          "m": "self"
+        },
+        {
+          "w": "rahasi",
+          "m": "in seclusion"
+        },
+        {
+          "w": "sthitaḥ",
+          "m": "remaining"
+        },
+        {
+          "w": "ekākī",
+          "m": "alone"
+        },
+        {
+          "w": "yata-chitta-ātmā",
+          "m": "with a controlled mind and body"
+        },
+        {
+          "w": "nirāśhīḥ",
+          "m": "free from desires"
+        },
+        {
+          "w": "aparigrahaḥ",
+          "m": "free from desires for possessions for enjoyment"
+        }
+      ],
+      "hindi": "भोगबुद्धिसे संग्रह न करनेवाला, इच्छारहित और अन्तःकरण तथा शरीरको वशमें रखनेवाला योगी अकेला एकान्तमें स्थित होकर मनको निरन्तर परमात्मामें लगाये।",
+      "english": "Let the yogi constantly strive to keep the mind steady, remaining in solitude, alone, with the body and mind controlled, and free from hope and greed.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.11",
+      "chapter": 6,
+      "verse": 11,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "शुचौ देशे प्रतिष्ठाप्य स्थिरमासनमात्मनः।\nनात्युच्छ्रितं नातिनीचं चैलाजिनकुशोत्तरम्\n॥११॥",
+      "translit": "śhuchau deśhe pratiṣhṭhāpya sthiram āsanam ātmanaḥ\nnātyuchchhritaṁ nāti-nīchaṁ chailājina-kuśhottaram",
+      "words": [
+        {
+          "w": "śhuchau",
+          "m": "in a clean"
+        },
+        {
+          "w": "deśhe",
+          "m": "place"
+        },
+        {
+          "w": "pratiṣhṭhāpya",
+          "m": "having established"
+        },
+        {
+          "w": "sthiram",
+          "m": "steadfast"
+        },
+        {
+          "w": "āsanam",
+          "m": "seat"
+        },
+        {
+          "w": "ātmanaḥ",
+          "m": "his own"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "ati",
+          "m": "too"
+        },
+        {
+          "w": "uchchhritam",
+          "m": "high"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "ati",
+          "m": "too"
+        },
+        {
+          "w": "nīcham",
+          "m": "low"
+        },
+        {
+          "w": "chaila",
+          "m": "cloth"
+        },
+        {
+          "w": "ajina",
+          "m": "a deerskin"
+        },
+        {
+          "w": "kuśha",
+          "m": "kuśh grass"
+        },
+        {
+          "w": "uttaram",
+          "m": "one over the other"
+        }
+      ],
+      "hindi": "शुद्ध भूमिपर, जिसपर क्रमशः कुश, मृगछाला और वस्त्र बिछे हैं, जो न अत्यन्त ऊँचा है और न अत्यन्त नीचा, ऐसे अपने आसनको स्थिरस्थापन करके।",
+      "english": "In a clean spot, having established a firm seat of his own, neither too high nor too low, made of cloth, skin, and kusha grass layered one over the other.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.12",
+      "chapter": 6,
+      "verse": 12,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "तत्रैकाग्रं मनः कृत्वा यतचित्तेन्द्रियक्रियः।\nउपविश्यासने युञ्ज्याद्योगमात्मविशुद्धये\n॥१२॥",
+      "translit": "tatraikāgraṁ manaḥ kṛitvā yata-chittendriya-kriyaḥ\nupaviśhyāsane yuñjyād yogam ātma-viśhuddhaye",
+      "words": [
+        {
+          "w": "tatra",
+          "m": "there"
+        },
+        {
+          "w": "eka-agram",
+          "m": "one-pointed"
+        },
+        {
+          "w": "manaḥ",
+          "m": "mind"
+        },
+        {
+          "w": "kṛitvā",
+          "m": "having made"
+        },
+        {
+          "w": "yata-chitta",
+          "m": "controlling the mind"
+        },
+        {
+          "w": "indriya",
+          "m": "senses"
+        },
+        {
+          "w": "kriyaḥ",
+          "m": "activities"
+        },
+        {
+          "w": "upaviśhya",
+          "m": "being seated"
+        },
+        {
+          "w": "āsane",
+          "m": "on the seat"
+        },
+        {
+          "w": "yuñjyāt yogam",
+          "m": "should strive to practice yog"
+        },
+        {
+          "w": "ātma viśhuddhaye",
+          "m": "for purification of the mind"
+        }
+      ],
+      "hindi": "उस आसनपर बैठकर चित्त और इन्द्रियोंकी क्रियाओंको वशमें रखते हुए मनको एकाग्र करके अन्तःकरणकी शुद्धिके लिये योगका अभ्यास करे।",
+      "english": "There, having made the mind one-pointed, with the actions of the mind and senses controlled, let him, seated on the seat, practice Yoga for the purification of the self.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.13",
+      "chapter": 6,
+      "verse": 13,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "समं कायशिरोग्रीवं धारयन्नचलं स्थिरः।\nसंप्रेक्ष्य नासिकाग्रं स्वं दिशश्चानवलोकयन्\n॥१३॥",
+      "translit": "samaṁ kāya-śhiro-grīvaṁ dhārayann achalaṁ sthiraḥ\nsamprekṣhya nāsikāgraṁ svaṁ diśhaśh chānavalokayan",
+      "words": [
+        {
+          "w": "samam",
+          "m": "straight"
+        },
+        {
+          "w": "kāya",
+          "m": "body"
+        },
+        {
+          "w": "śhiraḥ",
+          "m": "head"
+        },
+        {
+          "w": "grīvam",
+          "m": "neck"
+        },
+        {
+          "w": "dhārayan",
+          "m": "holding"
+        },
+        {
+          "w": "achalam",
+          "m": "unmoving"
+        },
+        {
+          "w": "sthiraḥ",
+          "m": "still"
+        },
+        {
+          "w": "samprekṣhya",
+          "m": "gazing"
+        },
+        {
+          "w": "nāsika-agram",
+          "m": "at the tip of the nose"
+        },
+        {
+          "w": "svam",
+          "m": "own"
+        },
+        {
+          "w": "diśhaḥ",
+          "m": "directions"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "anavalokayan",
+          "m": "not looking"
+        }
+      ],
+      "hindi": "काया, शिर और ग्रीवाको सीधे अचल धारण करके तथा दिशाओंको न देखकर केवल अपनी नासिकाके अग्रभागको देखते हुए स्थिर होकर बैठे।",
+      "english": "Let him firmly hold his body, head, and neck erect and still, gazing at the tip of his nose without looking around.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.14",
+      "chapter": 6,
+      "verse": 14,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "प्रशान्तात्मा विगतभीर्ब्रह्मचारिव्रते स्थितः।\nमनः संयम्य मच्चित्तो युक्त आसीत मत्परः\n॥१४॥",
+      "translit": "praśhāntātmā vigata-bhīr brahmachāri-vrate sthitaḥ\nmanaḥ sanyamya mach-chitto yukta āsīta mat-paraḥ",
+      "words": [
+        {
+          "w": "praśhānta",
+          "m": "serene"
+        },
+        {
+          "w": "ātmā",
+          "m": "mind"
+        },
+        {
+          "w": "vigata-bhīḥ",
+          "m": "fearless"
+        },
+        {
+          "w": "brahmachāri-vrate",
+          "m": "in the vow of celibacy"
+        },
+        {
+          "w": "sthitaḥ",
+          "m": "situated"
+        },
+        {
+          "w": "manaḥ",
+          "m": "mind"
+        },
+        {
+          "w": "sanyamya",
+          "m": "having controlled"
+        },
+        {
+          "w": "mat-chittaḥ",
+          "m": "meditate on me (Shree Krishna)"
+        },
+        {
+          "w": "yuktaḥ",
+          "m": "engaged"
+        },
+        {
+          "w": "āsīta",
+          "m": "should sit"
+        },
+        {
+          "w": "mat-paraḥ",
+          "m": "having me as the supreme goal"
+        }
+      ],
+      "hindi": "जिसका अन्तःकरण शान्त है, जो भय-रहित है और जो ब्रह्मचारिव्रतमें स्थित है, ऐसा सावधान योगी मनका संयम करके मेरेमें चित्त लगाता हुआ मेरे परायण होकर बैठे।",
+      "english": "Serene-minded, fearless, firm in the vow of a Brahmachari, having controlled their mind, thinking of Me and balanced in mind, let them sit, having Me as their supreme goal.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.15",
+      "chapter": 6,
+      "verse": 15,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "युञ्जन्नेवं सदाऽऽत्मानं योगी नियतमानसः।\nशान्तिं निर्वाणपरमां मत्संस्थामधिगच्छति\n॥१५॥",
+      "translit": "yuñjann evaṁ sadātmānaṁ yogī niyata-mānasaḥ\nśhantiṁ nirvāṇa-paramāṁ mat-sansthām adhigachchhati",
+      "words": [
+        {
+          "w": "yuñjan",
+          "m": "keeping the mind absorbed in God"
+        },
+        {
+          "w": "evam",
+          "m": "thus"
+        },
+        {
+          "w": "sadā",
+          "m": "constantly"
+        },
+        {
+          "w": "ātmānam",
+          "m": "the mind"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "niyata-mānasaḥ",
+          "m": "one with a disciplined mind"
+        },
+        {
+          "w": "śhāntim",
+          "m": "peace"
+        },
+        {
+          "w": "nirvāṇa",
+          "m": "liberation from the material bondage"
+        },
+        {
+          "w": "paramām",
+          "m": "supreme"
+        },
+        {
+          "w": "mat-sansthām",
+          "m": "abides in me"
+        },
+        {
+          "w": "adhigachchhati",
+          "m": "attains"
+        }
+      ],
+      "hindi": "नियत मनवाला योगी मनको इस तरहसे सदा परमात्मामें लगाता हुआ मेरेमें सम्यक् स्थितिवाली जो निर्वाणपरमा शान्ति है, उसको प्राप्त हो जाता है।",
+      "english": "Thus, always keeping the mind balanced, the yogi, with the mind controlled, attains the peace abiding in Me, culminating in liberation.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.16",
+      "chapter": 6,
+      "verse": 16,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः।\nन चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन\n॥१६॥",
+      "translit": "nātyaśhnatastu yogo ’sti na chaikāntam anaśhnataḥ\nna chāti-svapna-śhīlasya jāgrato naiva chārjuna",
+      "words": [
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "ati",
+          "m": "too much"
+        },
+        {
+          "w": "aśhnataḥ",
+          "m": "of one who eats"
+        },
+        {
+          "w": "tu",
+          "m": "however"
+        },
+        {
+          "w": "yogaḥ",
+          "m": "Yog"
+        },
+        {
+          "w": "asti",
+          "m": "there is"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "ekāntam",
+          "m": "at all"
+        },
+        {
+          "w": "anaśhnataḥ",
+          "m": "abstaining from eating"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "ati",
+          "m": "too much"
+        },
+        {
+          "w": "svapna-śhīlasya",
+          "m": "of one who sleeps"
+        },
+        {
+          "w": "jāgrataḥ",
+          "m": "of one who does not sleep enough"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "arjuna",
+          "m": "Arjun"
+        }
+      ],
+      "hindi": "हे अर्जुन ! यह योग न तो अधिक खानेवालेका और न बिलकुल न खानेवालेका तथा न अधिक सोनेवालेका और न बिलकुल न सोनेवालेका ही सिद्ध होता है।",
+      "english": "Verily, Yoga is not possible for him who eats too much, nor for him who does not eat at all, nor for him who sleeps too much, nor for him who is always awake, O Arjuna.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.17",
+      "chapter": 6,
+      "verse": 17,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु।\nयुक्तस्वप्नावबोधस्य योगो भवति दुःखहा\n॥१७॥",
+      "translit": "yuktāhāra-vihārasya yukta-cheṣhṭasya karmasu\nyukta-svapnāvabodhasya yogo bhavati duḥkha-hā",
+      "words": [
+        {
+          "w": "yukta",
+          "m": "moderate"
+        },
+        {
+          "w": "āhāra",
+          "m": "eating"
+        },
+        {
+          "w": "vihārasya",
+          "m": "recreation"
+        },
+        {
+          "w": "yukta cheṣhṭasya karmasu",
+          "m": "balanced in work"
+        },
+        {
+          "w": "yukta",
+          "m": "regulated"
+        },
+        {
+          "w": "svapna-avabodhasya",
+          "m": "sleep and wakefulness"
+        },
+        {
+          "w": "yogaḥ",
+          "m": "Yog"
+        },
+        {
+          "w": "bhavati",
+          "m": "becomes"
+        },
+        {
+          "w": "duḥkha-hā",
+          "m": "the slayer of sorrows"
+        }
+      ],
+      "hindi": "दुःखोंका नाश करनेवाला योग तो यथायोग्य आहार और विहार करनेवालेका, कर्मोंमें यथायोग्य चेष्टा करनेवालेका तथा यथायोग्य सोने और जागनेवालेका ही सिद्ध होता है।",
+      "english": "Yoga becomes the destroyer of pain for him who is moderate in eating and recreation (such as walking, etc.), who exercises moderation in action, and who is moderate in sleep and wakefulness.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.18",
+      "chapter": 6,
+      "verse": 18,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यदा विनियतं चित्तमात्मन्येवावतिष्ठते।\nनिःस्पृहः सर्वकामेभ्यो युक्त इत्युच्यते तदा\n॥१८॥",
+      "translit": "yadā viniyataṁ chittam ātmanyevāvatiṣhṭhate\nniḥspṛihaḥ sarva-kāmebhyo yukta ityuchyate tadā",
+      "words": [
+        {
+          "w": "yadā",
+          "m": "when"
+        },
+        {
+          "w": "viniyatam",
+          "m": "fully controlled"
+        },
+        {
+          "w": "chittam",
+          "m": "the mind"
+        },
+        {
+          "w": "ātmani",
+          "m": "of the self"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "avatiṣhṭhate",
+          "m": "stays"
+        },
+        {
+          "w": "nispṛihaḥ",
+          "m": "free from cravings: sarva"
+        },
+        {
+          "w": "kāmebhyaḥ",
+          "m": "for yearning of the senses"
+        },
+        {
+          "w": "yuktaḥ",
+          "m": "situated in perfect Yog"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "uchyate",
+          "m": "is said"
+        },
+        {
+          "w": "tadā",
+          "m": "then"
+        }
+      ],
+      "hindi": "वशमें किया हुआ चित्त जिस कालमें अपने स्वरूपमें ही स्थित हो जाता है और स्वयं सम्पूर्ण पदार्थोंसे निःस्पृह हो जाता है, उस कालमें वह योगी है - ऐसा कहा जाता है।",
+      "english": "When the perfectly controlled mind rests in the Self alone, free from longing for any of the objects of desire, then it is said, 'He is united'.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.19",
+      "chapter": 6,
+      "verse": 19,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता।\nयोगिनो यतचित्तस्य युञ्जतो योगमात्मनः\n॥१९॥",
+      "translit": "yathā dīpo nivāta-stho neṅgate sopamā smṛitā\nyogino yata-chittasya yuñjato yogam ātmanaḥ",
+      "words": [
+        {
+          "w": "yathā",
+          "m": "as"
+        },
+        {
+          "w": "dīpaḥ",
+          "m": "a lamp"
+        },
+        {
+          "w": "nivāta-sthaḥ",
+          "m": "in a windless place"
+        },
+        {
+          "w": "na",
+          "m": "does not"
+        },
+        {
+          "w": "iṅgate",
+          "m": "flickers"
+        },
+        {
+          "w": "sā",
+          "m": "this"
+        },
+        {
+          "w": "upamā",
+          "m": "analogy"
+        },
+        {
+          "w": "smṛitā",
+          "m": "is considered"
+        },
+        {
+          "w": "yoginaḥ",
+          "m": "of a yogi"
+        },
+        {
+          "w": "yata-chittasya",
+          "m": "whose mind is disciplined"
+        },
+        {
+          "w": "yuñjataḥ",
+          "m": "steadily practicing"
+        },
+        {
+          "w": "yogam",
+          "m": "in meditation"
+        },
+        {
+          "w": "ātmanaḥ",
+          "m": "on the Supreme"
+        }
+      ],
+      "hindi": "जैसे स्पन्दनरहित वायुके स्थानमें स्थित दीपककी लौ चेष्टारहित हो जाती है, योगका अभ्यास करते हुए वश में किए हुए चित्तवाले योगीके चित्तकी वैसी ही उपमा कही गयी है।",
+      "english": "As a lamp placed in a windless spot does not flicker, so is the Yogi of a controlled mind, who practices Yoga in the Self, compared.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.20",
+      "chapter": 6,
+      "verse": 20,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यत्रोपरमते चित्तं निरुद्धं योगसेवया।\nयत्र चैवात्मनाऽऽत्मानं पश्यन्नात्मनि तुष्यति\n॥२०॥",
+      "translit": "yatroparamate chittaṁ niruddhaṁ yoga-sevayā\nyatra chaivātmanātmānaṁ paśhyann ātmani tuṣhyati",
+      "words": [
+        {
+          "w": "yatra",
+          "m": "when"
+        },
+        {
+          "w": "uparamate",
+          "m": "rejoice inner joy"
+        },
+        {
+          "w": "chittam",
+          "m": "the mind"
+        },
+        {
+          "w": "niruddham",
+          "m": "restrained"
+        },
+        {
+          "w": "yoga-sevayā",
+          "m": "by the practice of yog"
+        },
+        {
+          "w": "yatra",
+          "m": "when"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "ātmanā",
+          "m": "through the purified mind"
+        },
+        {
+          "w": "ātmānam",
+          "m": "the soul"
+        },
+        {
+          "w": "paśhyan",
+          "m": "behold"
+        },
+        {
+          "w": "ātmani",
+          "m": "in the self"
+        },
+        {
+          "w": "tuṣhyati",
+          "m": "is satisfied"
+        }
+      ],
+      "hindi": "योगका सेवन करनेसे जिस अवस्थामें निरुद्ध चित्त उपराम हो जाता है तथा जिस अवस्थामें स्वयं अपने-आप से अपने-आपको देखता हुआ अपने-आपमें ही सन्तुष्ट हो जाता है।",
+      "english": "When the mind, restrained by the practice of yoga, attains quietude, and when one sees the Self by the Self, they are satisfied in their own Self.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.21",
+      "chapter": 6,
+      "verse": 21,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सुखमात्यन्तिकं यत्तद्बुद्धिग्राह्यमतीन्द्रियम्।\nवेत्ति यत्र न चैवायं स्थितश्चलति तत्त्वतः\n॥२१॥",
+      "translit": "sukham ātyantikaṁ yat tad buddhi-grāhyam atīndriyam\nvetti yatra na chaivāyaṁ sthitaśh chalati tattvataḥ",
+      "words": [
+        {
+          "w": "sukham",
+          "m": "happiness"
+        },
+        {
+          "w": "ātyantikam",
+          "m": "limitless"
+        },
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "buddhi",
+          "m": "by intellect"
+        },
+        {
+          "w": "grāhyam",
+          "m": "grasp"
+        },
+        {
+          "w": "atīndriyam",
+          "m": "transcending the senses"
+        },
+        {
+          "w": "vetti",
+          "m": "knows"
+        },
+        {
+          "w": "yatra",
+          "m": "wherein"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "ayam",
+          "m": "he"
+        },
+        {
+          "w": "sthitaḥ",
+          "m": "situated"
+        },
+        {
+          "w": "chalati",
+          "m": "deviates"
+        },
+        {
+          "w": "tattvataḥ",
+          "m": "from the Eternal Truth"
+        }
+      ],
+      "hindi": "जो सुख आत्यन्तिक, अतीन्द्रिय और बुद्धिग्राह्य है, उस सुखका जिस अवस्थामें अनुभव करता है और जिस सुखमें स्थित हुआ यह ध्यानयोगी फिर कभी तत्त्वसे विचलित नहीं होता।",
+      "english": "When he (the Yogi) feels that infinite bliss which can be grasped by the pure intellect and which transcends the senses, and is established therein, never moving away from the reality.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.22",
+      "chapter": 6,
+      "verse": 22,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यं लब्ध्वा चापरं लाभं मन्यते नाधिकं ततः।\nयस्मिन्स्थितो न दुःखेन गुरुणापि विचाल्यते\n॥२२॥",
+      "translit": "yaṁ labdhvā chāparaṁ lābhaṁ manyate nādhikaṁ tataḥ\nyasmin sthito na duḥkhena guruṇāpi vichālyate",
+      "words": [
+        {
+          "w": "yam",
+          "m": "which"
+        },
+        {
+          "w": "labdhvā",
+          "m": "having gained"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "aparam",
+          "m": "any other"
+        },
+        {
+          "w": "lābham",
+          "m": "gain"
+        },
+        {
+          "w": "manyate",
+          "m": "considers"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "adhikam",
+          "m": "greater"
+        },
+        {
+          "w": "tataḥ",
+          "m": "than that"
+        },
+        {
+          "w": "yasmin",
+          "m": "in which"
+        },
+        {
+          "w": "sthitaḥ",
+          "m": "being situated"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "duḥkhena",
+          "m": "by sorrow"
+        },
+        {
+          "w": "guruṇā",
+          "m": "(by) the greatest"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "vichālyate",
+          "m": "is shaken"
+        }
+      ],
+      "hindi": "जिस लाभकी प्राप्ति होनेपर उससे अधिक कोई दूसरा लाभ उसके माननेमें भी नहीं आता और जिसमें स्थित होनेपर वह बड़े भारी दुःखसे भी विचलित नहीं किया जा सकता।",
+      "english": "Having obtained it, he thinks there is no other gain superior to it; established in it, he is not moved even by heavy sorrow.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.23",
+      "chapter": 6,
+      "verse": 23,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "तं विद्याद् दुःखसंयोगवियोगं योगसंज्ञितम्।\nस निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा\n॥२३॥",
+      "translit": "taṁ vidyād duḥkha-sanyoga-viyogaṁ yogasaṅjñitam\nsa niśhchayena yoktavyo yogo ’nirviṇṇa-chetasā",
+      "words": [
+        {
+          "w": "tam",
+          "m": "that"
+        },
+        {
+          "w": "vidyāt",
+          "m": "you should know"
+        },
+        {
+          "w": "duḥkha-sanyoga-viyogam",
+          "m": "state of severance from union with misery"
+        },
+        {
+          "w": "yoga-saṁjñitam",
+          "m": "is known as yog"
+        },
+        {
+          "w": "saḥ",
+          "m": "that"
+        },
+        {
+          "w": "niśhchayena",
+          "m": "resolutely"
+        },
+        {
+          "w": "yoktavyaḥ",
+          "m": "should be practiced"
+        },
+        {
+          "w": "yogaḥ",
+          "m": "yog"
+        },
+        {
+          "w": "anirviṇṇa-chetasā",
+          "m": "with an undeviating mind"
+        }
+      ],
+      "hindi": "जिसमें दुःखोंके संयोगका ही वियोग है, उसीको 'योग' नामसे जानना चाहिये। (वह योग जिस ध्यानयोगका लक्ष्य है,) उस ध्यानयोगका अभ्यास न उकताये हुए चित्तसे निश्चयपूर्वक करना चाहिये।",
+      "english": "Let this be known by the name of Yoga, the severance from union with pain. This Yoga should be practiced with determination and with an undespairing mind.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.24",
+      "chapter": 6,
+      "verse": 24,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सङ्कल्पप्रभवान्कामांस्त्यक्त्वा सर्वानशेषतः।\nमनसैवेन्द्रियग्रामं विनियम्य समन्ततः\n॥२४॥",
+      "translit": "saṅkalpa-prabhavān kāmāns tyaktvā sarvān aśheṣhataḥ\nmanasaivendriya-grāmaṁ viniyamya samantataḥ",
+      "words": [
+        {
+          "w": "saṅkalpa",
+          "m": "a resolve"
+        },
+        {
+          "w": "prabhavān",
+          "m": "born of"
+        },
+        {
+          "w": "kāmān",
+          "m": "desires"
+        },
+        {
+          "w": "tyaktvā",
+          "m": "having abandoned"
+        },
+        {
+          "w": "sarvān",
+          "m": "all"
+        },
+        {
+          "w": "aśheṣhataḥ",
+          "m": "completely"
+        },
+        {
+          "w": "manasā",
+          "m": "through the mind"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "indriya-grāmam",
+          "m": "the group of senses"
+        },
+        {
+          "w": "viniyamya",
+          "m": "restraining"
+        },
+        {
+          "w": "samantataḥ",
+          "m": "from all sides"
+        }
+      ],
+      "hindi": "संकल्पसे उत्पन्न होनेवाली सम्पूर्ण कामनाओंका सर्वथा त्याग करके और मनसे ही इन्द्रिय-समूहको सभी ओरसे हटाकर।",
+      "english": "Abandoning unreservedly all desires born of Sankalpa (thought and imagination) and completely restraining the whole group of senses by the mind from all sides.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.25",
+      "chapter": 6,
+      "verse": 25,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "शनैः शनैरुपरमेद् बुद्ध्या धृतिगृहीतया।\nआत्मसंस्थं मनः कृत्वा न किञ्चिदपि चिन्तयेत्\n॥२५॥",
+      "translit": "śhanaiḥ śhanair uparamed buddhyā dhṛiti-gṛihītayā\nātma-sansthaṁ manaḥ kṛitvā na kiñchid api chintayet",
+      "words": [
+        {
+          "w": "śhanaiḥ",
+          "m": "gradually"
+        },
+        {
+          "w": "śhanaiḥ",
+          "m": "gradually"
+        },
+        {
+          "w": "uparamet",
+          "m": "attain peace"
+        },
+        {
+          "w": "buddhyā",
+          "m": "by intellect"
+        },
+        {
+          "w": "dhṛiti-gṛihītayā",
+          "m": "achieved through determination of resolve that is in accordance with scriptures"
+        },
+        {
+          "w": "ātma-sanstham",
+          "m": "fixed in God"
+        },
+        {
+          "w": "manaḥ",
+          "m": "mind"
+        },
+        {
+          "w": "kṛitvā",
+          "m": "having made"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "kiñchit",
+          "m": "anything"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "chintayet",
+          "m": "should think of"
+        }
+      ],
+      "hindi": "धैर्ययुक्त बुद्धिके द्वारा संसारसे धीरे-धीरे उपराम हो जाय और परमात्मस्वरूपमें मन-(बुद्धि-) को सम्यक् प्रकारसे स्थापन करके फिर कुछ भी चिन्तन न करे।",
+      "english": "Little by little, let him attain steadiness of the intellect by holding it firmly; having made the mind establish itself in the Self, let him not think of anything else.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.26",
+      "chapter": 6,
+      "verse": 26,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम्।\nततस्ततो नियम्यैतदात्मन्येव वशं नयेत्\n॥२६॥",
+      "translit": "yato yato niśhcharati manaśh chañchalam asthiram\ntatas tato niyamyaitad ātmanyeva vaśhaṁ nayet",
+      "words": [
+        {
+          "w": "yataḥ yataḥ",
+          "m": "whenever and wherever"
+        },
+        {
+          "w": "niśhcharati",
+          "m": "wanders"
+        },
+        {
+          "w": "manaḥ",
+          "m": "the mind"
+        },
+        {
+          "w": "chañchalam",
+          "m": "restless"
+        },
+        {
+          "w": "asthiram",
+          "m": "unsteady"
+        },
+        {
+          "w": "tataḥ tataḥ",
+          "m": "from there"
+        },
+        {
+          "w": "niyamya",
+          "m": "having restrained"
+        },
+        {
+          "w": "etat",
+          "m": "this"
+        },
+        {
+          "w": "ātmani",
+          "m": "on God"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "vaśham",
+          "m": "control"
+        },
+        {
+          "w": "nayet",
+          "m": "should bring"
+        }
+      ],
+      "hindi": "यह अस्थिर और चञ्चल मन जहाँ-जहाँ विचरण करता है, वहाँ-वहाँसे हटाकर इसको एक परमात्मामें ही लगाये।",
+      "english": "From whatever cause the restless and unsteady mind wanders away, let him restrain it from that and bring it under the control of the Self alone.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.27",
+      "chapter": 6,
+      "verse": 27,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "प्रशान्तमनसं ह्येनं योगिनं सुखमुत्तमम्।\nउपैति शान्तरजसं ब्रह्मभूतमकल्मषम्\n॥२७॥",
+      "translit": "praśhānta-manasaṁ hyenaṁ yoginaṁ sukham uttamam\nupaiti śhānta-rajasaṁ brahma-bhūtam akalmaṣham",
+      "words": [
+        {
+          "w": "praśhānta",
+          "m": "peaceful"
+        },
+        {
+          "w": "manasam",
+          "m": "mind"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "enam",
+          "m": "this"
+        },
+        {
+          "w": "yoginam",
+          "m": "yogi"
+        },
+        {
+          "w": "sukham uttamam",
+          "m": "the highest bliss"
+        },
+        {
+          "w": "upaiti",
+          "m": "attains"
+        },
+        {
+          "w": "śhānta-rajasam",
+          "m": "whose passions are subdued"
+        },
+        {
+          "w": "brahma-bhūtam",
+          "m": "endowed with God-realization"
+        },
+        {
+          "w": "akalmaṣham",
+          "m": "without sin"
+        }
+      ],
+      "hindi": "जिसके सब पाप नष्ट हो गये हैं, जिसका रजोगुण तथा मन सर्वथा शान्त(निर्मल) हो गया है, ऐसे इस ब्रह्मस्वरूप योगीको निश्चित ही उत्तम (सात्त्विक) सुख प्राप्त होता है।",
+      "english": "Supreme Bliss indeed comes to this Yogi whose mind is made peaceful, whose passion is quelled, who has become Brahman, and who is free from sin.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.28",
+      "chapter": 6,
+      "verse": 28,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "युञ्जन्नेवं सदाऽऽत्मानं योगी विगतकल्मषः।\nसुखेन ब्रह्मसंस्पर्शमत्यन्तं सुखमश्नुते\n॥२८॥",
+      "translit": "yuñjann evaṁ sadātmānaṁ yogī vigata-kalmaṣhaḥ\nsukhena brahma-sansparśham atyantaṁ sukham aśhnute",
+      "words": [
+        {
+          "w": "yuñjan",
+          "m": "uniting (the self with God)"
+        },
+        {
+          "w": "evam",
+          "m": "thus"
+        },
+        {
+          "w": "sadā",
+          "m": "always"
+        },
+        {
+          "w": "ātmānam",
+          "m": "the self"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "vigata",
+          "m": "freed from"
+        },
+        {
+          "w": "kalmaṣhaḥ",
+          "m": "sins"
+        },
+        {
+          "w": "sukhena",
+          "m": "easily"
+        },
+        {
+          "w": "brahma-sansparśham",
+          "m": "constantly in touch with the Supreme"
+        },
+        {
+          "w": "atyantam",
+          "m": "the highest"
+        },
+        {
+          "w": "sukham",
+          "m": "bliss"
+        },
+        {
+          "w": "aśhnute",
+          "m": "attains"
+        }
+      ],
+      "hindi": "इस प्रकार अपने-आपको सदा परमात्मामें लगाता हुआ पापरहित योगी सुखपूर्वक ब्रह्मप्राप्तिरूप अत्यन्त सुखको प्राप्त हो जाता है।",
+      "english": "The yogi, always engaging the mind thus (in the practice of yoga), is freed from sins and easily enjoys the infinite bliss of contact with Brahman (the Eternal).",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.29",
+      "chapter": 6,
+      "verse": 29,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि।\nईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः\n॥२९॥",
+      "translit": "sarva-bhūta-stham ātmānaṁ sarva-bhūtāni chātmani\nīkṣhate yoga-yuktātmā sarvatra sama-darśhanaḥ",
+      "words": [
+        {
+          "w": "sarva-bhūta-stham",
+          "m": "situated in all living beings"
+        },
+        {
+          "w": "ātmānam",
+          "m": "Supreme Soul"
+        },
+        {
+          "w": "sarva",
+          "m": "all"
+        },
+        {
+          "w": "bhūtāni",
+          "m": "living beings"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "ātmani",
+          "m": "in God"
+        },
+        {
+          "w": "īkṣhate",
+          "m": "sees"
+        },
+        {
+          "w": "yoga-yukta-ātmā",
+          "m": "one united in consciousness with God"
+        },
+        {
+          "w": "sarvatra",
+          "m": "everywhere"
+        },
+        {
+          "w": "sama-darśhanaḥ",
+          "m": "equal vision"
+        }
+      ],
+      "hindi": "सब जगह अपने स्वरूपको देखनेवाला और ध्यानयोगसे युक्त अन्तःकरणवाला योगा अपने स्वरूपको सम्पूर्ण प्राणियोंमें स्थित देखता है और सम्पूर्ण प्राणियोंको अपने स्वरूपमें देखता है।",
+      "english": "With the mind harmonized by Yoga, he sees the Self abiding in all beings and all beings in the Self; he sees the same everywhere.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.30",
+      "chapter": 6,
+      "verse": 30,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति।\nतस्याहं न प्रणश्यामि स च मे न प्रणश्यति\n॥३०॥",
+      "translit": "yo māṁ paśhyati sarvatra sarvaṁ cha mayi paśhyati\ntasyāhaṁ na praṇaśhyāmi sa cha me na praṇaśhyati",
+      "words": [
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "paśhyati",
+          "m": "see"
+        },
+        {
+          "w": "sarvatra",
+          "m": "everywhere"
+        },
+        {
+          "w": "sarvam",
+          "m": "everything"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "mayi",
+          "m": "in me"
+        },
+        {
+          "w": "paśhyati",
+          "m": "see"
+        },
+        {
+          "w": "tasya",
+          "m": "for him"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "praṇaśhyāmi",
+          "m": "lost"
+        },
+        {
+          "w": "saḥ",
+          "m": "that person"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "me",
+          "m": "to me"
+        },
+        {
+          "w": "na",
+          "m": "nor"
+        },
+        {
+          "w": "praṇaśhyati",
+          "m": "lost"
+        }
+      ],
+      "hindi": "जो सबमें मुझे देखता है और सबको मुझमें देखता है, उसके लिये मैं अदृश्य नहीं होता और वह मेरे लिये अदृश्य नहीं होता।",
+      "english": "He who sees Me everywhere and sees everything in Me, never becomes separated from Me, nor do I from him.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.31",
+      "chapter": 6,
+      "verse": 31,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सर्वभूतस्थितं यो मां भजत्येकत्वमास्थितः।\nसर्वथा वर्तमानोऽपि स योगी मयि वर्तते\n॥३१॥",
+      "translit": "sarva-bhūta-sthitaṁ yo māṁ bhajatyekatvam āsthitaḥ\nsarvathā vartamāno ’pi sa yogī mayi vartate",
+      "words": [
+        {
+          "w": "sarva-bhūta-sthitam",
+          "m": "situated in all beings"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "bhajati",
+          "m": "worships"
+        },
+        {
+          "w": "ekatvam",
+          "m": "in unity"
+        },
+        {
+          "w": "āsthitaḥ",
+          "m": "established"
+        },
+        {
+          "w": "sarvathā",
+          "m": "in all kinds of"
+        },
+        {
+          "w": "varta-mānaḥ",
+          "m": "remain"
+        },
+        {
+          "w": "api",
+          "m": "although"
+        },
+        {
+          "w": "saḥ",
+          "m": "he"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "mayi",
+          "m": "in me"
+        },
+        {
+          "w": "vartate",
+          "m": "dwells"
+        }
+      ],
+      "hindi": "मेरेमें एकीभावसे स्थित हुआ जो योगी सम्पूर्ण प्राणियोंमें स्थित मेरा भजन करता है, वह सब कुछ बर्ताव करता हुआ भी मेरेमें ही बर्ताव कर रहा है अर्थात् वह सर्वथा मेरेमें ही स्थित है।",
+      "english": "He who, being established in unity, worships Me, who dwells in all beings, that yogi abides in Me, whatever their mode of living may be.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.32",
+      "chapter": 6,
+      "verse": 32,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन।\nसुखं वा यदि वा दुःखं सः योगी परमो मतः\n॥३२॥",
+      "translit": "ātmaupamyena sarvatra samaṁ paśhyati yo ’rjuna\nsukhaṁ vā yadi vā duḥkhaṁ sa yogī paramo mataḥ",
+      "words": [
+        {
+          "w": "ātma-aupamyena",
+          "m": "similar to oneself"
+        },
+        {
+          "w": "sarvatra",
+          "m": "everywhere"
+        },
+        {
+          "w": "samam",
+          "m": "equally"
+        },
+        {
+          "w": "paśhyati",
+          "m": "see"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "arjuna",
+          "m": "Arjun"
+        },
+        {
+          "w": "sukham",
+          "m": "joy"
+        },
+        {
+          "w": "vā",
+          "m": "or"
+        },
+        {
+          "w": "yadi",
+          "m": "if"
+        },
+        {
+          "w": "vā",
+          "m": "or"
+        },
+        {
+          "w": "duḥkham",
+          "m": "sorrow"
+        },
+        {
+          "w": "saḥ",
+          "m": "such"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "paramaḥ",
+          "m": "highest"
+        },
+        {
+          "w": "mataḥ",
+          "m": "is considered"
+        }
+      ],
+      "hindi": "हे अर्जुन ! जो (ध्यानयुक्त ज्ञानी महापुरुष) अपने शरीरकी उपमासे सब जगह अपनेको समान देखता है और सुख अथवा दुःखको भी समान देखता है, वह परम योगी माना गया है।",
+      "english": "He who, through the likeness of the Self, O Arjuna, sees reality everywhere, be it pleasure or pain, is regarded as the highest Yogi.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.33",
+      "chapter": 6,
+      "verse": 33,
+      "speaker": "अर्जुन",
+      "sanskrit": "अर्जुन उवाच\nयोऽयं योगस्त्वया प्रोक्तः साम्येन मधुसूदन।\nएतस्याहं न पश्यामि चञ्चलत्वात् स्थितिं स्थिराम्\n॥३३॥",
+      "translit": "arjuna uvācha\nyo ’yaṁ yogas tvayā proktaḥ sāmyena madhusūdana\netasyāhaṁ na paśhyāmi chañchalatvāt sthitiṁ sthirām",
+      "words": [
+        {
+          "w": "arjunaḥ uvācha",
+          "m": "Arjun said"
+        },
+        {
+          "w": "yaḥ",
+          "m": "which"
+        },
+        {
+          "w": "ayam",
+          "m": "this"
+        },
+        {
+          "w": "yogaḥ",
+          "m": "system of Yog"
+        },
+        {
+          "w": "tvayā",
+          "m": "by you"
+        },
+        {
+          "w": "proktaḥ",
+          "m": "described"
+        },
+        {
+          "w": "sāmyena",
+          "m": "by equanimity"
+        },
+        {
+          "w": "madhu-sūdana",
+          "m": "Shree Krishna, the killer of the demon named Madhu"
+        },
+        {
+          "w": "etasya",
+          "m": "of this"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "na",
+          "m": "do not"
+        },
+        {
+          "w": "paśhyāmi",
+          "m": "see"
+        },
+        {
+          "w": "chañchalatvāt",
+          "m": "due to restlessness"
+        },
+        {
+          "w": "sthitim",
+          "m": "situation"
+        },
+        {
+          "w": "sthirām",
+          "m": "steady"
+        }
+      ],
+      "hindi": "अर्जुन बोले -- हे मधुसूदन ! आपने समतापूर्वक जो यह योग कहा है, मनकी चञ्चलताके कारण मैं इस योगकी स्थिर स्थिति नहीं देखता हूँ।",
+      "english": "Arjuna said, \"O Krishna, I do not see how this Yoga of equanimity, which you have taught me, can be maintained steadily, due to the restlessness of the mind.\"",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.34",
+      "chapter": 6,
+      "verse": 34,
+      "speaker": "अर्जुन",
+      "sanskrit": "चञ्चलं हि मनः कृष्ण प्रमाथि बलवद्दृढम्।\nतस्याहं निग्रहं मन्ये वायोरिव सुदुष्करम्\n॥३४॥",
+      "translit": "chañchalaṁ hi manaḥ kṛiṣhṇa pramāthi balavad dṛiḍham\ntasyāhaṁ nigrahaṁ manye vāyor iva su-duṣhkaram",
+      "words": [
+        {
+          "w": "chañchalam",
+          "m": "restless"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "manaḥ",
+          "m": "mind"
+        },
+        {
+          "w": "kṛiṣhṇa",
+          "m": "Shree Krishna"
+        },
+        {
+          "w": "pramāthi",
+          "m": "turbulent"
+        },
+        {
+          "w": "bala-vat",
+          "m": "strong"
+        },
+        {
+          "w": "dṛiḍham",
+          "m": "obstinate"
+        },
+        {
+          "w": "tasya",
+          "m": "its"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "nigraham",
+          "m": "control"
+        },
+        {
+          "w": "manye",
+          "m": "think"
+        },
+        {
+          "w": "vāyoḥ",
+          "m": "of the wind"
+        },
+        {
+          "w": "iva",
+          "m": "like"
+        },
+        {
+          "w": "su-duṣhkaram",
+          "m": "difficult to perform"
+        }
+      ],
+      "hindi": "क्योंकि हे कृष्ण ! मन बड़ा ही चञ्चल, प्रमथनशील, दृढ़ (जिद्दी) और बलवान् है। उसका निग्रह करना मैं वायुकी तरह अत्यन्त कठिन मानता हूँ।",
+      "english": "The mind is indeed restless, turbulent, strong, and unyielding, O Krishna; I consider it as difficult to control as controlling the wind.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.35",
+      "chapter": 6,
+      "verse": 35,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "श्री भगवानुवाच\nअसंशयं महाबाहो मनो दुर्निग्रहं चलं।\nअभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते\n॥३५॥",
+      "translit": "śhrī bhagavān uvācha\nasanśhayaṁ mahā-bāho mano durnigrahaṁ chalam\nabhyāsena tu kaunteya vairāgyeṇa cha gṛihyate",
+      "words": [
+        {
+          "w": "असंशयम्",
+          "m": "निःसंदेह"
+        },
+        {
+          "w": "महाबाहो",
+          "m": "हे महाबाहो"
+        },
+        {
+          "w": "मनः",
+          "m": "मन"
+        },
+        {
+          "w": "दुर्निग्रहम्",
+          "m": "दुर्निग्रह"
+        },
+        {
+          "w": "चलम्",
+          "m": "चंचल"
+        },
+        {
+          "w": "अभ्यासेन",
+          "m": "अभ्यास से"
+        },
+        {
+          "w": "तु",
+          "m": "किंतु"
+        },
+        {
+          "w": "कौन्तेय",
+          "m": "हे कुन्तीपुत्र"
+        },
+        {
+          "w": "वैराग्येण",
+          "m": "वैराग्य से"
+        },
+        {
+          "w": "च",
+          "m": "और"
+        },
+        {
+          "w": "गृह्यते",
+          "m": "वश में किया जाता है"
+        }
+      ],
+      "hindi": "श्रीभगवान् बोले -- हे महाबाहो ! यह मन बड़ा चञ्चल है और इसका निग्रह करना भी बड़ा कठिन है -- यह तुम्हारा कहना बिलकुल ठीक है। परन्तु हे कुन्तीनन्दन ! अभ्यास और वैराग्यके द्वारा इसका निग्रह किया जाता है।",
+      "english": "The Blessed Lord said, \"Undoubtedly, O mighty-armed Arjuna, the mind is difficult to control and restless; but with practice and dispassion, it can be restrained.\"",
+      "context": {
+        "setting": "रथ पर — अर्जुन ने कहा कि मन को वश में करना हवा को पकड़ने जैसा कठिन है",
+        "arjun_state": "अर्जुन निराश हैं — “मन इतना चंचल है, इसे कैसे संभालूँ?”",
+        "situation_hi": "अर्जुन ने मन की चंचलता को स्वीकार किया और समाधान माँगा। कृष्ण दो साधन बताते हैं — अभ्यास और वैराग्य।"
+      },
+      "themes": [
+        "focus",
+        "mind",
+        "practice",
+        "meditation",
+        "discipline"
+      ],
+      "emotions": [
+        "restlessness",
+        "distraction",
+        "overwhelm",
+        "impatience"
+      ],
+      "life_situations": [
+        "focus nahi lag raha",
+        "padhai me mann nahi lagta",
+        "overthinking",
+        "mind bahut chanchal hai",
+        "meditation nahi hota",
+        "phone ka addiction",
+        "anxiety",
+        "soch zyada aati hai",
+        "concentration kam hai",
+        "dimag chalta rehta hai"
+      ],
+      "example_hi": "एक विद्यार्थी हर बार 10 मिनट बाद फोन देखने लगता है और खुद को दोष देता है। कृष्ण कहते हैं — मन ऐसा ही होता है; दोष देने से नहीं, रोज़ के अभ्यास और थोड़े वैराग्य से वश में आता है।",
+      "action_step_hi": "आज पढ़ाई/काम के समय फोन को दूसरे कमरे में रखें और 10 मिनट का टाइमर लगाएँ।",
+      "example_en": "A student looks at his phone every ten minutes and blames himself. Krishna says — the mind is like this; not through blame but through daily practice and a little detachment does it come under control.",
+      "action_step_en": "While studying or working today, keep the phone in another room and set a ten-minute timer.",
+      "related": [
+        "6.5",
+        "2.62"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.36",
+      "chapter": 6,
+      "verse": 36,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "असंयतात्मना योगो दुष्प्राप इति मे मतिः।\nवश्यात्मना तु यतता शक्योऽवाप्तुमुपायतः\n॥३६॥",
+      "translit": "asaṅyatātmanā yogo duṣhprāpa iti me matiḥ\nvaśhyātmanā tu yatatā śhakyo ’vāptum upāyataḥ",
+      "words": [
+        {
+          "w": "asanyata-ātmanā",
+          "m": "one whose mind is unbridled"
+        },
+        {
+          "w": "yogaḥ",
+          "m": "Yog"
+        },
+        {
+          "w": "duṣhprāpaḥ",
+          "m": "difficult to attain"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "me",
+          "m": "my"
+        },
+        {
+          "w": "matiḥ",
+          "m": "opinion"
+        },
+        {
+          "w": "vaśhya-ātmanā",
+          "m": "by one whose mind is controlled"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "yatatā",
+          "m": "one who strives"
+        },
+        {
+          "w": "śhakyaḥ",
+          "m": "possible"
+        },
+        {
+          "w": "avāptum",
+          "m": "to achieve"
+        },
+        {
+          "w": "upāyataḥ",
+          "m": "by right means"
+        }
+      ],
+      "hindi": "जिसका मन पूरा वशमें नहीं है, उसके द्वारा योग प्राप्त होना कठिन है। परन्तु उपायपूर्वक यत्न करनेवाले वश्यात्माको योग प्राप्त हो सकता है, ऐसा मेरा मत है।",
+      "english": "I think Yoga is hard to be attained by one with an uncontrolled self, but the self-controlled and striving one can attain it by the appropriate means.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.37",
+      "chapter": 6,
+      "verse": 37,
+      "speaker": "अर्जुन",
+      "sanskrit": "अर्जुन उवाच\nअयतिः श्रद्धयोपेतो योगाच्चलितमानसः।\nअप्राप्य योगसंसिद्धिं कां गतिं कृष्ण गच्छति\n॥३७॥",
+      "translit": "arjuna uvācha\nayatiḥ śhraddhayopeto yogāch chalita-mānasaḥ\naprāpya yoga-sansiddhiṁ kāṅ gatiṁ kṛiṣhṇa gachchhati",
+      "words": [
+        {
+          "w": "arjunaḥ uvācha",
+          "m": "Arjun said"
+        },
+        {
+          "w": "ayatiḥ",
+          "m": "lax"
+        },
+        {
+          "w": "śhraddhayā",
+          "m": "with faith"
+        },
+        {
+          "w": "upetaḥ",
+          "m": "possessed"
+        },
+        {
+          "w": "yogāt",
+          "m": "from Yog"
+        },
+        {
+          "w": "chalita-mānasaḥ",
+          "m": "whose mind becomes deviated"
+        },
+        {
+          "w": "aprāpya",
+          "m": "failing to attain"
+        },
+        {
+          "w": "yoga-sansiddhim",
+          "m": "the highest perfection in yog"
+        },
+        {
+          "w": "kām",
+          "m": "which"
+        },
+        {
+          "w": "gatim",
+          "m": "destination"
+        },
+        {
+          "w": "kṛiṣhṇa",
+          "m": "Shree Krishna"
+        },
+        {
+          "w": "gachchhati",
+          "m": "goes"
+        }
+      ],
+      "hindi": "अर्जुन बोले - हे कृष्ण ! जिसकी साधनमें श्रद्धा है, पर जिसका प्रयत्न शिथिल है, वह अन्तसमयमें अगर योगसे विचलितमना हो जाय, तो वह योगसिद्धिको प्राप्त न करके किस गतिको चला जाता है?",
+      "english": "Arjuna said, \"He who is unable to control himself, even though he has faith, and whose mind wanders away from Yoga, what end does he meet, having failed to attain perfection in Yoga, O Krishna?\"",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.38",
+      "chapter": 6,
+      "verse": 38,
+      "speaker": "अर्जुन",
+      "sanskrit": "कच्चिन्नोभयविभ्रष्टश्छिन्नाभ्रमिव नश्यति।\nअप्रतिष्ठो महाबाहो विमूढो ब्रह्मणः पथि\n॥३८॥",
+      "translit": "kachchin nobhaya-vibhraṣhṭaśh chhinnābhram iva naśhyati\napratiṣhṭho mahā-bāho vimūḍho brahmaṇaḥ pathi",
+      "words": [
+        {
+          "w": "kachchit",
+          "m": "whether"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "ubhaya",
+          "m": "both"
+        },
+        {
+          "w": "vibhraṣhṭaḥ",
+          "m": "deviated from"
+        },
+        {
+          "w": "chhinna",
+          "m": "broken"
+        },
+        {
+          "w": "abhram",
+          "m": "cloud"
+        },
+        {
+          "w": "iva",
+          "m": "like"
+        },
+        {
+          "w": "naśhyati",
+          "m": "perishes"
+        },
+        {
+          "w": "apratiṣhṭhaḥ",
+          "m": "without any support"
+        },
+        {
+          "w": "mahā-bāho",
+          "m": "mighty-armed Krishna"
+        },
+        {
+          "w": "vimūḍhaḥ",
+          "m": "bewildered"
+        },
+        {
+          "w": "brahmaṇaḥ",
+          "m": "of God-realization"
+        },
+        {
+          "w": "pathi",
+          "m": "one on the path"
+        }
+      ],
+      "hindi": "हे महाबाहो ! संसारके आश्रयसे रहित और परमात्मप्राप्तिके मार्गमें मोहित अर्थात् विचलित -- इस तरह दोनों ओरसे भ्रष्ट हुआ साधक क्या छिन्न-भिन्न बादलकी तरह नष्ट तो नहीं हो जाता ?",
+      "english": "Fallen from both, does he not perish like a rent cloud, supportless, O mighty-armed one, deluded on the path of Brahman?",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.39",
+      "chapter": 6,
+      "verse": 39,
+      "speaker": "अर्जुन",
+      "sanskrit": "एतन्मे संशयं कृष्ण छेत्तुमर्हस्यशेषतः।\nत्वदन्यः संशयस्यास्य छेत्ता न ह्युपपद्यते\n॥३९॥",
+      "translit": "etan me sanśhayaṁ kṛiṣhṇa chhettum arhasyaśheṣhataḥ\ntvad-anyaḥ sanśhayasyāsya chhettā na hyupapadyate",
+      "words": [
+        {
+          "w": "etat",
+          "m": "this"
+        },
+        {
+          "w": "me",
+          "m": "my"
+        },
+        {
+          "w": "sanśhayam",
+          "m": "doubt"
+        },
+        {
+          "w": "kṛiṣhṇa",
+          "m": "Krishna"
+        },
+        {
+          "w": "chhettum",
+          "m": "to dispel"
+        },
+        {
+          "w": "arhasi",
+          "m": "you can"
+        },
+        {
+          "w": "aśheṣhataḥ",
+          "m": "completely"
+        },
+        {
+          "w": "tvat",
+          "m": "than you"
+        },
+        {
+          "w": "anyaḥ",
+          "m": "other"
+        },
+        {
+          "w": "sanśhayasya",
+          "m": "of doubt"
+        },
+        {
+          "w": "asya",
+          "m": "this"
+        },
+        {
+          "w": "chhettā",
+          "m": "a dispeller"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "upapadyate",
+          "m": "is fit"
+        }
+      ],
+      "hindi": "हे कृष्ण! मेरे इस सन्देहका सर्वथा छेदन करनेके लिये आप ही योग्य हैं; क्योंकि इस संशयका छेदन करनेवाला आपके सिवाय दूसरा कोई हो नहीं सकता।",
+      "english": "O Krishna, please completely dispel this doubt of mine, for it is not possible for anyone but You to do so.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.40",
+      "chapter": 6,
+      "verse": 40,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "श्री भगवानुवाच\nपार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते।\nनहि कल्याणकृत्कश्िचद्दुर्गतिं तात गच्छति\n॥४०॥",
+      "translit": "śhrī bhagavān uvācha\npārtha naiveha nāmutra vināśhas tasya vidyate\nna hi kalyāṇa-kṛit kaśhchid durgatiṁ tāta gachchhati",
+      "words": [
+        {
+          "w": "śhrī-bhagavān uvācha",
+          "m": "the Supreme Lord said"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "na eva",
+          "m": "never"
+        },
+        {
+          "w": "iha",
+          "m": "in this world"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "amutra",
+          "m": "in the next world"
+        },
+        {
+          "w": "vināśhaḥ",
+          "m": "destruction"
+        },
+        {
+          "w": "tasya",
+          "m": "his"
+        },
+        {
+          "w": "vidyate",
+          "m": "exists"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "kalyāṇa-kṛit",
+          "m": "one who strives for God-realization"
+        },
+        {
+          "w": "kaśhchit",
+          "m": "anyone"
+        },
+        {
+          "w": "durgatim",
+          "m": "evil destination"
+        },
+        {
+          "w": "tāta",
+          "m": "my friend"
+        },
+        {
+          "w": "gachchhati",
+          "m": "goes"
+        }
+      ],
+      "hindi": "श्रीभगवान् बोले -- हे पृथानन्दन ! उसका न तो इस लोकमें और न परलोकमें ही विनाश होता है; क्योंकि हे प्यारे ! कल्याणकारी काम करनेवाला कोई भी मनुष्य दुर्गतिको प्राप्त नहीं जाता।",
+      "english": "The Blessed Lord said, \"O Arjuna, neither in this world nor in the next will there be destruction for him; none, indeed, who does good, O my son, ever comes to grief.\"",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.41",
+      "chapter": 6,
+      "verse": 41,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "प्राप्य पुण्यकृतां लोकानुषित्वा शाश्वतीः समाः।\nशुचीनां श्रीमतां गेहे योगभ्रष्टोऽभिजायते\n॥४१॥",
+      "translit": "prāpya puṇya-kṛitāṁ lokān uṣhitvā śhāśhvatīḥ samāḥ\nśhuchīnāṁ śhrīmatāṁ gehe yoga-bhraṣhṭo’bhijāyate",
+      "words": [
+        {
+          "w": "prāpya",
+          "m": "attain"
+        },
+        {
+          "w": "puṇya-kṛitām",
+          "m": "of the virtuous"
+        },
+        {
+          "w": "lokān",
+          "m": "abodes"
+        },
+        {
+          "w": "uṣhitvā",
+          "m": "after dwelling"
+        },
+        {
+          "w": "śhāśhvatīḥ",
+          "m": "many"
+        },
+        {
+          "w": "samāḥ",
+          "m": "ages"
+        },
+        {
+          "w": "śhuchīnām",
+          "m": "of the pious"
+        },
+        {
+          "w": "śhrī-matām",
+          "m": "of the prosperous"
+        },
+        {
+          "w": "gehe",
+          "m": "in the house"
+        },
+        {
+          "w": "yoga-bhraṣhṭaḥ",
+          "m": "the unsuccessful yogis"
+        },
+        {
+          "w": "abhijāyate",
+          "m": "take birth"
+        }
+      ],
+      "hindi": "वह योगभ्रष्ट पुण्यकर्म करनेवालोंके लोकोंको प्राप्त होकर और वहाँ बहुत वर्षोंतक रहकर फिर यहाँ शुद्ध श्रीमानोंके घरमें जन्म लेता है।",
+      "english": "Having attained to the worlds of the righteous and having dwelt there for everlasting years, he who fell from Yoga is born in a house of the pure and wealthy.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.42",
+      "chapter": 6,
+      "verse": 42,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अथवा योगिनामेव कुले भवति धीमताम्।\nएतद्धि दुर्लभतरं लोके जन्म यदीदृशम्\n॥४२॥",
+      "translit": "atha vā yoginām eva kule bhavati dhīmatām\netad dhi durlabhataraṁ loke janma yad īdṛiśham",
+      "words": [
+        {
+          "w": "atha vā",
+          "m": "else"
+        },
+        {
+          "w": "yoginām",
+          "m": "of those endowed with divine wisdom"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "kule",
+          "m": "in the family"
+        },
+        {
+          "w": "bhavati",
+          "m": "take birth"
+        },
+        {
+          "w": "dhī-matām",
+          "m": "of the wise"
+        },
+        {
+          "w": "etat",
+          "m": "this"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "durlabha-taram",
+          "m": "very rare"
+        },
+        {
+          "w": "loke",
+          "m": "in this world"
+        },
+        {
+          "w": "janma",
+          "m": "birth"
+        },
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "īdṛiśham",
+          "m": "like this"
+        }
+      ],
+      "hindi": "अथवा (वैराग्यवान्) योगभ्रष्ट ज्ञानवान् योगियोंके कुलमें ही जन्म लेता है। इस प्रकारका जो यह जन्म है, यह संसारमें बहुत ही दुर्लभ है।",
+      "english": "Or he is born in a family of even the wisest of yogis; verily, such a birth is very difficult to obtain in this world.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.43",
+      "chapter": 6,
+      "verse": 43,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "तत्र तं बुद्धिसंयोगं लभते पौर्वदेहिकम्।\nयतते च ततो भूयः संसिद्धौ कुरुनन्दन\n॥४३॥",
+      "translit": "tatra taṁ buddhi-sanyogaṁ labhate paurva-dehikam\nyatate cha tato bhūyaḥ sansiddhau kuru-nandana",
+      "words": [
+        {
+          "w": "tatra",
+          "m": "there"
+        },
+        {
+          "w": "tam",
+          "m": "that"
+        },
+        {
+          "w": "buddhi-sanyogam",
+          "m": "reawaken their wisdom"
+        },
+        {
+          "w": "labhate",
+          "m": "obtains"
+        },
+        {
+          "w": "paurva-dehikam",
+          "m": "from the previous lives"
+        },
+        {
+          "w": "yatate",
+          "m": "strives"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "tataḥ",
+          "m": "thereafter"
+        },
+        {
+          "w": "bhūyaḥ",
+          "m": "again"
+        },
+        {
+          "w": "sansiddhau",
+          "m": "for perfection"
+        },
+        {
+          "w": "kuru-nandana",
+          "m": "Arjun, descendant of the Kurus"
+        }
+      ],
+      "hindi": "हे कुरुनन्दन ! वहाँपर उसको पूर्वजन्मकृत साधन-सम्पत्ति अनायास ही प्राप्त हो जाती है। फिर उससे वह साधनकी सिद्धिके विषयमें पुनः विशेषतासे यत्न करता है।",
+      "english": "Then he comes into contact with the knowledge acquired in his former body and strives even more for perfection, O Arjuna.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.44",
+      "chapter": 6,
+      "verse": 44,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "पूर्वाभ्यासेन तेनैव ह्रियते ह्यवशोऽपि सः।\nजिज्ञासुरपि योगस्य शब्दब्रह्मातिवर्तते\n॥४४॥",
+      "translit": "pūrvābhyāsena tenaiva hriyate hyavaśho ’pi saḥ\njijñāsur api yogasya śhabda-brahmātivartate",
+      "words": [
+        {
+          "w": "pūrva",
+          "m": "past"
+        },
+        {
+          "w": "abhyāsena",
+          "m": "discipline"
+        },
+        {
+          "w": "tena",
+          "m": "by that"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "hriyate",
+          "m": "is attracted"
+        },
+        {
+          "w": "hi",
+          "m": "surely"
+        },
+        {
+          "w": "avaśhaḥ",
+          "m": "helplessly"
+        },
+        {
+          "w": "api",
+          "m": "although"
+        },
+        {
+          "w": "saḥ",
+          "m": "that person"
+        },
+        {
+          "w": "jijñāsuḥ",
+          "m": "inquisitive"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "yogasya",
+          "m": "about yog"
+        },
+        {
+          "w": "śhabda-brahma",
+          "m": "fruitive portion of the Vedas"
+        },
+        {
+          "w": "ativartate",
+          "m": "transcends"
+        }
+      ],
+      "hindi": "वह (श्रीमानोंके घरमें जन्म लेनेवाला योगभ्रष्ट मनुष्य) भोगोंके परवश होता हुआ भी पूर्वजन्ममें किये हुए अभ्यास-(साधन-) के कारण ही परमात्माकी तरफ खिंच जाता है; क्योंकि योग-(समता-) का जिज्ञासु भी वेदोंमें कहे हुए सकाम कर्मोंका अतिक्रमण कर जाता है।",
+      "english": "By that same former practice, he is borne on in spite of himself. Even he who merely wishes to know Yoga goes beyond the Brahmanic word.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.45",
+      "chapter": 6,
+      "verse": 45,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "प्रयत्नाद्यतमानस्तु योगी संशुद्धकिल्बिषः।\nअनेकजन्मसंसिद्धस्ततो याति परां गतिम्\n॥४५॥",
+      "translit": "prayatnād yatamānas tu yogī sanśhuddha-kilbiṣhaḥ\naneka-janma-sansiddhas tato yāti parāṁ gatim",
+      "words": [
+        {
+          "w": "prayatnāt",
+          "m": "with great effort"
+        },
+        {
+          "w": "yatamānaḥ",
+          "m": "endeavoring"
+        },
+        {
+          "w": "tu",
+          "m": "and"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "sanśhuddha",
+          "m": "purified"
+        },
+        {
+          "w": "kilbiṣhaḥ",
+          "m": "from material desires"
+        },
+        {
+          "w": "aneka",
+          "m": "after many, many"
+        },
+        {
+          "w": "janma",
+          "m": "births"
+        },
+        {
+          "w": "sansiddhaḥ",
+          "m": "attain perfection"
+        },
+        {
+          "w": "tataḥ",
+          "m": "then"
+        },
+        {
+          "w": "yāti",
+          "m": "attains"
+        },
+        {
+          "w": "parām",
+          "m": "the highest"
+        },
+        {
+          "w": "gatim",
+          "m": "path"
+        }
+      ],
+      "hindi": "परन्तु जो योगी प्रयत्नपूर्वक यत्न करता है और जिसके पाप नष्ट हो गये हैं तथा जो अनेक जन्मोंसे सिद्ध हुआ है, वह योगी फिर परमगतिको प्राप्त हो जाता है।",
+      "english": "But the Yogi who strives assiduously, purified of sins and perfected gradually over many births, reaches the highest goal.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.46",
+      "chapter": 6,
+      "verse": 46,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "तपस्विभ्योऽधिको योगी ज्ञानिभ्योऽपि मतोऽधिकः।\nकर्मिभ्यश्चाधिको योगी तस्माद्योगी भवार्जुन\n॥४६॥",
+      "translit": "tapasvibhyo ’dhiko yogī\njñānibhyo ’pi mato ’dhikaḥ\nkarmibhyaśh chādhiko yogī\ntasmād yogī bhavārjuna",
+      "words": [
+        {
+          "w": "tapasvibhyaḥ",
+          "m": "than the ascetics"
+        },
+        {
+          "w": "adhikaḥ",
+          "m": "superior"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "jñānibhyaḥ",
+          "m": "than the persons of learning"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "mataḥ",
+          "m": "considered"
+        },
+        {
+          "w": "adhikaḥ",
+          "m": "superior"
+        },
+        {
+          "w": "karmibhyaḥ",
+          "m": "than the ritualistic performers"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "adhikaḥ",
+          "m": "superior"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "tasmāt",
+          "m": "therefore"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "bhava",
+          "m": "just become"
+        },
+        {
+          "w": "arjuna",
+          "m": "Arjun"
+        }
+      ],
+      "hindi": "(सकामभाववाले) तपस्वियोंसे भी योगी श्रेष्ठ है, ज्ञानियोंसे भी योगी श्रेष्ठ है और कर्मियोंसे भी योगी श्रेष्ठ है -- ऐसा मेरा मत है। अतः हे अर्जुन ! तू योगी हो जा।",
+      "english": "The yogi is thought to be superior to the ascetics, even superior to those who have knowledge obtained through the study of scriptures; he is also superior to men of action; therefore, be thou a yogi, O Arjuna.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "6.47",
+      "chapter": 6,
+      "verse": 47,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "योगिनामपि सर्वेषां मद्गतेनान्तरात्मना।\nश्रद्धावान्भजते यो मां स मे युक्ततमो मतः\n॥४७॥",
+      "translit": "yoginām api sarveṣhāṁ mad-gatenāntar-ātmanā\nśhraddhāvān bhajate yo māṁ sa me yuktatamo mataḥ",
+      "words": [
+        {
+          "w": "yoginām",
+          "m": "of all yogis"
+        },
+        {
+          "w": "api",
+          "m": "however"
+        },
+        {
+          "w": "sarveṣhām",
+          "m": "all types of"
+        },
+        {
+          "w": "mat-gatena",
+          "m": "absorbed in me (God)"
+        },
+        {
+          "w": "antaḥ",
+          "m": "inner"
+        },
+        {
+          "w": "ātmanā",
+          "m": "with the mind"
+        },
+        {
+          "w": "śhraddhā-vān",
+          "m": "with great faith"
+        },
+        {
+          "w": "bhajate",
+          "m": "engage in devotion"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "mām",
+          "m": "to me"
+        },
+        {
+          "w": "saḥ",
+          "m": "he"
+        },
+        {
+          "w": "me",
+          "m": "by me"
+        },
+        {
+          "w": "yukta-tamaḥ",
+          "m": "the highest yogi"
+        },
+        {
+          "w": "mataḥ",
+          "m": "is considered"
+        }
+      ],
+      "hindi": "सम्पूर्ण योगियोंमें भी जो श्रद्धावान् भक्त मुझमें तल्लीन हुए मनसे मेरा भजन करता है, वह मेरे मतमें सर्वश्रेष्ठ योगी है।",
+      "english": "And among all the Yogis, he who, full of faith and with his inner self merged in Me, worships Me is deemed by Me to be the most devoted.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    }
+  ]
+}

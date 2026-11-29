@@ -11,23 +11,16 @@ import type { GitaStory, GitaVerse, Synonyms, Templates } from "../src/lib/gita/
 import synonyms from "../public/data/synonyms.json";
 import templates from "../public/data/templates.json";
 import stories from "../public/data/stories.json";
-import ch02 from "../public/data/ch02.json";
-import ch03 from "../public/data/ch03.json";
-import ch04 from "../public/data/ch04.json";
-import ch06 from "../public/data/ch06.json";
-import ch09 from "../public/data/ch09.json";
-import ch11 from "../public/data/ch11.json";
-import ch18 from "../public/data/ch18.json";
+import { existsSync, readFileSync } from "node:fs";
 
-const verses: GitaVerse[] = [
-  ...ch02.verses,
-  ...ch03.verses,
-  ...ch04.verses,
-  ...ch06.verses,
-  ...ch09.verses,
-  ...ch11.verses,
-  ...ch18.verses,
-];
+// load every chapter file that exists (works with partial and full content)
+const verses: GitaVerse[] = [];
+for (let c = 1; c <= 18; c++) {
+  const p = `../public/data/ch${String(c).padStart(2, "0")}.json`;
+  if (!existsSync(new URL(p, import.meta.url))) continue;
+  const ch = JSON.parse(readFileSync(new URL(p, import.meta.url), "utf8")) as { verses: GitaVerse[] };
+  verses.push(...ch.verses);
+}
 
 const index = new VerseSearchIndex(verses);
 const ctxBase = {
@@ -115,6 +108,12 @@ const CASES: TestCase[] = [
   { persona: "greeting", q: "radhe radhe", expect: { intent: "greeting" } },
   { persona: "greeting", q: "dhanyavad", expect: { intent: "thanks" } },
   { persona: "greeting", q: "thank you", expect: { intent: "thanks" } },
+  { persona: "greeting", q: "ram ram", expect: { intent: "greeting" } },
+  { persona: "greeting", q: "jai shri krishna", expect: { intent: "greeting" } },
+  { persona: "greeting", q: "shukriya bhai", expect: { intent: "thanks" } },
+  { persona: "greeting", q: "नमस्ते जी", expect: { intent: "greeting" } },
+  { persona: "greeting", q: "aap kaise ho", expect: { clarify: true, noMatch: true } },
+  { persona: "greeting", q: "good morning", expect: { intent: "greeting" } },
 
   // ---------- follow-ups (session: 2.47) ----------
   { persona: "followup", q: "example do", session: { verseId: "2.47" }, expect: { intent: "example", verse: "2.47" } },

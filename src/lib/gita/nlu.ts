@@ -144,7 +144,7 @@ const INTENT_RULES: Array<{ intent: Intent; pattern: RegExp }> = [
   { intent: "more", pattern: /\b(aur batao|aura batao|aur shlok|aura sloka|aur verse|more verse|next verse|agli baat|aur bataiye|aur btayo|one more)\b/ },
   { intent: "save", pattern: /\b(save|savez|bookmark|saved karo|save karo)\b/ },
   { intent: "thanks", pattern: /\b(thanks|thank you|dhanyavad|dhanyavshukriya|shukriya|thaku|thanku)\b/ },
-  { intent: "greeting", pattern: /\b(namaste|namaskar|pranam|pranaam|hello|hey|ram ram|radhe|jai shree krishna|jai shri krishna|hi)\b/ },
+  { intent: "greeting", pattern: /\b(namaste|namaskar|pranam|pranaam|hello|hey|ram ram|radhe|jai shree krishna|jai shri krishna|jai siya ram|good morning|good evening|good night|namaste ji|hi)\b/ },
 ];
 
 function detectIntent(normalized: string): Intent {

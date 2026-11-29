@@ -1,0 +1,1841 @@
+{
+  "chapter": 16,
+  "title_hi": "दैवासुर सम्पद्विभाग योग",
+  "title_en": "Daivasura Sampad Vibhaga Yoga",
+  "total_verses": 24,
+  "summary_hi": "दैवी संपदा (क्षमा, अहिंसा, सत्य) और आसुरी संपदा (क्रोध, अहंकार, तृष्णा) के लक्षण बताए गए हैं।",
+  "verses": [
+    {
+      "id": "16.1",
+      "chapter": 16,
+      "verse": 1,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "श्री भगवानुवाच\nअभयं सत्त्वसंशुद्धिः ज्ञानयोगव्यवस्थितिः।\nदानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम्\n॥१॥",
+      "translit": "śhrī-bhagavān uvācha\nabhayaṁ sattva-sanśhuddhir jñāna-yoga-vyavasthitiḥ\ndānaṁ damaśh cha yajñaśh cha svādhyāyas tapa ārjavam",
+      "words": [
+        {
+          "w": "śhrī-bhagavān uvācha",
+          "m": "the Supreme Divine Personality said"
+        },
+        {
+          "w": "abhayam",
+          "m": "fearlessness"
+        },
+        {
+          "w": "sattva-sanśhuddhiḥ",
+          "m": "purity of mind"
+        },
+        {
+          "w": "jñāna",
+          "m": "knowledge"
+        },
+        {
+          "w": "yoga",
+          "m": "spiritual"
+        },
+        {
+          "w": "vyavasthitiḥ",
+          "m": "steadfastness"
+        },
+        {
+          "w": "dānam",
+          "m": "charity"
+        },
+        {
+          "w": "damaḥ",
+          "m": "control of the senses"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "yajñaḥ",
+          "m": "performance of sacrifice"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "svādhyāyaḥ",
+          "m": "study of sacred books"
+        },
+        {
+          "w": "tapaḥ",
+          "m": "austerity"
+        },
+        {
+          "w": "ārjavam",
+          "m": "straightforwardness"
+        }
+      ],
+      "hindi": "श्रीभगवान् बोले -- भयका सर्वथा अभाव; अन्तःकरणकी शुद्धि; ज्ञानके लिये योगमें दृढ़ स्थिति; सात्त्विक दान; इन्द्रियोंका दमन; यज्ञ; स्वाध्याय; कर्तव्य-पालनके लिये कष्ट सहना; शरीर-मन-वाणीकी सरलता।",
+      "english": "The Blessed Lord said: Fearlessness, purity of heart, steadfastness in knowledge and yoga, almsgiving, control of the senses, sacrifice, study of scriptures, austerity, and straightforwardness.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.2",
+      "chapter": 16,
+      "verse": 2,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अहिंसा सत्यमक्रोधस्त्यागः शान्तिरपैशुनम्।दया भूतेष्वलोलुप्त्वं मार्दवं ह्रीरचापलम्\n॥२॥",
+      "translit": "ahinsā satyam akrodhas tyāgaḥ śhāntir apaiśhunam\ndayā bhūteṣhv aloluptvaṁ mārdavaṁ hrīr achāpalam",
+      "words": [
+        {
+          "w": "ahinsā",
+          "m": "non-violence"
+        },
+        {
+          "w": "satyam",
+          "m": "truthfulness"
+        },
+        {
+          "w": "akrodhaḥ",
+          "m": "absence of anger"
+        },
+        {
+          "w": "tyāgaḥ",
+          "m": "renunciation"
+        },
+        {
+          "w": "śhāntiḥ",
+          "m": "peacefulness"
+        },
+        {
+          "w": "apaiśhunam",
+          "m": "restraint from fault-finding"
+        },
+        {
+          "w": "dayā",
+          "m": "compassion"
+        },
+        {
+          "w": "bhūteṣhu",
+          "m": "toward all living beings"
+        },
+        {
+          "w": "aloluptvam",
+          "m": "absence of covetousness"
+        },
+        {
+          "w": "mārdavam",
+          "m": "gentleness"
+        },
+        {
+          "w": "hrīḥ",
+          "m": "modesty"
+        },
+        {
+          "w": "achāpalam",
+          "m": "lack of fickleness"
+        }
+      ],
+      "hindi": "अहिंसा, सत्यभाषण; क्रोध न करना; संसारकी कामनाका त्याग; अन्तःकरणमें राग-द्वेषजनित हलचलका न होना; चुगली न करना; प्राणियोंपर दया करना सांसारिक विषयोंमें न ललचाना; अन्तःकरणकी कोमलता; अकर्तव्य करनेमें लज्जा; चपलताका अभाव।",
+      "english": "Harmlessness, truth, absence of anger, renunciation, peacefulness, absence of crookedness, compassion for beings, non-covetousness, gentleness, modesty, and absence of fickleness.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.3",
+      "chapter": 16,
+      "verse": 3,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता।\nभवन्ति सम्पदं दैवीमभिजातस्य भारत\n॥३॥",
+      "translit": "tejaḥ kṣhamā dhṛitiḥ śhaucham adroho nāti-mānitā\nbhavanti sampadaṁ daivīm abhijātasya bhārata",
+      "words": [
+        {
+          "w": "tejaḥ",
+          "m": "vigor"
+        },
+        {
+          "w": "kṣhamā",
+          "m": "forgiveness"
+        },
+        {
+          "w": "dhṛitiḥ",
+          "m": "fortitude"
+        },
+        {
+          "w": "śhaucham",
+          "m": "cleanliness"
+        },
+        {
+          "w": "adrohaḥ",
+          "m": "bearing enmity toward none"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "ati-mānitā",
+          "m": "absence of vanity"
+        },
+        {
+          "w": "bhavanti",
+          "m": "are"
+        },
+        {
+          "w": "sampadam",
+          "m": "qualities"
+        },
+        {
+          "w": "daivīm",
+          "m": "godly"
+        },
+        {
+          "w": "abhijātasya",
+          "m": "of those endowed with"
+        },
+        {
+          "w": "bhārata",
+          "m": "scion of Bharat"
+        }
+      ],
+      "hindi": "तेज (प्रभाव), क्षमा, धैर्य, शरीरकी शुद्धि, वैरभावका न रहना और मानको न चाहना, हे भरतवंशी अर्जुन ! ये सभी दैवी सम्पदाको प्राप्त हुए मनुष्यके लक्षण हैं।",
+      "english": "Vigor, forgiveness, fortitude, purity, absence of hatred, absence of pride—these belong to one born for a divine state, O Arjuna.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.4",
+      "chapter": 16,
+      "verse": 4,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "दम्भो दर्पोऽभिमानश्च क्रोधः पारुष्यमेव च।अज्ञानं चाभिजातस्य पार्थ सम्पदमासुरीम्\n॥४॥",
+      "translit": "dambho darpo ’bhimānaśh cha krodhaḥ pāruṣhyam eva cha\najñānaṁ chābhijātasya pārtha sampadam āsurīm",
+      "words": [
+        {
+          "w": "dambhaḥ",
+          "m": "hypocrisy"
+        },
+        {
+          "w": "darpaḥ",
+          "m": "arrogance"
+        },
+        {
+          "w": "abhimānaḥ",
+          "m": "conceit"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "krodhaḥ",
+          "m": "anger"
+        },
+        {
+          "w": "pāruṣhyam",
+          "m": "harshness"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "ajñānam",
+          "m": "ignorance"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "abhijātasya",
+          "m": "of those who possess"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "sampadam",
+          "m": "qualities"
+        },
+        {
+          "w": "āsurīm",
+          "m": "demoniac"
+        }
+      ],
+      "hindi": "हे पृथानन्दन ! दम्भ करना, घमण्ड करना, अभिमान करना, क्रोध करना, कठोरता रखना और अविवेकका होना भी -- ये सभी आसुरीसम्पदाको प्राप्त हुए मनुष्यके लक्षण हैं।",
+      "english": "Hypocrisy, arrogance, and self-conceit, anger, harshness, and ignorance—these belong to one who is born for a demoniacal state, O Partha.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.5",
+      "chapter": 16,
+      "verse": 5,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "दैवी सम्पद्विमोक्षाय निबन्धायासुरी मता।मा शुचः सम्पदं दैवीमभिजातोऽसि पाण्डव\n॥५॥",
+      "translit": "daivī sampad vimokṣhāya nibandhāyāsurī matā\nmā śhuchaḥ sampadaṁ daivīm abhijāto ’si pāṇḍava",
+      "words": [
+        {
+          "w": "daivī",
+          "m": "divine"
+        },
+        {
+          "w": "sampat",
+          "m": "qualities"
+        },
+        {
+          "w": "vimokṣhāya",
+          "m": "toward liberation"
+        },
+        {
+          "w": "nibandhāya",
+          "m": "to bondage"
+        },
+        {
+          "w": "āsurī",
+          "m": "demoniac qualities"
+        },
+        {
+          "w": "matā",
+          "m": "are considered"
+        },
+        {
+          "w": "mā",
+          "m": "do not"
+        },
+        {
+          "w": "śhuchaḥ",
+          "m": "grieve"
+        },
+        {
+          "w": "sampadam",
+          "m": "virtues"
+        },
+        {
+          "w": "daivīm",
+          "m": "saintly"
+        },
+        {
+          "w": "abhijātaḥ",
+          "m": "born"
+        },
+        {
+          "w": "asi",
+          "m": "you are"
+        },
+        {
+          "w": "pāṇḍava",
+          "m": "Arjun, the son of Pandu"
+        }
+      ],
+      "hindi": "दैवी-सम्पत्ति मुक्तिके लिये और आसुरी-सम्पत्ति बन्धनके लिये है। हे पाण्डव तुम दैवी-सम्पत्तिको प्राप्त हुए हो, इसलिये तुम्हें शोक (चिन्ता) नहीं करना चाहिये।",
+      "english": "The divine nature is deemed conducive to liberation, and the demonic to bondage. Grieve not, O Arjuna, for you are born with divine endowments.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.6",
+      "chapter": 16,
+      "verse": 6,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "द्वौ भूतसर्गौ लोकेऽस्मिन् दैव आसुर एव च।दैवो विस्तरशः प्रोक्त आसुरं पार्थ मे श्रृणु\n॥६॥",
+      "translit": "dvau bhūta-sargau loke ’smin daiva āsura eva cha\ndaivo vistaraśhaḥ prokta āsuraṁ pārtha me śhṛiṇu",
+      "words": [
+        {
+          "w": "dvau",
+          "m": "two"
+        },
+        {
+          "w": "bhūta-sargau",
+          "m": "of created living beings"
+        },
+        {
+          "w": "loke",
+          "m": "in the world"
+        },
+        {
+          "w": "asmin",
+          "m": "this"
+        },
+        {
+          "w": "daivaḥ",
+          "m": "divine"
+        },
+        {
+          "w": "āsuraḥ",
+          "m": "demoniac"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "daivaḥ",
+          "m": "the divine"
+        },
+        {
+          "w": "vistaraśhaḥ",
+          "m": "at great length"
+        },
+        {
+          "w": "proktaḥ",
+          "m": "said"
+        },
+        {
+          "w": "āsuram",
+          "m": "the demoniac"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "me",
+          "m": "from me"
+        },
+        {
+          "w": "śhṛiṇu",
+          "m": "hear"
+        }
+      ],
+      "hindi": "इस लोकमें दो तरहके प्राणियोंकी सृष्टि है -- दैवी और आसुरी। दैवीका तो मैंने विस्तारसे वर्णन कर दिया, अब हे पार्थ ! तुम मेरेसे आसुरीका विस्तार सुनो।",
+      "english": "There are two types of beings in this world: the divine and the demoniacal. The divine has been described at length; hear from Me, O Arjuna, about the demoniacal.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.7",
+      "chapter": 16,
+      "verse": 7,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "प्रवृत्तिं च निवृत्तिं च जना न विदुरासुराः।न शौचं नापि चाचारो न सत्यं तेषु विद्यते\n॥७॥",
+      "translit": "pravṛittiṁ cha nivṛittiṁ cha janā na vidur āsurāḥ\nna śhauchaṁ nāpi chāchāro na satyaṁ teṣhu vidyate",
+      "words": [
+        {
+          "w": "pravṛittim",
+          "m": "proper actions"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "nivṛittim",
+          "m": "improper actions"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "janāḥ",
+          "m": "persons"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "viduḥ",
+          "m": "comprehend"
+        },
+        {
+          "w": "āsurāḥ",
+          "m": "those possessing demoniac nature"
+        },
+        {
+          "w": "na",
+          "m": "neither"
+        },
+        {
+          "w": "śhaucham",
+          "m": "purity"
+        },
+        {
+          "w": "na",
+          "m": "nor"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "āchāraḥ",
+          "m": "conduct"
+        },
+        {
+          "w": "na",
+          "m": "nor"
+        },
+        {
+          "w": "satyam",
+          "m": "truthfulness"
+        },
+        {
+          "w": "teṣhu",
+          "m": "in them"
+        },
+        {
+          "w": "vidyate",
+          "m": "exist"
+        }
+      ],
+      "hindi": "आसुरी प्रकृतिवाले मनुष्य प्रवृत्ति और निवृत्तिको नहीं जानते और उनमें न बाह्यशुद्धि, न श्रेष्ठ आचरण तथा न सत्य-पालन ही होता है।",
+      "english": "The demoniacal do not know what to do and what to refrain from; they have neither purity, nor right conduct, nor truth.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.8",
+      "chapter": 16,
+      "verse": 8,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "असत्यमप्रतिष्ठं ते जगदाहुरनीश्वरम्।अपरस्परसम्भूतं किमन्यत्कामहैतुकम्\n॥८॥",
+      "translit": "asatyam apratiṣhṭhaṁ te jagad āhur anīśhvaram\naparaspara-sambhūtaṁ kim anyat kāma-haitukam",
+      "words": [
+        {
+          "w": "asatyam",
+          "m": "without absolute truth"
+        },
+        {
+          "w": "apratiṣhṭham",
+          "m": "without any basis"
+        },
+        {
+          "w": "te",
+          "m": "they"
+        },
+        {
+          "w": "jagat",
+          "m": "the world"
+        },
+        {
+          "w": "āhuḥ",
+          "m": "say"
+        },
+        {
+          "w": "anīśhvaram",
+          "m": "without a God"
+        },
+        {
+          "w": "aparaspara",
+          "m": "without cause"
+        },
+        {
+          "w": "sambhūtam",
+          "m": "created"
+        },
+        {
+          "w": "kim",
+          "m": "what"
+        },
+        {
+          "w": "anyat",
+          "m": "other"
+        },
+        {
+          "w": "kāma-haitukam",
+          "m": "for sexual gratification only"
+        }
+      ],
+      "hindi": "वे कहा करते हैं कि संसार असत्य, अप्रतिष्ठित और बिना ईश्वरके अपने-आप केवल स्त्री-पुरुषके संयोगसे पैदा हुआ है। इसलिये काम ही इसका कारण है, और कोई कारण नहीं है।",
+      "english": "They say, \"This universe is without truth, without a moral basis, without a God, brought about by mutual union, with lust as its cause; what else?\"",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.9",
+      "chapter": 16,
+      "verse": 9,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "एतां दृष्टिमवष्टभ्य नष्टात्मानोऽल्पबुद्धयः।प्रभवन्त्युग्रकर्माणः क्षयाय जगतोऽहिताः\n॥९॥",
+      "translit": "etāṁ dṛiṣhṭim avaṣhṭabhya naṣhṭātmāno ’lpa-buddhayaḥ\nprabhavanty ugra-karmāṇaḥ kṣhayāya jagato ’hitāḥ",
+      "words": [
+        {
+          "w": "etām",
+          "m": "such"
+        },
+        {
+          "w": "dṛiṣhṭim",
+          "m": "views"
+        },
+        {
+          "w": "avaṣhṭabhya",
+          "m": "holding"
+        },
+        {
+          "w": "naṣhṭa",
+          "m": "misdirected"
+        },
+        {
+          "w": "ātmānaḥ",
+          "m": "souls"
+        },
+        {
+          "w": "alpa-buddhayaḥ",
+          "m": "of small intellect"
+        },
+        {
+          "w": "prabhavanti",
+          "m": "arise"
+        },
+        {
+          "w": "ugra",
+          "m": "cruel"
+        },
+        {
+          "w": "karmāṇaḥ",
+          "m": "actions"
+        },
+        {
+          "w": "kṣhayāya",
+          "m": "destruction"
+        },
+        {
+          "w": "jagataḥ",
+          "m": "of the world"
+        },
+        {
+          "w": "ahitāḥ",
+          "m": "enemies"
+        }
+      ],
+      "hindi": "उपर्युक्त (नास्तिक) दृष्टिका आश्रय लेनेवाले जो मनुष्य अपने नित्य स्वरूपको नहीं मानते, जिनकी बुद्धि तुच्छ है, जो उग्रकर्मा और संसारके शत्रु हैं, उन मनुष्योंकी सामर्थ्यका उपयोग जगत्का नाश करनेके लिये ही होता है।",
+      "english": "Holding this view, these ruined souls of small intellect and fierce deeds come forth as enemies of the world, intent on its destruction.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.10",
+      "chapter": 16,
+      "verse": 10,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "काममाश्रित्य दुष्पूरं दम्भमानमदान्विताः।मोहाद्गृहीत्वासद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः\n॥१०॥",
+      "translit": "kāmam āśhritya duṣhpūraṁ dambha-māna-madānvitāḥ\nmohād gṛihītvāsad-grāhān pravartante ’śhuchi-vratāḥ",
+      "words": [
+        {
+          "w": "kāmam",
+          "m": "lust"
+        },
+        {
+          "w": "āśhritya",
+          "m": "harboring"
+        },
+        {
+          "w": "duṣhpūram",
+          "m": "insatiable"
+        },
+        {
+          "w": "dambha",
+          "m": "hypocrisy"
+        },
+        {
+          "w": "māna",
+          "m": "arrogance"
+        },
+        {
+          "w": "mada-anvitāḥ",
+          "m": "clinging to false tenets"
+        },
+        {
+          "w": "mohāt",
+          "m": "the illusioned"
+        },
+        {
+          "w": "gṛihītvā",
+          "m": "being attracted to"
+        },
+        {
+          "w": "asat",
+          "m": "impermanent"
+        },
+        {
+          "w": "grāhān",
+          "m": "things"
+        },
+        {
+          "w": "pravartante",
+          "m": "they flourish"
+        },
+        {
+          "w": "aśhuchi-vratāḥ",
+          "m": "with impure resolve"
+        }
+      ],
+      "hindi": "कभी पूरी न होनेवाली कामनाओंका आश्रय लेकर दम्भ, अभिमान और मदमें चूर रहनेवाले तथा अपवित्र व्रत धारण करनेवाले मनुष्य मोहके कारण दुराग्रहोंको धारण करके संसारमें विचरते रहते हैं।",
+      "english": "Filled with insatiable desires, full of hypocrisy, pride, and arrogance, holding evil ideas due to delusion, they work with impure intentions.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.11",
+      "chapter": 16,
+      "verse": 11,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "चिन्तामपरिमेयां च प्रलयान्तामुपाश्रिताः।कामोपभोगपरमा एतावदिति निश्िचताः\n॥११॥",
+      "translit": "chintām aparimeyāṁ cha pralayāntām upāśhritāḥ\nkāmopabhoga-paramā etāvad iti niśhchitāḥ",
+      "words": [
+        {
+          "w": "chintām",
+          "m": "anxieties"
+        },
+        {
+          "w": "aparimeyām",
+          "m": "endless"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "pralaya-antām",
+          "m": "until death"
+        },
+        {
+          "w": "upāśhritāḥ",
+          "m": "taking refuge"
+        },
+        {
+          "w": "kāma-upabhoga",
+          "m": "gratification of desires"
+        },
+        {
+          "w": "paramāḥ",
+          "m": "the purpose of life"
+        },
+        {
+          "w": "etāvat",
+          "m": "still"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "niśhchitāḥ",
+          "m": "with complete assurance"
+        }
+      ],
+      "hindi": "वे मृत्युपर्यन्त रहनेवाली अपार चिन्ताओंका आश्रय लेनेवाले, पदार्थोंका संग्रह और उनका भोग करनेमें ही लगे रहनेवाले और 'जो कुछ है, वह इतना ही है' -- ऐसा निश्चय करनेवाले होते हैं।",
+      "english": "Giving themselves over to immeasurable cares that end only with death, regarding the gratification of lust as their highest aim, and feeling sure that that is all.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.12",
+      "chapter": 16,
+      "verse": 12,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "आशापाशशतैर्बद्धाः कामक्रोधपरायणाः।ईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान्\n॥१२॥",
+      "translit": "āśhā-pāśha-śhatair baddhāḥ kāma-krodha-parāyaṇāḥ\nīhante kāma-bhogārtham anyāyenārtha-sañchayān",
+      "words": [
+        {
+          "w": "āśhā-pāśha",
+          "m": "bondage of desires"
+        },
+        {
+          "w": "śhataiḥ",
+          "m": "by hundreds"
+        },
+        {
+          "w": "baddhāḥ",
+          "m": "bound"
+        },
+        {
+          "w": "kāma",
+          "m": "lust"
+        },
+        {
+          "w": "krodha",
+          "m": "anger"
+        },
+        {
+          "w": "parāyaṇāḥ",
+          "m": "dedicated to"
+        },
+        {
+          "w": "īhante",
+          "m": "strive"
+        },
+        {
+          "w": "kāma",
+          "m": "lust"
+        },
+        {
+          "w": "bhoga",
+          "m": "gratification of the senses"
+        },
+        {
+          "w": "artham",
+          "m": "for"
+        },
+        {
+          "w": "anyāyena",
+          "m": "by unjust means"
+        },
+        {
+          "w": "artha",
+          "m": "wealth"
+        },
+        {
+          "w": "sañchayān",
+          "m": "to accumulate"
+        }
+      ],
+      "hindi": "वे आशाकी सैकड़ों फाँसियोंसे बँधे हुए मनुष्य काम-क्रोधके परायण होकर पदार्थोंका भोग करनेके लिये अन्यायपूर्वक धन-संचय करनेकी चेष्टा करते रहते हैं।",
+      "english": "Bound by a hundred ties of hope, given over to lust and anger, they strive to obtain hoards of wealth by unlawful means for sensual enjoyment.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.13",
+      "chapter": 16,
+      "verse": 13,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "इदमद्य मया लब्धमिमं प्राप्स्ये मनोरथम्।इदमस्तीदमपि मे भविष्यति पुनर्धनम्\n॥१३॥",
+      "translit": "idam adya mayā labdham imaṁ prāpsye manoratham\nidam astīdam api me bhaviṣhyati punar dhanam",
+      "words": [
+        {
+          "w": "idam",
+          "m": "this"
+        },
+        {
+          "w": "adya",
+          "m": "today"
+        },
+        {
+          "w": "mayā",
+          "m": "by me"
+        },
+        {
+          "w": "labdham",
+          "m": "gained"
+        },
+        {
+          "w": "imam",
+          "m": "this"
+        },
+        {
+          "w": "prāpsye",
+          "m": "I shall acquire"
+        },
+        {
+          "w": "manaḥ-ratham",
+          "m": "desire"
+        },
+        {
+          "w": "idam",
+          "m": "this"
+        },
+        {
+          "w": "asti",
+          "m": "is"
+        },
+        {
+          "w": "idam",
+          "m": "this"
+        },
+        {
+          "w": "api",
+          "m": "also"
+        },
+        {
+          "w": "me",
+          "m": "mine"
+        },
+        {
+          "w": "bhaviṣhyati",
+          "m": "in future"
+        },
+        {
+          "w": "punaḥ",
+          "m": "again"
+        },
+        {
+          "w": "dhanam",
+          "m": "wealth"
+        }
+      ],
+      "hindi": "इतनी वस्तुएँ तो हमने आज प्राप्त कर लीं और अब इस मनोरथको प्राप्त (पूरा) कर लेंगे।,इतना धन तो हमारे पास है ही, इतना धन फिर हो जायगा।",
+      "english": "\"I have gained this today; I will fulfill this desire of mine; this is mine, and this wealth will be mine in the future.\"",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.14",
+      "chapter": 16,
+      "verse": 14,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "असौ मया हतः शत्रुर्हनिष्ये चापरानपि।ईश्वरोऽहमहं भोगी सिद्धोऽहं बलवान्सुखी\n॥१४॥",
+      "translit": "asau mayā hataḥ śhatrur haniṣhye chāparān api\nīśhvaro ’ham ahaṁ bhogī siddho ’haṁ balavān sukhī",
+      "words": [
+        {
+          "w": "asau",
+          "m": "that"
+        },
+        {
+          "w": "mayā",
+          "m": "by me"
+        },
+        {
+          "w": "hataḥ",
+          "m": "has been destroyed"
+        },
+        {
+          "w": "śhatruḥ",
+          "m": "enemy"
+        },
+        {
+          "w": "haniṣhye",
+          "m": "I shall destroy"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "aparān",
+          "m": "others"
+        },
+        {
+          "w": "api",
+          "m": "also"
+        },
+        {
+          "w": "īśhvaraḥ",
+          "m": "God"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "bhogī",
+          "m": "the enjoyer"
+        },
+        {
+          "w": "siddhaḥ",
+          "m": "powerful"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "bala-vān",
+          "m": "powerful"
+        },
+        {
+          "w": "sukhī",
+          "m": "happy"
+        }
+      ],
+      "hindi": "वह शत्रु तो हमारे द्वारा मारा गया और उन दूसरे शत्रुओंको भी हम मार डालेंगे। हम सर्वसमर्थ हैं। हमारे पास भोग-सामग्री बहुत है। हम सिद्ध हैं। हम बड़े बलवान् और सुखी हैं।",
+      "english": "\"I have slain that enemy, and I shall slay others too. I am the Lord; I enjoy, I am perfect, powerful, and happy.\"",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.15",
+      "chapter": 16,
+      "verse": 15,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "आढ्योऽभिजनवानस्मि कोऽन्योऽस्ति सदृशो मया।यक्ष्ये दास्यामि मोदिष्य इत्यज्ञानविमोहिताः\n॥१५॥",
+      "translit": "āḍhyo ’bhijanavān asmi ko ’nyo ’sti sadṛiśho mayā\nyakṣhye dāsyāmi modiṣhya ity ajñāna-vimohitāḥ\n aneka-chitta-vibhrāntā moha-jāla-samāvṛitāḥ\nprasaktāḥ kāma-bhogeṣhu patanti narake ’śhuchau",
+      "words": [
+        {
+          "w": "āḍhyaḥ",
+          "m": "wealthy"
+        },
+        {
+          "w": "abhijana-vān",
+          "m": "having highly placed relatives"
+        },
+        {
+          "w": "asmi",
+          "m": "me"
+        },
+        {
+          "w": "kaḥ",
+          "m": "who"
+        },
+        {
+          "w": "anyaḥ",
+          "m": "else"
+        },
+        {
+          "w": "asti",
+          "m": "is"
+        },
+        {
+          "w": "sadṛiśhaḥ",
+          "m": "like"
+        },
+        {
+          "w": "mayā",
+          "m": "to me"
+        },
+        {
+          "w": "yakṣhye",
+          "m": "I shall perform sacrifices"
+        },
+        {
+          "w": "dāsyāmi",
+          "m": "I shall give alms"
+        },
+        {
+          "w": "modiṣhye",
+          "m": "I shall rejoice"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "ajñāna",
+          "m": "ignorance"
+        },
+        {
+          "w": "vimohitāḥ",
+          "m": "deluded\n aneka—many"
+        },
+        {
+          "w": "chitta",
+          "m": "imaginings"
+        },
+        {
+          "w": "vibhrāntāḥ",
+          "m": "led astray"
+        },
+        {
+          "w": "moha",
+          "m": "delusion"
+        },
+        {
+          "w": "jāla",
+          "m": "mesh"
+        },
+        {
+          "w": "samāvṛitāḥ",
+          "m": "enveloped"
+        },
+        {
+          "w": "prasaktāḥ",
+          "m": "addicted"
+        },
+        {
+          "w": "kāma-bhogeṣhu",
+          "m": "gratification of sensuous pleasures"
+        },
+        {
+          "w": "patanti",
+          "m": "descend"
+        },
+        {
+          "w": "narake",
+          "m": "to hell"
+        },
+        {
+          "w": "aśhuchau",
+          "m": "murky"
+        }
+      ],
+      "hindi": "हम धनवान् हैं, बहुत-से मनुष्य हमारे पास हैं, हमारे समान और कौन है? हम खूब यज्ञ करेंगे, दान देंगे और मौज करेंगे -- इस तरह वे अज्ञानसे मोहित रहते हैं।",
+      "english": "\"I am wealthy and born into a noble family. Who is my equal? I shall perform sacrifices, give charity, and rejoice,\" thus deluded by ignorance.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.16",
+      "chapter": 16,
+      "verse": 16,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अनेकचित्तविभ्रान्ता मोहजालसमावृताः।प्रसक्ताः कामभोगेषु पतन्ति नरकेऽशुचौ\n॥१६॥",
+      "translit": "aneka-citta-vibhrāntā    moha-jāla-samāvṛtāḥ prasaktāḥ   kāma-bhogeṣu    patanti narake  'śucau",
+      "words": [
+        {
+          "w": "aneka",
+          "m": "numerous"
+        },
+        {
+          "w": "citta-vibhrāntāḥ",
+          "m": "perplexed  by  anxieties"
+        },
+        {
+          "w": "moha",
+          "m": "of illusions"
+        },
+        {
+          "w": "jāla",
+          "m": "by a   network"
+        },
+        {
+          "w": "samāvṛtāḥ",
+          "m": "surrounded"
+        },
+        {
+          "w": "prasaktāḥ",
+          "m": "attached"
+        },
+        {
+          "w": "kāma",
+          "m": "lust"
+        },
+        {
+          "w": "bhogeṣu",
+          "m": "sense  gratification"
+        },
+        {
+          "w": "patanti",
+          "m": "glides  down"
+        },
+        {
+          "w": "narake",
+          "m": "into hell"
+        },
+        {
+          "w": "aśucau",
+          "m": "unclean."
+        }
+      ],
+      "hindi": "कामनाओंके कारण तरह-तरहसे भ्रमित चित्तवाले, मोह-जालमें अच्छी तरहसे फँसे हुए तथा पदार्थों और भोगोंमें अत्यन्त आसक्त रहनेवाले मनुष्य भयङ्कर नरकोंमें गिरते हैं।",
+      "english": "Bewildered by many fancies, entangled in the snare of delusion, addicted to the gratification of lust, they fall into a foul hell.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.17",
+      "chapter": 16,
+      "verse": 17,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "आत्मसम्भाविताः स्तब्धा धनमानमदान्विताः।यजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम्\n॥१७॥",
+      "translit": "ātma-sambhāvitāḥ stabdhā dhana-māna-madānvitāḥ\nyajante nāma-yajñais te dambhenāvidhi-pūrvakam",
+      "words": [
+        {
+          "w": "ātma-sambhāvitāḥ",
+          "m": "self-conceited"
+        },
+        {
+          "w": "stabdhāḥ",
+          "m": "stubborn"
+        },
+        {
+          "w": "dhana",
+          "m": "wealth"
+        },
+        {
+          "w": "māna",
+          "m": "pride"
+        },
+        {
+          "w": "mada",
+          "m": "arrogance"
+        },
+        {
+          "w": "anvitāḥ",
+          "m": "full of"
+        },
+        {
+          "w": "yajante",
+          "m": "perform sacrifice"
+        },
+        {
+          "w": "nāma",
+          "m": "in name only"
+        },
+        {
+          "w": "yajñaiḥ",
+          "m": "sacrifices"
+        },
+        {
+          "w": "te",
+          "m": "they"
+        },
+        {
+          "w": "dambhena",
+          "m": "ostentatiously"
+        },
+        {
+          "w": "avidhi-pūrvakam",
+          "m": "with no regards to the rules of the scriptures"
+        }
+      ],
+      "hindi": "अपनेको सबसे अधिक पूज्य माननेवाले, अकड़ रखनेवाले तथा धन और मानके मदमें चूर रहनेवाले वे मनुष्य दम्भसे अविधिपूर्वक नाममात्रके यज्ञोंसे यजन करते हैं।",
+      "english": "Self-conceited, stubborn, filled with pride and intoxication of wealth, they perform sacrifices in name only for ostentation, contrary to scriptural ordinances.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.18",
+      "chapter": 16,
+      "verse": 18,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अहङ्कारं बलं दर्पं कामं क्रोधं च संश्रिताः।मामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः\n॥१८॥",
+      "translit": "ahankāraṁ balaṁ darpaṁ kāmaṁ krodhaṁ cha sanśhritāḥ\nmām ātma-para-deheṣhu pradviṣhanto ’bhyasūyakāḥ",
+      "words": [
+        {
+          "w": "ahankāram",
+          "m": "egotism"
+        },
+        {
+          "w": "balam",
+          "m": "strength"
+        },
+        {
+          "w": "darpam",
+          "m": "arrogance"
+        },
+        {
+          "w": "kāmam",
+          "m": "desire"
+        },
+        {
+          "w": "krodham",
+          "m": "anger"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "sanśhritāḥ",
+          "m": "covered by"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "ātma-para-deheṣhu",
+          "m": "within one’s own and bodies of others"
+        },
+        {
+          "w": "pradviṣhantaḥ",
+          "m": "abuse"
+        },
+        {
+          "w": "abhyasūyakāḥ",
+          "m": "the demoniac"
+        }
+      ],
+      "hindi": "वे अहङ्कार, हठ, घमण्ड, कामना और क्रोधका आश्रय लेनेवाले मनुष्य अपने और दूसरोंके शरीरमें रहनेवाले मुझ अन्तर्यामीके साथ द्वेष करते हैं तथा (मेरे और दूसरोंके गुणोंमें) दोष-दृष्टि रखते हैं।",
+      "english": "Given over to egoism, power, haughtiness, lust, and anger, these malicious people hate Me in their own bodies and in the bodies of others.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.19",
+      "chapter": 16,
+      "verse": 19,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "तानहं द्विषतः क्रूरान्संसारेषु नराधमान्।क्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु\n॥१९॥",
+      "translit": "tān ahaṁ dviṣhataḥ krūrān sansāreṣhu narādhamān\nkṣhipāmy ajasram aśhubhān āsurīṣhv eva yoniṣhu",
+      "words": [
+        {
+          "w": "tān",
+          "m": "these"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "dviṣhataḥ",
+          "m": "hateful"
+        },
+        {
+          "w": "krūrān",
+          "m": "cruel"
+        },
+        {
+          "w": "sansāreṣhu",
+          "m": "in the material world"
+        },
+        {
+          "w": "nara-adhamān",
+          "m": "the vile and vicious of humankind"
+        },
+        {
+          "w": "kṣhipāmi",
+          "m": "I hurl"
+        },
+        {
+          "w": "ajasram",
+          "m": "again and again"
+        },
+        {
+          "w": "aśhubhān",
+          "m": "inauspicious"
+        },
+        {
+          "w": "āsurīṣhu",
+          "m": "demoniac"
+        },
+        {
+          "w": "eva",
+          "m": "indeed"
+        },
+        {
+          "w": "yoniṣhu",
+          "m": "in to the wombs"
+        }
+      ],
+      "hindi": "उन द्वेष करनेवाले, क्रूर स्वभाववाले और संसारमें महान् नीच, अपवित्र मनुष्योंको मैं बार-बार आसुरी योनियोंमें गिराता ही रहता हूँ।",
+      "english": "Those cruel haters, the worst among men in the world, I hurl those evil-doers into the wombs of demons only.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.20",
+      "chapter": 16,
+      "verse": 20,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "असुरीं योनिमापन्ना मूढा जन्मनि जन्मनि।मामप्राप्यैव कौन्तेय ततो यान्त्यधमां गतिम्\n॥२०॥",
+      "translit": "āsurīṁ yonim āpannā mūḍhā janmani janmani\nmām aprāpyaiva kaunteya tato yānty adhamāṁ gatim",
+      "words": [
+        {
+          "w": "āsurīm",
+          "m": "demoniac"
+        },
+        {
+          "w": "yonim",
+          "m": "wombs"
+        },
+        {
+          "w": "āpannāḥ",
+          "m": "gaining"
+        },
+        {
+          "w": "mūḍhāḥ",
+          "m": "the ignorant"
+        },
+        {
+          "w": "janmani janmani",
+          "m": "in birth after birth"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "aprāpya",
+          "m": "failing to reach"
+        },
+        {
+          "w": "eva",
+          "m": "even"
+        },
+        {
+          "w": "kaunteya",
+          "m": "Arjun, the son of Kunti"
+        },
+        {
+          "w": "tataḥ",
+          "m": "thereafter"
+        },
+        {
+          "w": "yānti",
+          "m": "go"
+        },
+        {
+          "w": "adhamām",
+          "m": "abominable"
+        },
+        {
+          "w": "gatim",
+          "m": "destination"
+        }
+      ],
+      "hindi": "हे कुन्तीनन्दन ! वे मूढ मनुष्य मेरेको प्राप्त न करके ही जन्म-जन्मान्तरमें आसुरी योनिको प्राप्त होते हैं, फिर उससे भी अधिक अधम गतिमें अर्थात् भयङ्कर नरकोंमें चले जाते हैं।",
+      "english": "Entering into demoniacal wombs and deluded, birth after birth, they do not attain Me, thus falling, O Arjuna, into a condition still lower than that.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.21",
+      "chapter": 16,
+      "verse": 21,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः।कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत्\n॥२१॥",
+      "translit": "tri-vidhaṁ narakasyedaṁ dvāraṁ nāśhanam ātmanaḥ\nkāmaḥ krodhas tathā lobhas tasmād etat trayaṁ tyajet",
+      "words": [
+        {
+          "w": "tri-vidham",
+          "m": "three types of"
+        },
+        {
+          "w": "narakasya",
+          "m": "to the hell"
+        },
+        {
+          "w": "idam",
+          "m": "this"
+        },
+        {
+          "w": "dvāram",
+          "m": "gates"
+        },
+        {
+          "w": "nāśhanam",
+          "m": "destruction"
+        },
+        {
+          "w": "ātmanaḥ",
+          "m": "self"
+        },
+        {
+          "w": "kāmaḥ",
+          "m": "lust"
+        },
+        {
+          "w": "krodhaḥ",
+          "m": "anger"
+        },
+        {
+          "w": "tathā",
+          "m": "and"
+        },
+        {
+          "w": "lobhaḥ",
+          "m": "greed"
+        },
+        {
+          "w": "tasmāt",
+          "m": "therefore"
+        },
+        {
+          "w": "etat",
+          "m": "these"
+        },
+        {
+          "w": "trayam",
+          "m": "three"
+        },
+        {
+          "w": "tyajet",
+          "m": "should abandon"
+        }
+      ],
+      "hindi": "काम, क्रोध और लोभ -- ये तीन प्रकारके नरकके दरवाजे जीवात्माका पतन करनेवाले हैं, इसलिये इन तीनोंका त्याग कर देना चाहिये।",
+      "english": "There are three gates to this hell, destructive of the self: lust, anger, and greed; therefore, one should abandon these three.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.22",
+      "chapter": 16,
+      "verse": 22,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "एतैर्विमुक्तः कौन्तेय तमोद्वारैस्त्रिभिर्नरः।आचरत्यात्मनः श्रेयस्ततो याति परां गतिम्\n॥२२॥",
+      "translit": "etair vimuktaḥ kaunteya tamo-dvārais tribhir naraḥ\nācharaty ātmanaḥ śhreyas tato yāti parāṁ gatim",
+      "words": [
+        {
+          "w": "etaiḥ",
+          "m": "from this"
+        },
+        {
+          "w": "vimuktaḥ",
+          "m": "freed"
+        },
+        {
+          "w": "kaunteya",
+          "m": "Arjun, the son of Kunti"
+        },
+        {
+          "w": "tamaḥ-dvāraiḥ",
+          "m": "gates to darkness"
+        },
+        {
+          "w": "tribhiḥ",
+          "m": "three"
+        },
+        {
+          "w": "naraḥ",
+          "m": "a person"
+        },
+        {
+          "w": "ācharati",
+          "m": "endeavor"
+        },
+        {
+          "w": "ātmanaḥ",
+          "m": "soul"
+        },
+        {
+          "w": "śhreyaḥ",
+          "m": "welfare"
+        },
+        {
+          "w": "tataḥ",
+          "m": "thereby"
+        },
+        {
+          "w": "yāti",
+          "m": "attain"
+        },
+        {
+          "w": "parām",
+          "m": "supreme"
+        },
+        {
+          "w": "gatim",
+          "m": "goal"
+        }
+      ],
+      "hindi": "हे कुन्तीनन्दन ! इन नरकके तीनों दरवाजोंसे रहित हुआ जो मनुष्य अपने कल्याणका आचरण करता है, वह परमगतिको प्राप्त हो जाता है।",
+      "english": "A person who is liberated from these three gates of darkness, O Arjuna, practices what is beneficial for them and thus goes to the Supreme Goal.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.23",
+      "chapter": 16,
+      "verse": 23,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः।न स सिद्धिमवाप्नोति न सुखं न परां गतिम्\n॥२३॥",
+      "translit": "yaḥ śhāstra-vidhim utsṛijya vartate kāma-kārataḥ\nna sa siddhim avāpnoti na sukhaṁ na parāṁ gatim",
+      "words": [
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "śhāstra-vidhim",
+          "m": "scriptural injunctions"
+        },
+        {
+          "w": "utsṛijya",
+          "m": "discarding"
+        },
+        {
+          "w": "vartate",
+          "m": "act"
+        },
+        {
+          "w": "kāma-kārataḥ",
+          "m": "under the impulse of desire"
+        },
+        {
+          "w": "na",
+          "m": "neither"
+        },
+        {
+          "w": "saḥ",
+          "m": "they"
+        },
+        {
+          "w": "siddhim",
+          "m": "perfection"
+        },
+        {
+          "w": "avāpnoti",
+          "m": "attain"
+        },
+        {
+          "w": "na",
+          "m": "nor"
+        },
+        {
+          "w": "sukham",
+          "m": "happiness"
+        },
+        {
+          "w": "na",
+          "m": "nor"
+        },
+        {
+          "w": "parām",
+          "m": "the supreme"
+        },
+        {
+          "w": "gatim",
+          "m": "goal"
+        }
+      ],
+      "hindi": "जो मनुष्य शास्त्रविधिको छोड़कर अपनी इच्छासे मनमाना आचरण करता है, वह न सिद्धि-(अन्तःकरणकी शुद्धि-) को, न सुखको और न परमगतिको ही प्राप्त होता है।",
+      "english": "He who, having cast aside the ordinances of the scriptures, acts under the impulse of desire, does not attain perfection, nor happiness, nor the Supreme Goal.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "16.24",
+      "chapter": 16,
+      "verse": 24,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ।ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि\n॥२४॥",
+      "translit": "tasmāch chhāstraṁ pramāṇaṁ te kāryākārya-vyavasthitau\njñātvā śhāstra-vidhānoktaṁ karma kartum ihārhasi",
+      "words": [
+        {
+          "w": "tasmāt",
+          "m": "therefore"
+        },
+        {
+          "w": "śhāstram",
+          "m": "scriptures"
+        },
+        {
+          "w": "pramāṇam",
+          "m": "authority"
+        },
+        {
+          "w": "te",
+          "m": "your"
+        },
+        {
+          "w": "kārya",
+          "m": "duty"
+        },
+        {
+          "w": "akārya",
+          "m": "forbidden action"
+        },
+        {
+          "w": "vyavasthitau",
+          "m": "in determining"
+        },
+        {
+          "w": "jñātvā",
+          "m": "having understood"
+        },
+        {
+          "w": "śhāstra",
+          "m": "scriptures"
+        },
+        {
+          "w": "vidhāna",
+          "m": "injunctions"
+        },
+        {
+          "w": "uktam",
+          "m": "as revealed"
+        },
+        {
+          "w": "karma",
+          "m": "actions"
+        },
+        {
+          "w": "kartum",
+          "m": "perform"
+        },
+        {
+          "w": "iha",
+          "m": "in this world"
+        },
+        {
+          "w": "arhasi",
+          "m": "you should"
+        }
+      ],
+      "hindi": "अतः तेरे लिये कर्तव्य-अकर्तव्यकी व्यवस्थामें शास्त्र ही प्रमाण है -- ऐसा जानकर तू इस लोकमें शास्त्र-विधिसे नियत कर्तव्य कर्म करनेयोग्य है।",
+      "english": "Therefore, let the scripture be thy authority in determining what ought to be done and what ought not to be done. Having known what is said in the ordinance of the scriptures, thou shouldst act in this world.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    }
+  ]
+}

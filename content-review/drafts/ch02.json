@@ -1,0 +1,374 @@
+{
+  "2.6": {
+    "id": "2.6",
+    "themes": [
+      "duty",
+      "confusion"
+    ],
+    "emotions": [
+      "anxiety",
+      "grief"
+    ],
+    "life_situations": [
+      "result ka tension hai",
+      "mehnat ka fal nahi mila",
+      "kya sahi hai kya galat hai",
+      "samasya mein kho gaye hain"
+    ],
+    "example_hi": "बिजनेस में नुकसान होने पर आपको लगता है कि क्या आप सही फैसला ले रहे थे।",
+    "action_step_hi": "आज अपने निर्णयों के परिणाम पर ध्यान देने की बजाय अपने कर्तव्य पर ध्यान केंद्रित करें।",
+    "example_en": "When facing a tough decision at work, you're unsure whether continuing or quitting is better.",
+    "action_step_en": "Focus on your duty today rather than worrying about the outcome.",
+    "context_hi": "यह श्लोक कुरुक्षेत्र युद्ध के मैदान में अर्जुन का द्वंद्व बताता है। आज के जीवन में यह उन स्थितियों के समान है जब हम अपने कर्तव्य और भविष्य के बारे में उदास हो जाते हैं।"
+  },
+  "2.7": {
+    "id": "2.7",
+    "themes": [
+      "duty",
+      "confusion"
+    ],
+    "emotions": [
+      "anxiety",
+      "pity"
+    ],
+    "life_situations": [
+      "main kya karoon?",
+      "duty aur pyaar mein antar hai",
+      "meri man ki awaaz kya hai?",
+      "kya sahi hai kya galat hai"
+    ],
+    "example_hi": "जब आपको लगता है कि आपका कर्तव्य आपके प्यार के प्रति दायित्व के खिलाफ है।",
+    "action_step_hi": "आज एक गुरु या विशेषज्ञ से सलाह लेने का प्रयास करें।",
+    "example_en": "Feeling torn between your professional duty and personal relationships.",
+    "action_step_en": "Seek guidance from a mentor or trusted advisor today.",
+    "context_hi": "यह श्लोक अर्जुन के भावनात्मक द्वंद्व को दर्शाता है। आज के जीवन में यह उन स्थितियों के समान है जब हम अपने दायित्वों के बारे में उलझन में पड़ जाते हैं।"
+  },
+  "2.8": {
+    "id": "2.8",
+    "themes": [
+      "detachment",
+      "suffering"
+    ],
+    "emotions": [
+      "grief",
+      "despair"
+    ],
+    "life_situations": [
+      "success ke baad bhi khali laga",
+      "har koshish ke baar nahi mila",
+      "kuch bhi nahi badal raha",
+      "aapse pyaar nahi mil raha"
+    ],
+    "example_hi": "जब आपने जीवन में सब कुछ प्राप्त कर लिया हो पर फिर भी खालीपन महसूस होता हो।",
+    "action_step_hi": "आज अपनी सफलता के बारे में सोचने के बजाय उस शोक पर ध्यान दें जो आपको दूर करना है।",
+    "example_en": "Even after achieving all your goals, you feel empty and unfulfilled.",
+    "action_step_en": "Focus on addressing the source of your inner sorrow today.",
+    "context_hi": "यह श्लोक अर्जुन के युद्ध के प्रति अपनी गहरी निराशा और शोक को दर्शाता है। आज के जीवन में यह उन स्थितियों के समान है जब हासिल करने के बाद भी अंतर्मन से खालीपन महसूस होता है।"
+  },
+  "2.9": {
+    "id": "2.9",
+    "themes": [
+      "duty",
+      "confusion"
+    ],
+    "emotions": [
+      "despair",
+      "indecision"
+    ],
+    "life_situations": [
+      "ab main kya karoon?",
+      "main yahi chhod dunga",
+      "sab kuch kho diya",
+      "main nahi laga raha"
+    ],
+    "example_hi": "जब आप किसी महत्वपूर्ण निर्णय के सामने खड़े होकर चुप हो जाते हैं।",
+    "action_step_hi": "आज अपनी उदासी को स्वीकार करें और अपने भीतर एक शांत स्वर ढूंढें।",
+    "example_en": "Standing frozen at a crossroads, unable to make a decision.",
+    "action_step_en": "Acknowledge your indecision today and find a quiet space within.",
+    "context_hi": "यह श्लोक अर्जुन के युद्ध से इनकार करने के निर्णय को दर्शाता है। आज के जीवन में यह उन स्थितियों के समान है जब हम अपने कर्तव्यों का सामना करने से बचने के लिए चुप हो जाते हैं।"
+  },
+  "2.10": {
+    "id": "2.10",
+    "themes": [
+      "guidance",
+      "compassion"
+    ],
+    "emotions": [
+      "despair",
+      "comfort"
+    ],
+    "life_situations": [
+      "main akela feel karta hun",
+      "koi samajh nahi raha",
+      "meri suni nahi ja rahi",
+      "main bahut dukhi hun"
+    ],
+    "example_hi": "जब आप अकेले महसूस करते हैं और कोई आपकी समस्या नहीं समझ पाता।",
+    "action_step_hi": "आज अपनी निराशा को एक विश्वसनीय व्यक्ति के साथ साझा करने का प्रयास करें।",
+    "example_en": "Feeling isolated and misunderstood in your struggles.",
+    "action_step_en": "Reach out to someone you trust today and share your burdens.",
+    "context_hi": "यह श्लोक कृष्ण द्वारा अर्जुन की निराशा को देखकर उनकी समझ और मार्गदर्शन प्रदान करने की प्रतिबिंब करता है। आज के जीवन में यह उन स्थितियों के समान है जब हम एक मार्गदर्शक की आवश्यकता महसूस करते हैं।"
+  },
+  "2.11": {
+    "id": "2.11",
+    "themes": [
+      "impermanence",
+      "wisdom"
+    ],
+    "emotions": [
+      "grief",
+      "confusion"
+    ],
+    "life_situations": [
+      "kisi ke marne ke baad dukhi hun",
+      "yaad aati rahti hai",
+      "kya hoga mera?",
+      "main kabhi thaka nahi rahunga"
+    ],
+    "example_hi": "जब किसी प्यारे व्यक्ति के निधन के बाद आप लंबे समय तक शोक मनाते हैं।",
+    "action_step_hi": "आज अपने शोक को समझें कि जीवन और मृत्यु का चक्र स्वाभाविक है।",
+    "example_en": "Grieving deeply over the loss of a loved one for a long time.",
+    "action_step_en": "Accept the natural cycle of life and death today.",
+    "context_hi": "यह श्लोक कृष्ण द्वारा अर्जुन को शोक करने की बात कहते हुए समझाता है। आज के जीवन में यह उन स्थितियों के समान है जब हम जीवन की अस्थायी प्रकृति को समझने में असमर्थ होते हैं।"
+  },
+  "2.12": {
+    "id": "2.12",
+    "themes": [
+      "impermanence",
+      "eternity"
+    ],
+    "emotions": [
+      "fear",
+      "confusion"
+    ],
+    "life_situations": [
+      "main kabhi mar jaunga",
+      "yaadon se door rahna chahata hun",
+      "kya meri zindagi ka matlab hai?",
+      "main akela feel karta hun"
+    ],
+    "example_hi": "जब आप अपनी मृत्यु के बारे में चिंतित होते हैं और अपनी अस्तित्व के बारे में सवाल करते हैं।",
+    "action_step_hi": "आज याद करें कि आपकी आत्मा कभी नहीं मरती और बस शरीर बदलता है।",
+    "example_en": "Fearful about death and questioning the purpose of your existence.",
+    "action_step_en": "Remember today that your essence is eternal beyond the physical body.",
+    "context_hi": "यह श्लोक कृष्ण द्वारा अर्जुन को आत्मा की अमरता के बारे में बताते हुए समझाता है। आज के जीवन में यह उन स्थितियों के समान है जब हम अपनी अस्तित्व की प्रकृति के बारे में चिंतित होते हैं।"
+  },
+  "2.13": {
+    "id": "2.13",
+    "themes": [
+      "impermanence",
+      "detachment"
+    ],
+    "emotions": [
+      "acceptance",
+      "peace"
+    ],
+    "life_situations": [
+      "umar guzar rahi hai",
+      "badal raha hai",
+      "main purana feel karta hun",
+      "yaadon ka saath nahi mil raha"
+    ],
+    "example_hi": "जब आप उम्र बढ़ने और बदलते हुए शरीर को स्वीकार करने के लिए संघर्ष कर रहे हैं।",
+    "action_step_hi": "आज अपने जीवन के चरणों को स्वीकार करें और जानवरों के जैसे प्रवाह के साथ जाएं।",
+    "example_en": "Struggling to accept the changes in your body as you age.",
+    "action_step_en": "Embrace the natural flow of life stages today like the seasons.",
+    "context_hi": "यह श्लोक कृष्ण द्वारा जीवन के चक्र और शरीर के परिवर्तनों के बारे में बताते हुए समझाता है। आज के जीवन में यह उन स्थितियों के समान है जब हम बदलते हुए शरीर और उम्र को समझने में संघर्ष करते हैं।"
+  },
+  "2.15": {
+    "id": "2.15",
+    "themes": [
+      "detachment",
+      "impermanence"
+    ],
+    "emotions": [
+      "anxiety"
+    ],
+    "life_situations": [
+      "sukh dukh mein fas gaya hoon",
+      "result ka tension hai",
+      "failure ka darr hai",
+      "comparison mein pareshan hoon"
+    ],
+    "example_hi": "किसी इम्तिहान में अच्छा न होने पर या नौकरी न मिलने पर गहरा दुख।",
+    "action_step_hi": "सुख-दुख को समान देखकर अपने कर्म पर ध्यान दें।",
+    "example_en": "Feeling devastated after a job rejection or exam failure.",
+    "action_step_en": "Practice seeing both success and failure as temporary experiences.",
+    "context_hi": "यह श्लोक अर्जुन के मन को शांत करने के लिए कहा गया है, जो युद्ध से पहले भविष्य के सुख-दुखों का चिंता कर रहा था। आज की जीवन में, यह उन लोगों के लिए उपयोगी है जो अपने कर्मों के परिणामों के लिए चिंतित रहते हैं।"
+  },
+  "2.32": {
+    "id": "2.32",
+    "themes": [
+      "duty",
+      "destiny"
+    ],
+    "emotions": [
+      "confusion"
+    ],
+    "life_situations": [
+      "जब मिली सौदी छोड़नी पड़े",
+      "करियर का मोड़ आया है",
+      "अचानक बड़ा मौका मिला",
+      "बाध्यकारी काम आया है"
+    ],
+    "example_hi": "एक अचानक मिली बड़ी प्रोमोशन जो जिम्मेदारियां लेकर आई है।",
+    "action_step_hi": "इस मौके को स्वीकार करें और तैयारी करें।",
+    "example_en": "A sudden promotion that brings great responsibility.",
+    "action_step_en": "Accept the opportunity and prepare for it.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि युद्ध उनके लिए एक ईश्वरीय भेद है जो स्वर्ग का दरवाजा खोलता है।"
+  },
+  "2.33": {
+    "id": "2.33",
+    "themes": [
+      "duty",
+      "consequences"
+    ],
+    "emotions": [
+      "fear",
+      "doubt"
+    ],
+    "life_situations": [
+      "जब जिम्मेदारी से बचना हो",
+      "डर के कारण कुछ न करना",
+      "नौकरी छोड़ने का मन हो",
+      "पारिवारिक दायित्व न संभालना"
+    ],
+    "example_hi": "जब किसी काम से बचने के लिए बहाने बनाने पड़ते हैं।",
+    "action_step_hi": "अपनी जिम्मेदारी स्वीकार करें और आगे बढ़ें।",
+    "example_en": "Finding excuses to avoid a challenging task at work.",
+    "action_step_en": "Accept your responsibility and face the challenge.",
+    "context_hi": "श्रीकृष्ण चेतावनी दे रहे हैं कि युद्ध से बचने से अर्जुन को अपने धर्म और कीर्ति का त्याग करना पड़ेगा और पाप का भाग्य बनेगा।"
+  },
+  "2.34": {
+    "id": "2.34",
+    "themes": [
+      "reputation",
+      "social_pressure"
+    ],
+    "emotions": [
+      "shame",
+      "guilt"
+    ],
+    "life_situations": [
+      "लोगों की नकारात्मक राय से डरना",
+      "समाज में अपमानित महसूस करना",
+      "परिवार का नाम खराब होना",
+      "अपनी छवि बचाने की लड़ाई"
+    ],
+    "example_hi": "जब लोग आपकी निंदा करते रहेंगे और आपका इतिहास याद करेंगे।",
+    "action_step_hi": "अपनी कीर्ति की रक्षा के लिए आगे बढ़ें।",
+    "example_en": "When people constantly criticize you and remember your failures.",
+    "action_step_en": "Stand up to protect your reputation and honor.",
+    "context_hi": "श्रीकृष्ण बता रहे हैं कि अर्जुन युद्ध से बचने से सदा के लिए अपमानित माना जाएगा और एक सम्मानित योद्धा के लिए अपमान मृत्यु से भी बढ़कर दुःखदायी है।"
+  },
+  "2.35": {
+    "id": "2.35",
+    "themes": [
+      "social_perception",
+      "self_worth"
+    ],
+    "emotions": [
+      "shame",
+      "disappointment"
+    ],
+    "life_situations": [
+      "दूसरों की राय से प्रभावित होना",
+      "अपने बारे में गलत धारणा बनाना",
+      "लोगों की उम्मीद पूरा न कर पाना",
+      "अपने पद और सम्मान को खोना"
+    ],
+    "example_hi": "जब दूसरे आपको डरपोक मानने लगें और आपका सम्मान घट जाए।",
+    "action_step_hi": "अपने बारे में सही छवि बनाने के लिए आगे बढ़ें।",
+    "example_en": "When others start seeing you as cowardly and lose respect for you.",
+    "action_step_en": "Act to maintain the respect others have for you.",
+    "context_hi": "श्रीकृष्ण बता रहे हैं कि अर्जुन युद्ध से बचने से महारथी उन्हें भय से भागने वाला मानेंगे और उनका सम्मान उनके हाथ से निकल जाएगा।"
+  },
+  "2.36": {
+    "id": "2.36",
+    "themes": [
+      "criticism",
+      "self_doubt"
+    ],
+    "emotions": [
+      "shame",
+      "anger"
+    ],
+    "life_situations": [
+      "जब शत्रु आपकी निंदा करें",
+      "अपने क्षमता पर सवाल उठाए जाएं",
+      "आपकी विफलता का मजाक उड़ाया जाए",
+      "आपके बारे में बुरा बोला जाए"
+    ],
+    "example_hi": "जब आपके शत्रु आपकी असमर्थता का मजाक उड़ाएं और आपको नीचा दिखाएं।",
+    "action_step_hi": "आपके शत्रुओं की बातों से प्रभावित होने से पहले अपना निर्णय लें।",
+    "example_en": "When your enemies mock your inability and insult you.",
+    "action_step_en": "Make your decision before their words affect you.",
+    "context_hi": "श्रीकृष्ण बता रहे हैं कि अर्जुन युद्ध से बचने पर उनके शत्रु उनकी शक्ति का मजाक उड़ाएंगे और उनके लिए यह सबसे बड़ा दुःख होगा।"
+  },
+  "2.37": {
+    "id": "2.37",
+    "themes": [
+      "detachment",
+      "purpose"
+    ],
+    "emotions": [
+      "fear",
+      "courage"
+    ],
+    "life_situations": [
+      "जब जीवन और मृत्यु का फैसला करना हो",
+      "बड़ी जिम्मेदारी लेने का डर",
+      "किसी बड़े लक्ष्य के लिए तैयार होना",
+      "जीवन में सही दिशा चुनना"
+    ],
+    "example_hi": "जब किसी बड़े प्रोजेक्ट को लेकर जीतने या हारने का फैसला करना हो।",
+    "action_step_hi": "जीत या हार को एक समान रूप से देखें और अपने लक्ष्य के लिए तैयार हो जाएं।",
+    "example_en": "When deciding whether to take on a major project with uncertain outcomes.",
+    "action_step_en": "See victory and defeat equally and prepare for your purpose.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि युद्ध में जीतने पर पृथ्वी का राज्य मिलेगा और मरने पर स्वर्ग की प्राप्ति होगी, इसलिए युद्ध के लिए तैयार हो जाएं।"
+  },
+  "2.38": {
+    "id": "2.38",
+    "themes": [
+      "equanimity",
+      "detachment"
+    ],
+    "emotions": [
+      "anxiety",
+      "peace"
+    ],
+    "life_situations": [
+      "जब जीत-हार से चिंतित हों",
+      "लाभ-हानि का डर हो",
+      "सफलता या असफलता से प्रभावित होना",
+      "निर्णय लेने में असहाय महसूस करना"
+    ],
+    "example_hi": "जब किसी परीक्षा या प्रतियोगिता में जीतने या हारने का डर हो।",
+    "action_step_hi": "जीत-हार, लाभ-हानि को समान मानें और काम करें।",
+    "example_en": "When worried about winning or losing in a competition.",
+    "action_step_en": "Treat success and failure equally and focus on the action.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि अगर वे सुख-दुःख, लाभ-हानि, जय-पराजय को समान रूप से देखें तो वे युद्ध में पाप को प्राप्त नहीं होंगे।"
+  },
+  "2.39": {
+    "id": "2.39",
+    "themes": [
+      "wisdom",
+      "action"
+    ],
+    "emotions": [
+      "confusion",
+      "clarity"
+    ],
+    "life_situations": [
+      "जब कर्म और ज्ञान का सही संतुलन ढूंढना हो",
+      "काम करते समय मोक्ष पाना",
+      "जीवन में दोहरा रास्ता चुनना",
+      "कर्मबंधन से मुक्त होना"
+    ],
+    "example_hi": "जब किसी बड़े काम को करते समय उसके फल से परे रहना हो।",
+    "action_step_hi": "अपने कार्य में तल्लीन रहें लेकिन उसके फल से न बंधें।",
+    "example_en": "When performing a major task while staying detached from its outcome.",
+    "action_step_en": "Focus on your actions while remaining detached from results.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि ज्ञान (सांख्य) और कर्म (योग) दोनों का ज्ञान आवश्यक है और ज्ञान से युक्त होकर वे कर्मबंधन से मुक्त हो सकते हैं।"
+  }
+}

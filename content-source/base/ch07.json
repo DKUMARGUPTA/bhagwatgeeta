@@ -1,0 +1,2337 @@
+{
+  "chapter": 7,
+  "title_hi": "ज्ञान विज्ञान योग",
+  "title_en": "Jnana Vijnana Yoga",
+  "total_verses": 30,
+  "summary_hi": "श्रीकृष्ण अपनी माया और अपने स्वरूप का विज्ञान बताते हैं — विषय-आसक्ति के बंधन से मुक्ति का मार्ग।",
+  "verses": [
+    {
+      "id": "7.1",
+      "chapter": 7,
+      "verse": 1,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "श्री भगवानुवाच\nमय्यासक्तमनाः पार्थ योगं युञ्जन्मदाश्रयः।\nअसंशयं समग्रं मां यथा ज्ञास्यसि तच्छृणु\n॥१॥",
+      "translit": "śhrī bhagavān uvācha\nmayyāsakta-manāḥ pārtha yogaṁ yuñjan mad-āśhrayaḥ\nasanśhayaṁ samagraṁ māṁ yathā jñāsyasi tach chhṛiṇu",
+      "words": [
+        {
+          "w": "śhrī-bhagavān uvācha",
+          "m": "the Supreme Lord said"
+        },
+        {
+          "w": "mayi",
+          "m": "to me"
+        },
+        {
+          "w": "āsakta-manāḥ",
+          "m": "with the mind attached"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "yogam",
+          "m": "bhakti yog"
+        },
+        {
+          "w": "yuñjan",
+          "m": "practicing"
+        },
+        {
+          "w": "mat-āśhrayaḥ",
+          "m": "surrendering to me"
+        },
+        {
+          "w": "asanśhayam",
+          "m": "free from doubt"
+        },
+        {
+          "w": "samagram",
+          "m": "completely"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "yathā",
+          "m": "how"
+        },
+        {
+          "w": "jñāsyasi",
+          "m": "you shall know"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "śhṛiṇu",
+          "m": "listen"
+        }
+      ],
+      "hindi": "श्रीभगवान् बोले -- हे पृथानन्दन ! मुझमें आसक्त मनवाला, मेरे आश्रित होकर योगका अभ्यास करता हुआ तू मेरे समग्ररूपको निःसन्देह जैसा जानेगा, उसको सुन।",
+      "english": "The Blessed Lord said, \"O Arjuna, hear how you shall, without doubt, know Me fully, with your mind intent on Me, practicing Yoga and taking refuge in Me.\"",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.2",
+      "chapter": 7,
+      "verse": 2,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "ज्ञानं तेऽहं सविज्ञानमिदं वक्ष्याम्यशेषतः।\nयज्ज्ञात्वा नेह भूयोऽन्यज्ज्ञातव्यमवशिष्यते\n॥२॥",
+      "translit": "jñānaṁ te ’haṁ sa-vijñānam idaṁ vakṣhyāmyaśheṣhataḥ\nyaj jñātvā neha bhūyo ’nyaj jñātavyam-avaśhiṣhyate",
+      "words": [
+        {
+          "w": "jñānam",
+          "m": "knowledge"
+        },
+        {
+          "w": "te",
+          "m": "unto you"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "sa",
+          "m": "with"
+        },
+        {
+          "w": "vijñānam",
+          "m": "wisdom"
+        },
+        {
+          "w": "idam",
+          "m": "this"
+        },
+        {
+          "w": "vakṣhyāmi",
+          "m": "shall reveal"
+        },
+        {
+          "w": "aśheṣhataḥ",
+          "m": "in full"
+        },
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "jñātvā",
+          "m": "having known"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "iha",
+          "m": "in this world"
+        },
+        {
+          "w": "bhūyaḥ",
+          "m": "further"
+        },
+        {
+          "w": "anyat",
+          "m": "anything else"
+        },
+        {
+          "w": "jñātavyam",
+          "m": "to be known"
+        },
+        {
+          "w": "avaśhiṣhyate",
+          "m": "remains"
+        }
+      ],
+      "hindi": "तेरे लिये मैं विज्ञानसहित ज्ञान सम्पूर्णतासे कहूँगा, जिसको जाननेके बाद फिर यहाँ कुछ भी जानना बाकी नहीं रहेगा।",
+      "english": "I will declare to you in full this knowledge combined with realization, after knowing which nothing else remains to be known here.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.3",
+      "chapter": 7,
+      "verse": 3,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "मनुष्याणां सहस्रेषु कश्िचद्यतति सिद्धये।\nयततामपि सिद्धानां कश्िचन्मां वेत्ति तत्त्वतः\n॥३॥",
+      "translit": "manuṣhyāṇāṁ sahasreṣhu kaśhchid yatati siddhaye\nyatatām api siddhānāṁ kaśhchin māṁ vetti tattvataḥ",
+      "words": [
+        {
+          "w": "manuṣhyāṇām",
+          "m": "of men"
+        },
+        {
+          "w": "sahasreṣhu",
+          "m": "out of many thousands"
+        },
+        {
+          "w": "kaśhchit",
+          "m": "someone"
+        },
+        {
+          "w": "yatati",
+          "m": "strives"
+        },
+        {
+          "w": "siddhaye",
+          "m": "for perfection"
+        },
+        {
+          "w": "yatatām",
+          "m": "of those who strive"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "siddhānām",
+          "m": "of those who have achieved perfection"
+        },
+        {
+          "w": "kaśhchit",
+          "m": "someone"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "vetti",
+          "m": "knows"
+        },
+        {
+          "w": "tattvataḥ",
+          "m": "in truth"
+        }
+      ],
+      "hindi": "हजारों मनुष्योंमें कोई एक वास्तविक सिद्धिके लिये यत्न करता है और उन यत्न करनेवाले सिद्धोंमें कोई एक ही मुझे तत्त्वसे जानता है।",
+      "english": "Among thousands of men, one may perchance strive for perfection; even among those successful strivers, only one may perchance know Me in essence.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.4",
+      "chapter": 7,
+      "verse": 4,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च।\nअहङ्कार इतीयं मे भिन्ना प्रकृतिरष्टधा\n॥४॥",
+      "translit": "bhūmir-āpo ’nalo vāyuḥ khaṁ mano buddhir eva cha\nahankāra itīyaṁ me bhinnā prakṛitir aṣhṭadhā",
+      "words": [
+        {
+          "w": "bhūmiḥ",
+          "m": "earth"
+        },
+        {
+          "w": "āpaḥ",
+          "m": "water"
+        },
+        {
+          "w": "analaḥ",
+          "m": "fire"
+        },
+        {
+          "w": "vāyuḥ",
+          "m": "air"
+        },
+        {
+          "w": "kham",
+          "m": "space"
+        },
+        {
+          "w": "manaḥ",
+          "m": "mind"
+        },
+        {
+          "w": "buddhiḥ",
+          "m": "intellect"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "ahankāraḥ",
+          "m": "ego"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "iyam",
+          "m": "all these"
+        },
+        {
+          "w": "me",
+          "m": "my"
+        },
+        {
+          "w": "bhinnā",
+          "m": "divisions"
+        },
+        {
+          "w": "prakṛitiḥ",
+          "m": "material energy"
+        },
+        {
+          "w": "aṣhṭadhā",
+          "m": "eightfold"
+        }
+      ],
+      "hindi": "।।7.4 -- 7.5।। पृथ्वी, जल, तेज, वायु, आकाश -- ये पञ्चमहाभूत और मन, बुद्धि तथा अहंकार -- यह आठ प्रकारके भेदोंवाली मेरी 'अपरा' प्रकृति है। हे महाबाहो ! इस अपरा प्रकृतिसे भिन्न जीवरूप बनी हुई मेरी 'परा' प्रकृतिको जान, जिसके द्वारा यह जगत् धारण किया जाता है।",
+      "english": "Earth, water, fire, air, ether, mind, intellect, and egoism—thus is My Nature divided eightfold.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.5",
+      "chapter": 7,
+      "verse": 5,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अपरेयमितस्त्वन्यां प्रकृतिं विद्धि मे पराम्।\nजीवभूतां महाबाहो ययेदं धार्यते जगत्\n॥५॥",
+      "translit": "apareyam itas tvanyāṁ prakṛitiṁ viddhi me parām\njīva-bhūtāṁ mahā-bāho yayedaṁ dhāryate jagat",
+      "words": [
+        {
+          "w": "aparā",
+          "m": "inferior"
+        },
+        {
+          "w": "iyam",
+          "m": "this"
+        },
+        {
+          "w": "itaḥ",
+          "m": "besides this"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "anyām",
+          "m": "another"
+        },
+        {
+          "w": "prakṛitim",
+          "m": "energy"
+        },
+        {
+          "w": "viddhi",
+          "m": "know"
+        },
+        {
+          "w": "me",
+          "m": "my"
+        },
+        {
+          "w": "parām",
+          "m": "superior"
+        },
+        {
+          "w": "jīva-bhūtām",
+          "m": "living beings"
+        },
+        {
+          "w": "mahā-bāho",
+          "m": "mighty-armed one"
+        },
+        {
+          "w": "yayā",
+          "m": "by whom"
+        },
+        {
+          "w": "idam",
+          "m": "this"
+        },
+        {
+          "w": "dhāryate",
+          "m": "the basis"
+        },
+        {
+          "w": "jagat",
+          "m": "the material world"
+        }
+      ],
+      "hindi": "।।7.4 -- 7.5।। पृथ्वी, जल, तेज, वायु, आकाश -- ये पञ्चमहाभूत और मन, बुद्धि तथा अहंकार -- यह आठ प्रकारके भेदोंवाली मेरी अपरा प्रकृति है। हे महाबाहो ! इस 'अपरा' प्रकृतिसे भिन्न मेरी जीवरूपा बनी हुुई मेरी 'परा' प्रकृतिको जान, जिसके द्वारा यह जगत् धारण किया जाता है।",
+      "english": "O mighty-armed Arjuna, this is the inferior Prakriti; know it as distinct from My higher Prakriti, the very life-element, by which this world is upheld.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.6",
+      "chapter": 7,
+      "verse": 6,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "एतद्योनीनि भूतानि सर्वाणीत्युपधारय।\nअहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा\n॥६॥",
+      "translit": "etad-yonīni bhūtāni sarvāṇītyupadhāraya\nahaṁ kṛitsnasya jagataḥ prabhavaḥ pralayas tathā",
+      "words": [
+        {
+          "w": "etat yonīni",
+          "m": "these two (energies) are the source of"
+        },
+        {
+          "w": "bhūtāni",
+          "m": "living beings"
+        },
+        {
+          "w": "sarvāṇi",
+          "m": "all"
+        },
+        {
+          "w": "iti",
+          "m": "that"
+        },
+        {
+          "w": "upadhāraya",
+          "m": "know"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "kṛitsnasya",
+          "m": "entire"
+        },
+        {
+          "w": "jagataḥ",
+          "m": "creation"
+        },
+        {
+          "w": "prabhavaḥ",
+          "m": "the source"
+        },
+        {
+          "w": "pralayaḥ",
+          "m": "dissolution"
+        },
+        {
+          "w": "tathā",
+          "m": "and"
+        }
+      ],
+      "hindi": "अपरा और परा -- इन दोनों प्रकृतियोंके संयोगसे ही सम्पूर्ण प्राणी उत्पन्न होते हैं, ऐसा तुम समझो। मैं सम्पूर्ण जगत् का प्रभव तथा प्रलय हूँ।",
+      "english": "Know that these two are the womb of all beings; thus, I am the source and dissolution of the whole universe.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.7",
+      "chapter": 7,
+      "verse": 7,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "मत्तः परतरं नान्यत्किञ्चिदस्ति धनञ्जय।\nमयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव\n॥७॥",
+      "translit": "mattaḥ parataraṁ nānyat kiñchid asti dhanañjaya\nmayi sarvam idaṁ protaṁ sūtre maṇi-gaṇā iva",
+      "words": [
+        {
+          "w": "mattaḥ",
+          "m": "than me"
+        },
+        {
+          "w": "para-taram",
+          "m": "superior"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "anyat kiñchit",
+          "m": "anything else"
+        },
+        {
+          "w": "asti",
+          "m": "there is"
+        },
+        {
+          "w": "dhanañjaya",
+          "m": "Arjun, conqueror of wealth"
+        },
+        {
+          "w": "mayi",
+          "m": "in me"
+        },
+        {
+          "w": "sarvam",
+          "m": "all"
+        },
+        {
+          "w": "idam",
+          "m": "which we see"
+        },
+        {
+          "w": "protam",
+          "m": "is strung"
+        },
+        {
+          "w": "sūtre",
+          "m": "on a thread"
+        },
+        {
+          "w": "maṇi-gaṇāḥ",
+          "m": "beads"
+        },
+        {
+          "w": "iva",
+          "m": "like"
+        }
+      ],
+      "hindi": "हे धनञ्जय ! मेरे बढ़कर (इस जगत् का) दूसरा कोई किञ्चिन्मात्र भी कारण नहीं है। जैसे सूतकी मणियाँ सूतके धागेमें पिरोयी हुई होती हैं, ऐसे ही यह सम्पूर्ण जगत् मेरेमें ही ओत-प्रोत है।",
+      "english": "There is nothing higher than Me, O Arjuna. All this is strung on Me, like clusters of gems on a string.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.8",
+      "chapter": 7,
+      "verse": 8,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "रसोऽहमप्सु कौन्तेय प्रभास्मि शशिसूर्ययोः।\nप्रणवः सर्ववेदेषु शब्दः खे पौरुषं नृषु\n॥८॥",
+      "translit": "raso ’ham apsu kaunteya prabhāsmi śhaśhi-sūryayoḥ\npraṇavaḥ sarva-vedeṣhu śhabdaḥ khe pauruṣhaṁ nṛiṣhu",
+      "words": [
+        {
+          "w": "rasaḥ",
+          "m": "taste"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "apsu",
+          "m": "in water"
+        },
+        {
+          "w": "kaunteya",
+          "m": "Arjun, the son of Kunti"
+        },
+        {
+          "w": "prabhā",
+          "m": "the radiance"
+        },
+        {
+          "w": "asmi",
+          "m": "I am"
+        },
+        {
+          "w": "śhaśhi-sūryayoḥ",
+          "m": "of the moon and the sun"
+        },
+        {
+          "w": "praṇavaḥ",
+          "m": "the sacred syllable Om"
+        },
+        {
+          "w": "sarva",
+          "m": "in all"
+        },
+        {
+          "w": "vedeṣhu",
+          "m": "Vedas"
+        },
+        {
+          "w": "śhabdaḥ",
+          "m": "sound"
+        },
+        {
+          "w": "khe",
+          "m": "in ether"
+        },
+        {
+          "w": "pauruṣham",
+          "m": "ability"
+        },
+        {
+          "w": "nṛiṣhu",
+          "m": "in humans"
+        }
+      ],
+      "hindi": "हे कुन्तीनन्दन ! जलोंमें रस मैं हूँ, चन्द्रमा और सूर्यमें प्रभा (प्रकाश) मैं हूँ, सम्पूर्ण वेदोंमें प्रणव (ओंकार) मैं हूँ, आकाशमें शब्द और मनुष्योंमें पुरुषार्थ मैं हूँ।",
+      "english": "I am the flavor in water, O Arjuna; I am the light in the moon and the sun; I am the syllable Om in all the Vedas, sound in the ether and virility in men.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.9",
+      "chapter": 7,
+      "verse": 9,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "पुण्यो गन्धः पृथिव्यां च तेजश्चास्मि विभावसौ।\nजीवनं सर्वभूतेषु तपश्चास्मि तपस्विषु\n॥९॥",
+      "translit": "puṇyo gandhaḥ pṛithivyāṁ cha tejaśh chāsmi vibhāvasau\njīvanaṁ sarva-bhūteṣhu tapaśh chāsmi tapasviṣhu",
+      "words": [
+        {
+          "w": "puṇyaḥ",
+          "m": "pure"
+        },
+        {
+          "w": "gandhaḥ",
+          "m": "fragrance"
+        },
+        {
+          "w": "pṛithivyām",
+          "m": "of the earth"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "tejaḥ",
+          "m": "brilliance"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "asmi",
+          "m": "I am"
+        },
+        {
+          "w": "vibhāvasau",
+          "m": "in the fire"
+        },
+        {
+          "w": "jīvanam",
+          "m": "the life-force"
+        },
+        {
+          "w": "sarva",
+          "m": "in all"
+        },
+        {
+          "w": "bhūteṣhu",
+          "m": "beings"
+        },
+        {
+          "w": "tapaḥ",
+          "m": "penance"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "asmi",
+          "m": "I am"
+        },
+        {
+          "w": "tapasviṣhu",
+          "m": "of the ascetics"
+        }
+      ],
+      "hindi": "पृथ्वीमें पवित्र गन्ध मैं हूँ, और अग्निमें तेज मैं हूँ, तथा सम्पूर्ण प्राणियोंमें जीवनीशक्ति मैं हूँ और तपस्वियोंमें तपस्या मैं हूँ।",
+      "english": "I am the sweet fragrance in the earth and the brilliance in the fire, the life in all beings, and I am the austerity of ascetics.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.10",
+      "chapter": 7,
+      "verse": 10,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "बीजं मां सर्वभूतानां विद्धि पार्थ सनातनम्।\nबुद्धिर्बुद्धिमतामस्मि तेजस्तेजस्विनामहम्\n॥१०॥",
+      "translit": "bījaṁ māṁ sarva-bhūtānāṁ viddhi pārtha sanātanam\nbuddhir buddhimatām asmi tejas tejasvinām aham",
+      "words": [
+        {
+          "w": "bījam",
+          "m": "the seed"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "sarva-bhūtānām",
+          "m": "of all beings"
+        },
+        {
+          "w": "viddhi",
+          "m": "know"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "sanātanam",
+          "m": "the eternal"
+        },
+        {
+          "w": "buddhiḥ",
+          "m": "intellect"
+        },
+        {
+          "w": "buddhi-matām",
+          "m": "of the intelligent"
+        },
+        {
+          "w": "asmi",
+          "m": "(I) am"
+        },
+        {
+          "w": "tejaḥ",
+          "m": "splendor"
+        },
+        {
+          "w": "tejasvinām",
+          "m": "of the splendid"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        }
+      ],
+      "hindi": "हे पृथानन्दन ! सम्पूर्ण प्राणियोंका अनादि बीज मुझे जान। बुद्धिमानोंमें बुद्धि और तेजस्वियोंमें तेज मैं हूँ।",
+      "english": "Know Me, O Arjuna, as the eternal seed of all beings; I am the intelligence of the intelligent, and the splendour of the splendid objects.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.11",
+      "chapter": 7,
+      "verse": 11,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "बलं बलवतां चाहं कामरागविवर्जितम्।\nधर्माविरुद्धो भूतेषु कामोऽस्मि भरतर्षभ\n॥११॥",
+      "translit": "balaṁ balavatāṁ chāhaṁ kāma-rāga-vivarjitam\ndharmāviruddho bhūteṣhu kāmo ’smi bharatarṣhabha",
+      "words": [
+        {
+          "w": "balam",
+          "m": "strength"
+        },
+        {
+          "w": "bala-vatām",
+          "m": "of the strong"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "kāma",
+          "m": "desire"
+        },
+        {
+          "w": "rāga",
+          "m": "passion"
+        },
+        {
+          "w": "vivarjitam",
+          "m": "devoid of"
+        },
+        {
+          "w": "dharma-aviruddhaḥ",
+          "m": "not conflicting with dharma"
+        },
+        {
+          "w": "bhūteṣhu",
+          "m": "in all beings"
+        },
+        {
+          "w": "kāmaḥ",
+          "m": "sexual activity"
+        },
+        {
+          "w": "asmi",
+          "m": "(I) am"
+        },
+        {
+          "w": "bharata-ṛiṣhabha",
+          "m": "Arjun, the best of the Bharats"
+        }
+      ],
+      "hindi": "हे भरतवंशियोंमें श्रेष्ठ अर्जुन ! बलवालोंमें काम और रागसे रहित बल मैं हूँ। मनुषयोंमें धर्मसे अविरुद्ध (धर्मयुक्त) काम मैं हूँ।",
+      "english": "Of the strong, I am the strength devoid of desire and attachment, and in all beings, I am the desire in accordance with Dharma, O Arjuna.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.12",
+      "chapter": 7,
+      "verse": 12,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "ये चैव सात्त्विका भावा राजसास्तामसाश्च ये।\nमत्त एवेति तान्विद्धि नत्वहं तेषु ते मयि\n॥१२॥",
+      "translit": "ye chaiva sāttvikā bhāvā rājasās tāmasāśh cha ye\nmatta eveti tān viddhi na tvahaṁ teṣhu te mayi",
+      "words": [
+        {
+          "w": "ye",
+          "m": "whatever"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "sāttvikāḥ",
+          "m": "in the mode of goodness"
+        },
+        {
+          "w": "bhāvāḥ",
+          "m": "states of material existence"
+        },
+        {
+          "w": "rājasāḥ",
+          "m": "in the mode of passion"
+        },
+        {
+          "w": "tāmasāḥ",
+          "m": "in the mode of ignorance"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "ye",
+          "m": "whatever"
+        },
+        {
+          "w": "mattaḥ",
+          "m": "from me"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "tān",
+          "m": "those"
+        },
+        {
+          "w": "viddhi",
+          "m": "know"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "teṣhu",
+          "m": "in them"
+        },
+        {
+          "w": "te",
+          "m": "they"
+        },
+        {
+          "w": "mayi",
+          "m": "in me"
+        }
+      ],
+      "hindi": "(और तो क्या कहूँ) जितने भी सात्त्विक, राजस और तामस भाव हैं, वे सब मुझ से ही होते हैं -- ऐसा समझो। पर मैं उनमें और वे मेरेमें नहीं हैं।",
+      "english": "Whatever beings (and objects) that are pure, active, and inert, know that they proceed from Me. They are in Me, yet I am not in them.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.13",
+      "chapter": 7,
+      "verse": 13,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "त्रिभिर्गुणमयैर्भावैरेभिः सर्वमिदं जगत्।\nमोहितं नाभिजानाति मामेभ्यः परमव्ययम्\n॥१३॥",
+      "translit": "tribhir guṇa-mayair bhāvair ebhiḥ sarvam idaṁ jagat\nmohitaṁ nābhijānāti māmebhyaḥ param avyayam",
+      "words": [
+        {
+          "w": "tribhiḥ",
+          "m": "by three"
+        },
+        {
+          "w": "guṇa-mayaiḥ",
+          "m": "consisting of the modes of material nature"
+        },
+        {
+          "w": "bhāvaiḥ",
+          "m": "states"
+        },
+        {
+          "w": "ebhiḥ",
+          "m": "all these"
+        },
+        {
+          "w": "sarvam",
+          "m": "whole"
+        },
+        {
+          "w": "idam",
+          "m": "this"
+        },
+        {
+          "w": "jagat",
+          "m": "universe"
+        },
+        {
+          "w": "mohitam",
+          "m": "deluded"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "abhijānāti",
+          "m": "know"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "ebhyaḥ",
+          "m": "these"
+        },
+        {
+          "w": "param",
+          "m": "the supreme"
+        },
+        {
+          "w": "avyayam",
+          "m": "imperishable"
+        }
+      ],
+      "hindi": "किन्तु - इन तीनों गुणरूप भावोंसे मोहित यह सब जगत् इन गुणोंसे अतीत अविनाशी मुझे नहीं जानता।",
+      "english": "Deluded by these Natures, composed of the three qualities of Nature, all this world does not know Me as distinct from them and immutable.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.14",
+      "chapter": 7,
+      "verse": 14,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "दैवी ह्येषा गुणमयी मम माया दुरत्यया।\nमामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते\n॥१४॥",
+      "translit": "daivī hyeṣhā guṇa-mayī mama māyā duratyayā\nmām eva ye prapadyante māyām etāṁ taranti te",
+      "words": [
+        {
+          "w": "daivī",
+          "m": "divine"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "eṣhā",
+          "m": "this"
+        },
+        {
+          "w": "guṇa-mayī",
+          "m": "consisting of the three modes of nature"
+        },
+        {
+          "w": "mama",
+          "m": "my"
+        },
+        {
+          "w": "māyā",
+          "m": "one of God’s energies. It that veils God’s true nature from souls who have not yet attained the eligibility for God-realization"
+        },
+        {
+          "w": "duratyayā",
+          "m": "very difficult to overcome"
+        },
+        {
+          "w": "mām",
+          "m": "unto me"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "ye",
+          "m": "who"
+        },
+        {
+          "w": "prapadyante",
+          "m": "surrender"
+        },
+        {
+          "w": "māyām etām",
+          "m": "this Maya"
+        },
+        {
+          "w": "taranti",
+          "m": "cross over"
+        },
+        {
+          "w": "te",
+          "m": "they"
+        }
+      ],
+      "hindi": "क्योंकि मेरी यह गुणमयी दैवी माया बड़ी दुरत्यय है अर्थात् इससे पार पाना बड़ा कठिन है। जो केवल मेरे ही शरण होते हैं, वे इस मायाको तर जाते हैं।",
+      "english": "Verily, this divine illusion of Mine, composed of the three qualities, is difficult to cross over; those who take refuge in Me alone, can cross over this illusion.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.15",
+      "chapter": 7,
+      "verse": 15,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "न मां दुष्कृतिनो मूढाः प्रपद्यन्ते नराधमाः।\nमाययापहृतज्ञाना आसुरं भावमाश्रिताः\n॥१५॥",
+      "translit": "na māṁ duṣhkṛitino mūḍhāḥ prapadyante narādhamāḥ\nmāyayāpahṛita-jñānā āsuraṁ bhāvam āśhritāḥ",
+      "words": [
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "mām",
+          "m": "unto me"
+        },
+        {
+          "w": "duṣhkṛitinaḥ",
+          "m": "the evil doers"
+        },
+        {
+          "w": "mūḍhāḥ",
+          "m": "the ignorant"
+        },
+        {
+          "w": "prapadyante",
+          "m": "surrender"
+        },
+        {
+          "w": "nara-adhamāḥ",
+          "m": "one who lazily follows one’s lower nature"
+        },
+        {
+          "w": "māyayā",
+          "m": "by God’s material energy"
+        },
+        {
+          "w": "apahṛita jñānāḥ",
+          "m": "those with deluded intellect"
+        },
+        {
+          "w": "āsuram",
+          "m": "demoniac"
+        },
+        {
+          "w": "bhāvam",
+          "m": "nature"
+        },
+        {
+          "w": "āśhritāḥ",
+          "m": "surrender"
+        }
+      ],
+      "hindi": "मायाके द्वारा अपहृत ज्ञानवाले, आसुर भावका आश्रय लेनेवाले और मनुष्योंमें महान् नीच तथा पाप-कर्म करनेवाले मूढ़ मनुष्य मेरे शरण नहीं होते।९",
+      "english": "The evil-doers and the deluded, who are the lowest of men, do not seek Me; those whose knowledge is destroyed by illusion follow the ways of demons.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.16",
+      "chapter": 7,
+      "verse": 16,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "चतुर्विधा भजन्ते मां जनाः सुकृतिनोऽर्जुन।\nआर्तो जिज्ञासुरर्थार्थी ज्ञानी च भरतर्षभ\n॥१६॥",
+      "translit": "chatur-vidhā bhajante māṁ janāḥ sukṛitino ’rjuna\nārto jijñāsur arthārthī jñānī cha bharatarṣhabha",
+      "words": [
+        {
+          "w": "chatuḥ-vidhāḥ",
+          "m": "four kinds"
+        },
+        {
+          "w": "bhajante",
+          "m": "worship"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "janāḥ",
+          "m": "people"
+        },
+        {
+          "w": "su-kṛitinaḥ",
+          "m": "those who are pious"
+        },
+        {
+          "w": "arjuna",
+          "m": "Arjun"
+        },
+        {
+          "w": "ārtaḥ",
+          "m": "the distressed"
+        },
+        {
+          "w": "jijñāsuḥ",
+          "m": "the seekers of knowledge"
+        },
+        {
+          "w": "artha-arthī",
+          "m": "the seekers of material gain"
+        },
+        {
+          "w": "jñānī",
+          "m": "those who are situated in knowledge"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "bharata-ṛiṣhabha",
+          "m": "The best amongst the Bharatas, Arjun"
+        }
+      ],
+      "hindi": "हे भरतवंशियोंमें श्रेष्ठ अर्जुनव ! पवित्र कर्म करनेवाले अर्थार्थी, आर्त, जिज्ञासु और ज्ञानी अर्थात् प्रेमी -- ये चार प्रकारके मनुष्य मेरा भजन करते हैं अर्थात् मेरे शरण होते हैं।",
+      "english": "Four kinds of virtuous men worship Me, O Arjuna, and they are the distressed, the seekers of knowledge, the seekers of wealth, and the wise, O Lord of the Bharatas.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.17",
+      "chapter": 7,
+      "verse": 17,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "तेषां ज्ञानी नित्ययुक्त एकभक्ितर्विशिष्यते।\nप्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः\n॥१७॥",
+      "translit": "teṣhāṁ jñānī nitya-yukta eka-bhaktir viśhiṣhyate\npriyo hi jñānino ’tyartham ahaṁ sa cha mama priyaḥ",
+      "words": [
+        {
+          "w": "teṣhām",
+          "m": "amongst these"
+        },
+        {
+          "w": "jñānī",
+          "m": "those who are situated in knowledge"
+        },
+        {
+          "w": "nitya-yuktaḥ",
+          "m": "ever steadfast"
+        },
+        {
+          "w": "eka",
+          "m": "exclusively"
+        },
+        {
+          "w": "bhaktiḥ",
+          "m": "devotion"
+        },
+        {
+          "w": "viśhiṣhyate",
+          "m": "highest"
+        },
+        {
+          "w": "priyaḥ",
+          "m": "very dear"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "jñāninaḥ",
+          "m": "to the person in knowledge"
+        },
+        {
+          "w": "atyartham",
+          "m": "highly"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "saḥ",
+          "m": "he"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "mama",
+          "m": "to me"
+        },
+        {
+          "w": "priyaḥ",
+          "m": "dear"
+        }
+      ],
+      "hindi": "उन चार भक्तोंमें मेरेमें निरन्तर लगा हुआ, अनन्यभक्तिवाला ज्ञानी अर्थात् प्रेमी भक्त श्रेष्ठ है; क्योंकि ज्ञानी भक्तको मैं अत्यन्त प्रिय हूँ और वह भी मेरेको अत्यन्त प्रिय है।",
+      "english": "Of them, the wise who are ever steadfast and devoted to the One, excel; for I am exceedingly dear to the wise, and they are dear to Me.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.18",
+      "chapter": 7,
+      "verse": 18,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम्।\nआस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम्\n॥१८॥",
+      "translit": "udārāḥ sarva evaite jñānī tvātmaiva me matam\nāsthitaḥ sa hi yuktātmā mām evānuttamāṁ gatim",
+      "words": [
+        {
+          "w": "udārāḥ",
+          "m": "noble"
+        },
+        {
+          "w": "sarve",
+          "m": "all"
+        },
+        {
+          "w": "eva",
+          "m": "indeed"
+        },
+        {
+          "w": "ete",
+          "m": "these"
+        },
+        {
+          "w": "jñānī",
+          "m": "those in knowledge"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "ātmā eva",
+          "m": "my very self"
+        },
+        {
+          "w": "me",
+          "m": "my"
+        },
+        {
+          "w": "matam",
+          "m": "opinion"
+        },
+        {
+          "w": "āsthitaḥ",
+          "m": "situated"
+        },
+        {
+          "w": "saḥ",
+          "m": "he"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "yukta-ātmā",
+          "m": "those who are united"
+        },
+        {
+          "w": "mām",
+          "m": "in me"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "anuttamām",
+          "m": "the supreme"
+        },
+        {
+          "w": "gatim",
+          "m": "goal"
+        }
+      ],
+      "hindi": "पहले कहे हुए सब-के-सब भक्त बड़े उदार (श्रेष्ठ भाववाले) हैं। परन्तु ज्ञानी (प्रेमी) तो मेरा स्वरूप ही है -- ऐसा मेरा मत है। कारण कि वह युक्तात्मा है और जिससे श्रेष्ठ दूसरी कोई गति नहीं है, ऐसे मेरेमें ही दृढ़ आस्थावाला है।",
+      "english": "Indeed, all these are noble; however, I consider the wise man as My very Self; for, he is steadfast in mind and established in Me alone as the supreme goal.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.19",
+      "chapter": 7,
+      "verse": 19,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "बहूनां जन्मनामन्ते ज्ञानवान्मां प्रपद्यते।\nवासुदेवः सर्वमिति स महात्मा सुदुर्लभः\n॥१९॥",
+      "translit": "bahūnāṁ janmanām ante jñānavān māṁ prapadyate\nvāsudevaḥ sarvam iti sa mahātmā su-durlabhaḥ",
+      "words": [
+        {
+          "w": "bahūnām",
+          "m": "many"
+        },
+        {
+          "w": "janmanām",
+          "m": "births"
+        },
+        {
+          "w": "ante",
+          "m": "after"
+        },
+        {
+          "w": "jñāna-vān",
+          "m": "one who is endowed with knowledge"
+        },
+        {
+          "w": "mām",
+          "m": "unto me"
+        },
+        {
+          "w": "prapadyate",
+          "m": "surrenders"
+        },
+        {
+          "w": "vāsudevaḥ",
+          "m": "Shree Krishna, the son of Vasudev"
+        },
+        {
+          "w": "sarvam",
+          "m": "all"
+        },
+        {
+          "w": "iti",
+          "m": "that"
+        },
+        {
+          "w": "saḥ",
+          "m": "that"
+        },
+        {
+          "w": "mahā-ātmā",
+          "m": "great soul"
+        },
+        {
+          "w": "su-durlabhaḥ",
+          "m": "very rare"
+        }
+      ],
+      "hindi": "बहुत जन्मोंके अन्तमें अर्थात् मनुष्यजन्ममें 'सब कुछ परमात्मा ही है', ऐसा जो ज्ञानवान् मेरे शरण होता है, वह महात्मा अत्यन्त दुर्लभ है।",
+      "english": "At the end of many births, the wise man comes to Me, realizing that all this is Vaasudeva (the innermost Self); such a great soul (Mahatma) is very hard to find.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.20",
+      "chapter": 7,
+      "verse": 20,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "कामैस्तैस्तैर्हृतज्ञानाः प्रपद्यन्तेऽन्यदेवताः।\nतं तं नियममास्थाय प्रकृत्या नियताः स्वया\n॥२०॥",
+      "translit": "kāmais tais tair hṛita-jñānāḥ prapadyante ’nya-devatāḥ\ntaṁ taṁ niyamam āsthāya prakṛityā niyatāḥ svayā",
+      "words": [
+        {
+          "w": "kāmaiḥ",
+          "m": "by material desires"
+        },
+        {
+          "w": "taiḥ taiḥ",
+          "m": "by various"
+        },
+        {
+          "w": "hṛita-jñānāḥ",
+          "m": "whose knowledge has been carried away"
+        },
+        {
+          "w": "prapadyante",
+          "m": "surrender"
+        },
+        {
+          "w": "anya",
+          "m": "to other"
+        },
+        {
+          "w": "devatāḥ",
+          "m": "celestial gods"
+        },
+        {
+          "w": "tam tam",
+          "m": "the various"
+        },
+        {
+          "w": "niyamam",
+          "m": "rules and regulations"
+        },
+        {
+          "w": "āsthāya",
+          "m": "following"
+        },
+        {
+          "w": "prakṛityā",
+          "m": "by nature"
+        },
+        {
+          "w": "niyatāḥ",
+          "m": "controlled"
+        },
+        {
+          "w": "svayā",
+          "m": "by their own"
+        }
+      ],
+      "hindi": "उन-उन कामनाओंसे जिनका ज्ञान अपहृत हो गया है, ऐसे वे मनुष्य अपनी-अपनी प्रकृतिसे नियन्त्रित होकर (देवताओंके) उन-उन नियमोंको धारण करते हुए उन-उन देवताओंके शरण हो जाते हैं।",
+      "english": "Those whose wisdom has been taken away by this or that desire, go to other gods, following this or that rite, led by their own nature.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.21",
+      "chapter": 7,
+      "verse": 21,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यो यो यां यां तनुं भक्तः श्रद्धयार्चितुमिच्छति।\nतस्य तस्याचलां श्रद्धां तामेव विदधाम्यहम्\n॥२१॥",
+      "translit": "yo yo yāṁ yāṁ tanuṁ bhaktaḥ śhraddhayārchitum ichchhati\ntasya tasyāchalāṁ śhraddhāṁ tām eva vidadhāmyaham",
+      "words": [
+        {
+          "w": "yaḥ yaḥ",
+          "m": "whoever"
+        },
+        {
+          "w": "yām yām",
+          "m": "whichever"
+        },
+        {
+          "w": "tanum",
+          "m": "form"
+        },
+        {
+          "w": "bhaktaḥ",
+          "m": "devotee"
+        },
+        {
+          "w": "śhraddhayā",
+          "m": "with faith"
+        },
+        {
+          "w": "architum",
+          "m": "to worship"
+        },
+        {
+          "w": "ichchhati",
+          "m": "desires"
+        },
+        {
+          "w": "tasya tasya",
+          "m": "to him"
+        },
+        {
+          "w": "achalām",
+          "m": "steady"
+        },
+        {
+          "w": "śhraddhām",
+          "m": "faith"
+        },
+        {
+          "w": "tām",
+          "m": "in that"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "vidadhāmi",
+          "m": "bestow"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        }
+      ],
+      "hindi": "जो-जो भक्त जिस-जिस देवताका श्रद्धापूर्वक पूजन करना चाहता है, उस-उस देवताके प्रति मैं उसकी श्रद्धाको दृढ़ कर देता हूँ।",
+      "english": "Whatever form any devotee desires to worship with faith, I make that same faith of his firm and unflinching.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.22",
+      "chapter": 7,
+      "verse": 22,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "स तया श्रद्धया युक्तस्तस्याराधनमीहते।\nलभते च ततः कामान्मयैव विहितान् हि तान्\n॥२२॥",
+      "translit": "sa tayā śhraddhayā yuktas tasyārādhanam īhate\nlabhate cha tataḥ kāmān mayaiva vihitān hi tān",
+      "words": [
+        {
+          "w": "saḥ",
+          "m": "he"
+        },
+        {
+          "w": "tayā",
+          "m": "with that"
+        },
+        {
+          "w": "śhraddhayā",
+          "m": "faith"
+        },
+        {
+          "w": "yuktaḥ",
+          "m": "endowed with"
+        },
+        {
+          "w": "tasya",
+          "m": "of that"
+        },
+        {
+          "w": "ārādhanam",
+          "m": "worship"
+        },
+        {
+          "w": "īhate",
+          "m": "tries to engange in"
+        },
+        {
+          "w": "labhate",
+          "m": "obtains"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "tataḥ",
+          "m": "from that"
+        },
+        {
+          "w": "kāmān",
+          "m": "desires"
+        },
+        {
+          "w": "mayā",
+          "m": "by me"
+        },
+        {
+          "w": "eva",
+          "m": "alone"
+        },
+        {
+          "w": "vihitān",
+          "m": "granted"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "tān",
+          "m": "those"
+        }
+      ],
+      "hindi": "उस (मेरे द्वारा दृढ़ की हुई) श्रद्धासे युक्त होकर वह मनुष्य (सकामभावपूर्वक) उस देवताकी उपासना करता है और उसकी वह कामना पूरी भी होती है; परन्तु वह कामना-पूर्ति मेरे द्वारा विहित की हुई होती है।",
+      "english": "Endowed with that faith, he engages in the worship of that form and obtains his desired outcome, which is ordained by Me alone.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.23",
+      "chapter": 7,
+      "verse": 23,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अन्तवत्तु फलं तेषां तद्भवत्यल्पमेधसाम्।\nदेवान्देवयजो यान्ति मद्भक्ता यान्ति मामपि\n॥२३॥",
+      "translit": "antavat tu phalaṁ teṣhāṁ tad bhavatyalpa-medhasām\ndevān deva-yajo yānti mad-bhaktā yānti mām api",
+      "words": [
+        {
+          "w": "anta-vat",
+          "m": "perishable"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "phalam",
+          "m": "fruit"
+        },
+        {
+          "w": "teṣhām",
+          "m": "by them"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "bhavati",
+          "m": "is"
+        },
+        {
+          "w": "alpa-medhasām",
+          "m": "people of small understanding"
+        },
+        {
+          "w": "devān",
+          "m": "to the celestial gods"
+        },
+        {
+          "w": "deva-yajaḥ",
+          "m": "the worshipers of the celestial gods"
+        },
+        {
+          "w": "yānti",
+          "m": "go"
+        },
+        {
+          "w": "mat",
+          "m": "my"
+        },
+        {
+          "w": "bhaktāḥ",
+          "m": "devotees"
+        },
+        {
+          "w": "yānti",
+          "m": "go"
+        },
+        {
+          "w": "mām",
+          "m": "to me"
+        },
+        {
+          "w": "api",
+          "m": "whereas"
+        }
+      ],
+      "hindi": "परन्तु उन अल्पबुद्धिवाले मनुष्योंको उन देवताओंकी आराधनाका फल अन्तवाला (नाशवान्) ही मिलता है। देवताओंका पूजन करनेवाले देवताओंको प्राप्त होते हैं और मेरे भक्त मेरे ही प्राप्त होते हैं।",
+      "english": "Verily, the reward (fruit) that accrues to those men of small intelligence is finite. The worshippers of the gods go to them, whereas My devotees come to Me.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.24",
+      "chapter": 7,
+      "verse": 24,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अव्यक्तं व्यक्ितमापन्नं मन्यन्ते मामबुद्धयः।\nपरं भावमजानन्तो ममाव्ययमनुत्तमम्\n॥२४॥",
+      "translit": "avyaktaṁ vyaktim āpannaṁ manyante mām abuddhayaḥ\nparaṁ bhāvam ajānanto mamāvyayam anuttamam",
+      "words": [
+        {
+          "w": "avyaktam",
+          "m": "formless"
+        },
+        {
+          "w": "vyaktim",
+          "m": "possessing a personality"
+        },
+        {
+          "w": "āpannam",
+          "m": "to have assumed"
+        },
+        {
+          "w": "manyante",
+          "m": "think"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "abuddhayaḥ",
+          "m": "less intelligent"
+        },
+        {
+          "w": "param",
+          "m": "Supreme"
+        },
+        {
+          "w": "bhāvam",
+          "m": "nature"
+        },
+        {
+          "w": "ajānantaḥ",
+          "m": "not understanding"
+        },
+        {
+          "w": "mama",
+          "m": "my"
+        },
+        {
+          "w": "avyayam",
+          "m": "imperishable"
+        },
+        {
+          "w": "anuttamam",
+          "m": "excellent"
+        }
+      ],
+      "hindi": "बुद्धिहीन मनुष्य मेरे सर्वश्रेष्ठ अविनाशी परमभावको न जानते हुए अव्यक्त (मन-इन्द्रियोंसे पर) मुझ सच्चिदानन्दघन परमात्माको मनुष्यकी तरह ही शरीर धारण करनेवाला मानते हैं।",
+      "english": "The foolish think of Me, the Unmanifest, as having manifestation, not knowing My higher, immutable, and most excellent nature.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.25",
+      "chapter": 7,
+      "verse": 25,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "नाहं प्रकाशः सर्वस्य योगमायासमावृतः।\nमूढोऽयं नाभिजानाति लोको मामजमव्ययम्\n॥२५॥",
+      "translit": "nāhaṁ prakāśhaḥ sarvasya yoga-māyā-samāvṛitaḥ\nmūḍho ’yaṁ nābhijānāti loko mām ajam avyayam",
+      "words": [
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "prakāśhaḥ",
+          "m": "manifest"
+        },
+        {
+          "w": "sarvasya",
+          "m": "to everyone"
+        },
+        {
+          "w": "yoga-māyā",
+          "m": "God’s supreme (divine) energy"
+        },
+        {
+          "w": "samāvṛitaḥ",
+          "m": "veiled"
+        },
+        {
+          "w": "mūḍhaḥ",
+          "m": "deluded"
+        },
+        {
+          "w": "ayam",
+          "m": "these"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "abhijānāti",
+          "m": "know"
+        },
+        {
+          "w": "lokaḥ",
+          "m": "persons"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "ajam",
+          "m": "unborn"
+        },
+        {
+          "w": "avyayam",
+          "m": "immutable"
+        }
+      ],
+      "hindi": "जो मूढ़ मनुष्य मेरेको अज और अविनाशी ठीक तरहसे नहीं जानते (मानते), उन सबके सामने योगमायासे अच्छी तरहसे आवृत हुआ मैं प्रकट नहीं होता।",
+      "english": "I am not manifest to all, veiled as I am by the Yoga-Maya. This deluded world does not know Me, who am unborn and imperishable.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.26",
+      "chapter": 7,
+      "verse": 26,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "वेदाहं समतीतानि वर्तमानानि चार्जुन।\nभविष्याणि च भूतानि मां तु वेद न कश्चन\n॥२६॥",
+      "translit": "vedāhaṁ samatītāni vartamānāni chārjuna\nbhaviṣhyāṇi cha bhūtāni māṁ tu veda na kaśhchana",
+      "words": [
+        {
+          "w": "veda",
+          "m": "know"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "samatītāni",
+          "m": "the past"
+        },
+        {
+          "w": "vartamānāni",
+          "m": "the present"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "arjuna",
+          "m": "Arjun"
+        },
+        {
+          "w": "bhaviṣhyāṇi",
+          "m": "the future"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "bhūtāni",
+          "m": "all living beings"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "veda",
+          "m": "knows"
+        },
+        {
+          "w": "na kaśhchana",
+          "m": "no one"
+        }
+      ],
+      "hindi": "हे अर्जुन ! जो प्राणी भूतकालमें हो चुके हैं, तथा जो वर्तमानमें हैं और जो भविष्यमें होंगे, उन सब प्राणियोंको तो मैं जानता हूँ; परन्तु मेरेको कोई (मूढ़ मनुष्य) नहीं जानता।",
+      "english": "I know, O Arjuna, the beings of the past, the present, and the future; however, no one knows Me.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.27",
+      "chapter": 7,
+      "verse": 27,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "इच्छाद्वेषसमुत्थेन द्वन्द्वमोहेन भारत।\nसर्वभूतानि संमोहं सर्गे यान्ति परन्तप\n॥२७॥",
+      "translit": "ichchhā-dveṣha-samutthena dvandva-mohena bhārata\nsarva-bhūtāni sammohaṁ sarge yānti parantapa",
+      "words": [
+        {
+          "w": "ichchhā",
+          "m": "desire"
+        },
+        {
+          "w": "dveṣha",
+          "m": "aversion"
+        },
+        {
+          "w": "samutthena",
+          "m": "arise from"
+        },
+        {
+          "w": "dvandva",
+          "m": "of duality"
+        },
+        {
+          "w": "mohena",
+          "m": "from the illusion"
+        },
+        {
+          "w": "bhārata",
+          "m": "Arjun, descendant of Bharat"
+        },
+        {
+          "w": "sarva",
+          "m": "all"
+        },
+        {
+          "w": "bhūtāni",
+          "m": "living beings"
+        },
+        {
+          "w": "sammoham",
+          "m": "into delusion"
+        },
+        {
+          "w": "sarge",
+          "m": "since birth"
+        },
+        {
+          "w": "yānti",
+          "m": "enter"
+        },
+        {
+          "w": "parantapa",
+          "m": "Arjun, conqueror of enemies"
+        }
+      ],
+      "hindi": "हे भरतवंशमें उत्पन्न परंतप ! इच्छा (राग) और द्वेषसे उत्पन्न होनेवाले द्वन्द्व-मोहसे मोहित सम्पूर्ण प्राणी संसारमें मूढ़ताको अर्थात् जन्म-मरणको प्राप्त हो रहे हैं।",
+      "english": "O Bharata, all beings are subject to delusion at birth due to the delusion of the pairs of opposites arising from desire and aversion, O Parantapa.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.28",
+      "chapter": 7,
+      "verse": 28,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "येषां त्वन्तगतं पापं जनानां पुण्यकर्मणाम्।\nते द्वन्द्वमोहनिर्मुक्ता भजन्ते मां दृढव्रताः\n॥२८॥",
+      "translit": "yeṣhāṁ tvanta-gataṁ pāpaṁ janānāṁ puṇya-karmaṇām\nte dvandva-moha-nirmuktā bhajante māṁ dṛiḍha-vratāḥ",
+      "words": [
+        {
+          "w": "yeṣhām",
+          "m": "whose"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "anta-gatam",
+          "m": "completely destroyed"
+        },
+        {
+          "w": "pāpam",
+          "m": "sins"
+        },
+        {
+          "w": "janānām",
+          "m": "of persons"
+        },
+        {
+          "w": "puṇya",
+          "m": "pious"
+        },
+        {
+          "w": "karmaṇām",
+          "m": "activities"
+        },
+        {
+          "w": "te",
+          "m": "they"
+        },
+        {
+          "w": "dvandva",
+          "m": "of dualities"
+        },
+        {
+          "w": "moha",
+          "m": "illusion"
+        },
+        {
+          "w": "nirmuktāḥ",
+          "m": "free from"
+        },
+        {
+          "w": "bhajante",
+          "m": "worship"
+        },
+        {
+          "w": "dṛiḍha-vratāḥ",
+          "m": "with determination"
+        }
+      ],
+      "hindi": "परन्तु जिन पुण्यकर्मा मनुष्योंके पाप नष्ट गये हैं, वे द्वन्द्वमोहसे रहित हुए मनुष्य दृढ़व्रती होकर मेरा भजन करते हैं।",
+      "english": "But those men of virtuous deeds, whose sins have come to an end and who are freed from the delusion of the pairs of opposites, worship Me steadfastly, with their vows.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.29",
+      "chapter": 7,
+      "verse": 29,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "जरामरणमोक्षाय मामाश्रित्य यतन्ति ये।\nते ब्रह्म तद्विदुः कृत्स्नमध्यात्मं कर्म चाखिलम्\n॥२९॥",
+      "translit": "jarā-maraṇa-mokṣhāya mām āśhritya yatanti ye\nte brahma tadviduḥ kṛitsnam adhyātmaṁ karma chākhilam",
+      "words": [
+        {
+          "w": "jarā",
+          "m": "from old age"
+        },
+        {
+          "w": "maraṇa",
+          "m": "and death"
+        },
+        {
+          "w": "mokṣhāya",
+          "m": "for liberation"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "āśhritya",
+          "m": "take shelter in"
+        },
+        {
+          "w": "yatanti",
+          "m": "strive"
+        },
+        {
+          "w": "ye",
+          "m": "who"
+        },
+        {
+          "w": "te",
+          "m": "they"
+        },
+        {
+          "w": "brahma",
+          "m": "Brahman"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "viduḥ",
+          "m": "know"
+        },
+        {
+          "w": "kṛitsnam",
+          "m": "everything"
+        },
+        {
+          "w": "adhyātmam",
+          "m": "the individual self"
+        },
+        {
+          "w": "karma",
+          "m": "karmic action"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "akhilam",
+          "m": "entire"
+        }
+      ],
+      "hindi": "जरा (वृद्धावस्था) और मरण (मृत्यु) से मोक्ष पानेके लिये जो मेरा आश्रय लेकर प्रयत्न करते हैं, वे उस ब्रह्मको, सम्पूर्ण अध्यात्मको और सम्पूर्ण कर्मको भी जान जाते हैं।",
+      "english": "Those who strive for liberation from old age and death, taking refuge in Me, realize in full that Brahman, the whole knowledge of the Self, and all action.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    },
+    {
+      "id": "7.30",
+      "chapter": 7,
+      "verse": 30,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "साधिभूताधिदैवं मां साधियज्ञं च ये विदुः।\nप्रयाणकालेऽपि च मां ते विदुर्युक्तचेतसः\n॥३०॥",
+      "translit": "sādhibhūtādhidaivaṁ māṁ sādhiyajñaṁ cha ye viduḥ\nprayāṇa-kāle ’pi cha māṁ te vidur yukta-chetasaḥ",
+      "words": [
+        {
+          "w": "sa-adhibhūta",
+          "m": "governing principle of the field of matter"
+        },
+        {
+          "w": "adhidaivam",
+          "m": "governing principle of the celestial gods"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "sa-adhiyajñam",
+          "m": "governing principle of the Lord all sacrificial performances"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "ye",
+          "m": "who"
+        },
+        {
+          "w": "viduḥ",
+          "m": "know"
+        },
+        {
+          "w": "prayāṇa",
+          "m": "of death"
+        },
+        {
+          "w": "kāle",
+          "m": "at the time"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "te",
+          "m": "they"
+        },
+        {
+          "w": "viduḥ",
+          "m": "know"
+        },
+        {
+          "w": "yukta-chetasaḥ",
+          "m": "in full consciousness of me"
+        }
+      ],
+      "hindi": "जो मनुष्य अधिभूत, अधिदैव और अधियज्ञके सहित मुझे जानते हैं, वे युक्तचेता मनुष्य अन्तकालमें भी मुझे ही जानते हैं अर्थात् प्राप्त होते हैं।",
+      "english": "Those who know Me with the Adhibhuta (pertaining to the elements), Adhidaiva (pertaining to the gods), and the Adhiyajna (pertaining to the sacrifice) know Me even at the time of death, remaining steadfast in mind.",
+      "context": "",
+      "themes": [],
+      "emotions": [],
+      "life_situations": [],
+      "example_hi": "",
+      "action_step_hi": "",
+      "example_en": "",
+      "action_step_en": "",
+      "related": [],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+    }
+  ]
+}
