@@ -301,5 +301,313 @@
     "example_en": "Like needing a strong anchor to cross a difficult ocean.",
     "action_step_en": "Today, surrender one small difficulty to a higher power.",
     "context_hi": "भगवान कृष्ण अर्जुन को बता रहे हैं कि उनकी गुणमयी माया को पार करना मुश्किल है, पर जो उनके शरण आते हैं, वे इसे पार कर सकते हैं।"
+  },
+  "7.15": {
+    "id": "7.15",
+    "themes": [
+      "ignorance",
+      "delusion"
+    ],
+    "emotions": [
+      "confusion",
+      "misguided"
+    ],
+    "life_situations": [
+      "galat faisla kiye hain",
+      "duniya se dur rehna chahte hain",
+      "kuch bhi sahi nahi lag raha",
+      "pareshaniyan chhod ni pa rahe"
+    ],
+    "example_hi": "आप लगातार गले फैसले ले रहे हैं और उनके परिणामों से पीड़ित हैं।",
+    "action_step_hi": "आज के लिए एक छोटा कदम उठाएँ और अपने भीतर खोजें।",
+    "example_en": "You keep making wrong decisions and suffer the consequences.",
+    "action_step_en": "Today, pause before making a decision and ask for guidance.",
+    "context_hi": "यह श्लोक भ्रम और अज्ञान के प्रभाव के बारे में बताता है। आज की जीवनशैली में, जहाँ हम लगातार जानकारी से घिरे हुए हैं, यह हमें सही दिशा देने में मदद करता है।"
+  },
+  "7.16": {
+    "id": "7.16",
+    "themes": [
+      "devotion",
+      "spiritual seekers"
+    ],
+    "emotions": [
+      "distress",
+      "curiosity",
+      "desire"
+    ],
+    "life_situations": [
+      "pareshan hai",
+      "jaanna chahta hun",
+      "dhan ki chinta hai",
+      "gyan chahta hun"
+    ],
+    "example_hi": "किसी दिक्कत में हो तो भगवान से मदद मांगना।",
+    "action_step_hi": "आज अपनी एक इच्छा को भगवान से समर्पित करें।",
+    "example_en": "Praying to God when facing difficulties or seeking knowledge.",
+    "action_step_en": "Surrender one desire to God today.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि चार प्रकार के भक्त होते हैं। आज भी लोग अपनी जरूरत के अनुसार भगवान से जुड़ते हैं।"
+  },
+  "7.19": {
+    "id": "7.19",
+    "themes": [
+      "wisdom",
+      "self-realization"
+    ],
+    "emotions": [
+      "enlightenment",
+      "peace"
+    ],
+    "life_situations": [
+      "bahin janmo ki khoj",
+      "atma ko samajhna chahta hai",
+      "sansar se tired hai"
+    ],
+    "example_hi": "जो लोग जीवन भर खोज कर अंत में सत्य को पाते हैं।",
+    "action_step_hi": "आज कम से कम 10 मिनध्यान में बैठें।",
+    "example_en": "Those who search throughout life and finally find truth.",
+    "action_step_en": "Spend 10 minutes in quiet contemplation today.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि कई जन्मों के बाद ही मनुष्य समझ पाता है कि सब कुछ परमात्मा है। आज भी यह समझ लेना मुश्किल है।"
+  },
+  "7.20": {
+    "id": "7.20",
+    "themes": [
+      "desire",
+      "delusion"
+    ],
+    "emotions": [
+      "confusion",
+      "misdirection"
+    ],
+    "life_situations": [
+      "kama se pareshan",
+      "bhagwan se door ho gaya",
+      "galat raste pe chala gaya",
+      "dikhawa dekh ke bhola ho gaya"
+    ],
+    "example_hi": "जो लोग किसी एक चीज की इच्छा में अपना ज्ञान खो देते हैं।",
+    "action_step_hi": "आज अपनी किसी एक बड़ी इच्छा पर विचार करें।",
+    "example_en": "People who lose their wisdom due to strong desires.",
+    "action_step_en": "Reflect on one major desire that's clouding your judgment.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि जिनका ज्ञान कामनाओं से अपहृत हो जाता है, वे गलत देवताओं की पूजा करते हैं। आज भी लोग गलत चीजों की तलाश करते हैं।"
+  },
+  "7.21": {
+    "id": "7.21",
+    "themes": [
+      "faith",
+      "devotion"
+    ],
+    "emotions": [
+      "faith",
+      "devotion"
+    ],
+    "life_situations": [
+      "kisi dev ki puja karna chahta hai",
+      "apni shradha badalna hai",
+      "kisi cheez par yaqeen rakhna"
+    ],
+    "example_hi": "जो लोग किसी भी देवता की पूजा श्रद्धा से करना चाहते हैं।",
+    "action_step_hi": "आज किसी भी एक चीज पर पूरी श्रद्धा से काम करें।",
+    "example_en": "Those who wish to worship any deity with faith.",
+    "action_step_en": "Do one task today with complete devotion and focus.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि वे भक्त की श्रद्धा को दृढ़ कर देते हैं जो किसी भी देवता की पूजा करना चाहता है। आज भी श्रद्धा ही सबसे बड़ी शक्ति है।"
+  },
+  "7.22": {
+    "id": "7.22",
+    "themes": [
+      "faith",
+      "divine will"
+    ],
+    "emotions": [
+      "hope",
+      "gratitude"
+    ],
+    "life_situations": [
+      "manchaha hasil karana chahta hai",
+      "dua puri ho rahi hai",
+      "kripa ka anand"
+    ],
+    "example_hi": "जो लोग अपनी किसी इच्छा की पूर्ति के लिए किसी देवता की पूजा करते हैं।",
+    "action_step_hi": "आज किसी अपनी इच्छा के लिए धन्यवाद अदा करें।",
+    "example_en": "Those who worship a deity to fulfill their desires.",
+    "action_step_en": "Express gratitude today for one desire that was fulfilled.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि भक्त की श्रद्धा से वह अपनी इच्छा पूरी करवा सकता है। आज भी लोग अपनी मनोकामनाएं पूरी करवाने के लिए प्रार्थना करते हैं।"
+  },
+  "7.23": {
+    "id": "7.23",
+    "themes": [
+      "wisdom",
+      "divine rewards"
+    ],
+    "emotions": [
+      "disappointment",
+      "satisfaction"
+    ],
+    "life_situations": [
+      "kamjor dimaag hai",
+      "achcha prapt nahi hua",
+      "bhagwan ne hi milaya hai",
+      "duniya ki chadar uda di"
+    ],
+    "example_hi": "जो लोग देवताओं से छोटी-मोटी चीजें मांगते हैं।",
+    "action_step_hi": "आज भगवान से एक बड़ी बात मांगें।",
+    "example_en": "Those who ask for small things from other gods.",
+    "action_step_en": "Ask for something meaningful from God today.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि अन्य देवताओं की पूजा से छोटा फल मिलता है जबकि उनके भक्तों को अमरता मिलती है। आज भी लोग अपनी इच्छाओं के अनुसार भगवान का चयन करते हैं।"
+  },
+  "7.24": {
+    "id": "7.24",
+    "themes": [
+      "divine nature",
+      "ignorance",
+      "maya"
+    ],
+    "emotions": [
+      "confusion",
+      "misconception"
+    ],
+    "life_situations": [
+      "भगवान को सामान्य मानना",
+      "अविश्वास रखना",
+      "दिखावटी तरीकों से प्रभावित होना"
+    ],
+    "example_hi": "किसी शक्तिशाली व्यक्ति को केवल उसके बाहरी रूप से जानना और उसकी अंतर्ज्ञान शक्ति को नजरअंदाज करना।",
+    "action_step_hi": "आज अपने अंतर्ज्ञान पर भरोसा करें और बाहरी दिखावे पर विश्वास न करें।",
+    "example_en": "Seeing a powerful leader only through their public image and missing their inner wisdom.",
+    "action_step_en": "Trust your inner wisdom over external appearances today.",
+    "context_hi": "यह श्लोक कृष्ण अर्जुन को बता रहे हैं कि बुद्धिहीन लोग उन्हें सामान्य मानते हैं, उनके अविनाशी और अद्वितीय परमात्मा रूप को नहीं समझ पाते।"
+  },
+  "7.25": {
+    "id": "7.25",
+    "themes": [
+      "maya",
+      "divine concealment"
+    ],
+    "emotions": [
+      "delusion",
+      "confusion"
+    ],
+    "life_situations": [
+      "असली सच्चाई छुपी हुई है",
+      "भ्रम की स्थिति में होना",
+      "किसी बात को सही समझना"
+    ],
+    "example_hi": "जब किसी गुप्त जानकारी को देखकर भी लोग उसके पीछे की वास्तविकता को नहीं समझ पाते।",
+    "action_step_hi": "आज अपनी धारणाओं पर सवाल उठाएं और छिपी सच्चाई की तलाश करें।",
+    "example_en": "Missing the truth hidden behind illusions, like seeing magic without understanding the trick.",
+    "action_step_en": "Question your assumptions and look beyond the surface today.",
+    "context_hi": "कृष्ण कहते हैं कि वे योगमाया के कारण सभी के सामने प्रकट नहीं होते, और मूर्ख लोग उनके अजन्मे और अविनाशी स्वरूप को नहीं जानते।"
+  },
+  "7.26": {
+    "id": "7.26",
+    "themes": [
+      "omniscience",
+      "divine knowledge"
+    ],
+    "emotions": [
+      "awe",
+      "humility"
+    ],
+    "life_situations": [
+      "भविष्य का डर लगना",
+      "पिछले गलतियों पर पछताना",
+      "अनजाने का डर"
+    ],
+    "example_hi": "जब कोई व्यक्ति अपने भूतकाल, वर्तमान और भविष्य के बारे में हमेशा चिंतित रहता है।",
+    "action_step_hi": "आज वर्तमान पर ध्यान केंद्रित करें और भगवान के ज्ञान पर भरोसा करें।",
+    "example_en": "Worrying endlessly about past mistakes and future uncertainties.",
+    "action_step_en": "Focus on the present moment and trust in divine knowledge.",
+    "context_hi": "कृष्ण अर्जुन को बता रहे हैं कि वे सभी कालों में सभी प्राणियों को जानते हैं, लेकिन कोई उन्हें नहीं जानता।"
+  },
+  "7.27": {
+    "id": "7.27",
+    "themes": [
+      "desire",
+      "aversion",
+      "delusion"
+    ],
+    "emotions": [
+      "attachment",
+      "repulsion",
+      "confusion"
+    ],
+    "life_situations": [
+      "इच्छा और घृणा से उलझना",
+      "दो विकल्पों के बीच असमंजस होना",
+      "भावनात्मक निर्णय लेना"
+    ],
+    "example_hi": "किसी नौकरी के लिए तो उत्सुक होना लेकिन उसकी जिम्मेदारी से डरना।",
+    "action_step_hi": "आज अपने इच्छा-द्वेष से दूर रहें और तर्कसंगत निर्णय लें।",
+    "example_en": "Being torn between wanting a promotion but fearing the increased responsibilities.",
+    "action_step_en": "Step back from emotional pulls and make rational decisions today.",
+    "context_hi": "कृष्ण अर्जुन को समझा रहे हैं कि सभी प्राणी इच्छा और द्वेष के कारण उत्पन्न हुए द्वन्द्वमोह से प्रभावित होकर संसा�र में मूढ़ता का अनुभव करते हैं।"
+  },
+  "7.28": {
+    "id": "7.28",
+    "themes": [
+      "virtue",
+      "liberation",
+      "devotion"
+    ],
+    "emotions": [
+      "devotion",
+      "clarity",
+      "freedom"
+    ],
+    "life_situations": [
+      "पापों से मुक्ति की चाह",
+      "द्वन्द्वमोह से छुटकारा पाना",
+      "भगवान की भक्ति करना"
+    ],
+    "example_hi": "जब कोई व्यक्ति अपनी गलतियों को स्वीकार करके उनसे मुक्ति पाने की कोशिश करता है।",
+    "action_step_hi": "आज अपनी गलतियों पर विश्वास करें और भगवान की भक्ति के माध्यम से मुक्ति पाएं।",
+    "example_en": "Acknowledging past mistakes and seeking forgiveness to move forward.",
+    "action_step_en": "Acknowledge your faults and turn to devotion for liberation.",
+    "context_hi": "कृष्ण कहते हैं कि जो लोग पुण्यकर्म करके अपने पापों को नष्ट कर लेते हैं और द्वन्द्वमोह से मुक्त हो जाते हैं, वे दृढ़व्रती होकर उनकी भक्ति करते हैं।"
+  },
+  "7.29": {
+    "id": "7.29",
+    "themes": [
+      "liberation",
+      "self-realization",
+      "divine refuge"
+    ],
+    "emotions": [
+      "yearning",
+      "peace",
+      "understanding"
+    ],
+    "life_situations": [
+      "जरा-मरण से मुक्ति की चाह",
+      "आध्यात्मिक ज्ञान की तलाश",
+      "भगवान पर भरोसा करना"
+    ],
+    "example_hi": "जब कोई व्यक्ति उम्र बढ़ने और मृत्यु के डर से छुटकारा पाने के लिए आध्यात्मिक रास्ता ढूंढता है।",
+    "action_step_hi": "आज भगवान का आश्रय लें और अपने आत्म-ज्ञान की ओर अग्रसर हों।",
+    "example_en": "Seeking spiritual paths to overcome the fear of aging and death.",
+    "action_step_en": "Take refuge in the divine and seek self-knowledge today.",
+    "context_hi": "कृष्ण कहते हैं कि जो लोग जरा-मरण से मुक्ति के लिए उनका आश्रय लेते हैं, वे ब्रह्म, अध्यात्म और सम्पूर्ण कर्म को भी समझ जाते हैं।"
+  },
+  "7.30": {
+    "id": "7.30",
+    "themes": [
+      "divine knowledge",
+      "death",
+      "steadfastness"
+    ],
+    "emotions": [
+      "fear",
+      "courage",
+      "clarity"
+    ],
+    "life_situations": [
+      "मृत्यु का डर",
+      "अंतिम समय में भगवान का सामना करना",
+      "जीवन के अंतिम चरण में स्थिरता"
+    ],
+    "example_hi": "जब कोई व्यक्ति अपने जीवन के अंत में भगवान का ध्यान करके शांति पाता है।",
+    "action_step_hi": "आज अपने जीवन के प्रत्येक क्षण का उपयोग करें और भगवान का सामना करने के लिए तैयारी करें।",
+    "example_en": "Facing the end of life with peace through spiritual understanding.",
+    "action_step_en": "Live today with the awareness of the divine, preparing for life's end.",
+    "context_hi": "कृष्ण अर्जुन को बता रहे हैं कि जो लोग अधिभूत, अधिदैव और अधियज्ञ के साथ उन्हें जानते हैं, वे अपने अंतिकाल में भी उन्हें युक्तचित्त होकर जानते हैं।"
   }
 }

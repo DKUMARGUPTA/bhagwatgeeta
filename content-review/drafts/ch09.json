@@ -1,1 +1,113 @@
-{}
+{
+  "9.1": {
+    "id": "9.1",
+    "themes": [
+      "supreme knowledge",
+      "liberation",
+      "faith"
+    ],
+    "emotions": [
+      "doubt",
+      "faith",
+      "fear"
+    ],
+    "life_situations": [
+      "जीवन के रहस्य को समझना",
+      "अशुभ से छुटकारा पाना",
+      "जन्म-मरण के चक्र से मुक्ति"
+    ],
+    "example_hi": "जीवन के अर्थ और मृत्यु के बाद क्या होगा, इसका डर।",
+    "action_step_hi": "आज अपने जीवन के उद्देश्य पर विचार करें।",
+    "example_en": "Wondering about the meaning of life and fearing death.",
+    "action_step_en": "Contemplate the purpose of your existence today.",
+    "context_hi": "कृष्ण अर्जुन को वह सबसे बड़ा रहस्य बता रहे हैं जिसे जानकर व्यक्ति संसार से मुक्त हो सकता है।"
+  },
+  "9.2": {
+    "id": "9.2",
+    "themes": [
+      "supreme knowledge",
+      "righteousness",
+      "imperishability"
+    ],
+    "emotions": [
+      "curiosity",
+      "clarity"
+    ],
+    "life_situations": [
+      "सभी ज्ञानों में सबसे श्रेष्ठ ज्ञान की तलाश",
+      "धर्म का सही मार्ग जानना",
+      "अविनाशी सत्य को पाना"
+    ],
+    "example_hi": "असंख्य ज्ञान और रहस्यों में से सबसे अच्छा क्या है।",
+    "action_step_hi": "आज किसी एक अच्छे कर्म पर ध्यान केंद्रित करें।",
+    "example_en": "Seeking the highest knowledge among all spiritual teachings.",
+    "action_step_en": "Focus on performing one righteous action today.",
+    "context_hi": "कृष्ण बता रहे हैं कि यह राजविद्या सबसे श्रेष्ठ, पवित्र और अविनाशी ज्ञान है जो सीधे अनुभव किया जा सकता है।"
+  },
+  "9.3": {
+    "id": "9.3",
+    "themes": [
+      "faith",
+      "divine",
+      "spiritual ignorance"
+    ],
+    "emotions": [
+      "skepticism",
+      "devotion"
+    ],
+    "life_situations": [
+      "ईश्वर में श्रद्धा न होना",
+      "धर्म का अविश्वास करना",
+      "बार-बार जन्म लेना"
+    ],
+    "example_hi": "किसी भी धार्मिक विश्वास को पूरी तरह से न मानना।",
+    "action_step_hi": "आज अपने किसी एक विश्वास को गहराई से सोचें।",
+    "example_en": "Doubting spiritual truths and returning to worldly cycles.",
+    "action_step_en": "Reflect on one truth you believe in today.",
+    "context_hi": "कृष्ण कह रहे हैं कि जो लोग इस धर्म में श्रद्धा नहीं रखते, वे मृत्यु और जन्म के चक्र में फंसे रहते हैं।"
+  },
+  "9.4": {
+    "id": "9.4",
+    "themes": [
+      "divine presence",
+      "immanence",
+      "transcendence"
+    ],
+    "emotions": [
+      "wonder",
+      "humility"
+    ],
+    "life_situations": [
+      "परमात्मा कहाँ है",
+      "सभी जीवों में ईश्वर का वास",
+      "ब्रह्मांड का रहस्य"
+    ],
+    "example_hi": "सभी जीवों और चीजों में एक शक्ति का अनुभव करना।",
+    "action_step_hi": "आज किसी एक जीव में भी ईश्वर का दर्शन मानें।",
+    "example_en": "Feeling connected to all beings as expressions of the divine.",
+    "action_step_en": "See the divine in one person you meet today.",
+    "context_hi": "कृष्ण बता रहे हैं कि वे अपने निराकार रूप से संपूर्ण ब्रह्मांड में व्याप्त हैं, पर सभी जीव उनमें हैं लेकिन वे उनमें नहीं हैं।"
+  },
+  "9.5": {
+    "id": "9.5",
+    "themes": [
+      "divine presence",
+      "creation",
+      "sustenance"
+    ],
+    "emotions": [
+      "awe",
+      "understanding"
+    ],
+    "life_situations": [
+      "ब्रह्मांड की रचना कैसे हुई",
+      "सभी जीवों का संचालन कौन करता है",
+      "परमात्मा की स्थिति"
+    ],
+    "example_hi": "सभी चीजें बनी हुई हैं पर उन्हें कौन चला रहा है।",
+    "action_step_hi": "आज एक पेड़ को देखकर उसमें ईश्वर की शक्ति का अनुभव करें।",
+    "example_en": "Understanding how the divine supports all beings without being contained by them.",
+    "action_step_en": "Observe how nature sustains itself without any effort.",
+    "context_hi": "कृष्ण अपने योग को बता रहे हैं जो सभी जीवों का संचालन करता है पर उनमें स्थित नहीं है, जैसे आत्मा सभी शरीरों में है पर उनसे अलग है।"
+  }
+}

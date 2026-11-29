@@ -843,5 +843,159 @@
     "example_en": "When we practice any spiritual discipline with complete faith and devotion.",
     "action_step_en": "Today, try asking one simple question directly from your heart to the divine.",
     "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि ध्यान योग में भी भक्ति सबसे श्रेष्ठ है। आज के जीवन में, जब हम तकनीकी रूप से सही ध्यान करने की कोशिश करते हैं, तो यह याद रखना महत्वपूर्ण है कि भक्ति ही सबसे बड़ी शक्ति है।"
+  },
+  "6.22": {
+    "id": "6.22",
+    "themes": [
+      "detachment",
+      "inner_stability"
+    ],
+    "emotions": [
+      "anxiety",
+      "sorrow"
+    ],
+    "life_situations": [
+      "result ka tension hai",
+      "mehnat ka fal nahi mila",
+      "dard se guzar rahe hain",
+      "kuch achcha nahi ho raha"
+    ],
+    "example_hi": "आपने एक जॉब ले ली है और सोचते हैं कि इससे बेहतर कोई नहीं हो सकता।",
+    "action_step_hi": "आज उस एक चीज़ पर ध्यान दें जो आपको सबसे अच्छी लगती है।",
+    "example_en": "You've landed a job and believe nothing better can come your way.",
+    "action_step_en": "Today, focus on that one thing that brings you the most contentment.",
+    "context_hi": "यह श्लोक ध्यान योग के बारे में है। यह आज की दुनिया में भी लागू होता है जहाँ हमें अपनी उपलब्धियों से संतुष्ट होना और दुख से अवश्य न उकसना चाहिए।"
+  },
+  "6.23": {
+    "id": "6.23",
+    "themes": [
+      "yoga",
+      "detachment"
+    ],
+    "emotions": [
+      "despair",
+      "restlessness"
+    ],
+    "life_situations": [
+      "dard se guzar rahe hain",
+      "tension mein rehte hain",
+      "kuch achcha nahi ho raha",
+      "pareshaniyan chhod ni pa rahe"
+    ],
+    "example_hi": "आप ऐसे दुख से गुजर रहे हैं जो लगातार आपको परेशान कर रहे हैं।",
+    "action_step_hi": "आज के लिए निश्चयपूर्वक एक छोटा ध्यान अभ्यास करें।",
+    "example_en": "You're going through pain that constantly troubles you.",
+    "action_step_en": "Determinedly practice a short meditation today.",
+    "context_hi": "यह श्लोक योग को दुःख से मुक्ति के रूप में परिभाषित करता है। आज के तनावपूर्ण जीवन में, यह हमें दिखाता है कि मन को नियंत्रित करने से हम दुख से कैसे मुक्त हो सकते हैं।"
+  },
+  "6.24": {
+    "id": "6.24",
+    "themes": [
+      "detachment",
+      "sense_control"
+    ],
+    "emotions": [
+      "craving",
+      "distraction"
+    ],
+    "life_situations": [
+      "bhookh lagi rehti hai",
+      "badalte mood",
+      "social media se rehte hain",
+      "pareshaniyan chhod ni pa rahe"
+    ],
+    "example_hi": "आप लगातार फोन देखने की इच्छा महसूस करते हैं और उसे नियंत्रित करने में असमर्थ हैं।",
+    "action_step_hi": "आज 10 मिनट के लिए फोन बंद करके बैठें और अपने मन पर ध्यान दें।",
+    "example_en": "You constantly feel the urge to check your phone and can't control it.",
+    "action_step_en": "Today, turn off your phone for 10 minutes and sit quietly.",
+    "context_hi": "यह श्लोक योग के लिए इंद्रियों का नियंत्रण का महत्व बताता है। आधुनिक जीवन में, यह हमें डिजिटल इंद्रियों के लिए विशेष रूप से प्रासंगिक बनाता है।"
+  },
+  "6.25": {
+    "id": "6.25",
+    "themes": [
+      "concentration",
+      "mind_control"
+    ],
+    "emotions": [
+      "restlessness",
+      "distraction"
+    ],
+    "life_situations": [
+      "padhai mein man nahi lagta",
+      "office mein tension",
+      "kuch bhi focus nahi hota",
+      "ghumne ki aadat"
+    ],
+    "example_hi": "आप पढ़ाई करते समय लगातार अपना ध्यान बाहर की बातों में खो देते हैं।",
+    "action_step_hi": "आज 5 मिनट के लिए एक चीज़ पर पूरा ध्यान दें और बाकी सब कुछ भूल जाएँ।",
+    "example_en": "While studying, you constantly lose focus to outside thoughts.",
+    "action_step_en": "Today, focus completely on one thing for 5 minutes.",
+    "context_hi": "यह श्लोक मन को धीरे-धीरे नियंत्रित करने और आत्मा में केंद्रित करने के लिए कहता है। आज के तेज़-तर्रार जीवन में, यह मन को शांत करने का एक शानदार तरीका है।"
+  },
+  "6.26": {
+    "id": "6.26",
+    "themes": [
+      "mind_control",
+      "self_discipline"
+    ],
+    "emotions": [
+      "distraction",
+      "frustration"
+    ],
+    "life_situations": [
+      "padhai mein man nahi lagta",
+      "office mein tension",
+      "kuch bhi focus nahi hota",
+      "ghumne ki aadat"
+    ],
+    "example_hi": "आपका मन एक चीज़ से दूसरी चीज़ में लगातार भटकता रहता है।",
+    "action_step_hi": "जब भी आपका मन भटके, उसे ध्यान से लौटकर एक श्लोक पर ले जाएँ।",
+    "example_en": "Your mind constantly jumps from one thought to another.",
+    "action_step_en": "Whenever your mind wanders, gently bring it back to your breath.",
+    "context_hi": "यह श्लोक मन को नियंत्रित करने के लिए एक व्यावहारिक दृष्टिकोण प्रदान करता है। आज की जीवनशैली में, जहाँ ध्यान एक दुर्लभ संपत्ति है, यह बहुत उपयोगी है।"
+  },
+  "6.27": {
+    "id": "6.27",
+    "themes": [
+      "inner_peace",
+      "bliss"
+    ],
+    "emotions": [
+      "peace",
+      "contentment"
+    ],
+    "life_situations": [
+      "tension mein rehte hain",
+      "raat ko neend nahi aati",
+      "dard se guzar rahe hain",
+      "pareshaniyan chhod ni pa rahe"
+    ],
+    "example_hi": "आप लगातार तनाव से पीड़ित हैं और शांति नहीं पा पा रहे हैं।",
+    "action_step_hi": "आज 10 मिनट के लिए एक शांत जगह पर बैठें और सिर्फ सांस लेने पर ध्यान दें।",
+    "example_en": "You're constantly stressed and can't find peace.",
+    "action_step_en": "Today, sit quietly for 10 minutes and focus only on your breathing.",
+    "context_hi": "यह श्लोक बताता है कि जब मन शांत होता है तो अंतिम सुख प्राप्त होता है। आज के तनावपूर्ण जीवन में, यह हमें शांति की ओर ले जाता है।"
+  },
+  "6.28": {
+    "id": "6.28",
+    "themes": [
+      "bliss",
+      "self_realization"
+    ],
+    "emotions": [
+      "joy",
+      "peace"
+    ],
+    "life_situations": [
+      "tension mein rehte hain",
+      "raat ko neend nahi aati",
+      "dard se guzar rahe hain",
+      "pareshaniyan chhod ni pa rahe"
+    ],
+    "example_hi": "आप लगातार खोज रहे हैं कि जीवन में सच्ची खुशी कहाँ मिलती है।",
+    "action_step_hi": "आज के लिए एक छोटा कदम उठाएँ और अपने भीतर खोजें।",
+    "example_en": "You're constantly searching for true happiness in life.",
+    "action_step_en": "Today, take one small step to look within yourself.",
+    "context_hi": "यह श्लोक योग के अभ्यास से प्राप्त होने वाले अंतिम सुख के बारे में बताता है। आज के व्यस्त जीवन में, यह हमें आंतरिक शांति की ओर ले जाता है।"
   }
 }

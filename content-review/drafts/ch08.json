@@ -1,1 +1,523 @@
-{}
+{
+  "8.1": {
+    "id": "8.1",
+    "themes": [
+      "divine concepts",
+      "inquiry"
+    ],
+    "emotions": [
+      "curiosity",
+      "seeking",
+      "confusion"
+    ],
+    "life_situations": [
+      "जीवन के मूल प्रश्नों की तलाश",
+      "�ध्यात्मिक अवधारणाओं को समझने की कोशिश",
+      "ज्ञान की इच्छा"
+    ],
+    "example_hi": "जब कोई व्यक्ति अपने जीवन के उद्देश्य और आत्मा के बारे में पूछने लगता है।",
+    "action_step_hi": "आज अपने जीवन के महत्वपूर्ण प्रश्नों के बारे में सोचें और उनके उत्तर ढूंढने की कोशिश करें।",
+    "example_en": "Questioning the purpose of life and the nature of the self.",
+    "action_step_en": "Contemplate life's big questions and seek their answers today.",
+    "context_hi": "अर्जुन कृष्ण से पूछ रहे हैं कि ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव और अधियज्ञ क्या हैं, और नियतात्मा मनुष्य अंतकाल में भगवान को कैसे पहचानता है।"
+  },
+  "8.2": {
+    "id": "8.2",
+    "themes": [
+      "death",
+      "spiritual knowledge",
+      "self-realization"
+    ],
+    "emotions": [
+      "fear",
+      "confusion"
+    ],
+    "life_situations": [
+      "marna ka dar hai",
+      "kya hoga mera ant?",
+      "kaise jaanu marna wakt",
+      "death anxiety"
+    ],
+    "example_hi": "किसी बीमारी के दौरान या उम्र बढ़ने पर जीवन के अंत के बारे में चिंता।",
+    "action_step_hi": "आज भगवान का ध्यान करें और उनकी याद रखें।",
+    "example_en": "Anxiety about death during illness or old age.",
+    "action_step_en": "Remember God today and focus on divine thoughts.",
+    "context_hi": "अर्जुन मृत्यु के समय कैसे परमात्मा को पहचानेंगे, यह पूछ रहे हैं। यह जीवन में अंतिम समय की तैयारी के बारे में है।"
+  },
+  "8.5": {
+    "id": "8.5",
+    "themes": [
+      "death",
+      "devotion",
+      "spiritual liberation"
+    ],
+    "emotions": [
+      "faith",
+      "devotion"
+    ],
+    "life_situations": [
+      "marna wakt kya karna chahiye",
+      "last moment thoughts",
+      "bhagwan ki yaad",
+      "death preparation"
+    ],
+    "example_hi": "मृत्यु के समय भगवान का ध्यान करने की तैयारी।",
+    "action_step_hi": "आज भगवान की याद रखें और उनके प्रति अपनी भक्ति मजबूत करें।",
+    "example_en": "Preparing to remember God at the time of death.",
+    "action_step_en": "Strengthen your devotion to God and remember Him today.",
+    "context_hi": "कृष्ण कह रहे हैं कि मृत्यु के समय उनका स्मरण करने वाला उन्हीं को प्राप्त हो जाएगा।"
+  },
+  "8.6": {
+    "id": "8.6",
+    "themes": [
+      "death",
+      "mind power",
+      "karma"
+    ],
+    "emotions": [
+      "fear",
+      "confusion"
+    ],
+    "life_situations": [
+      "last thoughts matter",
+      "marna wakt kya sochna chahiye",
+      "where will i go after death",
+      "rebirth anxiety"
+    ],
+    "example_hi": "मृत्यु के समय किस चीज़ के बारे में सोचना है।",
+    "action_step_hi": "आज किसी भी चीज़ पर अपना मन न लगाएं, सिर्फ भगवान पर ध्यान करें।",
+    "example_en": "Wondering what to think about at the time of death.",
+    "action_step_en": "Focus your mind only on God today, not on other things.",
+    "context_hi": "कृष्ण बता रहे हैं कि मृत्यु के समय जिस चीज़ का स्मरण किया जाता है, उसी को प्राप्त होता है।"
+  },
+  "8.7": {
+    "id": "8.7",
+    "themes": [
+      "devotion",
+      "duty",
+      "spiritual practice"
+    ],
+    "emotions": [
+      "determination",
+      "faith"
+    ],
+    "life_situations": [
+      "always remember god",
+      "duty vs desire",
+      "how to remember god",
+      "spiritual struggle"
+    ],
+    "example_hi": "रोज़मर्रा की चुनौतियों में भगवान को याद रखना मुश्किल है।",
+    "action_step_hi": "आज सभी कार्यों को भगवान के लिए करें और उनका ध्यान रखें।",
+    "example_en": "Struggling to remember God amidst daily challenges.",
+    "action_step_en": "Do all your actions for God and keep Him in your mind today.",
+    "context_hi": "कृष्ण अर्जुन को सदा उनका स्मरण करने और उन्हीं पर अपना मन लगाने के लिए कह रहे हैं।"
+  },
+  "8.9": {
+    "id": "8.9",
+    "themes": [
+      "meditation",
+      "divine qualities",
+      "spiritual realization"
+    ],
+    "emotions": [
+      "devotion",
+      "wonder"
+    ],
+    "life_situations": [
+      "how to visualize god",
+      "divine meditation",
+      "spiritual visualization",
+      "understanding god's nature"
+    ],
+    "example_hi": "भगवान के अनन्त और अद्वितीय रूप को समझने की कोशिश।",
+    "action_step_hi": "आज भगवान के सर्वज्ञ, प्रकाशमय और अचिन्त्य स्वरूप पर ध्यान करें।",
+    "example_en": "Trying to understand and visualize the infinite nature of God.",
+    "action_step_en": "Meditate today on God as the Omniscient and Effulgent Being.",
+    "context_hi": "कृष्ण बता रहे हैं कि कैसे परमात्मा का ध्यान करना है और उनके कौन से गुण ध्यान में लाए जाएं।"
+  },
+  "8.10": {
+    "id": "8.10",
+    "themes": [
+      "death",
+      "yoga",
+      "devotion"
+    ],
+    "emotions": [
+      "fear",
+      "anxiety"
+    ],
+    "life_situations": [
+      "marna ka dar hai",
+      "death anxiety hai",
+      "kya hoga death ke baad"
+    ],
+    "example_hi": "जब बीमारी या उम्र बढ़ने का डर हो, तब चिंता बढ़ जाती है।",
+    "action_step_hi": "आज मन को एकाग्र करके 5 मिनट ध्यान करें।",
+    "example_en": "When facing illness or aging, the fear of death increases.",
+    "action_step_en": "Today, practice 5 minutes of meditation with a focused mind.",
+    "context_hi": "यह श्लोक मृत्यु के समय शरीर छोड़ने की विधि का वर्णन करता है, जो आज के जीवन में चिंता कम करने का उपाय है।"
+  },
+  "8.11": {
+    "id": "8.11",
+    "themes": [
+      "imperishable",
+      "brahmacharya",
+      "vedas"
+    ],
+    "emotions": [
+      "curiosity",
+      "longing"
+    ],
+    "life_situations": [
+      "life ka meaning kya hai",
+      "parmeshwar kya hai",
+      "ultimate truth kya hai"
+    ],
+    "example_hi": "जब जीवन का वास्तविक उद्देश्य जानने की इच्छा होती है।",
+    "action_step_hi": "आज एक घंटे तक शांति से बैठकर आत्मा पर चिंतन करें।",
+    "example_en": "When you wonder about the true purpose of life.",
+    "action_step_en": "Today, spend one hour in quiet contemplation about the self.",
+    "context_hi": "श्रीकृष्ण अक्षर ब्रह्म (अविनाशी ब्रह्म) के बारे में बता रहे हैं, जो आज के जीवन में आध्यात्मिक खोज का विषय है।"
+  },
+  "8.12": {
+    "id": "8.12",
+    "themes": [
+      "yoga",
+      "breath control",
+      "concentration"
+    ],
+    "emotions": [
+      "distraction",
+      "restlessness"
+    ],
+    "life_situations": [
+      "mind restless hai",
+      "focus nahi ho raha",
+      "anxiety hai"
+    ],
+    "example_hi": "जब मन चंपत रहता है और कोई काम पूरा नहीं हो पा रहा है।",
+    "action_step_hi": "आखें बंद करके नाक से साँस लें और ध्यान केंद्रित करें।",
+    "example_en": "When your mind is scattered and you can't focus on tasks.",
+    "action_step_en": "Today, close your eyes, breathe through your nose, and concentrate on your breath.",
+    "context_hi": "यह श्लोक योग के माध्यम से मन और प्राण को नियंत्रित करने की विधि बताता है, जो आज के जीवन में तनाव दूर करने में मदद करता है।"
+  },
+  "8.13": {
+    "id": "8.13",
+    "themes": [
+      "om",
+      "yoga",
+      "death"
+    ],
+    "emotions": [
+      "peace",
+      "preparation"
+    ],
+    "life_situations": [
+      "death preparation",
+      "spiritual practice",
+      "meditation"
+    ],
+    "example_hi": "जब मृत्यु की तैयारी करनी हो या गहरी ध्यान में जाना हो।",
+    "action_step_hi": "आज 'ॐ' का जप करते हुए भगवान का स्मरण करें।",
+    "example_en": "When preparing for death or engaging in deep meditation.",
+    "action_step_en": "Today, chant 'Om' while remembering the divine.",
+    "context_hi": "यह श्लोक 'ॐ' ब्रह्म का उच्चारण करके मृत्यु को शांति से स्वीकार करने की विधि बताता है, जो आज के जीवन में आध्यात्मिक अभ्यास है।"
+  },
+  "8.14": {
+    "id": "8.14",
+    "themes": [
+      "devotion",
+      "focus",
+      "remembrance"
+    ],
+    "emotions": [
+      "devotion",
+      "longing"
+    ],
+    "life_situations": [
+      "bhakti karna hai",
+      "isht dev ka dhyan",
+      "spiritual journey"
+    ],
+    "example_hi": "जब भगवान की भक्ति करने और उनका ध्यान रखने की इच्छा होती है।",
+    "action_step_hi": "आज भगवान का नाम लेते हुए एक बार पूरी निश्चितता से ध्यान करें।",
+    "example_en": "When you want to cultivate devotion and focus on the divine.",
+    "action_step_en": "Today, focus completely on the divine's name for one sitting.",
+    "context_hi": "श्रीकृष्ण बता रहे हैं कि जो लगातार उनका स्मरण करता है, वह उन्हें आसानी से प्राप्त कर सकता है, जो आज के जीवन में भक्ति का मार्ग है।"
+  },
+  "8.15": {
+    "id": "8.15",
+    "themes": [
+      "liberation",
+      "moksha",
+      "attainment"
+    ],
+    "emotions": [
+      "hope",
+      "freedom"
+    ],
+    "life_situations": [
+      "moksha ki khoj",
+      "freedom from birth death cycle",
+      "spiritual liberation"
+    ],
+    "example_hi": "जब जन्म-मरण के चक्र से मुक्ति की इच्छा होती है।",
+    "action_step_hi": "आज भगवान को प्राप्त होने की इच्छा के साथ एक अच्छा काम करें।",
+    "example_en": "When you seek freedom from the cycle of birth and death.",
+    "action_step_en": "Today, do one good deed with the intention of attaining the divine.",
+    "context_hi": "यह श्लोक बताता है कि जो भगवान को प्राप्त कर लेता है, वह पुनर्जन्म से मुक्त हो जाता है, जो आज के जीवन में आध्यात्मिक लक्ष्य है।"
+  },
+  "8.16": {
+    "id": "8.16",
+    "themes": [
+      "rebirth",
+      "attainment",
+      "liberation"
+    ],
+    "emotions": [
+      "longing",
+      "freedom"
+    ],
+    "life_situations": [
+      "rebirth se dar hai",
+      "cycle of birth death",
+      "moksha ki khoj"
+    ],
+    "example_hi": "जब जन्म-मरण के अनंत चक्र से छुटकारा पाने की इच्छा होती है।",
+    "action_step_hi": "आज भगवान के प्रति अपनी इच्छा को मजबूत करें।",
+    "example_en": "When you want to escape the endless cycle of birth and death.",
+    "action_step_en": "Today, strengthen your desire to attain the divine.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि जो उन्हें प्राप्त कर लेता है, उसे पुनर्जन्म नहीं होता, जो आज के जीवन में आध्यात्मिक मुक्ति का संदेश है।"
+  },
+  "8.17": {
+    "id": "8.17",
+    "themes": [
+      "time",
+      "cosmic cycles",
+      "brahma"
+    ],
+    "emotions": [
+      "wonder",
+      "perspective"
+    ],
+    "life_situations": [
+      "time ka perception",
+      "cosmic perspective",
+      "life ka bigger picture"
+    ],
+    "example_hi": "जब जीवन की छोटी-मोटी समस्याओं से बाहर निकलकर बड़ी तस्वीर देखनी हो।",
+    "action_step_hi": "आज कुछ समय ब्रह्मांड की बड़ी-बड़ी चीजों के बारे में सोचें।",
+    "example_en": "When you want to see beyond life's small problems.",
+    "action_step_en": "Today, contemplate the vastness of the universe for a few minutes.",
+    "context_hi": "यह श्लोक ब्रह्म के दिन और रात के बारे में बताता है, जो आज के जीवन में समय की बड़ी धारणा देने में मदद करता है।"
+  },
+  "8.18": {
+    "id": "8.18",
+    "themes": [
+      "impermanence",
+      "cycles",
+      "creation",
+      "dissolution"
+    ],
+    "emotions": [
+      "contemplation",
+      "wonder"
+    ],
+    "life_situations": [
+      "life feels cyclical",
+      "beginning and endings",
+      "birth and death",
+      "cosmic rhythm"
+    ],
+    "example_hi": "जैसे सूरज निकलता है और डूबता है, हर दिन नया शुरू होता है।",
+    "action_step_hi": "आज की जीवन को एक दिवसीय चक्र के रूप में समझें।",
+    "example_en": "Like the sun rising and setting, each day brings a new beginning.",
+    "action_step_en": "View today's life as a single day in the cosmic cycle.",
+    "context_hi": "यह श्लोक ब्रह्मांड के दिन-रात चक्र के बारे में बताता है। आज के जीवन में, हम अपने जीवन को जन्म-मरण के चक्र के रूप में देख सकते हैं।"
+  },
+  "8.19": {
+    "id": "8.19",
+    "themes": [
+      "cycles",
+      "helplessness",
+      "rebirth"
+    ],
+    "emotions": [
+      "resignation",
+      "acceptance"
+    ],
+    "life_situations": [
+      "born again and again",
+      "feeling stuck in routine",
+      "repeating mistakes",
+      "helplessness in life"
+    ],
+    "example_hi": "हर सुबह उठकर वही काम करते हैं, जैसे कोई चक्र में फंसा हो।",
+    "action_step_hi": "आज अपने कार्यों के पीछे के उद्देश्य को समझें।",
+    "example_en": "Waking up each day to do the same things, feeling trapped in a cycle.",
+    "action_step_en": "Understand the purpose behind your actions today.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि प्राणियों का जन्म-मरण का चक्र लगातार चलता रहता है। आज के जीवन में, हम अपनी दैनिक दोहड़ों को इस चक्र का हिस्सा समझ सकते हैं।"
+  },
+  "8.20": {
+    "id": "8.20",
+    "themes": [
+      "eternity",
+      "imperishable",
+      "ultimate reality"
+    ],
+    "emotions": [
+      "awe",
+      "longing"
+    ],
+    "life_situations": [
+      "everything changes",
+      "seeking permanence",
+      "fear of loss",
+      "search for meaning"
+    ],
+    "example_hi": "जैसे सागर के लहरे आते-जाते रहते हैं, पर सागर स्थिर रहता है।",
+    "action_step_hi": "आज अपरिवर्तनीय के बारे में सोचें।",
+    "example_en": "Waves come and go in the ocean, but the ocean remains.",
+    "action_step_en": "Contemplate something permanent in today's changing world.",
+    "context_hi": "भगवान अव्यक्त (सूक्ष्म शरीर) से भी ऊपर अनादि अव्यक्त के बारे में बता रहे हैं। आज के जीवन में, हम स्थायी की तलाश करते हैं जो बदलाव के बीच स्थिर रहे।"
+  },
+  "8.21": {
+    "id": "8.21",
+    "themes": [
+      "liberation",
+      "ultimate goal",
+      "imperishable"
+    ],
+    "emotions": [
+      "determination",
+      "longing"
+    ],
+    "life_situations": [
+      "want to break free",
+      "seeking peace",
+      "tired of rebirth",
+      "search for home"
+    ],
+    "example_hi": "जैसे कोई घर से निकलकर घूमता है, लेकिन अंत में घर लौटता है।",
+    "action_step_hi": "आज अपने लक्ष्य को स्पष्ट करें।",
+    "example_en": "Like someone wandering who finally returns home.",
+    "action_step_en": "Clarify your ultimate goal for today.",
+    "context_hi": "श्रीकृष्ण बता रहे हैं कि अव्यक्त और अक्षर (अविनाशी) को परमगति कहा जाता है। आज के जीवन में, हम अपने जीवन के लक्ष्य को समझने की कोशिश करते हैं।"
+  },
+  "8.22": {
+    "id": "8.22",
+    "themes": [
+      "devotion",
+      "ultimate reality",
+      "pervading"
+    ],
+    "emotions": [
+      "devotion",
+      "surrender"
+    ],
+    "life_situations": [
+      "feeling lost",
+      "seeking connection",
+      "wanting purpose",
+      "looking for guidance"
+    ],
+    "example_hi": "जैसे बच्चा अपने मां-बाप पर भरोसा करता है, बिना सवाल किए।",
+    "action_step_hi": "आज एक बात पर विश्वास करें, बिना सवाल किए।",
+    "example_en": "Like a child trusts their parents without question.",
+    "action_step_en": "Trust in one guiding force today without questioning.",
+    "context_hi": "भगवान अर्जुन को बता रहे हैं कि परम पुरुष केवल अनन्य भक्ति से प्राप्त होता है। आज के जीवन में, हम अपनी आस्था को एक निश्चित लक्ष्य पर केंद्रित कर सकते हैं।"
+  },
+  "8.23": {
+    "id": "8.23",
+    "themes": [
+      "timing",
+      "death",
+      "liberation",
+      "cycles"
+    ],
+    "emotions": [
+      "curiosity",
+      "preparation"
+    ],
+    "life_situations": [
+      "when to act",
+      "fear of death",
+      "timing of decisions",
+      "life choices"
+    ],
+    "example_hi": "जैसे कोई रेलगाड़ी का समय देखकर स्टेशन पर पहुंचता है।",
+    "action_step_hi": "आज अपने काम का सही समय चुनें।",
+    "example_en": "Like someone arriving at the station at the right time for the train.",
+    "action_step_en": "Choose the right timing for your important actions today.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि योगियों के शरीर छोड़ने का सही समय क्या है। आज के जीवन में, हम अपने काम के सही समय को समझने की कोशिश करते हैं।"
+  },
+  "8.24": {
+    "id": "8.24",
+    "themes": [
+      "liberation",
+      "timing",
+      "spiritual path"
+    ],
+    "emotions": [
+      "determination",
+      "focus"
+    ],
+    "life_situations": [
+      "wanting freedom",
+      "spiritual journey",
+      "right path",
+      "seeking moksha"
+    ],
+    "example_hi": "जैसे कोई सफर करते समय रास्ते का ध्यान रखता है।",
+    "action_step_hi": "आज अपने लक्ष्य को स्पष्ट रखें।",
+    "example_en": "Like someone paying attention to the path during a journey.",
+    "action_step_en": "Keep your goal clear and focused today.",
+    "context_hi": "भगवान अर्जुन को बता रहे हैं कि उत्तरायण के समय मरने वाले ब्रह्मलोक को प्राप्त करते हैं। आज के जीवन में, हम अपने लक्ष्य को स्पष्ट रखकर चलने की कोशिश करते हैं।"
+  },
+  "8.26": {
+    "id": "8.26",
+    "themes": [
+      "impermanence",
+      "karma",
+      "detachment"
+    ],
+    "emotions": [
+      "confusion",
+      "fear"
+    ],
+    "life_situations": [
+      "अपने कर्मों के फल का डर है",
+      "जीवन यात्रा कहाँ जा रही है",
+      "कौन सा मार्ग सही है",
+      "नया जन्म लेने से बचना है"
+    ],
+    "example_hi": "कामयाबी या असफलता के बाद आगे क्या करें, यह सोचना।",
+    "action_step_hi": "आज अपने कर्मों पर ध्यान दें, फल पर नहीं।",
+    "example_en": "Wondering whether to pursue a career path that might lead to rebirth or one that leads to liberation.",
+    "action_step_en": "Focus on your actions today, not their outcomes.",
+    "context_hi": "कृष्ण अर्जुन को जीवन के दो मार्गों—शुक्ल (जो मुक्ति देता है) और कृष्ण (जो नया जन्म देता है)—के बारे में बता रहे हैं।"
+  },
+  "8.27": {
+    "id": "8.27",
+    "themes": [
+      "wisdom",
+      "detachment",
+      "yoga"
+    ],
+    "emotions": [
+      "delusion",
+      "clarity"
+    ],
+    "life_situations": [
+      "जीवन के रास्तों में उलझन",
+      "धर्म और अधर्म का भ्रम",
+      "अपने कर्मों के प्रभाव से डरना"
+    ],
+    "example_hi": "धर्म और अधर्म के बीच फंसकर निर्णय नहीं ले पाना।",
+    "action_step_hi": "आज योग में लगे रहें, मन को एकाग्र करें।",
+    "example_en": "Feeling confused about right and wrong paths in life and career.",
+    "action_step_en": "Stay steadfast in your practice of yoga today.",
+    "context_hi": "अर्जुन को बताया जा रहा है कि जो योगी इन दोनों मार्गों को समझ लेता है, वह कभी भ्रम में नहीं पड़ता।"
+  }
+}
