@@ -1,1 +1,51 @@
-{}
+{
+  "4.1": {
+    "id": "4.1",
+    "themes": [
+      "tradition",
+      "wisdom transmission",
+      "imperishable knowledge"
+    ],
+    "emotions": [
+      "connection",
+      "gratitude"
+    ],
+    "life_situations": [
+      "family values",
+      "cultural heritage",
+      "learning from elders",
+      "passing on knowledge",
+      "respect for tradition"
+    ],
+    "example_hi": "जैसे दादा-दादी ने अपने बच्चों को जीवन के नियम सिखाए, वैसे हम भी अपने बच्चों को उसी ज्ञान दे सकते हैं।",
+    "action_step_hi": "आज किसी बड़े से एक पारंपरिक ज्ञान सीखने की कोशिश करें।",
+    "example_en": "Like family recipes passed down through generations, wisdom is shared from teacher to student.",
+    "action_step_en": "Today, seek wisdom from someone older or more experienced in your field.",
+    "context_hi": "यह श्लोक बताता है कि योग का ज्ञान कैसे पीढ़ी-दर-पीढ़ी चला आ रहा है। आज के जीवन में, हमारी पारंपरिक ज्ञान और मूल्य हमें सही मार्ग दिखाते हैं।"
+  },
+  "4.2": {
+    "id": "4.2",
+    "themes": [
+      "loss of wisdom",
+      "time",
+      "tradition",
+      "rediscovery"
+    ],
+    "emotions": [
+      "concern",
+      "responsibility"
+    ],
+    "life_situations": [
+      "forgetting roots",
+      "losing cultural values",
+      "generational gap",
+      "need for revival",
+      "modern life challenges"
+    ],
+    "example_hi": "जैसे कुछ बुद्धिमान वचन आज भी हैं पर लोग उन्हें नहीं समझ पा रहे हैं, वैसे हमारी कुछ पारंपरिक ज्ञान भी लुप्त हो रहा है।",
+    "action_step_hi": "आज किसी पारंपरिक कौशल या ज्ञान को सीखने और बचाने की कोशिश करें।",
+    "example_en": "Many ancient healing practices were lost over time but are now being rediscovered for their value.",
+    "action_step_en": "Share one piece of traditional wisdom with someone younger today to keep it alive.",
+    "context_hi": "श्रीकृष्ण बता रहे हैं कि योग का ज्ञान समय के साथ लुप्त हो गया है। आज के जीवन में, हमें अपनी सांस्कृतिक विरासत को फिर से जानने और बचाने की जरूरत है।"
+  }
+}

@@ -1049,5 +1049,77 @@
     "example_en": "When someone does something wrong and fears eternal consequences for their actions.",
     "action_step_en": "Today, choose one action that won't cause you future regret.",
     "context_hi": "अर्जुन कह रहे हैं कि जिनके कुलधर्म नष्ट हो जाते हैं, वे नरक में रहने के लिए निश्चित हो जाते हैं। आज भी हमारे कर्म हमारे भविष्य को प्रभावित करते हैं।"
+  },
+  "1.45": {
+    "id": "1.45",
+    "themes": [
+      "greed",
+      "conflict",
+      "family"
+    ],
+    "emotions": [
+      "shock",
+      "disbelief"
+    ],
+    "life_situations": [
+      "rajya ki chah se sab kuch chhod diya",
+      "samajhdaar logo se ladna pad raha hai",
+      "paisa aur power ke liye pyaar khona",
+      "apne logon ke saath lad raha hun",
+      "duniya ki raah mein kho gaya hun"
+    ],
+    "example_hi": "किसी बड़े पद पाने के लिए अपने पुराने मित्रों से प्रतिस्पर्धा करना।",
+    "action_step_hi": "आज के लिए, यह सोचें कि सफलता का एकमात्र मापदंड नहीं है।",
+    "example_en": "Competing with old friends for a promotion at work.",
+    "action_step_en": "Today, consider that success isn't the only measure of your worth.",
+    "context_hi": "यह श्लोक कुरुक्षेत्र युद्ध के मैदान में बोला गया है। आज के जीवन में, यह तब होता है जब हम लालच से अपने प्यारे लोगों और मूल्यों को खोने के कगार पर होते हैं।"
+  },
+  "1.46": {
+    "id": "1.46",
+    "themes": [
+      "self-respect",
+      "pride",
+      "duty"
+    ],
+    "emotions": [
+      "despair",
+      "resignation"
+    ],
+    "life_situations": [
+      "logon ne mujhse saath nahi chuna",
+      "main akela ho gaya hun",
+      "parivar ne chhoda hai",
+      "meri khoj mein koi nahi hai",
+      "main apni haqiqat kho raha hun"
+    ],
+    "example_hi": "जब परिवार या दोस्त आपके सपनों को नहीं समझते और आपको अकेला महसूस होता है।",
+    "action_step_hi": "आज, अपनी आत्म-सम्मान पर ध्यान दें, चाहे दूसरे समझें या नहीं।",
+    "example_en": "When family doesn't support your dreams, leaving you feeling isolated.",
+    "action_step_en": "Today, hold onto your self-worth, even if others don't understand.",
+    "context_hi": "यह श्लोक अर्जुन की अपने गुरु भीष्म और द्रोण के खिलाफ युद्ध करने से इनकार करने की भावना को दर्शाता है। आज के जीवन में, यह तब होता है जब हम महसूस करते हैं कि हमारे लिए लड़ना बेकार है।"
+  },
+  "1.47": {
+    "id": "1.47",
+    "themes": [
+      "sorrow",
+      "grief",
+      "inaction"
+    ],
+    "emotions": [
+      "overwhelmed",
+      "paralyzed"
+    ],
+    "life_situations": [
+      "main aise situation mein hun jahan kuchh nahi kar sakta",
+      "duniya mein kho gaya hun",
+      "aankhon se aansoo aa rahe hain",
+      "dimag bilkul nahi chal raha",
+      "sab kuchh bura lag raha hai"
+    ],
+    "example_hi": "जब इतना दुख हो कि आप अपने काम छोड़ दें और बस बैठ जाएँ।",
+    "action_step_hi": "आज, एक छोटा कदम उठाएँ, भले ही उसमें आपका मन न हो।",
+    "example_en": "Feeling so overwhelmed with sadness that you stop doing daily tasks.",
+    "action_step_en": "Today, take one small action, even if you don't feel like it.",
+    "context_hi": "यह श्लोक अर्जुन के युद्ध से इनकार करने के बाद उसके शोक की अवस्था का वर्णन करता है। आज के जीवन में, यह तब होता है जब हम गहरी दुख के कारण किसी महत्वपूर्ण कार्य से अपना ध्यान हटा देते हैं।"
   }
 }

@@ -370,5 +370,1122 @@
     "example_en": "When performing a major task while staying detached from its outcome.",
     "action_step_en": "Focus on your actions while remaining detached from results.",
     "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि ज्ञान (सांख्य) और कर्म (योग) दोनों का ज्ञान आवश्यक है और ज्ञान से युक्त होकर वे कर्मबंधन से मुक्त हो सकते हैं।"
+  },
+  "2.16": {
+    "id": "2.16",
+    "themes": [
+      "impermanence",
+      "reality"
+    ],
+    "emotions": [
+      "confusion"
+    ],
+    "life_situations": [
+      "kya sach mein mar jaate hain?",
+      "ya toh kuch bhi nahi hai",
+      "life ki sachchai kya hai?",
+      "dono taraf se pareshani hai"
+    ],
+    "example_hi": "जैसे कोई नए मोबाइल की तरह जो आज नया है कल पुराना हो जाएगा।",
+    "action_step_hi": "आज इस सोच को चुनौती दें कि जो दिखता है वही सच है।",
+    "example_en": "Like a new phone that becomes outdated tomorrow.",
+    "action_step_en": "Today, question the belief that what you see is all that exists.",
+    "context_hi": "अर्जुन युद्ध से बचना चाहते हैं क्योंकि वे मारने और मारे जाने का डर रखते हैं। कृष्ण कहते हैं कि असली सत् कभी नहीं मरता।"
+  },
+  "2.17": {
+    "id": "2.17",
+    "themes": [
+      "imperishable",
+      "eternal"
+    ],
+    "emotions": [
+      "fear"
+    ],
+    "life_situations": [
+      "marna darr lagta hai",
+      "kuch bhi nahi rehta hai",
+      "saari cheezein badal jaati hain",
+      "yaaron ko kho dene ka darr"
+    ],
+    "example_hi": "जैसे समुद्र के ऊपर लहरें उठती और जाती रहती हैं पर समुद्र वही रहता है।",
+    "action_step_hi": "आज उस अविनाशी भाव की तलाश करें जो बदलते रहता है।",
+    "example_en": "Like waves that rise and fall on the ocean, while the ocean remains.",
+    "action_step_en": "Today, look for that which remains unchanged amid all changes.",
+    "context_hi": "अर्जुन को यह समझाया जा रहा है कि जो असली है वह कभी नष्ट नहीं होता। यह शरीर नहीं बल्कि आत्मा है जो अविनाशी है।"
+  },
+  "2.18": {
+    "id": "2.18",
+    "themes": [
+      "duty",
+      "imperishable"
+    ],
+    "emotions": [
+      "doubt"
+    ],
+    "life_situations": [
+      "yuddh karne ki baat hai",
+      "jeevan mein raste mein chunav hai",
+      "kya sahi hai galat hai",
+      "dharma ka sawal hai"
+    ],
+    "example_hi": "जैसे गाड़ी बदलती रहती है पर ड्राइवर वही रहता है।",
+    "action_step_hi": "आज अपनी जिम्मेदारी को निभाने पर ध्यान दें।",
+    "example_en": "Like a car that changes but the driver remains the same.",
+    "action_step_en": "Today, focus on fulfilling your duty without attachment to outcomes.",
+    "context_hi": "अर्जुन को बताया जा रहा है कि शरीर मरेगा पर अविनाशी आत्मा नहीं मरता। इसलिए युद्ध करना उनकी धर्म है।"
+  },
+  "2.19": {
+    "id": "2.19",
+    "themes": [
+      "imperishable",
+      "ignorance"
+    ],
+    "emotions": [
+      "misunderstanding"
+    ],
+    "life_situations": [
+      "kisi ko maarne ki soch",
+      "mar jaane ki darr",
+      "jeevan ka ant samajh na aana",
+      "kya sach hai ya sachai nahi"
+    ],
+    "example_hi": "जैसे कोई ड्रीम को सच समझकर रोना या हँसना।",
+    "action_step_hi": "आज यह सोचें कि जो दिखता है वही पूरा सच नहीं है।",
+    "example_en": "Like crying or laughing over a dream, thinking it's real.",
+    "action_step_en": "Today, recognize that the body is not the true self.",
+    "context_hi": "कृष्ण कहते हैं कि जो आत्मा को मारने वाला समझता है और जो मारा जाने वाला समझता है दोनों भ्रम में हैं।"
+  },
+  "2.20": {
+    "id": "2.20",
+    "themes": [
+      "eternal",
+      "imperishable"
+    ],
+    "emotions": [
+      "fear",
+      "confusion"
+    ],
+    "life_situations": [
+      "marna darr lagta hai",
+      "jeevan ka matlab kya hai",
+      "janam marne ki chakkar",
+      "yaaron ko kho dene ka darr"
+    ],
+    "example_hi": "जैसे रात और दिन बदलते रहते हैं पर आकाश वही रहता है।",
+    "action_step_hi": "आज उस अमर तत्व को समझने की कोशिश करें।",
+    "example_en": "Like day and night changing while the sky remains.",
+    "action_step_en": "Today, reflect on that which is eternal beyond birth and death.",
+    "context_hi": "कृष्ण अर्जुन को समझाते हैं कि आत्मा कभी नहीं मरता और न ही जन्मता है। वह शरीर से अलग है।"
+  },
+  "2.21": {
+    "id": "2.21",
+    "themes": [
+      "duty",
+      "imperishable"
+    ],
+    "emotions": [
+      "doubt"
+    ],
+    "life_situations": [
+      "yuddh karne ki baat hai",
+      "dharma ka sawal hai",
+      "kya sahi hai galat hai",
+      "jeevan mein raste mein chunav hai"
+    ],
+    "example_hi": "जैसे एक बागीचे का मालिक जानता है कि फूल सिर्फ उसके बाग के हैं न कि खुद मालिक।",
+    "action_step_hi": "आज यह समझें कि आप केवल निरीक्षक हैं न कि स्वामी।",
+    "example_en": "Like a garden owner knowing flowers belong to the garden, not to him.",
+    "action_step_en": "Today, see yourself as the caretaker, not the owner of life.",
+    "context_hi": "अर्जुन से पूछा गया है कि जो आत्मा को अविनाशी जानता है वह कैसे किसी को मार सकता है? यह युद्ध का दूसरा दृष्टिकोण है।"
+  },
+  "2.23": {
+    "id": "2.23",
+    "themes": [
+      "imperishable",
+      "eternal"
+    ],
+    "emotions": [
+      "fear"
+    ],
+    "life_situations": [
+      "marna darr lagta hai",
+      "kuch bhi nahi rehta hai",
+      "yaaron ko kho dene ka darr",
+      "saari cheezein badal jaati hain"
+    ],
+    "example_hi": "जैसे सपने में कोई चोट लगती है पर वास्तव में कुछ नहीं होता।",
+    "action_step_hi": "आज यह सोचें कि जो डर है वह भी सपने जैसा है।",
+    "example_en": "Like getting hurt in a dream when nothing actually happens.",
+    "action_step_en": "Today, recognize that your true self cannot be harmed.",
+    "context_hi": "कृष्ण कहते हैं कि आत्मा को कोई नहीं मार सकता। चाहे वह तलवार से काटे, आग से जले, या पानी से भिगोए।"
+  },
+  "2.24": {
+    "id": "2.24",
+    "themes": [
+      "imperishable",
+      "eternal"
+    ],
+    "emotions": [
+      "peace"
+    ],
+    "life_situations": [
+      "jeevan ka matlab kya hai",
+      "yaaron ko kho dene ka darr",
+      "marna darr lagta hai",
+      "saari cheezein badal jaati hain"
+    ],
+    "example_hi": "जैसे आकाश में बादल आते जाते हैं पर आकाश वही रहता है।",
+    "action_step_hi": "आज उस स्थिर तत्व को महसूस करें जो बदलते रहता है।",
+    "example_en": "Like clouds passing by in the sky while the sky itself remains unchanged.",
+    "action_step_en": "Today, connect with that which remains constant amid all changes.",
+    "context_hi": "कृष्ण कहते हैं कि आत्मा काटा नहीं जा सकता, जलाया नहीं जा सकता, गीला या सूखा नहीं किया जा सकता। वह सबमें व्याप्त है।"
+  },
+  "2.25": {
+    "id": "2.25",
+    "themes": [
+      "impermanence",
+      "detachment"
+    ],
+    "emotions": [
+      "grief"
+    ],
+    "life_situations": [
+      "इंसान मर गया शोक कर रहा हूँ",
+      "खो दिया है क्या करूँ",
+      "जीवन अर्थहीन लग रहा है",
+      "कोई मित्र चला गया"
+    ],
+    "example_hi": "किसी प्रिय व्यक्ति के निधन के बाद अस्थायी शोक में डूबना।",
+    "action_step_hi": "याद करें कि आत्मा अविनाशी है, शरीर नष्ट होता है।",
+    "example_en": "Feeling devastated after losing a loved one to death.",
+    "action_step_en": "Remember that the soul is eternal, only the body perishes.",
+    "context_hi": "अर्जुन युद्ध में मित्रों और रिश्तेदारों को मारने से घबरा रहे थे। श्रीकृष्ण बताते हैं कि अविनाशी आत्मा के बारे में जानकर शोक करना उचित नहीं है।"
+  },
+  "2.27": {
+    "id": "2.27",
+    "themes": [
+      "impermanence",
+      "acceptance"
+    ],
+    "emotions": [
+      "grief"
+    ],
+    "life_situations": [
+      "मृत्यु अवश्य होती है",
+      "जीवन अस्थिर है",
+      "किसी को खोने का डर",
+      "बीमारी से पीड़ित है"
+    ],
+    "example_hi": "बुढ़ापे या बीमारी के कारण जीवन की अस्थिरता का एहसास होना।",
+    "action_step_hi": "मृत्यु अनिवार्य है, इसके बारे में चिंता न करें।",
+    "example_en": "Anxiety about the certainty of death in old age or illness.",
+    "action_step_en": "Accept that death is inevitable for the living; do not grieve.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि जन्म होने पर मृत्यु अवश्य होती है और मृत्यु होने पर जन्म अवश्य होता है। यह प्रक्रिया निवार्य है, इसके लिए शोक करना उचित नहीं है।"
+  },
+  "2.41": {
+    "id": "2.41",
+    "themes": [
+      "detachment",
+      "focus"
+    ],
+    "emotions": [
+      "confusion",
+      "indecision"
+    ],
+    "life_situations": [
+      "bahin soch mein phans gaya hoon",
+      "ek kaam karne mein mushkil aati hai",
+      "decision lena mushkil hai",
+      "mind keeps changing",
+      "bahin options sochta hoon"
+    ],
+    "example_hi": "Baat karne mein bahin options mein phas jata hoon, kaise decide kare?",
+    "action_step_hi": "Aaj ek hi cheez pe dhyan de, baaki sochon ko chhod de.",
+    "example_en": "I'm stuck trying to choose between multiple career paths.",
+    "action_step_en": "Pick one small task and focus only on that today.",
+    "context_hi": "यह श्लोक अर्जुन को बता रहा है कि जो लोग निश्चय नहीं कर पाते, उनकी बुद्धि बहुत शाखाओं वाली होती है। आज की जीवन में यह बहुत सारे विकल्पों और जटिलता के समय में देखा जा सकता है।"
+  },
+  "2.42": {
+    "id": "2.42",
+    "themes": [
+      "attachment",
+      "superficiality"
+    ],
+    "emotions": [
+      "delusion",
+      "greed"
+    ],
+    "life_situations": [
+      "materialistic hai zindagi",
+      "sab kuch money se milta hai",
+      "swarg hi sabse best hai",
+      "vedon ki baatein maan lete hain",
+      "bhog hi sab kuch hai"
+    ],
+    "example_hi": "Duniya ke khilaf baatein karte hain, par realty mein sirf paisa aur aish chahiye.",
+    "action_step_hi": "Aaj ek cheez ka saath chhod do jo sirf duniya ke liye hai.",
+    "example_en": "I believe that money and luxury are all that matter in life.",
+    "action_step_en": "Today, give up one material desire for inner peace.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि कैसे लोग वेदों के फूलदार वाक्यों में फंसकर स्वर्ग और भोगों की चाह रखते हैं। आज के समय में यह सोशल मीडिया पर फैशन और पदों की तरह दिखता है।"
+  },
+  "2.43": {
+    "id": "2.43",
+    "themes": [
+      "desire",
+      "attachment"
+    ],
+    "emotions": [
+      "greed",
+      "ambition"
+    ],
+    "life_situations": [
+      "swarg ya heaven chahiye",
+      "kamya hai zindagi",
+      "janam phal chahiye",
+      "aise karo ki mile sab kuch",
+      "bhog aur aish ki chah"
+    ],
+    "example_hi": "Aise karte hain ki poori zindagi mein aish aur sukh mile, par iske liye bahin kaam karna padta hai.",
+    "action_step_hi": "Aaj apni ek chah ko chhod do aur ek seva kar ke apna dhyan badhaye.",
+    "example_en": "I work extra hours just to afford luxury cars and big houses.",
+    "action_step_en": "Today, do one selfless act without expecting anything in return.",
+    "context_hi": "यह श्लोक उन लोगों के बारे में है जो कामनाओं में तन्मय होकर नए जन्मों के लिए कर्म करते हैं। आज की जीवन में यह करियर और पदों के लिए कड़ी मेहनत करने वाले लोगों में देखा जा सकता है।"
+  },
+  "2.44": {
+    "id": "2.44",
+    "themes": [
+      "detachment",
+      "focus"
+    ],
+    "emotions": [
+      "distraction",
+      "restlessness"
+    ],
+    "life_situations": [
+      "bhog aur aish mein kho gaya hoon",
+      "mind always distracted hai",
+      "yoga karne mein nahi milti dhyan",
+      "saara din phone pe laga rehta hoon",
+      "kuch na kuch chahate rehte hain"
+    ],
+    "example_hi": "Phone se bahut distracted rehta hoon, meditation mein dhyan nahi aata.",
+    "action_step_hi": "Aaj ek ghanta phone se door reh kar sirf ek cheez pe dhyan de.",
+    "example_en": "I can't focus on meditation because I'm always thinking about my next vacation.",
+    "action_step_en": "Today, set aside 30 minutes for focused work without distractions.",
+    "context_hi": "श्रीकृष्ण कह रहे हैं कि भोग और ऐश्वर्य से लगे लोगों की मन भटकता है और उन्हें योग में स्थिर रहना मुश्किल होता है। आज की जीवन में यह इच्छाओं और वस्तुओं की तरफ मोह रखने वाले लोगों में देखा जा सकता है।"
+  },
+  "2.45": {
+    "id": "2.45",
+    "themes": [
+      "detachment",
+      "inner peace"
+    ],
+    "emotions": [
+      "confusion",
+      "desire"
+    ],
+    "life_situations": [
+      "rahne ki nahi samajh mein aati",
+      "gunon se rahna mushkil hai",
+      "sab kuch badal raha hai",
+      "parmanu hai kya?",
+      "nirasha ho gaya hoon"
+    ],
+    "example_hi": "Rajgun, satgun, tamgun mein kya farak hai samajh nahi aata.",
+    "action_step_hi": "Aaj gunon se door reh kar sirf apne mann ko shanti de.",
+    "example_en": "I'm tired of chasing success and just want to find inner peace.",
+    "action_step_en": "Today, let go of one desire and observe your thoughts without judgment.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि वेद तीनों गुणों से भरे हैं, लेकिन आत्म-ज्ञान से जानने वाला व्यक्ति इनसे ऊपर उठ जाता है। आज की जीवन में यह बाहरी सफलता की तुलना में आंतरिक शांति की तलाश करने वाले लोगों में देखा जा सकता है।"
+  },
+  "2.46": {
+    "id": "2.46",
+    "themes": [
+      "wisdom",
+      "detachment"
+    ],
+    "emotions": [
+      "confusion",
+      "attachment"
+    ],
+    "life_situations": [
+      "bahin padh likh hain par samajh nahi aata",
+      "vedon ko yaad karne ki koshish",
+      "bahin shastra hain par kya fayda",
+      "gyan yaad nahi hota",
+      "bahin knowledge hai par use nahi hota"
+    ],
+    "example_hi": "Bahin books padhi hain par practical life mein use nahi kar pa raha hoon.",
+    "action_step_hi": "Aaj ek simple truth ko apni life mein apply karein.",
+    "example_en": "I've read hundreds of self-help books but still feel lost.",
+    "action_step_en": "Today, apply one piece of wisdom you already know to a problem.",
+    "context_hi": "यह श्लोक बता रहा है कि आत्म-ज्ञानी के लिए सारे वेद उस तरह के उपयोगी नहीं हैं जैसे बाढ़ में एक तालाब का होना। आज की जीवन में यह ज्ञान के बजाय ज्ञान के अनुप्रयोग की कमी के रूप में देखा जा सकता है।"
+  },
+  "2.48": {
+    "id": "2.48",
+    "themes": [
+      "detachment",
+      "equanimity"
+    ],
+    "emotions": [
+      "anxiety",
+      "fear"
+    ],
+    "life_situations": [
+      "success failure ka tension hai",
+      "result ka dar lagta hai",
+      "saara din stress mein rehta hoon",
+      "kya log sochenge",
+      "kya ho jaega"
+    ],
+    "example_hi": "Important meeting ke baad success ya failure ke chakkar mein pareshan rehta hoon.",
+    "action_step_hi": "Aaj ka kaam karne ke baad uska result na soche bas mehnat kare.",
+    "example_en": "I'm constantly worried about whether my project will succeed or fail.",
+    "action_step_en": "Today, focus on your effort, not the outcome.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि सिद्धि और असिद्धि में समता बनाकर कर्म करना ही योग है। आज की जीवन में यह परिणामों पर ध्यान देने के बजाय प्रक्रिया पर ध्यान देने के रूप में देखा जा सकता है।"
+  },
+  "2.49": {
+    "id": "2.49",
+    "themes": [
+      "detachment",
+      "wisdom"
+    ],
+    "emotions": [
+      "greed",
+      "anxiety"
+    ],
+    "life_situations": [
+      "fal ki chah hai",
+      "result ke liye kaam karta hoon",
+      "bahin mehnat par nahi lagta",
+      "aise karo ki mile sab kuch",
+      "duniya jeetna hai"
+    ],
+    "example_hi": "Bahin mehnat kiye bina result chahate hain, tension lagta hai.",
+    "action_step_hi": "Aaj ek kaam aise kare jiska koi fal nahi chahiye bas khud sahi karna hai.",
+    "example_en": "I only work hard because I want the bonus and recognition.",
+    "action_step_en": "Today, do one task purely for the joy of doing it, not for reward.",
+    "context_hi": "श्रीकृष्ण कह रहे हैं कि फल की चाह से किए गए कर्म बुद्धि-योग से बहुत नीचे हैं। आज की जीवन में यह पदों और पैसे के लिए काम करने वाले लोगों में देखा जा सकता है।"
+  },
+  "2.50": {
+    "id": "2.50",
+    "themes": [
+      "karma",
+      "detachment",
+      "wisdom"
+    ],
+    "emotions": [
+      "anxiety"
+    ],
+    "life_situations": [
+      "result ka tension hai",
+      "mehnat ka fal nahi mila",
+      "good bad ka pareshani",
+      "karma se darr hai"
+    ],
+    "example_hi": "जॉब इंटरव्यू में अच्छा नहीं हुआ, तो चिंता और गुस्सा।",
+    "action_step_hi": "कर्म करो, पर इसका फल अपने हाथ में न ले।",
+    "example_en": "Didn't get the promotion you worked hard for, feeling anxious and disappointed.",
+    "action_step_en": "Focus on doing your best, not on the outcome.",
+    "context_hi": "यह श्लोक अर्जुन की चिंता पर श्रीकृष्ण द्वारा दिया गया उत्तर है। आज के जीवन में भी हम कर्म का फल चाहते हैं, जो चिंता देता है।"
+  },
+  "2.51": {
+    "id": "2.51",
+    "themes": [
+      "detachment",
+      "liberation"
+    ],
+    "emotions": [
+      "desire",
+      "attachment"
+    ],
+    "life_situations": [
+      "fal ki ichcha hai",
+      "bindiya pasand hai",
+      "money success chahiye",
+      "attachment se darr"
+    ],
+    "example_hi": "कामयाब होने के बाद भी असंतोष और नए लक्ष्य खोजना।",
+    "action_step_hi": "कर्म का फल त्याग कर, अपने आप में शांति खोजें।",
+    "example_en": "After achieving success, still feeling empty and chasing more goals.",
+    "action_step_en": "Find peace by letting go of the need for results.",
+    "context_hi": "यह श्लोक बताता है कि फलों से मुक्त होकर हम जन्म-मरण के चक्र से मुक्त हो सकते हैं। आज के जीवन में यह सफलता और संतोष का रास्ता है।"
+  },
+  "2.52": {
+    "id": "2.52",
+    "themes": [
+      "delusion",
+      "wisdom"
+    ],
+    "emotions": [
+      "confusion",
+      "anxiety"
+    ],
+    "life_situations": [
+      "sach jhuth samajh nahi aata",
+      "life mein rasta nahi milta",
+      "overthinking se darr",
+      "moh ki pareshani"
+    ],
+    "example_hi": "जीवन में सही रास्ता न दिखने से उदासी और अनिश्चितता।",
+    "action_step_hi": "अपनी बुद्धि को मोह से मुक्त करने के लिए ध्यान करें।",
+    "example_en": "Feeling lost and confused about which path to take in life.",
+    "action_step_en": "Cultivate inner clarity to see beyond delusion.",
+    "context_hi": "यह श्लोक बताता है कि जब बुद्धि मोह से मुक्त हो जाती है तो वैराग्य की प्राप्ति होती है। आज के जीवन में यह गलत समझ को सुधारने का तरीका है।"
+  },
+  "2.53": {
+    "id": "2.53",
+    "themes": [
+      "self-realization",
+      "stability"
+    ],
+    "emotions": [
+      "doubt",
+      "indecision"
+    ],
+    "life_situations": [
+      "matbhed se pareshani",
+      "different advice se confused",
+      "life mein direction nahi",
+      "sab kuch change ho raha hai"
+    ],
+    "example_hi": "जीवन में नए रास्ते और नई जानकारी से भ्रमित होना।",
+    "action_step_hi": "अपने आपको स्थिर रखें और अपने आत्म-सात्त्विक में मन लगाएं।",
+    "example_en": "Overwhelmed by too much information and conflicting advice in life.",
+    "action_step_en": "Find stability by focusing on your inner self.",
+    "context_hi": "यह श्लोक बताता है कि जब बुद्धि शास्त्रों के भेद से अचल हो जाती है तो योग की प्राप्ति होती है। आज के जीवन में यह अपने भीतर शांति खोजने का रास्ता है।"
+  },
+  "2.54": {
+    "id": "2.54",
+    "themes": [
+      "self-realization",
+      "steady wisdom"
+    ],
+    "emotions": [
+      "curiosity",
+      "search"
+    ],
+    "life_situations": [
+      "peaceful life kaise",
+      "how to stay calm",
+      "stable mind kaise",
+      "inner peace kaise"
+    ],
+    "example_hi": "चाहते हैं कि जीवन में हमेशा शांत और संतुलित रहें।",
+    "action_step_hi": "योग का अभ्यास करके अपने मन को स्थिर करें।",
+    "example_en": "Wondering how to maintain peace and balance in daily life.",
+    "action_step_en": "Practice mindfulness to achieve inner stability.",
+    "context_hi": "यह श्लोक अर्जुन के प्रश्न पर श्रीकृष्ण का उत्तर है। आज के जीवन में यह एक सवाल है जो हम सभी पूछते हैं कि शांत मन कैसे पाएं।"
+  },
+  "2.55": {
+    "id": "2.55",
+    "themes": [
+      "self-satisfaction",
+      "detachment"
+    ],
+    "emotions": [
+      "desire",
+      "dissatisfaction"
+    ],
+    "life_situations": [
+      "satisfaction nahi hai",
+      "har cheez chahiye",
+      "more success chahiye",
+      "desire se darr"
+    ],
+    "example_hi": "जीवन में संतुष्टि की कमी से लगातार नई चीजें चाहना।",
+    "action_step_hi": "अपने आपमें ही संतुष्ट होकर सारी इच्छाओं को त्यागें।",
+    "example_en": "Always wanting more, never feeling satisfied with what you have.",
+    "action_step_en": "Find contentment within yourself instead of chasing external desires.",
+    "context_hi": "यह श्लोक बताता है कि जो आत्मा से संतुष्ट होता है वही स्थितप्रज्ञ होता है। आज के जीवन में यह संतुष्टि का रहस्य है।"
+  },
+  "2.56": {
+    "id": "2.56",
+    "themes": [
+      "equanimity",
+      "detachment"
+    ],
+    "emotions": [
+      "fear",
+      "anger",
+      "anxiety"
+    ],
+    "life_situations": [
+      "darr hai",
+      "gussa aata hai",
+      "ups downs se pareshani",
+      "stress bahut hai"
+    ],
+    "example_hi": "जीवन के उतार-चढ़ाव से चिंतित और चिंतित होना।",
+    "action_step_hi": "दुख और सुख दोनों को समान रूप से स्वीकार करें।",
+    "example_en": "Reacting strongly to life's ups and downs, feeling stressed and anxious.",
+    "action_step_en": "Maintain balance by accepting both joy and sorrow equally.",
+    "context_hi": "यह श्लोक बताता है कि स्थिरप्रज्ञ कैसा होता है। आज के जीवन में यह भावनात्मक संतुलन की कुंजी है।"
+  },
+  "2.1": {
+    "id": "2.1",
+    "themes": [
+      "compassion",
+      "despair",
+      "dilemma"
+    ],
+    "emotions": [
+      "pity",
+      "sorrow"
+    ],
+    "life_situations": [
+      "main aisi situation mein hun jahan dono taraf pyaar hai",
+      "logon ko dukh dene ka mann nahi karta",
+      "apne kaam se logon ko pareshan kar raha hun",
+      "pareshani mein hai k ya na karein",
+      "apni ichha aur dharma mein fas gaya hun"
+    ],
+    "example_hi": "जब आपको दो प्यारे लोगों के बीच चुनाव करना पड़ता है।",
+    "action_step_hi": "आज, यह सोचें कि आपकी चिंता आपको कमज़ोर बना रही है।",
+    "example_en": "Being forced to choose between two people you love.",
+    "action_step_en": "Today, recognize that your anxiety is weakening your resolve.",
+    "context_hi": "यह श्लोक अर्जुन के शोक और करुणा से भरे मन का वर्णन करता है। आज के जीवन में, यह तब होता है जब हम किसी को नुकसान पहुँचाने के डर से किसी भी कदम को नहीं उठा पाते।"
+  },
+  "2.2": {
+    "id": "2.2",
+    "themes": [
+      "cowardice",
+      "duty",
+      "fear"
+    ],
+    "emotions": [
+      "shame",
+      "weakness"
+    ],
+    "life_situations": [
+      "main aisa kyun dar raha hun",
+      "aapse bhi dar lag raha hai",
+      "kisi cheez se darr lag raha hai",
+      "main apni sazish kar raha hun",
+      "main apni himmat kho raha hun"
+    ],
+    "example_hi": "जब आप किसी बड़े काम से डरते हैं और अपनी क्षमता पर सवाल उठाते हैं।",
+    "action_step_hi": "आज, याद करें कि डर आपको आगे नहीं बढ़ने देगा।",
+    "example_en": "Being afraid to take on a big responsibility at work.",
+    "action_step_en": "Today, remember that fear will only hold you back.",
+    "context_hi": "यह श्लोक कृष्ण द्वारा अर्जुन की कायरता पर टिप्पणी है। आज के जीवन में, यह तब होता है जब हम अपनी जिम्मेदारी से भागने की कोशिश करते हैं।"
+  },
+  "2.3": {
+    "id": "2.3",
+    "themes": [
+      "strength",
+      "courage",
+      "determination"
+    ],
+    "emotions": [
+      "weakness",
+      "indecision"
+    ],
+    "life_situations": [
+      "main apni himmat kho chuka hun",
+      "aapse darr lag raha hai",
+      "main aisa kyun nahi kar sakta",
+      "main apni himmat se lada nahi raha hun",
+      "main apni takat ko kho chuka hun"
+    ],
+    "example_hi": "जब आपको किसी कठिन कार्य करने के लिए प्रेरित करना पड़ता है।",
+    "action_step_hi": "आज, अपनी दुर्बलता को अपनी ताकत में बदलें।",
+    "example_en": "When someone has to push you to do a difficult task.",
+    "action_step_en": "Today, turn your weakness into your source of strength.",
+    "context_hi": "यह श्लोक कृष्ण द्वारा अर्जुन को उसकी कायरता से उबरकर अपनी धर्म का पालन करने के लिए प्रोत्साहित किया गया है। आज के जीवन में, यह तब होता है जब हमें अपनी भय और अनिश्चितता को पार करना होता है।"
+  },
+  "2.4": {
+    "id": "2.4",
+    "themes": [
+      "respect",
+      "duty",
+      "loyalty"
+    ],
+    "emotions": [
+      "conflict",
+      "guilt"
+    ],
+    "life_situations": [
+      "main apne gurus se ladna nahi chahta",
+      "logon ne mujhse saath nahi chuna",
+      "main apni sazish kar raha hun",
+      "main apne pyaare logo se lad raha hun",
+      "main apni saza apne hi se le raha hun"
+    ],
+    "example_hi": "जब आपको अपने शिक्षक या माता-पिता के खिलाफ जाना पड़ता है।",
+    "action_step_hi": "आज, यह सोचें कि आपका कर्तव्य आपके प्यार से बड़ा है।",
+    "example_en": "Having to go against your teacher's advice for a greater cause.",
+    "action_step_en": "Today, consider that your duty may require difficult choices.",
+    "context_hi": "यह श्लोक अर्जुन की अपने गुरु भीष्म और द्रोण के खिलाफ युद्ध करने की असम्भावना के बारे में चिंता को दर्शाता है। आज के जीवन में, यह तब होता है जब हमें अपने प्यारे लोगों के खिलाफ जाना पड़ता है।"
+  },
+  "2.5": {
+    "id": "2.5",
+    "themes": [
+      "consequences",
+      "ethics",
+      "sacrifice"
+    ],
+    "emotions": [
+      "guilt",
+      "remorse"
+    ],
+    "life_situations": [
+      "main apne gurus ko maar raha hun",
+      "main apne pyaar ko kho raha hun",
+      "main apni sazish kar raha hun",
+      "main apne values se darr raha hun",
+      "main apne aap ko khokhla kar raha hun"
+    ],
+    "example_hi": "जब आपको किसी बड़े लाभ के लिए अपने मूल्यों को त्यागना पड़ता है।",
+    "action_step_hi": "आज, यह सोचें कि सफलता के लिए त्याग किए गए मूल्य की कीमत क्या है।",
+    "example_en": "Betraying your values for a promotion at work.",
+    "action_step_en": "Today, consider the true cost of what you sacrifice for success.",
+    "context_hi": "यह श्लोक अर्जुन के अपने गुरुओं को मारने के बाद के पश्चाताप को दर्शाता है। आज के जीवन में, यह तब होता है जब हमें एक गलत कृत्य के बाद अपने कार्यों के परिणामों का सामना करना पड़ता है।"
+  },
+  "2.26": {
+    "id": "2.26",
+    "themes": [
+      "impermanence",
+      "detachment"
+    ],
+    "emotions": [
+      "grief",
+      "confusion"
+    ],
+    "life_situations": [
+      "बीमारी की चिंता",
+      "जीवन की अस्थिरता",
+      "प्रियजन के जाने पर शोक",
+      "जीवन का मृत्यु से सामना"
+    ],
+    "example_hi": "बुजुर्गों की सेहत खराब होने पर उनके बारे में चिंता करना।",
+    "action_step_hi": "याद करें कि आत्मा स्थिर है, शरीर बदलता रहता है।",
+    "example_en": "Worrying about a loved one's illness or aging.",
+    "action_step_en": "Remember that the soul is eternal, the body changes.",
+    "context_hi": "यह श्लोक कुरुक्षेत्र युद्ध के मैदान में अर्जुन की शोक की भावना पर श्रीकृष्ण द्वारा कहा गया है। आज के जीवन में यह जीवन की अस्थिरता और नित्यता के बारे में चिंता करने वाले लोगों के लिए प्रासंगिक है।"
+  },
+  "2.28": {
+    "id": "2.28",
+    "themes": [
+      "impermanence",
+      "cycle of life"
+    ],
+    "emotions": [
+      "grief",
+      "anxiety"
+    ],
+    "life_situations": [
+      "जन्म-मृत्यु की चिंता",
+      "जीवन की अस्थिरता",
+      "प्रियजन के जाने पर शोक",
+      "जीवन का अस्तित्व सवाल"
+    ],
+    "example_hi": "किसी की मौत के बाद उसके अस्तित्व के बारे में सवाल उठाना।",
+    "action_step_hi": "समझें कि सब कुछ जन्म, जीवन और मृत्यु के चक्र से गुजरता है।",
+    "example_en": "Questioning existence after someone's death.",
+    "action_step_en": "Understand that all goes through birth, life, and death.",
+    "context_hi": "यह श्लोक जीवन के चक्र को समझाते हुए अर्जुन को शोक करने से रोकता है। आज के जीवन में जीवन और मृत्यु की प्रक्रिया को समझने से मृत्यु से जुड़ी चिंताओं को कम किया जा सकता है।"
+  },
+  "2.29": {
+    "id": "2.29",
+    "themes": [
+      "mystery of existence",
+      "self-knowledge"
+    ],
+    "emotions": [
+      "wonder",
+      "confusion"
+    ],
+    "life_situations": [
+      "आत्मा के बारे में सवाल",
+      "जीवन का रहस्य",
+      "आत्म-ज्ञान की तलाश",
+      "अविश्वसनीय तथ्यों का सामना"
+    ],
+    "example_hi": "जीवन के रहस्यमय पहलुओं को समझने की कोशिश करना।",
+    "action_step_hi": "�रेर्य को स्वीकार करें और आत्म-ज्ञान की ओर बढ़ें।",
+    "example_en": "Trying to comprehend the mysterious nature of life.",
+    "action_step_en": "Accept the wonder of existence and seek self-knowledge.",
+    "context_hi": "श्रीकृष्ण यह श्लोक आत्मा के अद्वितीय और अविश्वसनीय पहलुओं के बारे में कहते हैं। आज के जीवन में यह उन लोगों के लिए प्रासंगिक है जो जीवन के रहस्य को समझने की कोशिश कर रहे हैं।"
+  },
+  "2.31": {
+    "id": "2.31",
+    "themes": [
+      "duty",
+      "righteousness"
+    ],
+    "emotions": [
+      "confusion",
+      "doubt"
+    ],
+    "life_situations": [
+      "कर्तव्य के सामने अनिश्चितता",
+      "युद्ध या संघर्ष में फंसना",
+      "नैतिक द्वंद्व",
+      "अपने कर्तव्य को समझना"
+    ],
+    "example_hi": "अपने कर्तव्य के बारे में अनिश्चित होना और चिंतित होना।",
+    "action_step_hi": "अपने धर्म और कर्तव्य को निभाने के लिए तैयार रहें।",
+    "example_en": "Feeling uncertain about one's duties in a conflict.",
+    "action_step_en": "Be ready to fulfill your duty and righteousness.",
+    "context_hi": "यह श्लोक अर्जुन को अपने कर्तव्य को समझने और निभाने के लिए प्रोत्साहित करता है। आज के जीवन में यह उन लोगों के लिए प्रासंगिक है जो अपने नैतिक और व्यावसायिक कर्तव्यों के साथ जूझ रहे हैं।"
+  },
+  "2.40": {
+    "id": "2.40",
+    "themes": [
+      "effort",
+      "spiritual knowledge"
+    ],
+    "emotions": [
+      "discouragement",
+      "fear"
+    ],
+    "life_situations": [
+      "मेहनत का फल न मिलना",
+      "आध्यात्मिक ज्ञान की तलाश",
+      "असफलता का डर",
+      "जीवन में अस्थिरता"
+    ],
+    "example_hi": "जीवन में कई बार मेहनत के बाद भी असफल होना।",
+    "action_step_hi": "आध्यात्मिक ज्ञान का थोड़ा भी अभ्यास बड़े भय से बचा लेता है।",
+    "example_en": "Facing failure despite putting in effort.",
+    "action_step_en": "Even a little spiritual practice protects from great fear.",
+    "context_hi": "श्रीकृष्ण यह श्लोक आध्यात्मिक ज्ञान के महत्व पर जोर देते हैं। आज के जीवन में यह उन लोगों के लिए एक प्रेरणा है जो जीवन में चुनौतियों का सामना कर रहे हैं और आध्यात्मिक रूप से उन्नत होना चाहते हैं।"
+  },
+  "2.57": {
+    "id": "2.57",
+    "themes": [
+      "detachment",
+      "equanimity"
+    ],
+    "emotions": [
+      "attachment",
+      "desire"
+    ],
+    "life_situations": [
+      "सफलता और असफलता का झटका",
+      "इच्छाओं से जूझना",
+      "आसक्ति की समस्या",
+      "जीवन में उतार-चढ़ाव"
+    ],
+    "example_hi": "जीवन में सफलता पाकर उत्साहित होना या असफलता पर निराश होना।",
+    "action_step_hi": "सब चीजों से निर्लिप्त रहें और शुभ-अशुभ के प्रति समता बनाए रखें।",
+    "example_en": "Getting excited over success or disappointed over failure.",
+    "action_step_en": "Stay detached from all things, maintain equanimity.",
+    "context_hi": "यह श्लोक आसक्ति से मुक्त होने और जीवन की उतार-चढ़ावों के प्रति समता बनाए रखने के महत्व को समझाता है। आज के जीवन में यह उन लोगों के लिए एक मार्गदर्शक सिद्धांत है जो भावनात्मक संतुलन बनाए रखना चाहते हैं।"
+  },
+  "2.58": {
+    "id": "2.58",
+    "themes": [
+      "sense control",
+      "inner peace"
+    ],
+    "emotions": [
+      "distraction",
+      "desire"
+    ],
+    "life_situations": [
+      "इंद्रियों के वशीभूत होना",
+      "इच्छाओं से जूझना",
+      "मन की शांति की कमी",
+      "बाहरी आकर्षणों का प्रभाव"
+    ],
+    "example_hi": "इंटरनेट और सोशल मीडिया के लिए आसक्त होना।",
+    "action_step_hi": "जैसे कछुआ अपने अंगों को समेट लेता है, वैसे ही इंद्रियों को नियंत्रित करें।",
+    "example_en": "Being addicted to social media and internet.",
+    "action_step_en": "Withdraw your senses from objects like a tortoise withdraws its limbs.",
+    "context_hi": "श्रीकृष्ण इस श्लोक में इंद्रियों के नियंत्रण के महत्व को समझाते हैं। आज के जीवन में यह उन लोगों के लिए एक शक्तिशाली उपचार है जो बाहरी आकर्षणों और इच्छाओं से लड़ रहे हैं और आंतरिक शांति प्राप्त करना चाहते हैं।"
+  },
+  "2.59": {
+    "id": "2.59",
+    "themes": [
+      "detachment",
+      "senses",
+      "supreme"
+    ],
+    "emotions": [
+      "longing",
+      "desire"
+    ],
+    "life_situations": [
+      "addiction control ki koshish",
+      "bad habits chodna",
+      "cravings se mukti",
+      "sensory overload",
+      "dopamine chase",
+      "instant satisfaction ki aadat"
+    ],
+    "example_hi": "जब भी आप फोन उठाने का मन करते हैं, लेकिन रोक देते हैं।",
+    "action_step_hi": "आज एक छोटी लत पर ध्यान दें और उसे दूर करने का तरीका सीखें।",
+    "example_en": "When you crave junk food but choose a healthy alternative instead.",
+    "action_step_en": "Identify one craving and consciously choose to delay gratification today.",
+    "context_hi": "यह श्लोक बताता है कि सिर्फ इंद्रियों का त्याग करने से भी रस की चाह रहती है, लेकिन जब परमात्मा को देखें तो यह भी निवृत्त हो जाती है।"
+  },
+  "2.60": {
+    "id": "2.60",
+    "themes": [
+      "self-control",
+      "senses",
+      "wisdom"
+    ],
+    "emotions": [
+      "frustration",
+      "weakness"
+    ],
+    "life_situations": [
+      "diet break kar dena",
+      "gym mein consistency nahi rahi",
+      "study plan fail hota hai",
+      "willpower kamzor hai",
+      "bad habits wapas aate hain",
+      "control ki koshish mein fail hote hain"
+    ],
+    "example_hi": "जब आप ध्यान से पढ़ रहे हैं और एक सूचना आकर ध्यान भटक जाता है।",
+    "action_step_hi": "आज एक बार ध्यान भटकने पर उसे तुरंत वापस लाने की प्रैक्टिस करें।",
+    "example_en": "When you're trying to focus on work but social media notifications keep pulling you away.",
+    "action_step_en": "Turn off all notifications for one hour and focus on a single task.",
+    "context_hi": "कृष्ण अर्जुन को बताते हैं कि बुद्धिमान व्यक्ति के भी इंद्रिय मन को बल से भटका सकते हैं, इसलिए लगातार संघर्ष करना जरूरी है।"
+  },
+  "2.61": {
+    "id": "2.61",
+    "themes": [
+      "self-control",
+      "focus",
+      "devotion"
+    ],
+    "emotions": [
+      "determination",
+      "steadiness"
+    ],
+    "life_situations": [
+      "yoga asana mein dhyan nahi laga",
+      "office mein pressure hai",
+      "exam stress hai",
+      "disturbance hai",
+      "concentration weak hai",
+      "mind wander karta hai"
+    ],
+    "example_hi": "जब आप एक महत्वपूर्ण काम पर ध्यान केंद्रित करके बैठे हों और बाहरी आवाज़ों से अनजान रहें।",
+    "action_step_hi": "आज किसी एक काम में पूरे 25 मिनट तक बिना बाधा के ध्यान दें।",
+    "example_en": "When you're in a meeting and resist checking your phone despite the vibration.",
+    "action_step_en": "Choose one task today and give it your undivided attention for 30 minutes.",
+    "context_hi": "यह श्लोक सिखाता है कि जब सभी इंद्रियों पर नियंत्रण हो जाता है और मन कृष्ण पर ध्यान केंद्रित करता है, तब बुद्धि स्थिर हो जाती है।"
+  },
+  "2.64": {
+    "id": "2.64",
+    "themes": [
+      "detachment",
+      "peace",
+      "self-control"
+    ],
+    "emotions": [
+      "calmness",
+      "equanimity"
+    ],
+    "life_situations": [
+      "social media se door rahiye",
+      "market mein shopping control",
+      "food addiction",
+      "comparison chod do",
+      "likes pe mat jiyeye",
+      "materialistic cravings"
+    ],
+    "example_hi": "जब आप किसी व्यक्ति की सफलता को देखकर ईर्ष्या न करें और उसकी खुशी में खुशी महसूस करें।",
+    "action_step_hi": "आज एक स्थिति जिससे आप आकर्षित होते हैं, उसे देखकर भी उसके प्रति आकर्षण न जाएँ।",
+    "example_en": "When you see someone with a luxury car and feel neither envy nor desire.",
+    "action_step_en": "Practice observing cravings without acting on them for one full day.",
+    "context_hi": "यह श्लोक बताता है कि जब इंद्रियों पर नियंत्रण हो और आकर्षण तथा घृणा से मुक्त हो जाए, तब शांति प्राप्त होती है।"
+  },
+  "2.65": {
+    "id": "2.65",
+    "themes": [
+      "peace",
+      "suffering",
+      "tranquility"
+    ],
+    "emotions": [
+      "contentment",
+      "serenity"
+    ],
+    "life_situations": [
+      "stress free life",
+      "anxiety control",
+      "mental peace",
+      "inner calm",
+      "tension free",
+      "emotional stability"
+    ],
+    "example_hi": "जब एक लंबे और थका देने वाले दिन के बाद आप घर आकर शांति महसूस करते हैं।",
+    "action_step_hi": "आज किसी तनावपूर्ण स्थिति में आने पर 5 मिनट का ध्यान लें।",
+    "example_en": "After a chaotic day at work, finding quiet time to sit in silence and feel the stress melt away.",
+    "action_step_en": "Take a 10-minute break to sit in silence and observe your breath without judgment.",
+    "context_hi": "कृष्ण कहते हैं कि जब शांति प्राप्त होती है, तब सभी पीड़ा नष्ट हो जाती है और शांत मन वाले की बुद्धि स्थिर हो जाती है।"
+  },
+  "2.66": {
+    "id": "2.66",
+    "themes": [
+      "peace",
+      "self-knowledge",
+      "meditation"
+    ],
+    "emotions": [
+      "confusion",
+      "restlessness"
+    ],
+    "life_situations": [
+      "decision making hard hai",
+      "concentration problem",
+      "mind disturbed hai",
+      "no clarity",
+      "overthinking",
+      "anxiety attack"
+    ],
+    "example_hi": "जब आप एक निर्णय लेने के लिए बैठे हैं और आपका मन एक से दूसरी बात पर भटकता रहता है।",
+    "action_step_hi": "आज एक छोटा निर्णय लेने के बाद उस पर भरोसा करें और उसके बारे में फिर सोचने से रोकें।",
+    "example_en": "When you're trying to make a simple choice but your mind keeps going in circles.",
+    "action_step_en": "Make one small decision today and commit to it without second-guessing.",
+    "context_hi": "यह श्लोक सिखाता है कि अस्थिर मन में आत्मज्ञान नहीं हो सकता, ध्यान नहीं हो सकता, और बिना ध्यान के शांति और बिना शांति के सुख नहीं हो सकता।"
+  },
+  "2.67": {
+    "id": "2.67",
+    "themes": [
+      "mind",
+      "senses",
+      "discrimination"
+    ],
+    "emotions": [
+      "distraction",
+      "scattered"
+    ],
+    "life_situations": [
+      "multitasking fail",
+      "focus problem",
+      "mind jumping",
+      "attention deficit",
+      "constant distraction",
+      "task switching"
+    ],
+    "example_hi": "जब आप एक काम कर रहे हैं और आपका मन लगातार किसी और बात पर चला जा रहा है।",
+    "action_step_hi": "आज एक काम पूरा होने तक उससे दूर रहें और मन को वापस लाने की प्रैक्टिस करें।",
+    "example_en": "When you're cooking but your mind keeps wandering to work emails.",
+    "action_step_en": "Set a timer for 15 minutes and focus on just one task without switching.",
+    "context_hi": "कृष्ण अर्जुन को बताते हैं कि जैसे हवा जल में नाव को ले जाती है, वैसे भटकती हुई इंद्रियाँ मन को अपने साथ ले जाती हैं और बुद्धि को हरा देती हैं।"
+  },
+  "2.68": {
+    "id": "2.68",
+    "themes": [
+      "self-control",
+      "knowledge",
+      "restraint"
+    ],
+    "emotions": [
+      "mastery",
+      "stability"
+    ],
+    "life_situations": [
+      "impulse control",
+      "emotional regulation",
+      "addiction recovery",
+      "habit formation",
+      "discipline",
+      "mindfulness practice"
+    ],
+    "example_hi": "जब आप किसी लोकप्रिय वेबसाइट पर जाने की इच्छा करते हैं लेकिन अपने आप को रोककर कुछ उपयोगी काम करते हैं।",
+    "action_step_hi": "आज एक आदत पर नियंत्रण करें जो आपको रोकना है।",
+    "example_en": "When you feel the urge to smoke but choose to take a deep breath instead.",
+    "action_step_en": "Identify one impulse today and consciously choose not to act on it.",
+    "context_hi": "यह श्लोक कृष्ण अर्जुन को सिखाते हैं कि जिसकी इंद्रियाँ पूरी तरह से इन्द्रियों के विषयों से नियंत्रित होती हैं, उसकी ज्ञान स्थिर रहती है।"
+  },
+  "2.69": {
+    "id": "2.69",
+    "themes": [
+      "detachment",
+      "perspective",
+      "wisdom"
+    ],
+    "emotions": [
+      "confusion",
+      "restlessness"
+    ],
+    "life_situations": [
+      "sabke liye raat hai par meri jaag rahi hai",
+      "main jaag raha hoon par sab so rahe hain",
+      "parmatma se vimukh hone ka anubhav",
+      "bhog aur sangrah me laga rehna"
+    ],
+    "example_hi": "जब दोस्त पार्टी में मस्त रहते हैं तो तुम घर आकर सो जाते हो।",
+    "action_step_hi": "आज एक बार दूसरों की बजाय अपने आप पर ध्यान दो।",
+    "example_en": "When everyone is partying, you choose to rest and reflect at home.",
+    "action_step_en": "Take one moment today to observe where others are focused versus where you are.",
+    "context_hi": "यह श्लोक आत्म-नियंत्रण के महत्व को बताता है। जो चीज़ दूसरों के लिए व्यस्तता है, वह संयमी के लिए जागरूकता है।"
+  },
+  "2.70": {
+    "id": "2.70",
+    "themes": [
+      "desire",
+      "peace",
+      "contentment"
+    ],
+    "emotions": [
+      "craving",
+      "dissatisfaction"
+    ],
+    "life_situations": [
+      "bhogon ki kami hai",
+      "sab kuch chahiye",
+      "kamjor pareshani",
+      "badh raha stress",
+      "kabhi satisfy nahi hota"
+    ],
+    "example_hi": "जैसे नदियों का जल समुद्र में मिलकर भी समुद्र अपनी जगह बनाए रखता है।",
+    "action_step_hi": "आज एक इच्छा को स्वीकार करके उसे छोड़ दो।",
+    "example_en": "Like rivers flowing into the ocean but the ocean remains undisturbed.",
+    "action_step_en": "Let go of one desire today without fulfilling it.",
+    "context_hi": "श्रीकृष्ण बताते हैं कि जो व्यक्ति सभी इच्छाओं को स्वीकार कर लेता है वही शांति पाता है, न कि इच्छाओं से भरा हुआ।"
+  },
+  "2.71": {
+    "id": "2.71",
+    "themes": [
+      "detachment",
+      "ego",
+      "peace"
+    ],
+    "emotions": [
+      "attachment",
+      "anxiety"
+    ],
+    "life_situations": [
+      "sab kuch chahiye",
+      "mujhe milna chahiye",
+      "main karta hoon",
+      "meri zaroorat hai"
+    ],
+    "example_hi": "जैसे बारिश के बाद जो पानी जमीन में रह जाता है और वही नदी बन जाता है।",
+    "action_step_hi": "आज एक बार बिना कुछ चाहे घूमें।",
+    "example_en": "Like water that falls and becomes part of the river without resisting.",
+    "action_step_en": "Do one task today without expecting anything in return.",
+    "context_hi": "यह श्लोक बताता है कि जो व्यक्ति सभी कामनाओं का त्याग कर देता है, वही वास्तविक शांति प्राप्त करता है।"
+  },
+  "2.72": {
+    "id": "2.72",
+    "themes": [
+      "liberation",
+      "enlightenment",
+      "eternal peace"
+    ],
+    "emotions": [
+      "confusion",
+      "seeking"
+    ],
+    "life_situations": [
+      "zindagi ka matlab kya hai",
+      "marna darr hai",
+      "anant ka chhina",
+      "paramatma ko chahiye"
+    ],
+    "example_hi": "जैसे नदी समुद्र में मिलकर अपनी अलग पहचान खो देती है।",
+    "action_step_hi": "आज एक बार सोचें कि आपका अस्तित्व किससे जुड़ा है।",
+    "example_en": "Like a river merging into the ocean and losing its separate identity.",
+    "action_step_en": "Contemplate the idea that you are part of something larger today.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि यह ब्राह्मी स्थिति है, जिसे पाकर कोई मोहित नहीं होता और मृत्यु के समय भी ब्रह्म के साथ एकता मिलती है।"
   }
 }

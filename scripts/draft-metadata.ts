@@ -135,10 +135,20 @@ function withTimeout<T>(p: Promise<T>, ms: number): Promise<T> {
 }
 
 let lastCallStart = 0;
+let gapMs = CALL_GAP_MS;
+
+/** adaptive pacing: back off hard on 429, recover gently on success */
+function noteRateLimited() {
+  gapMs = Math.min(150000, Math.max(15000, gapMs) * 2);
+  console.log('  [pace] gap -> ' + Math.round(gapMs / 1000) + 's');
+}
+function noteSuccess() {
+  gapMs = Math.max(CALL_GAP_MS, gapMs * 0.7);
+}
 async function pacedSlot() {
   for (;;) {
     const now = Date.now();
-    const wait = lastCallStart + CALL_GAP_MS - now;
+    const wait = lastCallStart + gapMs - now;
     if (wait <= 0) {
       lastCallStart = now;
       return;
@@ -158,7 +168,7 @@ async function draftBatch(
     )
     .join("\n\n");
 
-  const maxAttempts = 5;
+  const maxAttempts = 6;
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     try {
       await pacedSlot();
@@ -172,6 +182,7 @@ async function draftBatch(
         }),
         CALL_TIMEOUT_MS
       );
+      noteSuccess();
       const raw = completion.choices[0]?.message?.content ?? "";
       console.log(`  [raw] ${refs[0]?.id} len=${raw.length}: ${raw.slice(0, 150).replace(/\s+/g, " ")}`);
       const arr = extractJsonArray(raw, refs[0]?.id);
@@ -203,10 +214,11 @@ async function draftBatch(
       return { ok, failed };
     } catch (err) {
       const msg = err instanceof Error ? err.message : String(err);      const rateLimited = /429|Too many requests/i.test(msg);
+      if (rateLimited) noteRateLimited();
       if (attempt === maxAttempts) {
         return { ok: [], failed: Object.fromEntries(refs.map((r) => [r.id, msg.slice(0, 200)])) };
       }
-      const backoff = rateLimited ? 30000 * attempt : 3000;
+      const backoff = rateLimited ? 45000 * attempt : 3000;
       console.log(`  retry ${attempt}/${maxAttempts - 1} after ${backoff / 1000}s (${rateLimited ? "rate-limit" : "error"}): ${msg.slice(0, 130)}`);
       await sleep(backoff);
     }

@@ -1,1 +1,799 @@
-{}
+{
+  "3.1": {
+    "id": "3.1",
+    "themes": [
+      "duty",
+      "knowledge vs action"
+    ],
+    "emotions": [
+      "confusion",
+      "doubt"
+    ],
+    "life_situations": [
+      "karma ya gyan ka sahi raasta kya hai",
+      "main kya karun",
+      "jeevan ka lakshya kya hai",
+      "sabse acha option kya hai"
+    ],
+    "example_hi": "जब अर्जुन को युद्ध करने और शांति से रहने में से एक रास्ता चुनना होता है।",
+    "action_step_hi": "आज एक बार अपने कर्तव्य पर विचार करें।",
+    "example_en": "When you must choose between taking action and staying silent.",
+    "action_step_en": "Identify one duty you've been avoiding and face it today.",
+    "context_hi": "अर्जुन श्रीकृष्ण से पूछता है कि अगर ज्ञान कर्म से बेहतर है, तो उन्हें युद्ध क्यों करना चाहिए।"
+  },
+  "3.2": {
+    "id": "3.2",
+    "themes": [
+      "clarity",
+      "purpose",
+      "decision"
+    ],
+    "emotions": [
+      "confusion",
+      "indecision"
+    ],
+    "life_situations": [
+      "ek raasta chahiye",
+      "sab mushkil lag raha hai",
+      "kya sahi hai",
+      "samajh nahi aa raha"
+    ],
+    "example_hi": "जब आपके पास बहुत सारे विकल्प हों और आपको एक रास्ता चुनना हो।",
+    "action_step_hi": "आज एक बार अपने लक्ष्य को स्पष्ट करें।",
+    "example_en": "When you have many options but need to choose one clear path.",
+    "action_step_en": "Make one small decision today without overthinking.",
+    "context_hi": "अर्जुन श्रीकृष्ण से कहता है कि उनके वचन उनकी बुद्धि को उलझा रहे हैं, और वह एक निश्चित रास्ता चाहते हैं।"
+  },
+  "3.3": {
+    "id": "3.3",
+    "themes": [
+      "path",
+      "knowledge",
+      "action"
+    ],
+    "emotions": [
+      "seeking",
+      "curiosity"
+    ],
+    "life_situations": [
+      "jeevan ka sahi raasta kya hai",
+      "gyan ya karma kaun sa acha hai",
+      "karna ya jane ka faisla",
+      "kya karna hai"
+    ],
+    "example_hi": "जैसे एक शहर में दो रास्ते हों - एक सीधा और एक मोड़दार।",
+    "action_step_hi": "आज एक बार अपने जीवन में दोनों रास्तों पर विचार करें।",
+    "example_en": "Like having two paths to choose from in a journey.",
+    "action_step_en": "Consider both action and knowledge in one decision today.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बताते हैं कि इस संसार में दो मार्ग हैं - ज्ञान का मार्ग और कर्म का मार्ग।"
+  },
+  "3.4": {
+    "id": "3.4",
+    "themes": [
+      "action",
+      "renunciation",
+      "perfection"
+    ],
+    "emotions": [
+      "avoidance",
+      "resistance"
+    ],
+    "life_situations": [
+      "karna nahi chahta hoon",
+      "sab chhod doonga",
+      "pareshani se bachna hai",
+      "karma se darr"
+    ],
+    "example_hi": "जैसे कोई व्यक्ति नौकरी छोड़कर आराम करना चाहता है।",
+    "action_step_hi": "आज एक बार एक छोटा काम बिना टाले करें।",
+    "example_en": "Like someone quitting a job to avoid responsibility.",
+    "action_step_en": "Do one task you've been procrastinating on today.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि मनुष्य कर्म न करके निष्कर्म्य प्राप्त नहीं कर सकता और केवल त्याग करके पूर्णता भी नहीं पा सकता।"
+  },
+  "3.5": {
+    "id": "3.5",
+    "themes": [
+      "karma",
+      "duty",
+      "detachment"
+    ],
+    "emotions": [
+      "helplessness",
+      "confusion"
+    ],
+    "life_situations": [
+      "बिना काम किए रहना मुमकिन नहीं",
+      "कर्म करने का दबाव महसूस होता है",
+      "प्रकृति हमें कर्म करने के लिए मजबूर करती है",
+      "जीवन में बिना काम किए रहने की चाह रखना"
+    ],
+    "example_hi": "बिना कुछ किए बैठे रहने की कोशिश करना, लेकिन दिमाग में लगातार विचार आना।",
+    "action_step_hi": "आज एक छोटा काम करें, भले ही उस पर ध्यान न लगे।",
+    "example_en": "Trying to sit idle but your mind keeps racing with thoughts and worries.",
+    "action_step_en": "Do one small task today, even if you don't feel attached to the outcome.",
+    "context_hi": "अर्जुन कर्म न करने का बहाना बना रहे थे, जबकि श्रीकृष्ण कहते हैं कि कोई भी क्षण भी बिना कर्म किए नहीं रह सकता।"
+  },
+  "3.13": {
+    "id": "3.13",
+    "themes": [
+      "karma",
+      "detachment",
+      "sacrifice"
+    ],
+    "emotions": [
+      "guilt",
+      "anxiety"
+    ],
+    "life_situations": [
+      "apne liye kaam karne ka mann hai",
+      "paap se chhutna hai",
+      "sacrifice ki zaroorat hai",
+      " selfishness se bachna hai"
+    ],
+    "example_hi": "घर में खाना पकाकर सबके लिए रखने की बजाय खुद के लिए बनाना।",
+    "action_step_hi": "आज एक काम बिना स्वार्थ के करें, बस दूसरों की सेवा के लिए।",
+    "example_en": "Cooking only for yourself instead of sharing with family.",
+    "action_step_en": "Perform one selfless action today without expecting anything in return.",
+    "context_hi": "श्रीकृष्ण अर्जुन को समझा रहे हैं कि यज्ञ (सेवा) के अंश खाने से पाप दूर होते हैं, जबकि स्वार्थपूर्ण कर्म से पाप बढ़ते हैं।"
+  },
+  "3.14": {
+    "id": "3.14",
+    "themes": [
+      "interconnectedness",
+      "karma",
+      "sacrifice"
+    ],
+    "emotions": [
+      "gratitude",
+      "purpose"
+    ],
+    "life_situations": [
+      "nature se juda banana hai",
+      "karma ka cycle samajhna hai",
+      "gratitude feel karna hai",
+      "life mein direction chahiye"
+    ],
+    "example_hi": "खाना बनाने के लिए पानी, खाद और मेहनत की जरूरत होती है।",
+    "action_step_hi": "आज एक काम करें जिससे कोई फल बाद में मिले, जैसे बीज बोना।",
+    "example_en": "Growing food requires water, seeds, and effort from others.",
+    "action_step_en": "Plant something today that will benefit someone else later.",
+    "context_hi": "श्रीकृष्ण अर्जुन को प्रकृति के चक्र की बात कर रहे हैं जहाँ कर्म से यज्ञ होता है, यज्ञ से वर्षा होती है, वर्षा से अन्न होता है, और अन्न से सब कुछ उत्पन्न होता है।"
+  },
+  "3.15": {
+    "id": "3.15",
+    "themes": [
+      "dharma",
+      "eternal truth",
+      "sacrifice"
+    ],
+    "emotions": [
+      "awe",
+      "dedication"
+    ],
+    "life_situations": [
+      "life mein purpose chahiye",
+      "eternal truth dhundhna hai",
+      "dharma follow karna hai",
+      "higher purpose banana hai"
+    ],
+    "example_hi": "जीवन का एक ऐसा उद्देश्य ढूंढना जो सबसे बड़े से बड़े के साथ जुड़े।",
+    "action_step_hi": "आज का कोई एक काम ब्रह्म (विश्व के बड़े से बड़े) की सेवा के लिए करें।",
+    "example_en": "Finding a life purpose connected to something greater than oneself.",
+    "action_step_en": "Do one thing today that serves something greater than yourself.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि कर्म (कार्य) ब्रह्म से उत्पन्न होता है, और ब्रह्म अक्षरब्रह्म से, इसलिए परमात्मा ही यज्ञ में नित्य विद्यमान है।"
+  },
+  "3.16": {
+    "id": "3.16",
+    "themes": [
+      "duty",
+      "self-discipline",
+      "righteousness"
+    ],
+    "emotions": [
+      "regret",
+      "remorse"
+    ],
+    "life_situations": [
+      "life mein direction chahiye",
+      "sensory pleasures par control karna hai",
+      "duty follow nahi kar pa rahe hain",
+      "meaningless life feel karna hai"
+    ],
+    "example_hi": "दिन भर सोशल मीडिया पर बिताकर सोचना कि कुछ भी प्राप्त नहीं हुआ।",
+    "action_step_hi": "आज अपने इंद्रियों पर नियंत्रण रखें और किसी उपयोगी काम पर ध्यान दें।",
+    "example_en": "Spending the whole day on social media and feeling empty afterward.",
+    "action_step_en": "Set aside time today for something meaningful instead of indulging in mindless pleasures.",
+    "context_hi": "श्रीकृष्ण अर्जुन को चेतावनी दे रहे हैं कि जो लोग सृष्टि के प्राकृतिक चक्र का पालन नहीं करते और इंद्रियों के भोग में लिपटे रहते हैं, वे व्यर्थ जीते हैं।"
+  },
+  "3.17": {
+    "id": "3.17",
+    "themes": [
+      "self-contentment",
+      "inner peace",
+      "detachment"
+    ],
+    "emotions": [
+      "contentment",
+      "fulfillment"
+    ],
+    "life_situations": [
+      "inner peace chahiye",
+      "contentment feel karna hai",
+      "external world par dependency kam karni hai",
+      "self-satisfaction chahiye"
+    ],
+    "example_hi": "बाहरी सफलता के बावजूद भी अपने आपसे असंतुष्ट रहना।",
+    "action_step_hi": "आज कुछ देर बैठकर अपने भीतर की शांति की तलाश करें।",
+    "example_en": "Feeling unfulfilled despite external achievements and possessions.",
+    "action_step_en": "Spend time today in quiet self-reflection to find inner contentment.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि जो व्यक्ति अपने आत्म-से ही प्रसन्न और संतुष्ट होता है, उसे कोई बाहरी कर्तव्य नहीं होता क्योंकि वह पूर्ण है।"
+  },
+  "3.18": {
+    "id": "3.18",
+    "themes": [
+      "detachment",
+      "self-realization",
+      "freedom"
+    ],
+    "emotions": [
+      "freedom",
+      "liberation"
+    ],
+    "life_situations": [
+      "attachment se chhutna hai",
+      "self-realization chahiye",
+      "dependence kam karni hai",
+      "inner freedom chahiye"
+    ],
+    "example_hi": "किसी की प्रशंसा या आलोचना से प्रभावित होकर अपने काम को छोड़ना।",
+    "action_step_hi": "आज एक काम ऐसा करें जो आपको सही लगे, चाहे दूसरों क्या सोचें।",
+    "example_en": "Letting others' opinions dictate your actions and decisions.",
+    "action_step_en": "Do something today purely because it aligns with your truth, regardless of external validation.",
+    "context_hi": "श्रीकृष्ण अर्जुन को समझा रहे हैं कि पूर्ण ज्ञानी के लिए कर्म करना या न करना एक जैसा होता है, क्योंकि वह स्वार्थ से मुक्त होता है और किसी पर भी निर्भर नहीं होता।"
+  },
+  "3.19": {
+    "id": "3.19",
+    "themes": [
+      "detachment",
+      "selfless action",
+      "spiritual growth"
+    ],
+    "emotions": [
+      "determination",
+      "clarity"
+    ],
+    "life_situations": [
+      "detachment chahiye",
+      "selfless action karna hai",
+      "spiritual growth chahiye",
+      "duty follow karna hai"
+    ],
+    "example_hi": "किसी काम को बड़े पैमाने पर करने के लिए प्रशंसा की उम्मीद करना।",
+    "action_step_hi": "आज कोई भी काम बिना इच्छा के करें, बस इसका उद्देश्य याद रखें।",
+    "example_en": "Working only for recognition and praise rather than the task itself.",
+    "action_step_en": "Perform one task today with complete detachment from the outcome.",
+    "context_hi": "श्रीकृष्ण अर्जुन को निर्देश दे रहे हैं कि वे बिना आसक्ति के अपने कर्तव्य का पालन करें, क्योंकि निष्काम कर्म से ही परमात्मा को प्राप्त किया जा सकता है।"
+  },
+  "3.20": {
+    "id": "3.20",
+    "themes": [
+      "selfless service",
+      "leadership",
+      "duty"
+    ],
+    "emotions": [
+      "responsibility",
+      "inspiration"
+    ],
+    "life_situations": [
+      "society ki seva karni hai",
+      "leadership ka responsibility hai",
+      "others ke liye karna hai",
+      "inspiration chahiye"
+    ],
+    "example_hi": "अपनी सफलता का उपयोग दूसरों की मदद के लिए करना।",
+    "action_step_hi": "आज अपने किसी कार्य का लाभ समाज के किसी व्यक्ति को दें।",
+    "example_en": "Using personal success to help uplift others in the community.",
+    "action_step_en": "Share your expertise or resources with someone who can benefit today.",
+    "context_hi": "श्रीकृष्ण अर्जुन को जनक जैसे महापुरुषों के उदाहरण देकर समझा रहे हैं कि वे कर्म के द्वारा ही परम सिद्धि प्राप्त करते थे और समाज की सेवा के लिए कर्म करने का आह्वान कर रहे हैं।"
+  },
+  "3.21": {
+    "id": "3.21",
+    "themes": [
+      "leadership",
+      "example",
+      "karma"
+    ],
+    "emotions": [
+      "confusion",
+      "uncertainty"
+    ],
+    "life_situations": [
+      "role model ki zaroorat hai",
+      "society mein kya sahi hai yeh nahi pata",
+      "logon ki aankhon dekhte hain",
+      "leader kis tarah behave karta hai"
+    ],
+    "example_hi": "एक सीनियर ऑफिस जो लेट आता है, तो नए इंटर्न भी लेट आने लगते हैं।",
+    "action_step_hi": "आज अपने आचरण से दूसरों को सकारात्मक उदाहरण दें।",
+    "example_en": "When a parent uses their phone constantly during meals, their children do the same.",
+    "action_step_en": "Be the example you want others to follow in one small action today.",
+    "context_hi": "यह श्लोक अर्जुन से बोला गया है जब श्रीकृष्ण उन्हें बता रहे थे कि उनका क्या करना चाहिए। आज के जीवन में, यह बताता है कि हमारा व्यवहार समाज को प्रभावित करता है।"
+  },
+  "3.22": {
+    "id": "3.22",
+    "themes": [
+      "duty",
+      "selflessness",
+      "purpose"
+    ],
+    "emotions": [
+      "overwhelm",
+      "doubt"
+    ],
+    "life_situations": [
+      "kaam bahut hai par kaam karne ka mann nahi hai",
+      "kya main yeh kar sakta hoon",
+      "kaam karne ka matlab kya hai",
+      "kuch nahi mila to kya karna hai"
+    ],
+    "example_hi": "एक माता-पिता को थका हुआ महसूस होता है फिर भी बच्चों की देखभाल करता है।",
+    "action_step_hi": "आज अपने कर्तव्य को बिना इच्छा के निभाएं।",
+    "example_en": "A CEO who has achieved all their goals still works daily to guide their company.",
+    "action_step_en": "Perform one duty today without expecting anything in return.",
+    "context_hi": "श्रीकृष्न अर्जुन को बता रहे हैं कि उनका कर्तव्य क्या है। आज के जीवन में, यह बताता है कि हमें बिना लाभ के अपने कर्तव्यों को निभाना चाहिए।"
+  },
+  "3.23": {
+    "id": "3.23",
+    "themes": [
+      "responsibility",
+      "leadership",
+      "consequence"
+    ],
+    "emotions": [
+      "guilt",
+      "pressure"
+    ],
+    "life_situations": [
+      "agar main nahi karu to kya hoga",
+      "sab mujhe dekhte hain",
+      "logon ki umeed meri par hai",
+      "main karta hoon to log follow karte hain"
+    ],
+    "example_hi": "एक शिक्षक जो बीमार होने के बावजूद वर्ग नहीं छोड़ता क्योंकि उसके छात्र उसके बिना नहीं पढ़ सकते।",
+    "action_step_hi": "आज अपनी ज़िम्मेदारी निभाएं भले ही आपको थका महसूस हो।",
+    "example_en": "A doctor continues working during a crisis because others depend on their example.",
+    "action_step_en": "Take responsibility for one action today that others depend on.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि उनका कर्म समाज पर प्रभाव डालता है। आज के जीवन में, यह बताता है कि हमारे नेता और प्रेरक लोगों की ज़िम्मेदारी कितनी बड़ी होती है।"
+  },
+  "3.24": {
+    "id": "3.24",
+    "themes": [
+      "consequence",
+      "order",
+      "responsibility"
+    ],
+    "emotions": [
+      "fear",
+      "anxiety"
+    ],
+    "life_situations": [
+      "agar main na karo to system崩溃 हो जाएगा",
+      "sab kuch kharab ho jaayega",
+      "main karta hoon to system chalta hai",
+      "sab mujhe dekhte hain"
+    ],
+    "example_hi": "एक ट्रेन ड्राइवर जो बीमार होने के बावजूद काम करता है क्योंकि उसके बिना सैकड़ों यात्री प्रभावित होंगे।",
+    "action_step_hi": "आज एक काम करें जिससे आपके आसपास का सिस्टम ठीक रहे।",
+    "example_en": "A power plant operator works through illness to prevent a blackout affecting thousands.",
+    "action_step_en": "Perform one essential task today to maintain order in your community.",
+    "context_hi": "श्रीकृष्ण अर्जुन को चेतावनी दे रहे हैं कि यदि वह कर्म न करेंगे तो समाज बिगड़ जाएगा। आज के जीवन में, यह बताता है कि कुछ भूमिकाएँ इतनी महत्वपूर्ण हैं कि उन्हें निभाना ही है।"
+  },
+  "3.25": {
+    "id": "3.25",
+    "themes": [
+      "detachment",
+      "selflessness",
+      "wisdom"
+    ],
+    "emotions": [
+      "attachment",
+      "desire"
+    ],
+    "life_situations": [
+      "karne ke liye bahut mann hai par phir bhi kyun nahi karna",
+      "duniya ki fikar hai",
+      "logon ki madad karna hai",
+      "karma karne ka matlab kya hai"
+    ],
+    "example_hi": "एक डॉक्टर जो रोगियों की मदद करता है ताकि दूसरों को फायदा हो, न कि पैसे कमाने के लिए।",
+    "action_step_hi": "आज एक काम करें और उसके परिणाम पर ध्यान न दें।",
+    "example_en": "A teacher helps students without focusing on personal recognition or rewards.",
+    "action_step_en": "Do one thing today purely for others' benefit, not for yourself.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि विद्वान कैसे कर्म करते हैं। आज के जीवन में, यह बताता है कि हमें अपने काम से जुड़े हुए रहे लेकिन उसके परिणामों से अलग रहना चाहिए।"
+  },
+  "3.26": {
+    "id": "3.26",
+    "themes": [
+      "guidance",
+      "wisdom",
+      "compassion"
+    ],
+    "emotions": [
+      "judgment",
+      "frustration"
+    ],
+    "life_situations": [
+      "log galat kar rahe hain par kya karein",
+      "unhe samjhana mushkil hai",
+      "bade log karte hain to chote bhi karte hain",
+      "sabko sahi rahne do"
+    ],
+    "example_hi": "एक वरिष्ठ जो नौकरी में नौसिखियों को गलतियों से सीखने देता है।",
+    "action_step_hi": "आज किसी की गलती की आलोचना न करें, बल्कि उसे सही दिशा दें।",
+    "example_en": "A manager who trains new employees without criticizing their initial mistakes.",
+    "action_step_en": "Guide someone today without making them feel wrong for their mistakes.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि विद्वान अज्ञानियों को भ्रमित नहीं करते। आज के जीवन में, यह बताता है कि हमें दूसरों को उनकी सीमाओं के साथ सहानुभूति से समझना चाहिए।"
+  },
+  "3.27": {
+    "id": "3.27",
+    "themes": [
+      "ego",
+      "self",
+      "illusion"
+    ],
+    "emotions": [
+      "arrogance",
+      "pride"
+    ],
+    "life_situations": [
+      "maine kiya to main hi karne wala hoon",
+      "bina main kya hoga",
+      "meri zaroorat hai",
+      "main sab kuch kar sakta hoon"
+    ],
+    "example_hi": "एक व्यवसायी जो अपनी सफलता को सिर्फ अपने प्रयास के कारण मानता है, टीम के योगदान को अनदेखा करता है।",
+    "action_step_hi": "आज एक काम करें और उसमें अपनी भूमिका को 'मैं' से न जोड़ें।",
+    "example_en": "An artist who believes they create alone, ignoring all the tools and teachers who helped them.",
+    "action_step_en": "Acknowledge the help you received in completing one task today.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि अहंकार हमें भ्रमित करता है। आज के जीवन में, यह बताता है कि हमारी सफलता केवल हमारी नहीं होती, बल्कि कई बाहरी कारकों का परिणाम होती है।"
+  },
+  "3.28": {
+    "id": "3.28",
+    "themes": [
+      "understanding",
+      "detachment",
+      "nature"
+    ],
+    "emotions": [
+      "confusion",
+      "clarity"
+    ],
+    "life_situations": [
+      "kya sach mein main kar raha hoon",
+      "ye sab ka matlab kya hai",
+      "duniya kaise chalti hai",
+      "mere karmon ka kya asar hai"
+    ],
+    "example_hi": "एक वैज्ञानिक जो प्रकृति के नियमों को समझकर उनका उपयोग करता है उनसे जुड़े नहीं होता।",
+    "action_step_hi": "आज एक काम करें और उसे प्रकृति के खेल के रूप में देखें।",
+    "example_en": "A musician who plays notes without attachment to the outcome, understanding music as natural flow.",
+    "action_step_en": "Observe how nature works around you without judgment today.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि प्रकृति के गुणों को समझने से जुड़ाव दूर हो जाता है। आज के जीवन में, यह बताता है कि जब हम जीवन की गहरी सच्चाई समझ लेते हैं, तो हम इससे जुड़े नहीं रहते।"
+  },
+  "3.29": {
+    "id": "3.29",
+    "themes": [
+      "karma",
+      "ignorance",
+      "detachment"
+    ],
+    "emotions": [
+      "confusion"
+    ],
+    "life_situations": [
+      "log galat samajhte hain",
+      "padh likh kar bhi galtiyan hoti hain",
+      "kisi cheez mein moh laga hua ho",
+      "duniya ki chunautiyon se dar lagta hai"
+    ],
+    "example_hi": "किसी कॉलेज स्टूडेंट को नौकरी न मिलने पर अपनी क्षमता पर सवाल उठाना।",
+    "action_step_hi": "ज्ञानी की तरह अपनी गलतियों को समझें और दूसरों को बदलने की कोशिश न करें।",
+    "example_en": "A student doubting their abilities after failing to get a job despite good qualifications.",
+    "action_step_en": "Understand your mistakes without trying to change others.",
+    "context_hi": "अर्जुन युद्ध से डर गए हैं और श्रीकृष्ण उन्हें बता रहे हैं कि अज्ञानी लोग गुणों में उलझे रहते हैं, लेकिन ज्ञानी को उन्हें विचलित नहीं करना चाहिए।"
+  },
+  "3.30": {
+    "id": "3.30",
+    "themes": [
+      "surrender",
+      "duty",
+      "detachment"
+    ],
+    "emotions": [
+      "anxiety"
+    ],
+    "life_situations": [
+      "kaam ka pressure hai",
+      "result ka tension hai",
+      "mehnat ka fal nahi mila",
+      "life mein confusion hai"
+    ],
+    "example_hi": "एक डॉक्टर जो रोगी को बचाने के लिए हार्टबीट देखता है और डरता है कि उसे बचाया न जा सके।",
+    "action_step_hi": "अपने कर्तव्य को ईश्वर को समर्पित करके बिना चिंता के करें।",
+    "example_en": "A surgeon watching a patient's heartbeat during critical surgery, anxious about the outcome.",
+    "action_step_en": "Perform your duty with full focus, surrendering the outcome to a higher power.",
+    "context_hi": "अर्जुन को युद्ध करने से डर लग रहा है, श्रीकृष्ण उन्हें बता रहे हैं कि वे अपने कर्मों को ईश्वर को समर्पित करके बिना चिंता के युद्ध करें।"
+  },
+  "3.31": {
+    "id": "3.31",
+    "themes": [
+      "faith",
+      "discipline"
+    ],
+    "emotions": [
+      "doubt"
+    ],
+    "life_situations": [
+      "log aisa nahi samjhte",
+      "saare tarike se koshish karne ke baad bhi fail ho jaate hain",
+      "isse kya faayda hai",
+      "kya sach mein yeh sahi hai"
+    ],
+    "example_hi": "एक व्यक्ति जो नियमित व्यायाम करने के बावजूड़ भी वजन नहीं कमा पा रहा है।",
+    "action_step_hi": "विश्वास के साथ अपनी योजना पर अडिग रहें, चाहे शुरुआत में कोई फर्क न दिखे।",
+    "example_en": "Someone who diligently exercises but doesn't see immediate results, questioning if it's worth continuing.",
+    "action_step_en": "Continue your practice with faith, trusting that results will come in time.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि वे जो उनके उपदेश को विश्वास के साथ अपनाते हैं, वे कर्म के बंधन से मुक्त हो जाते हैं।"
+  },
+  "3.32": {
+    "id": "3.32",
+    "themes": [
+      "faith",
+      "discernment"
+    ],
+    "emotions": [
+      "skepticism"
+    ],
+    "life_situations": [
+      "log aisa nahi samjhte",
+      "isse kya faayda hai",
+      "kya sach mein yeh sahi hai",
+      "log yeh toh purana hai"
+    ],
+    "example_hi": "जो लोग नए स्वास्थ्य उपचार को बिना आज़माए ही असंभव मानते हैं।",
+    "action_step_hi": "अपनी अनिश्चितता के बारे में सवाल पूछने के बजाय इसे आज़माएं।",
+    "example_en": "People who dismiss new health treatments without trying them, calling them impossible or outdated.",
+    "action_step_en": "Try something new before dismissing it, rather than relying on preconceived notions.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि जो उनके उपदेश की आलोचना करते हैं और नहीं मानते, वे अंततः नष्ट हो जाते हैं।"
+  },
+  "3.33": {
+    "id": "3.33",
+    "themes": [
+      "nature",
+      "self-awareness"
+    ],
+    "emotions": [
+      "frustration"
+    ],
+    "life_situations": [
+      "log kabhi badal nahi paate",
+      "hum kabhi apni aadatein nahi chhod paate",
+      "main aisa hi hoon",
+      "log kabhi sudhar nahi paate"
+    ],
+    "example_hi": "एक शराबी जो जानता है कि शराब उसके लिए बुरी है लेकिन उसे छोड़ नहीं पा रहा है।",
+    "action_step_hi": "अपनी प्रवृत्ति को स्वीकार करें और उसके साथ जीने का एक नया तरीका खोजें।",
+    "example_en": "An alcoholic who knows drinking is harmful but cannot break the habit despite repeated efforts.",
+    "action_step_en": "Accept your nature and work with it rather than fighting against it endlessly.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि भले ही ज्ञानी हों, सभी अपनी प्रकृति के अनुसार काम करते हैं, इसलिए इस प्रवृत्ति को दबाने की बजाय समझना बेहतर है।"
+  },
+  "3.34": {
+    "id": "3.34",
+    "themes": [
+      "desire",
+      "detachment"
+    ],
+    "emotions": [
+      "craving"
+    ],
+    "life_situations": [
+      "log bahut chahate hain",
+      "log bahut darte hain",
+      "iska mujhe zaroorat hai",
+      "iska mujhe nahi chahiye"
+    ],
+    "example_hi": "एक व्यक्ति जो नए स्मार्टफोन की तरफ आकर्षित होता है और उसे खरीदने के लिए बेतरतीब खर्च करता है।",
+    "action_step_hi": "अपनी इच्छाओं को देखें और उन पर नियंत्रण रखें, उनके गुलाम न बनें।",
+    "example_en": "A person who feels compelled to buy the latest smartphone despite already having a working one.",
+    "action_step_en": "Recognize your desires without acting on them impulsively.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि इंद्रियों के प्रति आकर्षण और घृणा हमारे शत्रु हैं, इनसे बचने के लिए हमें अपने मन पर नियंत्रण रखना चाहिए।"
+  },
+  "3.36": {
+    "id": "3.36",
+    "themes": [
+      "impulse",
+      "self-control"
+    ],
+    "emotions": [
+      "helplessness"
+    ],
+    "life_situations": [
+      "log karte hain aur पछताते हैं",
+      "log नहीं करना चाहते पर कर देते हैं",
+      "log कर्म क्यों करते हैं",
+      "कुछ लोग बिना सोचे करते हैं"
+    ],
+    "example_hi": "एक व्यक्ति जो नाराजगी में बिना सोचे कोई बात कह देता है और बाद में पछताता है।",
+    "action_step_hi": "अपने क्रोध को पहचानें और उससे पहले गहरी सांस लें।",
+    "example_en": "Someone who blurts out hurtful words in anger and later regrets it.",
+    "action_step_en": "Pause before reacting to anger, giving yourself time to choose wisely.",
+    "context_hi": "अर्जुन पूछते हैं कि मनुष्य क्यों बिना चाहे पाप का आचरण करता है, जैसे कोई बाह्य शक्ति द्वारा उसे मजबूर किया गया हो।"
+  },
+  "3.37": {
+    "id": "3.37",
+    "themes": [
+      "desire",
+      "anger",
+      "self-control"
+    ],
+    "emotions": [
+      "rage"
+    ],
+    "life_situations": [
+      "log bahut गुस्से में आते हैं",
+      "log अपनी इच्छाओं को पूरा नहीं कर पाते हैं",
+      "log नाराजगी में बुरा कर देते हैं",
+      "log अपने आप को नहीं रोक पाते हैं"
+    ],
+    "example_hi": "एक व्यक्ति जो ट्रैफिक में फंसने पर गुस्से में आकर दूसरों से झगड़ता है।",
+    "action_step_hi": "अपनी इच्छाओं और गुस्से को देखें और उन्हें अपना सबसे बड़ा दुश्मन समझें।",
+    "example_en": "A person who gets enraged in traffic, honking aggressively and yelling at other drivers.",
+    "action_step_en": "Recognize desire and anger as your greatest enemies and learn to manage them.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि कामना और क्रोध रजोगुण से उत्पन्न होते हैं और ये ही हमारे सबसे बड़े शत्रु हैं जिन्हें हमें जानना चाहिए।"
+  },
+  "3.38": {
+    "id": "3.38",
+    "themes": [
+      "attachment",
+      "ignorance",
+      "karma yoga"
+    ],
+    "emotions": [
+      "confusion",
+      "delusion"
+    ],
+    "life_situations": [
+      "kya karun?",
+      "dimag mein raasta nahi mil raha",
+      "sab kuch bura lag raha hai",
+      "kya sahi hai galat pata nahi"
+    ],
+    "example_hi": "जैसे धुआँ आग को छुपा देता है, वैसे हमारे गुस्से ने हमारी शांति छीन ली।",
+    "action_step_hi": "आज किसी भी नकारात्मक विचार आने पर उसे ध्यान से देखें और उसे बिना जुदा किए जाने दें।",
+    "example_en": "Like smoke obscuring a fire, my anger has been clouding my judgment in arguments.",
+    "action_step_en": "Today, when anger arises, simply observe it without reacting immediately.",
+    "context_hi": "यह श्लोक श्रीकृष्ण अर्जुन को कर्म योग के बारे में समझा रहे हैं। आज के जीवन में, हमारे ज्ञान को विकार और इच्छाएँ ढक देते हैं, जैसे धुआँ अग्नि को।"
+  },
+  "3.39": {
+    "id": "3.39",
+    "themes": [
+      "desire",
+      "attachment",
+      "wisdom"
+    ],
+    "emotions": [
+      "frustration",
+      "longing"
+    ],
+    "life_situations": [
+      "paise chahiye",
+      "accha career chahiye",
+      "shaadi karwani hai",
+      "ghar banana hai",
+      "car kharidni hai"
+    ],
+    "example_hi": "जैसे आग को भरपूर ईंधन मिलता रहे तो भी वह कभी बुझती नहीं, वैसे हमारी इच्छाएँ भी कभी पूरी नहीं होतीं।",
+    "action_step_hi": "आज एक इच्छा को अपने आप पर न लादें और उसे पूरी होने का इंतज़ार करें।",
+    "example_en": "No matter how much I achieve, my desire for more keeps growing, like a fire that never burns out.",
+    "action_step_en": "Practice contentment with what you have today, instead of chasing more.",
+    "context_hi": "श्रीकृष्ण बता रहे हैं कि इच्छा ज्ञान का सबसे बड़ा दुश्मन है। आज के जीवन में, हमारी अनगिनत इच्छाएँ हमें अपने लक्ष्यों से विचलित करती हैं।"
+  },
+  "3.40": {
+    "id": "3.40",
+    "themes": [
+      "senses",
+      "mind",
+      "intellect",
+      "delusion"
+    ],
+    "emotions": [
+      "distraction",
+      "overwhelm"
+    ],
+    "life_situations": [
+      "phone se dikkat hai",
+      "social media addiction",
+      "food addiction",
+      "shopping addiction",
+      "disturb in sleep"
+    ],
+    "example_hi": "जैसे इंद्रियाँ और मन हमें किसी तरह की लत की तरह मोहित करते हैं, वैसे आज के जीवन में सोशल मीडिया हमारी ध्यान खींचता है।",
+    "action_step_hi": "आज कम से कम 30 मिनट के लिए फोन को दूर रखें और शांत से बैठें।",
+    "example_en": "My phone notifications constantly pull my attention, like senses clouding the mind.",
+    "action_step_en": "Set aside 30 minutes today without any digital distractions to reconnect with yourself.",
+    "context_hi": "यह श्लोक समझाता है कि कैसे हमारी इंद्रियाँ, मन और बुद्धि हमारे ज्ञान को ढक देती हैं। आज के जीवन में, हमारी लगातार डिस्ट्रैक्शन हमें अपने आंतरिक शांति से विचलित करती है।"
+  },
+  "3.41": {
+    "id": "3.41",
+    "themes": [
+      "self-control",
+      "discipline",
+      "conquering desire"
+    ],
+    "emotions": [
+      "determination",
+      "willpower"
+    ],
+    "life_situations": [
+      "bad habits ko chhodna hai",
+      "control emotions",
+      "focus on studies",
+      "stop procrastination",
+      "early morning waking"
+    ],
+    "example_hi": "जैसे आग पर काबू पाने के लिए पहले वायु को नियंत्रित करना पड़ता है, वैसे इच्छाओं पर काबू पाने के लिए पहले इंद्रियों पर काबू पाना जरूरी है।",
+    "action_step_hi": "आज किसी एक बुरी आदत को छोड़ने के लिए एक छोटा कदम उठाएं।",
+    "example_en": "To quit smoking, you must first control the urge to reach for a cigarette, then break the habit completely.",
+    "action_step_en": "Identify one unhealthy habit today and take one small step to overcome it.",
+    "context_hi": "श्रीकृष्ण अर्जुन को समझा रहे हैं कि पहले इंद्रियों पर काबू पाना है, फिर इच्छा को मारना है। आज के जीवन में, हमें अपनी नकारात्मक आदतों पर काबू पाने की जरूरत है।"
+  },
+  "3.42": {
+    "id": "3.42",
+    "themes": [
+      "hierarchy of consciousness",
+      "self-mastery",
+      "inner conquest"
+    ],
+    "emotions": [
+      "introspection",
+      "self-awareness"
+    ],
+    "life_situations": [
+      "self improvement",
+      "inner peace",
+      "spiritual growth",
+      "mind control",
+      "emotional balance"
+    ],
+    "example_hi": "जैसे शरीर को इंद्रियों से नियंत्रित करना होता है, वैसे इंद्रियों को मन से, मन को बुद्धि से और बुद्धि को आत्मा से नियंत्रित करना होता है।",
+    "action_step_hi": "आज किसी भी नकारात्मक विचार आने पर ध्यान दें और उसे बिना निकाले जाने दें।",
+    "example_en": "Just as the body controls the senses, the mind must control the body, and the spirit must control the mind.",
+    "action_step_en": "Practice observing your thoughts without judgment today, recognizing they are not your true self.",
+    "context_hi": "यह श्लोक बताता है कि हमारी चेतना कितनी सूक्ष्म स्तर पर जाती है। आज के जीवन में, हमें अपनी आंतरिक शक्तियों को समझने और उन पर काबू पाने की जरूरत है।"
+  },
+  "3.43": {
+    "id": "3.43",
+    "themes": [
+      "self-realization",
+      "conquering desire",
+      "inner strength"
+    ],
+    "emotions": [
+      "empowerment",
+      "clarity"
+    ],
+    "life_situations": [
+      "addiction ko chodna",
+      "bad habits ko control karna",
+      "emotional control",
+      "self discipline",
+      "spiritual awakening"
+    ],
+    "example_hi": "जैसे हमें अपनी बुद्धि को जानना होता है, वैसे हमें अपने आत्मा को जानना भी होता है, तभी हम इच्छा को मार सकते हैं।",
+    "action_step_hi": "आज किसी भी तरह की लत से पीछे हटने के लिए ध्यान लगाएं और अपने आंतरिक शक्ति को महसूस करें।",
+    "example_en": "To overcome addiction, you must understand it with your intellect, then conquer it with your spirit.",
+    "action_step_en": "Take one step today to break free from a limiting pattern by connecting with your deeper self.",
+    "context_hi": "श्रीकृष्ण अर्जुन को समझा रहे हैं कि अपने आत्मा से जुड़कर ही वे इच्छा जैसे�त्रु को मार सकते हैं। आज के जीवन में, हमें अपनी आंतरिक शक्ति से जुड़ना है।"
+  }
+}
