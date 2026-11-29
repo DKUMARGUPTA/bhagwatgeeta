@@ -98,7 +98,7 @@
       "related": [
         "2.31",
         "3.2",
-        "1.1"
+        "6.1"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -367,8 +367,8 @@
       "action_step_en": "Do one task you've been procrastinating on today.",
       "related": [
         "3.3",
-        "3.5",
-        "2.39"
+        "5.2",
+        "3.5"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -465,8 +465,8 @@
       "action_step_en": "Do one small task today, even if you don't feel attached to the outcome.",
       "related": [
         "3.6",
-        "2.47",
-        "3.7"
+        "18.3",
+        "2.47"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -525,30 +525,28 @@
       ],
       "hindi": "जो कर्मेन्द्रियों- (सम्पूर्ण इन्द्रियों-) को हठपूर्वक रोककर मनसे इन्द्रियोंके विषयोंका चिन्तन करता रहता है, वह मूढ़ बुद्धिवाला मनुष्य मिथ्याचारी (मिथ्या आचरण करनेवाला) कहा जाता है।",
       "english": "He who, restraining the organs of action, sits thinking of the sense-objects in his mind, he of deluded understanding is called a hypocrite.",
-      "context": "यह श्लोक अध्याय 3 (6) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "यह श्लोक उन लोगों की निंदा करता है जो इंद्रियों को रोककर भी मन में इच्छाओं को नहीं मारते। आज के जीवन में यह उन्हें समझाता है जो बिना काम किए बैठे रहने का दिखावा करते हैं।",
       "themes": [
         "karma",
-        "duty",
-        "discipline"
+        "detachment"
       ],
       "emotions": [
-        "confusion",
-        "inertia"
+        "delusion",
+        "hypocrisy"
       ],
       "life_situations": [
-        "kaam shuru karne me mann nahi lagta",
-        "sab kuch chhodna chahta hoon",
-        "seva aur zimmedari dono ka bolbaal hai",
-        "aalsi feel kar raha hoon"
+        "बिना काम करे बैठे रहना",
+        "बाहरी शांति और भीतरी उत्साह",
+        "ध्यान करते हुए भी इच्छाएं न रोकना"
       ],
-      "example_hi": "kaam shuru karne me mann nahi lagta — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "kaam shuru karne me mann nahi lagta — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "आप ध्यान कर रहे हैं पर मन में ऑफिस की बातें चल रही हैं।",
+      "action_step_hi": "बस बैठने के बजाय इंद्रियों को नियंत्रित करके कुछ निष्क्रिय करें।",
+      "example_en": "You're sitting in meditation but your mind is still at the office.",
+      "action_step_en": "Instead of just sitting, use your senses to do something detached.",
       "related": [
-        "3.7",
         "3.5",
-        "3.8"
+        "3.7",
+        "2.47"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -611,30 +609,28 @@
       ],
       "hindi": "हे अर्जुन! जो मनुष्य मनसे इन्द्रियोंपर नियन्त्रण करके आसक्तिरहित होकर (निष्काम भावसे) समस्त इन्द्रियोंके द्वारा कर्मयोगका आचरण करता है, वही श्रेष्ठ है।",
       "english": "But whoever, controlling the senses by the mind, O Arjuna, engages himself in Karma Yoga with the organs of action, without attachment, he excels.",
-      "context": "यह श्लोक अध्याय 3 (7) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "यह श्लोक अर्जुन को बताता है कि जो मन से इंद्रियों को नियंत्रित करके बिना लालच के काम करे वही श्रेष्ठ है। आज के जीवन में यह हमें एक-एक काम पूरा करने की शिक्षा देता है।",
       "themes": [
         "karma",
-        "duty",
-        "discipline"
+        "detachment"
       ],
       "emotions": [
-        "confusion",
-        "inertia"
+        "clarity",
+        "focus"
       ],
       "life_situations": [
-        "kaam shuru karne me mann nahi lagta",
-        "sab kuch chhodna chahta hoon",
-        "seva aur zimmedari dono ka bolbaal hai",
-        "aalsi feel kar raha hoon"
+        "काम से आपसी लाभ",
+        "बिना फर्जी रहे काम पूरा करना",
+        "मन को शांत करके काम करना"
       ],
-      "example_hi": "kaam shuru karne me mann nahi lagta — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "kaam shuru karne me mann nahi lagta — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "आप ऑफिस जाते हैं पर मन घर की बातों में लगा रहता है।",
+      "action_step_hi": "आज एक काम पूरा करें जिसमें आप पूरी तरह समर्पित हों।",
+      "example_en": "You're at work but your mind is still worrying about home.",
+      "action_step_en": "Choose one task today and give it your full attention without attachment.",
       "related": [
         "3.6",
-        "3.8",
-        "3.9"
+        "2.47",
+        "2.50"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -709,30 +705,28 @@
       ],
       "hindi": "तू शास्त्रविधिसे नियत किये हुए कर्तव्य-कर्म कर; क्योंकि कर्म न करनेकी अपेक्षा कर्म करना श्रेष्ठ है तथा कर्म न करनेसे तेरा शरीर-निर्वाह भी सिद्ध नहीं होगा।",
       "english": "Perform your bounden duty, for action is superior to inaction, and even the maintenance of the body would not be possible for you through inaction.",
-      "context": "यह श्लोक अध्याय 3 (8) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "यह श्लोक अर्जुन को युद्ध करने का आदेश देता है क्योंकि कर्म करना अकर्म करने से बेहतर है। आज के जीवन में यह हमें बिना काम किए बैठने के खिलाफ सचेत करता है।",
       "themes": [
-        "karma",
         "duty",
-        "discipline"
+        "action"
       ],
       "emotions": [
-        "confusion",
-        "inertia"
+        "procrastination",
+        "indecision"
       ],
       "life_situations": [
-        "kaam shuru karne me mann nahi lagta",
-        "sab kuch chhodna chahta hoon",
-        "seva aur zimmedari dono ka bolbaal hai",
-        "aalsi feel kar raha hoon"
+        "नौकरी नहीं करना चाहते",
+        "घर का काम टालना",
+        "अपना कर्तव्य न समझना"
       ],
-      "example_hi": "kaam shuru karne me mann nahi lagta — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "kaam shuru karne me mann nahi lagta — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "आप नौकरी छोड़ने पर विचार कर रहे हैं क्योंकि थक गए हैं।",
+      "action_step_hi": "आज का एक छोटा काम पूरा करें, चाहे थके हुए हों।",
+      "example_en": "You're thinking of quitting your job because you're tired.",
+      "action_step_en": "Do one small duty today, even if you feel exhausted.",
       "related": [
-        "3.7",
         "3.9",
-        "3.6"
+        "6.1",
+        "2.9"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -795,30 +789,28 @@
       ],
       "hindi": "यज्ञ (कर्तव्यपालन) के लिये किये जानेवाले कर्मोंसे अन्यत्र (अपने लिये किये जानेवाले) कर्मोंमें लगा हुआ यह मनुष्य-समुदाय कर्मोंसे बँधता है, इसलिये हे कुन्तीनन्दन ! तू आसक्ति-रहित होकर उस यज्ञके लिये ही कर्तव्य-कर्म कर।",
       "english": "The world is bound by actions other than those performed for the sake of sacrifice; do thou, therefore, O son of Kunti (Arjuna), perform actions for that sake alone, free from attachment.",
-      "context": "यह श्लोक अध्याय 3 (9) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "यह श्लोक अर्जुन को बताता है कि केवल यज्ञ (कर्तव्य) के लिए किया गया काम ही मुक्ति देता है। आज के जीवन में यह हमें लालच के बिना काम करने की शिक्षा देता है।",
       "themes": [
-        "karma",
-        "duty",
-        "discipline"
+        "detachment",
+        "duty"
       ],
       "emotions": [
-        "confusion",
-        "inertia"
+        "attachment",
+        "selfishness"
       ],
       "life_situations": [
-        "kaam shuru karne me mann nahi lagta",
-        "sab kuch chhodna chahta hoon",
-        "seva aur zimmedari dono ka bolbaal hai",
-        "aalsi feel kar raha hoon"
+        "काम के लिए इनाम चाहना",
+        "बिना फर्जी रहे काम करना",
+        "अपने हित के लिए काम करना"
       ],
-      "example_hi": "kaam shuru karne me mann nahi lagta — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "kaam shuru karne me mann nahi lagta — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "आप ऑफिस में अपने प्रमोशन के लिए काम कर रहे हैं।",
+      "action_step_hi": "आज किसी की मदद करें बिना किसी उम्मीद के।",
+      "example_en": "You're working at the office only for your promotion.",
+      "action_step_en": "Help someone today without expecting anything in return.",
       "related": [
         "3.8",
         "3.10",
-        "3.6"
+        "3.5"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -885,30 +877,28 @@
       ],
       "hindi": "।।3.10 -- 3.11।। प्रजापति ब्रह्माजीने सृष्टिके आदिकालमें कर्तव्य-कर्मोंके विधानसहित प्रजा-(मनुष्य आदि-) की रचना करके उनसे (प्रधानतया मनुष्योंसे) कहा कि तुमलोग इस कर्तव्यके द्वारा सबकी वृद्धि करो और वह कर्तव्य-कर्म-रूप यज्ञ तुमलोगोंको कर्तव्य-पालनकी आवश्यक सामग्री प्रदान करनेवाला हो। अपने कर्तव्य-कर्मके द्वारा तुमलोग देवताओंको उन्नत करो और वे देवतालोग अपने कर्तव्यके द्वारा तुमलोगोंको उन्नत करें। इस प्रकार एक-दूसरेको उन्नत करते हुए तुमलोग परम कल्याणको प्राप्त हो जाओगे।",
       "english": "The Creator, having in the beginning created mankind together with sacrifice, said, \"By this shall you propagate; let this be the milch cow of your desires—the cow that yields all the desired objects.\"",
-      "context": "यह श्लोक अध्याय 3 (10) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "यह श्लोक बताता है कि ब्रह्मा ने मनुष्यों को यज्ञ के लिए बनाया था ताकि वे एक-दूसरे को बढ़ाएं। आज के जीवन में यह हमें साझा करने और देने की शिक्षा देता है।",
       "themes": [
-        "karma",
         "duty",
-        "discipline"
+        "sacrifice"
       ],
       "emotions": [
-        "confusion",
-        "inertia"
+        "generosity",
+        "gratitude"
       ],
       "life_situations": [
-        "kaam shuru karne me mann nahi lagta",
-        "sab kuch chhodna chahta hoon",
-        "seva aur zimmedari dono ka bolbaal hai",
-        "aalsi feel kar raha hoon"
+        "अपने काम का फल नहीं देना",
+        "बिना देखे मांगना",
+        "दूसरों की सेवा न करना"
       ],
-      "example_hi": "kaam shuru karne me mann nahi lagta — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "kaam shuru karne me mann nahi lagta — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "आप अपनी सफलता को सिर्फ अपनी मेहनत का फल समझते हैं।",
+      "action_step_hi": "आज अपने किसी काम का श्रेय किसी और को दें।",
+      "example_en": "You see your success as only the result of your own hard work.",
+      "action_step_en": "Give credit for your success to someone else today.",
       "related": [
-        "3.9",
         "3.11",
-        "3.6"
+        "3.9",
+        "3.14"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -971,30 +961,28 @@
       ],
       "hindi": "।।3.10 -- 3.11।। प्रजापति ब्रह्माजीने सृष्टिके आदिकालमें कर्तव्य-कर्मोंके विधानसहित प्रजा-(मनुष्य आदि-) की रचना करके (उनसे, प्रधानतया मनुष्योंसे) कहा कि तुमलोग इस कर्तव्यके द्वारा सबकी वृद्धि करो और वह कर्तव्य-कर्म-रूप यज्ञ तुमलोगोंको कर्तव्य-पालनकी आवश्यक सामग्री प्रदान करनेवाला हो। अपने कर्तव्य-कर्मके द्वारा तुमलोग देवताओंको उन्नत करो और वे देवतालोग अपने कर्तव्यके द्वारा तुमलोगोंको उन्नत करें। इस प्रकार एक-दूसरेको उन्नत करते हुए तुमलोग परम कल्याणको प्राप्त हो जाओगे।",
       "english": "With this, nourish the gods, and may the gods nourish you; thus, nourishing each other, you shall attain the highest good.",
-      "context": "यह श्लोक अध्याय 3 (11) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "यह श्लोक बताता है कि देवता और मनुष्य एक-दूसरे को बढ़ाते हैं। आज के जीवन में यह हमें दूसरों की मदद करने और उनकी मदद को स्वीकार करने की शिक्षा देता है।",
       "themes": [
-        "karma",
-        "duty",
-        "discipline"
+        "sacrifice",
+        "mutual support"
       ],
       "emotions": [
-        "confusion",
-        "inertia"
+        "gratitude",
+        "community"
       ],
       "life_situations": [
-        "kaam shuru karne me mann nahi lagta",
-        "sab kuch chhodna chahta hoon",
-        "seva aur zimmedari dono ka bolbaal hai",
-        "aalsi feel kar raha hoon"
+        "बिना लौटाए लेना",
+        "अकेले जीना",
+        "दूसरों की मदद न करना"
       ],
-      "example_hi": "kaam shuru karne me mann nahi lagta — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "kaam shuru karne me mann nahi lagta — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "आप अपने माता-पिता की सेवा करते हैं पर उनकी बातों का ध्यान नहीं देते।",
+      "action_step_hi": "आज किसी की मदद करें और उनके आभार को स्वीकार करें।",
+      "example_en": "You help your parents but don't really listen to their concerns.",
+      "action_step_en": "Help someone today and genuinely appreciate their gratitude.",
       "related": [
         "3.10",
         "3.12",
-        "3.6"
+        "3.14"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1073,30 +1061,28 @@
       ],
       "hindi": "यज्ञसे भावित (पुष्ट) हुए देवता भी तुमलोगोंको (बिना माँगे ही) कर्तव्य-पालनकी आवश्यक सामग्री देते रहेंगे। इस प्रकार उन देवताओंसे प्राप्त हुई सामग्रीको दूसरोंकी सेवामें लगाये बिना जो मनुष्य स्वयं ही उसका उपभोग करता है, वह चोर ही है।",
       "english": "The gods, nourished by the sacrifice, will give you the desired objects. So, he who enjoys the objects given by the gods without offering anything in return is indeed a thief.",
-      "context": "यह श्लोक अध्याय 3 (12) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "यह श्लोक बताता है कि जो भगवान से प्राप्त सुख का उपभोग बिना दूसरों को दिए करता है वह चोर है। आज के जीवन में यह हमें उपहारों का आभार जताने की शिक्षा देता है।",
       "themes": [
-        "karma",
-        "duty",
-        "discipline"
+        "generosity",
+        "gratitude"
       ],
       "emotions": [
-        "confusion",
-        "inertia"
+        "greed",
+        "selfishness"
       ],
       "life_situations": [
-        "kaam shuru karne me mann nahi lagta",
-        "sab kuch chhodna chahta hoon",
-        "seva aur zimmedari dono ka bolbaal hai",
-        "aalsi feel kar raha hoon"
+        "बिना देखे लेना",
+        "दूसरों की मदद करना",
+        "भगवान का कृतज्ञता से धन्यवाद करना"
       ],
-      "example_hi": "kaam shuru karne me mann nahi lagta — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "kaam shuru karne me mann nahi lagta — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "आप अपनी सफलता को अपनी ही क्षमता का फल समझते हैं।",
+      "action_step_hi": "आज किसी की मदद करें और उनके धन्यवाद को स्वीकार करें।",
+      "example_en": "You see your success as only due to your own abilities.",
+      "action_step_en": "Do one selfless act today and accept thanks gracefully.",
       "related": [
         "3.11",
-        "3.6",
-        "3.7"
+        "3.13",
+        "17.20"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1276,7 +1262,7 @@
       "related": [
         "3.13",
         "3.15",
-        "1.9"
+        "3.10"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1749,8 +1735,8 @@
       "action_step_en": "Perform one task today with complete detachment from the outcome.",
       "related": [
         "3.18",
-        "3.20",
-        "3.28"
+        "17.25",
+        "18.2"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1832,7 +1818,7 @@
       "related": [
         "3.21",
         "1.7",
-        "1.14"
+        "10.24"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1926,7 +1912,7 @@
       "related": [
         "3.20",
         "1.7",
-        "2.30"
+        "2.47"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2022,9 +2008,9 @@
       "example_en": "A CEO who has achieved all their goals still works daily to guide their company.",
       "action_step_en": "Perform one duty today without expecting anything in return.",
       "related": [
+        "18.9",
         "2.18",
-        "2.21",
-        "2.31"
+        "2.21"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2460,9 +2446,9 @@
       "example_en": "An artist who believes they create alone, ignoring all the tools and teachers who helped them.",
       "action_step_en": "Acknowledge the help you received in completing one task today.",
       "related": [
-        "3.26",
-        "3.28",
-        "16.1"
+        "16.10",
+        "16.14",
+        "16.17"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2701,8 +2687,8 @@
       "action_step_en": "Perform your duty with full focus, surrendering the outcome to a higher power.",
       "related": [
         "3.29",
-        "3.5",
-        "4.13"
+        "12.11",
+        "17.15"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2789,8 +2775,8 @@
       "action_step_en": "Continue your practice with faith, trusting that results will come in time.",
       "related": [
         "3.32",
-        "17.1",
-        "17.2"
+        "17.17",
+        "17.21"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2882,7 +2868,7 @@
       "related": [
         "3.31",
         "3.33",
-        "4.39"
+        "9.3"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3341,7 +3327,7 @@
       "related": [
         "3.36",
         "2.62",
-        "3.38"
+        "5.23"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3438,8 +3424,8 @@
       "action_step_en": "Today, when anger arises, simply observe it without reacting immediately.",
       "related": [
         "3.39",
-        "1.33",
-        "2.42"
+        "9.12",
+        "1.33"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3605,8 +3591,8 @@
       "action_step_en": "Set aside 30 minutes today without any digital distractions to reconnect with yourself.",
       "related": [
         "2.67",
-        "6.35",
-        "2.14"
+        "13.6",
+        "15.7"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3795,7 +3781,8 @@
       "action_step_en": "Practice observing your thoughts without judgment today, recognizing they are not your true self.",
       "related": [
         "3.41",
-        "3.43"
+        "3.43",
+        "5.25"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3882,7 +3869,7 @@
       "related": [
         "3.42",
         "4.41",
-        "2.53"
+        "5.16"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     }

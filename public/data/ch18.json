@@ -60,30 +60,29 @@
       ],
       "hindi": "अर्जुन बोले -- हे महाबाहो ! हे हृषीकेश ! हे केशिनिषूदन ! मैं संन्यास और त्यागका तत्त्व अलग-अलग जानना चाहता हूँ।",
       "english": "Arjuna said, \"O mighty-armed Hrishikesa, I desire to know the essence or truth of renunciation and abandonment severally, O slayer of Kesi.\"",
-      "context": "यह श्लोक अध्याय 18 (1) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "अर्जुन श्रीकृष्ण से संन्यास और त्याग का वास्तविक अर्थ पूछ रहे हैं। वह चाहते हैं कि वे इन दोनों के बीच का अंतर समझाएं।",
       "themes": [
-        "duty",
-        "surrender",
-        "freedom"
+        "renunciation",
+        "wisdom",
+        "self-knowledge"
       ],
       "emotions": [
-        "confusion",
-        "weariness"
+        "curiosity",
+        "confusion"
       ],
       "life_situations": [
-        "sab kuch chhod du kya",
-        "svabhav se kaun sa kaam",
-        "surrender ka matlab kya",
-        "mukti kaise milegi"
+        "संन्यास और त्याग का अर्थ नहीं आ रहा",
+        "जीवन का उद्देश्य नहीं पता",
+        "कर्म और त्याग का भ्रम"
       ],
-      "example_hi": "sab kuch chhod du kya — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "sab kuch chhod du kya — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "कोई संन्यास करने की सोचता है पर नहीं समझता कि इसका क्या मतलब है।",
+      "action_step_hi": "आज अपने जीवन के किसी एक क्षेत्र में त्याग करने का फैसला करें।",
+      "example_en": "Desiring to renounce worldly life but not understanding what true renunciation means.",
+      "action_step_en": "Today, identify one attachment you can begin to let go of.",
       "related": [
+        "13.12",
         "18.2",
-        "18.3",
-        "18.4"
+        "4.16"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -150,30 +149,29 @@
       ],
       "hindi": "Hindi Translation By Swami Ramsukhdas",
       "english": "The Blessed Lord said, \"The sages understand sannyasa to be the renunciation of action with desire; the wise declare the abandonment of the fruits of all actions to be tyaga.\"",
-      "context": "यह श्लोक अध्याय 18 (2) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि संन्यास का सही मतलब कर्म करने से नहीं, बल्कि फल के लिए करने से त्याग करना है। ज्ञानी लोग ऐसा कहते हैं।",
       "themes": [
-        "duty",
-        "surrender",
-        "freedom"
+        "renunciation",
+        "detachment",
+        "selfless action"
       ],
       "emotions": [
-        "confusion",
-        "weariness"
+        "attachment",
+        "desire"
       ],
       "life_situations": [
-        "sab kuch chhod du kya",
-        "svabhav se kaun sa kaam",
-        "surrender ka matlab kya",
-        "mukti kaise milegi"
+        "कर्म से जुड़े हुए हैं",
+        "फल की चिंता रहती है",
+        "संन्यास का भ्रम"
       ],
-      "example_hi": "sab kuch chhod du kya — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "sab kuch chhod du kya — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "कोई काम करता है पर उसका फल चाहता है, यह संन्यास नहीं है।",
+      "action_step_hi": "आज की किसी एक बात को फल के बिना करें।",
+      "example_en": "Renouncing actions but still desiring their fruits.",
+      "action_step_en": "Perform one action today without any expectation of reward.",
       "related": [
+        "17.25",
         "18.1",
-        "18.3",
-        "18.4"
+        "18.3"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -252,30 +250,31 @@
       ],
       "hindi": "श्रीभगवान् बोले -- कई विद्वान् काम्य-कर्मोंके त्यागको संन्यास कहते हैं और कई विद्वान् सम्पूर्ण कर्मोंके फलके त्यागको त्याग कहते हैं। कई विद्वान् कहते हैं कि कर्मोंको दोषकी तरह छोड़ देना चाहिये और कई विद्वान् कहते हैं कि यज्ञ, दान और तप-रूप कर्मोंका त्याग नहीं करना चाहिये।",
       "english": "Some philosophers declare that actions should be abandoned as evil; while others declare that acts of sacrifice, gift, and austerity should not be relinquished.",
-      "context": "यह श्लोक अध्याय 18 (3) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "अर्जुन को विभिन्न त्याग की परिभाषाओं से भ्रम है। यह श्लोक आज के जीवन में भी उसी तरह के भ्रम को दर्शाता है जब हमें बार-बार अलग-अलग राय मिलती है।",
       "themes": [
         "duty",
-        "surrender",
-        "freedom"
+        "detachment",
+        "karma"
       ],
       "emotions": [
         "confusion",
-        "weariness"
+        "doubt"
       ],
       "life_situations": [
-        "sab kuch chhod du kya",
-        "svabhav se kaun sa kaam",
-        "surrender ka matlab kya",
-        "mukti kaise milegi"
+        "multiple opinions confuse me",
+        "what is right action",
+        "different people say different things",
+        "how to know which path to follow",
+        "too much advice from everyone"
       ],
-      "example_hi": "sab kuch chhod du kya — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "sab kuch chhod du kya — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "किसी नौकरी में आपके बॉस और मित्र दोनों अलग-अलग सलाह देते हैं।",
+      "action_step_hi": "आज एक निर्णय लेने के लिए अपनी आंतरिक आवाज़ को सुनें।",
+      "example_en": "Your boss and friend give conflicting advice about a career decision.",
+      "action_step_en": "Today, take one small action based on your own values, not external opinions.",
       "related": [
-        "18.2",
-        "18.4",
-        "18.1"
+        "3.5",
+        "6.1",
+        "2.47"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -334,30 +333,30 @@
       ],
       "hindi": "हे भरतवंशियोंमें श्रेष्ठ अर्जुन ! तू संन्यास और त्याग -- इन दोनोंमेंसे पहले त्यागके विषयमें मेरा निश्चय सुन; क्योंकि हे पुरुषश्रेष्ठ ! त्याग तीन प्रकारका कहा गया है।",
       "english": "Hear from Me the conclusion or the final truth about this abandonment, O best of the Bharatas; abandonment, indeed, O best of men, has been declared to be of three kinds.",
-      "context": "यह श्लोक अध्याय 18 (4) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "कृष्ण अर्जुन को बताते हैं कि त्याग के तीन प्रकार हैं। यह आज के जीवन में भी है जब हमें अपने विकल्पों को समझने की जरूरत होती है।",
       "themes": [
-        "duty",
-        "surrender",
-        "freedom"
+        "clarity",
+        "wisdom"
       ],
       "emotions": [
-        "confusion",
-        "weariness"
+        "curiosity",
+        "seeking"
       ],
       "life_situations": [
-        "sab kuch chhod du kya",
-        "svabhav se kaun sa kaam",
-        "surrender ka matlab kya",
-        "mukti kaise milegi"
+        "too many choices in life",
+        "which path to choose",
+        "feeling lost",
+        "need clear guidance",
+        "confused between options"
       ],
-      "example_hi": "sab kuch chhod du kya — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "sab kuch chhod du kya — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "आपके पास कई करियर विकल्प हैं और आप अनिश्चित हैं कि कौन सा सही है।",
+      "action_step_hi": "आज अपने सबसे विश्वसनीय संसाधन से सलाँग मांगें।",
+      "example_en": "You have multiple career options and feel uncertain about which to choose.",
+      "action_step_en": "Today, seek clarity from one trusted source about a decision you're facing.",
       "related": [
-        "18.3",
-        "18.5",
-        "18.1"
+        "7.10",
+        "14.11",
+        "4.16"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -432,30 +431,29 @@
       ],
       "hindi": "यज्ञ, दान और तपरूप कर्मोंका त्याग नहीं करना चाहिये, प्रत्युत उनको तो करना ही चाहिये क्योंकि यज्ञ, दान और तप -- ये तीनों ही कर्म मनीषियोंको पवित्र करनेवाले हैं।",
       "english": "Acts of sacrifice, gift, and austerity should not be abandoned, but should be performed; for sacrifice, gift, and austerity are the purifiers of the wise.",
-      "context": "यह श्लोक अध्याय 18 (5) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "कृष्ण कहते हैं कि यज्ञ, दान और तप जैसे कर्म मनीषियों को पवित्र करते हैं। आज के जीवन में भी ऐसे कर्म हमें आंतरिक शुद्धि देते हैं।",
       "themes": [
-        "duty",
-        "surrender",
-        "freedom"
+        "purification",
+        "selfless action"
       ],
       "emotions": [
-        "confusion",
-        "weariness"
+        "inspiration",
+        "devotion"
       ],
       "life_situations": [
-        "sab kuch chhod du kya",
-        "svabhav se kaun sa kaam",
-        "surrender ka matlab kya",
-        "mukti kaise milegi"
+        "want to purify mind",
+        "how to do good karma",
+        "what actions are meaningful",
+        "feeling stuck in negativity"
       ],
-      "example_hi": "sab kuch chhod du kya — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "sab kuch chhod du kya — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "आप अपने जीवन में कुछ अच्छा करना चाहते हैं लेकिन नहीं जानते कि क्या करें।",
+      "action_step_hi": "आज किसी की मदद करें बिना किसी इच्छा के कि उन्हें कुछ मिले।",
+      "example_en": "You want to do something good but don't know where to start.",
+      "action_step_en": "Today, perform one selfless act without expecting anything in return.",
       "related": [
         "18.4",
         "18.6",
-        "18.1"
+        "3.19"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -526,30 +524,29 @@
       ],
       "hindi": "हे पार्थ ! (पूर्वोक्त यज्ञ, दान और तप -- ) इन कर्मोंको तथा दूसरे भी कर्मोंको आसक्ति और फलोंका त्याग करके करना चाहिये -- यह मेरा निश्चित किया हुआ उत्तम मत है।",
       "english": "But even these actions should be performed, leaving aside attachment and the desire for rewards, O Arjuna; this is my certain and most assured conviction.",
-      "context": "यह श्लोक अध्याय 18 (6) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "कृष्ण कहते हैं कि कर्म को फल के बारे में चिंता किए बिना करना चाहिए। आज के जीवन में भी यह समझ हमें दबाव से राहत देती है।",
       "themes": [
-        "duty",
-        "surrender",
-        "freedom"
+        "detachment",
+        "duty"
       ],
       "emotions": [
-        "confusion",
-        "weariness"
+        "anxiety",
+        "pressure"
       ],
       "life_situations": [
-        "sab kuch chhod du kya",
-        "svabhav se kaun sa kaam",
-        "surrender ka matlab kya",
-        "mukti kaise milegi"
+        "work pressure too much",
+        "doing work for results",
+        "fear of failure",
+        "stress about outcomes"
       ],
-      "example_hi": "sab kuch chhod du kya — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "sab kuch chhod du kya — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "आप किसी परीक्षा की तैयारी कर रहे हैं और नतीजे के बारे में चिंतित हैं।",
+      "action_step_hi": "आज कोई काम फल की चिंता किए बिना करें।",
+      "example_en": "You're preparing for an exam and worried about the results.",
+      "action_step_en": "Today, do your best on one task without worrying about the outcome.",
       "related": [
-        "18.5",
-        "18.7",
-        "18.1"
+        "3.30",
+        "17.15",
+        "2.47"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -608,30 +605,29 @@
       ],
       "hindi": "नियत कर्मका तो त्याग करना उचित नहीं है। उसका मोहपूर्वक त्याग करना तामस कहा गया है।",
       "english": "Verily, the renunciation of obligatory action is not proper; the abandonment of the same out of delusion is declared to be Tamasic.",
-      "context": "यह श्लोक अध्याय 18 (7) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "कृष्ण कहते हैं कि अपनी जिम्मेदारियों से भागना तामसिक है। आज के जीवन में भी ऐसा बचाव असली समस्या को हल नहीं करता।",
       "themes": [
-        "duty",
-        "surrender",
-        "freedom"
+        "delusion",
+        "ignorance"
       ],
       "emotions": [
-        "confusion",
-        "weariness"
+        "fear",
+        "avoidance"
       ],
       "life_situations": [
-        "sab kuch chhod du kya",
-        "svabhav se kaun sa kaam",
-        "surrender ka matlab kya",
-        "mukti kaise milegi"
+        "running from responsibilities",
+        "avoiding duties",
+        "fear of hard work",
+        "procrastination"
       ],
-      "example_hi": "sab kuch chhod du kya — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "sab kuch chhod du kya — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "आप एक महत्वपूर्ण काम से बचने के लिए कोई बहाना ढूंढ रहे हैं।",
+      "action_step_hi": "आज उस काम को करें जिससे आप बच रहे हैं।",
+      "example_en": "You're finding excuses to avoid an important responsibility.",
+      "action_step_en": "Today, face one task you've been avoiding due to fear or laziness.",
       "related": [
-        "18.6",
-        "18.8",
-        "18.1"
+        "7.15",
+        "5.15",
+        "18.6"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -718,30 +714,29 @@
       ],
       "hindi": "जो कुछ कर्म है, वह दुःखरूप ही है -- ऐसा समझकर कोई शारीरिक क्लेशके भयसे उसका त्याग कर दे, तो वह राजस त्याग करके भी त्यागके फलको नहीं पाता।",
       "english": "He who abandons action out of fear of bodily trouble (because it is painful), does not obtain the merit of renunciation by performing such Rajasic renunciation.",
-      "context": "यह श्लोक अध्याय 18 (8) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "कृष्ण कहते हैं कि किसी काम से भागना डर के कारण उसका फल नहीं देता। आज के जीवन में भी ऐसी राजसिक त्याग से कोई लाभ नहीं होता।",
       "themes": [
-        "duty",
-        "surrender",
-        "freedom"
+        "fear",
+        "weakness"
       ],
       "emotions": [
-        "confusion",
-        "weariness"
+        "cowardice",
+        "discomfort"
       ],
       "life_situations": [
-        "sab kuch chhod du kya",
-        "svabhav se kaun sa kaam",
-        "surrender ka matlab kya",
-        "mukti kaise milegi"
+        "giving up due to difficulty",
+        "avoiding challenges",
+        "escaping from problems",
+        "physical discomfort"
       ],
-      "example_hi": "sab kuch chhod du kya — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "sab kuch chhod du kya — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "किसी व्यायाम रूटीन से आप बोरियत के कारण छुट्टी ले रहे हैं।",
+      "action_step_hi": "आज उस काम को करें जिससे आप आरामदायक महसूस नहीं करते।",
+      "example_en": "You're skipping a workout routine because it's uncomfortable.",
+      "action_step_en": "Today, do one thing that challenges you physically or mentally.",
       "related": [
         "18.7",
         "18.9",
-        "18.1"
+        "1.28"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -820,30 +815,29 @@
       ],
       "hindi": "हे अर्जुन ! 'केवल कर्तव्यमात्र करना है' -- ऐसा समझकर जो नियत कर्म आसक्ति और फलका त्याग करके किया जाता है, वही सात्त्विक त्याग माना गया है।",
       "english": "Whatever obligatory action is done, O Arjuna, merely because it ought to be done, abandoning attachment and also the desire for reward, that renunciation is regarded as sattvic (pure).",
-      "context": "यह श्लोक अध्याय 18 (9) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "कृष्ण कहते हैं कि अपनी जिम्मेदारी को फल की चिंता किए बिना निभाना सात्विक है। आज के जीवन में भी यह समझ हमें शांति देती है।",
       "themes": [
         "duty",
-        "surrender",
-        "freedom"
+        "selflessness"
       ],
       "emotions": [
-        "confusion",
-        "weariness"
+        "determination",
+        "clarity"
       ],
       "life_situations": [
-        "sab kuch chhod du kya",
-        "svabhav se kaun sa kaam",
-        "surrender ka matlab kya",
-        "mukti kaise milegi"
+        "doing work without expectations",
+        "focusing on duty",
+        "letting go of results",
+        "finding purpose in action"
       ],
-      "example_hi": "sab kuch chhod du kya — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "sab kuch chhod du kya — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "आप किसी प्रोजेक्ट में अपनी मेहनत कर रहे हैं बिना प्रोमोशन की चिंता किए।",
+      "action_step_hi": "आज कोई काम फल की चिंता किए बिना पूरा करें।",
+      "example_en": "You're working on a project without worrying about promotion or recognition.",
+      "action_step_en": "Today, perform one action purely for its own sake, not for reward.",
       "related": [
-        "18.8",
-        "18.10",
-        "18.1"
+        "3.22",
+        "8.7",
+        "16.24"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -906,30 +900,29 @@
       ],
       "hindi": "जो अकुशल कर्मसे द्वेष नहीं करता और कुशल कर्ममें आसक्त नहीं होता, वह त्यागी, बुद्धिमान्, सन्देहरहित और अपने स्वरूपमें स्थित है।",
       "english": "The man of renunciation, pervaded by purity, intelligent, and with his doubts cut asunder, does not hate an unpleasant task nor is he attached to a pleasant one.",
-      "context": "यह श्लोक अध्याय 18 (10) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "कृष्ण कहते हैं कि स्वयं को संतुलित रखने वाला व्यक्ति न तो अच्छे काम से लगा रहता है और न ही बुरे से घृणा करता है। आज के जीवन में भी यह संतुलन हमें आंतरिक शांति देता है।",
       "themes": [
-        "duty",
-        "surrender",
-        "freedom"
+        "equanimity",
+        "wisdom"
       ],
       "emotions": [
-        "confusion",
-        "weariness"
+        "peace",
+        "balance"
       ],
       "life_situations": [
-        "sab kuch chhod du kya",
-        "svabhav se kaun sa kaam",
-        "surrender ka matlab kya",
-        "mukti kaise milegi"
+        "emotional ups and downs",
+        "liking and disliking",
+        "reacting to situations",
+        "finding inner peace"
       ],
-      "example_hi": "sab kuch chhod du kya — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "sab kuch chhod du kya — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "आप अपने काम में अच्छे और बुरे दोनों प्रकार के काम मिलते हैं और उनसे भावुक हो जाते हैं।",
+      "action_step_hi": "आज एक ऐसे काम को बिना भावना के करें जिसे आप पसंद नहीं करते।",
+      "example_en": "You receive both pleasant and unpleasant tasks at work and react emotionally to both.",
+      "action_step_en": "Today, perform one task you dislike with equanimity, without emotional reaction.",
       "related": [
-        "18.9",
-        "18.11",
-        "18.1"
+        "2.38",
+        "6.32",
+        "7.19"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1025,9 +1018,9 @@
       "example_en": "sab kuch chhod du kya — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
       "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
       "related": [
-        "18.10",
         "18.12",
-        "18.1"
+        "18.13",
+        "18.14"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1117,7 +1110,7 @@
       "related": [
         "18.11",
         "18.13",
-        "18.1"
+        "18.14"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1203,7 +1196,7 @@
       "related": [
         "18.12",
         "18.14",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1293,7 +1286,7 @@
       "related": [
         "18.13",
         "18.15",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1383,7 +1376,7 @@
       "related": [
         "18.14",
         "18.16",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1473,7 +1466,7 @@
       "related": [
         "18.15",
         "18.17",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1571,7 +1564,7 @@
       "related": [
         "18.16",
         "18.18",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1653,7 +1646,7 @@
       "related": [
         "18.17",
         "18.19",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1747,7 +1740,7 @@
       "related": [
         "18.18",
         "18.20",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1833,7 +1826,7 @@
       "related": [
         "18.19",
         "18.21",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1923,7 +1916,7 @@
       "related": [
         "18.20",
         "18.22",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2013,7 +2006,7 @@
       "related": [
         "18.21",
         "18.23",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2091,7 +2084,7 @@
       "related": [
         "18.22",
         "18.24",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2177,7 +2170,7 @@
       "related": [
         "18.23",
         "18.25",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2267,7 +2260,7 @@
       "related": [
         "18.24",
         "18.26",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2345,7 +2338,7 @@
       "related": [
         "18.25",
         "18.27",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2423,7 +2416,7 @@
       "related": [
         "18.26",
         "18.28",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2509,7 +2502,7 @@
       "related": [
         "18.27",
         "18.29",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2591,7 +2584,7 @@
       "related": [
         "18.28",
         "18.30",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2697,7 +2690,7 @@
       "related": [
         "18.29",
         "18.31",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2795,7 +2788,7 @@
       "related": [
         "18.30",
         "18.32",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2885,7 +2878,7 @@
       "related": [
         "18.31",
         "18.33",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2975,7 +2968,7 @@
       "related": [
         "18.32",
         "18.34",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3061,7 +3054,7 @@
       "related": [
         "18.33",
         "18.35",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3159,7 +3152,7 @@
       "related": [
         "18.34",
         "18.36",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3293,7 +3286,7 @@
       "related": [
         "18.35",
         "18.37",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3387,7 +3380,7 @@
       "related": [
         "18.36",
         "18.38",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3477,7 +3470,7 @@
       "related": [
         "18.37",
         "18.39",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3575,7 +3568,7 @@
       "related": [
         "18.38",
         "18.40",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3681,7 +3674,7 @@
       "related": [
         "18.39",
         "18.41",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3755,7 +3748,7 @@
       "related": [
         "18.40",
         "18.42",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3849,7 +3842,7 @@
       "related": [
         "18.41",
         "18.43",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3943,7 +3936,7 @@
       "related": [
         "18.42",
         "18.44",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -4029,7 +4022,7 @@
       "related": [
         "18.43",
         "18.45",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -4119,7 +4112,7 @@
       "related": [
         "18.44",
         "18.46",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -4209,7 +4202,7 @@
       "related": [
         "18.45",
         "18.47",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -4287,7 +4280,7 @@
       "related": [
         "18.46",
         "18.48",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -4377,7 +4370,7 @@
       "related": [
         "18.47",
         "18.49",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -4447,7 +4440,7 @@
       "related": [
         "18.48",
         "18.50",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -4545,7 +4538,7 @@
       "related": [
         "18.49",
         "18.51",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -4631,7 +4624,7 @@
       "related": [
         "18.50",
         "18.52",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -4709,7 +4702,7 @@
       "related": [
         "18.51",
         "18.53",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -4791,7 +4784,7 @@
       "related": [
         "18.52",
         "18.54",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -4877,7 +4870,7 @@
       "related": [
         "18.53",
         "18.55",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -4963,7 +4956,7 @@
       "related": [
         "18.54",
         "18.56",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -5045,7 +5038,7 @@
       "related": [
         "18.55",
         "18.57",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -5123,7 +5116,7 @@
       "related": [
         "18.56",
         "18.58",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -5205,7 +5198,7 @@
       "related": [
         "18.57",
         "18.59",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -5291,7 +5284,7 @@
       "related": [
         "18.58",
         "18.60",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -5385,7 +5378,7 @@
       "related": [
         "18.59",
         "18.61",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -5459,7 +5452,7 @@
       "related": [
         "18.60",
         "18.62",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -5541,7 +5534,7 @@
       "related": [
         "18.61",
         "18.63",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -5635,7 +5628,7 @@
       "related": [
         "18.62",
         "18.64",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -5729,7 +5722,7 @@
       "related": [
         "18.63",
         "18.65",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -5826,8 +5819,8 @@
       "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
       "related": [
         "18.64",
-        "18.1",
-        "18.2"
+        "18.11",
+        "18.12"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -6039,8 +6032,8 @@
       "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
       "related": [
         "18.68",
-        "18.1",
-        "18.2"
+        "18.11",
+        "18.12"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -6134,7 +6127,7 @@
       "related": [
         "18.67",
         "18.69",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -6232,7 +6225,7 @@
       "related": [
         "18.68",
         "18.70",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -6330,7 +6323,7 @@
       "related": [
         "18.69",
         "18.71",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -6424,7 +6417,7 @@
       "related": [
         "18.70",
         "18.72",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -6510,7 +6503,7 @@
       "related": [
         "18.71",
         "18.73",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -6604,7 +6597,7 @@
       "related": [
         "18.72",
         "18.74",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -6690,7 +6683,7 @@
       "related": [
         "18.73",
         "18.75",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -6776,7 +6769,7 @@
       "related": [
         "18.74",
         "18.76",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -6854,7 +6847,7 @@
       "related": [
         "18.75",
         "18.77",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -6948,7 +6941,7 @@
       "related": [
         "18.76",
         "18.78",
-        "18.1"
+        "18.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -7037,8 +7030,8 @@
       "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
       "related": [
         "18.77",
-        "18.1",
-        "18.2"
+        "18.11",
+        "18.12"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     }

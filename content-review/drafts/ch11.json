@@ -1,1 +1,1187 @@
-{}
+{
+  "11.1": {
+    "id": "11.1",
+    "themes": [
+      "knowledge",
+      "delusion"
+    ],
+    "emotions": [
+      "clarity",
+      "gratitude"
+    ],
+    "life_situations": [
+      "duniya mein kho gaya hun",
+      "confusion hai",
+      "sach khoj raha hun",
+      "dhyan nahi lag raha"
+    ],
+    "example_hi": "जब कोई बात समझ आ जाती है तो दिल खुश हो जाता है।",
+    "action_step_hi": "आज एक गलतफहमी को समझने का प्रयास करें।",
+    "example_en": "When something finally makes sense, there's a sense of relief.",
+    "action_step_en": "Today, try to understand one misunderstanding in your life.",
+    "context_hi": "अर्जुन कहते हैं कि कृष्ण के गोपनीय ज्ञान से उनका मोह नष्ट हो गया है। यह श्लोक बताता है कि सही ज्ञान से कितनी भ्रम की बातें दूर हो जाती हैं।"
+  },
+  "11.2": {
+    "id": "11.2",
+    "themes": [
+      "divinity",
+      "eternity"
+    ],
+    "emotions": [
+      "awe",
+      "reverence"
+    ],
+    "life_situations": [
+      "sab kuch badal raha hai",
+      "darr lag raha hai",
+      "future ka tension hai",
+      "change ka dar hai"
+    ],
+    "example_hi": "जब जीवन में बड़े बदलाव आते हैं तो डर लगता है।",
+    "action_step_hi": "आज एक पल के लिए भी बदलाव को भगवान की लीला समझें।",
+    "example_en": "When big changes happen in life, it feels scary.",
+    "action_step_en": "Today, see one change in your life as part of the divine play.",
+    "context_hi": "अर्जुन कहते हैं कि उन्हें जीवन-चक्र की उत्पत्ति और विनाश से अवगत है। यह श्लोक हमें याद दिलाता है कि सब कुछ एक बड़े योजना का हिस्सा है।"
+  },
+  "11.3": {
+    "id": "11.3",
+    "themes": [
+      "devotion",
+      "vision"
+    ],
+    "emotions": [
+      "longing",
+      "curiosity"
+    ],
+    "life_situations": [
+      "bhagwan ko dekhna chahta hun",
+      "truth khoj raha hun",
+      "dhyan mein nahi aa raha",
+      "spiritual quest hai"
+    ],
+    "example_hi": "बचपन में अक्सर किसी चीज़ को देखने की बहुत इच्छा होती है।",
+    "action_step_hi": "आज ध्यान में भगवान का एक रूप सोचें।",
+    "example_en": "In childhood, we often desperately want to see something.",
+    "action_step_en": "Today, visualize one form of God during your meditation.",
+    "context_hi": "अर्जुन कृष्ण से उनके विश्वरूप को देखने की इच्छा व्यक्त करते हैं। यह श्लोक हमें बताता है कि जब तक हम भक्ति से पूछेंगे, तब तक सत्य दिखाई देगा।"
+  },
+  "11.4": {
+    "id": "11.4",
+    "themes": [
+      "faith",
+      "divine vision"
+    ],
+    "emotions": [
+      "doubt",
+      "yearning"
+    ],
+    "life_situations": [
+      "impossible lag raha hai",
+      "yaqeen nahi hai",
+      "darr hai",
+      "sach dekhna mushkil hai"
+    ],
+    "example_hi": "कभी-कभी ऐसी बातें होती हैं जो समझ में नहीं आतीं।",
+    "action_step_hi": "आज एक बात पर भरोसा करें जो दिखने में मुश्किल है।",
+    "example_en": "Sometimes things happen that we can't understand.",
+    "action_step_en": "Today, trust in something that seems impossible to see.",
+    "context_hi": "अर्जुन कृष्ण से उनके दिव्य रूप को दिखाने की गुहार करते हैं। यह श्लोक हमें याद दिलाता है कि जब हम ईमानदारी से पूछेंगे, तो अदृश्य सत्य भी दिखाई देगा।"
+  },
+  "11.5": {
+    "id": "11.5",
+    "themes": [
+      "divine diversity",
+      "cosmic vision"
+    ],
+    "emotions": [
+      "awe",
+      "wonder"
+    ],
+    "life_situations": [
+      "duniya kitni sundar hai",
+      "nature dekhte hi acha lagta hai",
+      "bahut saari cheezein dekhi",
+      "diversity dekhte hi wonder hota hai"
+    ],
+    "example_hi": "जब आप पहली बार पहाड़ों को देखते हैं तो आप चौंक जाते हैं।",
+    "action_step_hi": "आज प्रकृति के किसी एक रूप में भगवान को देखने का प्रयास करें।",
+    "example_en": "When you see mountains for the first time, you feel amazed.",
+    "action_step_en": "Today, try to see God in one form of nature.",
+    "context_hi": "कृष्ण अर्जुन को अपने अनगिनत रूप दिखाने को कहते हैं। यह श्लोक हमें याद दिलाता है कि भगवान का रूप बहुत सारे हैं, और वे हर जगह मौजूद हैं।"
+  },
+  "11.6": {
+    "id": "11.6",
+    "themes": [
+      "divine manifestations",
+      "cosmic order"
+    ],
+    "emotions": [
+      "wonder",
+      "reverence"
+    ],
+    "life_situations": [
+      "stars dekhte hain",
+      "sky dekhte hain",
+      "divine energy feel hoti hai",
+      "universe ka darshan hota hai"
+    ],
+    "example_hi": "रात को आकाश में तारे देखने से अच्छा लगता है।",
+    "action_step_hi": "आज रात को आकाश को देखकर भगवान की विविधता को समझने का प्रयास करें।",
+    "example_en": "Looking at the stars at night feels wonderful.",
+    "action_step_en": "Tonight, look at the sky and try to understand the diversity of the divine.",
+    "context_hi": "कृष्ण अर्जुन को अपने दिव्य रूपों को दिखाने के लिए कहते हैं, जिनमें देवता और प्राकृतिक शक्तियां शामिल हैं। यह श्लोक हमें बताता है कि देखा नहीं गया हुआ भी अनगिनत रूप मौजूद हैं।"
+  },
+  "11.7": {
+    "id": "11.7",
+    "themes": [
+      "divine vision",
+      "cosmic perspective",
+      "faith"
+    ],
+    "emotions": [
+      "awe",
+      "confusion"
+    ],
+    "life_situations": [
+      "dekhne mein dikkat hai",
+      "samasya ka samadhan nahi mil raha",
+      "ya pareshani ka saamna karna hai"
+    ],
+    "example_hi": "जब आप एक बड़ी समस्या का सामना कर रहे हैं और देखना चाहते हैं कि इसका हल कहां है।",
+    "action_step_hi": "आज एक बार ध्यान करें कि जो समस्या आपके सामने है, वह ब्रह्मांड का एक हिस्सा है।",
+    "example_en": "When facing a huge problem and wanting to see the solution beyond your limited view.",
+    "action_step_en": "Today, try to see your problem as part of a larger cosmic picture.",
+    "context_hi": "यह श्लोक महाभारत के युद्ध के मैदान में बोला गया है जब अर्जुन अस्थिर हो गए थे। आज के जीवन में, जब हम अपनी सीमित दृष्टि से निकल नहीं पा रहे हैं तो यह श्लोक हमें एक बड़े दृष्टिकोण की ओर इशारा करता है।"
+  },
+  "11.8": {
+    "id": "11.8",
+    "themes": [
+      "divine grace",
+      "higher perception",
+      "spiritual sight"
+    ],
+    "emotions": [
+      "helplessness",
+      "longing"
+    ],
+    "life_situations": [
+      "samajh nahi aata",
+      "jo dekhna hai wo nahi dikhta",
+      "ya samajh nahi aata"
+    ],
+    "example_hi": "जब आप चाहते हैं कि कोई बात समझ में आए लेकिन आपकी आँखें उसे नहीं देख पा रही हैं।",
+    "action_step_hi": "आज अपनी समझ को खुद से न बल्कि ईश्वर से मांगें।",
+    "example_en": "When you desperately want to understand something but your limited vision fails you.",
+    "action_step_en": "Today, ask for divine perspective to see beyond your normal understanding.",
+    "context_hi": "यह श्लोक तब बोला गया जब अर्जुन ने भगवान को अपनी आँखों से देखने की कोशिश की लेकिन असफल रहे। आज के जी�न में, जब हम किसी सच्चाई को समझने में असमर्थ होते हैं, तो यह श्लोक हमें एक उच्च दृष्टि की आवश्यकता का संदेश देता है।"
+  },
+  "11.9": {
+    "id": "11.9",
+    "themes": [
+      "divine revelation",
+      "cosmic form",
+      "spiritual teacher"
+    ],
+    "emotions": [
+      "reverence",
+      "devotion"
+    ],
+    "life_situations": [
+      "guru ka ashirwad chahiye",
+      "divine guidance ki zaroorat hai",
+      "samajh na aane par"
+    ],
+    "example_hi": "जब आपको अपने गुरु का आशीर्वाद योग्य मानते हैं जो आपको सही दिशा देता है।",
+    "action_step_hi": "आज अपने जीवन के गुरु का ध्यान करें और उनका पालन करें।",
+    "example_en": "When you recognize the importance of a spiritual guide who shows you the right path.",
+    "action_step_en": "Today, acknowledge and follow the guidance of your spiritual mentor.",
+    "context_hi": "यह श्लोक विश्वरूप दर्शन की शुरुआत का वर्णन करता है जब श्रीकृष्ण ने अर्जुन को अपना विश्वरूप दिखाया। आज के जीवन में, जब हम अपने गुरु की दिशा में आगे बढ़ते हैं, तो हम भी अपने जीवन के विश्वरूप को समझने की क्षमता प्राप्त करते हैं।"
+  },
+  "11.10": {
+    "id": "11.10",
+    "themes": [
+      "cosmic diversity",
+      "divine beauty",
+      "infinite nature"
+    ],
+    "emotions": [
+      "wonder",
+      "humility"
+    ],
+    "life_situations": [
+      "duniya kitni badi hai",
+      "life is complex",
+      "so much to see and learn"
+    ],
+    "example_hi": "जब आप इतनी बड़ी दुनिया में अपनी छोटी सी समस्या को देखते हैं और आश्चर्यचकित हो जाते हैं।",
+    "action_step_hi": "आज एक पल के लिए रुककर देखें कि जीवन कितना विशाल और रंगीन है।",
+    "example_en": "When you realize how vast and complex the world is compared to your small problems.",
+    "action_step_en": "Today, take a moment to appreciate the infinite diversity and beauty around you.",
+    "context_hi": "यह श्लोक विश्वरूप के अद्भुत रूप का वर्णन करता है जिसमें अनेक मुख, आँखें और आयुध हैं। आज के जीवन में, जब हम जीवन की जटिलता और विविधता को समझते हैं, तो हम अपनी सीमित समझ को बढ़ाते हैं।"
+  },
+  "11.11": {
+    "id": "11.11",
+    "themes": [
+      "divine splendor",
+      "cosmic unity",
+      "eternal beauty"
+    ],
+    "emotions": [
+      "reverence",
+      "awe"
+    ],
+    "life_situations": [
+      "life is beautiful",
+      "divine presence in everything",
+      "nature's beauty"
+    ],
+    "example_hi": "जब आप प्रकृति के अद्भुत और शानदार दृश्यों का अनुभव करते हैं और उसमें दिव्यता महसूस करते हैं।",
+    "action_step_hi": "आज किसी प्राकृतिक दृश्य का ध्यान से अवलोकन करें।",
+    "example_en": "When you witness the magnificent beauty of nature and feel a divine presence in it.",
+    "action_step_en": "Today, take time to observe the divine beauty in nature's creations.",
+    "context_hi": "यह श्लोक विश्वरूप के दिव्य आभूषणों और विशाल रूप का वर्णन करता है। आज के जीवन में, जब हम प्रकृति की सुंदरता में गहराई से देखते हैं, तो हम जीवन की गहराई और विशालता को समझने लगते हैं।"
+  },
+  "11.12": {
+    "id": "11.12",
+    "themes": [
+      "divine radiance",
+      "cosmic power",
+      "transcendent light"
+    ],
+    "emotions": [
+      "awe",
+      "reverence"
+    ],
+    "life_situations": [
+      "inspiration ki zaroorat hai",
+      "life's challenges",
+      "finding inner strength"
+    ],
+    "example_hi": "जब आप एक बहुत बड़ी चुनौती का सामना कर रहे हैं और अपने भीतर की शक्ति को जगाना चाहते हैं।",
+    "action_step_hi": "आज अपनी आंतरिक शक्ति को जगाएं और एक प्रेरणादायक विचार से भरें।",
+    "example_en": "When facing a huge challenge and needing to find inner strength and inspiration.",
+    "action_step_en": "Today, connect with your inner light to find strength against life's challenges.",
+    "context_hi": "यह श्लोक विश्वरूप के अद्वितीय प्रकाश का वर्णन करता है जो हजारों सूर्यों के समान है। आज के जीवन में, जब हम अपनी आंतरिक शक्ति को जगाते हैं, तो हम जीवन की कठिनाइयों का सामना करने के लिए एक नई ऊर्जा प्राप्त करते हैं।"
+  },
+  "11.13": {
+    "id": "11.13",
+    "themes": [
+      "cosmic unity",
+      "divine presence",
+      "universal connection"
+    ],
+    "emotions": [
+      "wonder",
+      "connection"
+    ],
+    "life_situations": [
+      "harmony mein jee chahte hain",
+      "everything is connected",
+      "finding meaning in chaos"
+    ],
+    "example_hi": "जब आप महसूस करते हैं कि जीवन की जटिलता में भी एक एकता और अर्थ छुपा हुआ है।",
+    "action_step_hi": "आज एक पल के लिए चुप रहकर अपने और ब्रह्मांड के बीच के संबंध को महसूस करें।",
+    "example_en": "When you sense that despite life's complexity, there's an underlying unity and meaning.",
+    "action_step_en": "Today, pause to feel the connection between yourself and the universe.",
+    "context_hi": "यह श्लोक विश्वरूप के अंदर विश्व की एकता का वर्णन करता है जो अनेक रूपों में विभाजित है। आज के जीवन में, जब हम जीवन की जटिलता में एक एकता को देखते हैं, तो हम अपने जीवन के अर्थ को समझने में सहायता प्राप्त करते हैं।"
+  },
+  "11.14": {
+    "id": "11.14",
+    "themes": [
+      "divine surrender",
+      "reverence",
+      "spiritual humility"
+    ],
+    "emotions": [
+      "reverence",
+      "humility"
+    ],
+    "life_situations": [
+      "guru ke saamne aana",
+      "respect for wisdom",
+      "surrender to a higher power"
+    ],
+    "example_hi": "जब आप किसी बहुत बड़े ज्ञान या शक्ति के सामने अपनी छोटी सी समस्या लेकर आते हैं।",
+    "action_step_hi": "आज अपनी चिंता को अपने गुरु या ईश्वर के सामने रखें।",
+    "example_en": "When you bring your small problems before someone with great wisdom and power.",
+    "action_step_en": "Today, surrender your worries to a higher power with humility and reverence.",
+    "context_hi": "यह श्लोक अर्जुन के विश्वरूप को देखकर चकित और रोमांचित होने का वर्णन करता है। आज के जीवन में, जब हम किसी बड़ी सच्चाई या ज्ञान के सामने आते हैं, तो हमें अपनी सीमितता का अहसास होता है और हम नमन करने के लिए तैयार हो जाते हैं।"
+  },
+  "11.15": {
+    "id": "11.15",
+    "themes": [
+      "divine",
+      "cosmic vision"
+    ],
+    "emotions": [
+      "awe",
+      "confusion"
+    ],
+    "life_situations": [
+      "dekhne mein bahut kuch hai",
+      "itna kaise samjhe",
+      "bhagwan ke roop mein sab kuch dikha raha hai",
+      "mujhe yeh saara duniya dekh raha hai"
+    ],
+    "example_hi": "जैसे कोई बड़े इंजीनियरिंग प्रोजेक्ट में हर छोटी-छोटी डिटेल देख रहा हो।",
+    "action_step_hi": "आज एक छोटी चीज को बिल्कुल नए दृष्टिकोण से देखने की कोशिश करें।",
+    "example_en": "Like seeing a massive project where every tiny detail is visible at once.",
+    "action_step_en": "Today, try to see one ordinary thing with fresh eyes.",
+    "context_hi": "अर्जुन कृष्ण के विश्वरूप को देख रहे हैं जिसमें सारे देवता और जीव दिख रहे हैं। आज हम भी किसी काम में इतना गहराई से देखते हैं कि हमें अपने आप से भी हैरानी होती है।"
+  },
+  "11.16": {
+    "id": "11.16",
+    "themes": [
+      "infinite",
+      "cosmic form"
+    ],
+    "emotions": [
+      "overwhelm",
+      "disorientation"
+    ],
+    "life_situations": [
+      "aage piche koi nahi dikhta hai",
+      "itna bara kaise samjhe",
+      "shuru aur khatam kaha hai",
+      "meri aankhon se ye saara duniya guzra hai"
+    ],
+    "example_hi": "जैसे कोई बहुत बड़ी इमारत के अंदर खड़ा हो और हर दिशा में दीवारें दिख रही हों।",
+    "action_step_hi": "आज अपनी सीमाओं को चुनौती दें और एक नया क्षेत्र जानने की कोशिश करें।",
+    "example_en": "Like standing inside a massive building where walls extend infinitely in all directions.",
+    "action_step_en": "Today, step outside your comfort zone and explore something new.",
+    "context_hi": "अर्जुन को कृष्ण का रूप अनंत और बिना शुरू या अंत के दिख रहा है। आज की जिंदगी में हम भी कभी-कभी ऐसा महसूस करते हैं कि हमारी क्षमताएं बहुत बड़ी हैं।"
+  },
+  "11.17": {
+    "id": "11.17",
+    "themes": [
+      "radiance",
+      "divine weapons"
+    ],
+    "emotions": [
+      "fear",
+      "reverence"
+    ],
+    "life_situations": [
+      "itna jyoti dekhne mein aankhein nahi chhoot rahi hai",
+      "isse kya hoga",
+      "ye kitna bada kaam hai",
+      "main to bas dekh hi raha hoon"
+    ],
+    "example_hi": "जैसे कोई बहुत तेज रोशनी के सामने खड़ा हो और आँखें नहीं खुल रही हों।",
+    "action_step_hi": "आज अपनी आँखों को असली तरीके से देखने की प्रयास करें।",
+    "example_en": "Like standing before a blinding light that's hard to look at directly.",
+    "action_step_en": "Today, practice seeing things clearly without looking away.",
+    "context_hi": "अर्जुन कृष्ण के दिव्य रूप को देख रहे हैं जो बहुत तेज और डरावना भी है। आज हम भी किसी बड़ी चुनौती का सामना करते समय डर जाते हैं पर उसका सामना करना ही जीत है।"
+  },
+  "11.18": {
+    "id": "11.18",
+    "themes": [
+      "eternal",
+      "ultimate reality"
+    ],
+    "emotions": [
+      "devotion",
+      "understanding"
+    ],
+    "life_situations": [
+      "ye sabse bada hai",
+      "ye hi sach hai",
+      "mujhe yahi jaanna chahiye",
+      "issi par bharosa hai"
+    ],
+    "example_hi": "जैसे कोई बहुत पुरानी किताब पढ़ रहा हो जो हर नए पीढ़ी के लिए महत्वपूर्ण रहती है।",
+    "action_step_hi": "आज अपने जीवन के सबसे महत्वपूर्ण सिद्धांतों पर ध्यान दें।",
+    "example_en": "Like reading an ancient book that remains relevant for every generation.",
+    "action_step_en": "Today, reflect on what truly matters in your life.",
+    "context_hi": "अर्जुन कृष्ण को सबका मूल और सबसे अच्छा रूप मानते हैं। आज हम भी अपने जीवन में कुछ ऐसी चीजें ढूंढते हैं जो हमेशा अच्छी रहती हैं और हमें सही दिशा देती हैं।"
+  },
+  "11.19": {
+    "id": "11.19",
+    "themes": [
+      "cosmic power",
+      "universal form"
+    ],
+    "emotions": [
+      "amazement",
+      "terror"
+    ],
+    "life_situations": [
+      "ye kitna bada hai",
+      "isse kya hoga",
+      "main to bas dekh raha hoon",
+      "ye bahut hi ugra hai"
+    ],
+    "example_hi": "जैसे कोई बहुत बड़ा तूफान देख रहा हो जो हर जगह फैल गया है।",
+    "action_step_hi": "आज अपने आप को बहुत छोटा महसूस करें और आभार महसूस करें।",
+    "example_en": "Like witnessing a massive storm that has engulfed everything.",
+    "action_step_en": "Today, appreciate your place in the vast universe.",
+    "context_hi": "अर्जुन कृष्ण के अनंत और शक्तिशाली रूप को देख रहे हैं जो सारी दुनिया को अपनी चमक से गर्म कर रहा है। आज हम भी किसी बहुत बड़ी शक्ति का सामना करते हैं और समझ जाते हैं कि हम कितन छोटे हैं।"
+  },
+  "11.20": {
+    "id": "11.20",
+    "themes": [
+      "cosmic presence",
+      "fear"
+    ],
+    "emotions": [
+      "terror",
+      "reverence"
+    ],
+    "life_situations": [
+      "ye itna bara hai",
+      "ye sab jagah hai",
+      "isse kya hoga",
+      "main to bas dekh raha hoon"
+    ],
+    "example_hi": "जैसे कोई बहुत बड़ा आग लगा हुआ देख रहा हो और उससे डर रहा हो।",
+    "action_step_hi": "आज किसी बड़ी चीज़ का सामना करने की हिम्मत करें।",
+    "example_en": "Like seeing a massive fire spreading everywhere and feeling terrified.",
+    "action_step_en": "Today, face one fear with courage and acceptance.",
+    "context_hi": "अर्जुन कृष्ण के विश्वरूप को देखकर डर गए हैं क्योंकि वह सारी दुनिया को अपने अंदर समा लिए हैं। आज हम भी किसी बड़ी चुनौती का सामना करते हैं और डरते हैं पर उसे सामने करना ही बेहतर है।"
+  },
+  "11.21": {
+    "id": "11.21",
+    "themes": [
+      "divine worship",
+      "reverence"
+    ],
+    "emotions": [
+      "devotion",
+      "fear"
+    ],
+    "life_situations": [
+      "ye bahut hi bada hai",
+      "main to bas prarthan kar raha hoon",
+      "isse kya hoga",
+      "ye sab jagah hai"
+    ],
+    "example_hi": "जैसे कोई बहुत बड़े नेता के सामने खड़ा हो और उनकी स्तुति कर रहा हो।",
+    "action_step_hi": "आज किसी बड़ी उपलब्धि के लिए गहरी प्रार्थना करें।",
+    "example_en": "Like standing before a great leader and offering prayers.",
+    "action_step_en": "Today, take a moment to appreciate something greater than yourself.",
+    "context_hi": "अर्जुन देखते हैं कि सारे देवता कृष्ण की स्तुति कर रहे हैं और उनसे डर रहे हैं। आज हम भी किसी बहुत बड़ी उपलब्धि के सामने अपनी छोटी सी प्रार्थना करते हैं और उसके लिए आभार महसूस करते हैं।"
+  },
+  "11.22": {
+    "id": "11.22",
+    "themes": [
+      "divine beings",
+      "cosmic assembly"
+    ],
+    "emotions": [
+      "wonder",
+      "disbelief"
+    ],
+    "life_situations": [
+      "ye kitna saara hai",
+      "ye sab kahan se aaye",
+      "main to bas dekh raha hoon",
+      "ye bahut hi acha hai"
+    ],
+    "example_hi": "जैसे कोई बहुत बड़े समारोह में खड़ा हो और हर तरफ नए-नए चेहरे दिख रहे हों।",
+    "action_step_hi": "आज किसी नए अनुभव को बिना रुके देखने की कोशिश करें।",
+    "example_en": "Like being at a massive gathering where new faces appear everywhere.",
+    "action_step_en": "Today, stay open to all the wonders around you.",
+    "context_hi": "अर्जुन कृष्ण के विश्वरूप में सारे देवता और दैवीय प्राणियों को देख रहे हैं जो उनसे चकित हैं। आज हम भी किसी बहुत बड़ी उपलब्धि के सामने आश्चर्यचकित होते हैं और समझ नहीं पाते कि ये सब कैसे हुआ।"
+  },
+  "11.23": {
+    "id": "11.23",
+    "themes": [
+      "divine fear",
+      "cosmic form",
+      "overwhelm"
+    ],
+    "emotions": [
+      "terror",
+      "helplessness"
+    ],
+    "life_situations": [
+      "kuch aise dekha hai jo darr diya",
+      "life mein aise situation aayi jaise saara darr",
+      "kisi ka bhayankar roop dekh kar pareshan ho gaya",
+      "kisi cheez se itna darr ki thaka laga"
+    ],
+    "example_hi": "किसी बीमारी के बाद डॉक्टर ने गंभीर रिपोर्ट दी।",
+    "action_step_hi": "आपका ध्यान उस चीज पर जो आपको नियंत्रण में ले।",
+    "example_en": "Receiving a diagnosis that makes you feel powerless against fate.",
+    "action_step_en": "Focus on what you can control, not on the overwhelming fear.",
+    "context_hi": "अर्जुन भगवान के विश्वरूप दर्शन के सामने डटे हैं। यह दृश्य जीवन के उन पलों से मिलता है जब हम अपनी छोटी समस्याओं के सामने अपना अस्तित्व सूना महसूस करते हैं।"
+  },
+  "11.24": {
+    "id": "11.24",
+    "themes": [
+      "divine awe",
+      "loss of composure",
+      "spiritual crisis"
+    ],
+    "emotions": [
+      "overwhelm",
+      "confusion"
+    ],
+    "life_situations": [
+      "kisi situation se itna pareshan ho gaya ki kya karun nahi pata",
+      "darr aur bhookh dono ho rahi hai",
+      "aankhon ke saamne kuch aisa aaya jo dimag ko chhod gaya",
+      "life mein aisa pal aaya jaise saara dhyaan kho gaya"
+    ],
+    "example_hi": "बड़े प्रोजेक्ट के दौरान सब कुछ गलत होने लगा।",
+    "action_step_hi": "अपनी सांस धीरे-धीरे लें और एक कदम पीछे हटें।",
+    "example_en": "Facing a crisis at work where everything seems to be falling apart at once.",
+    "action_step_en": "Take one step back and focus on breathing through the chaos.",
+    "context_hi": "अर्जुन को भगवान के विश्वरूप का दर्शन हुआ है। यह जीवन के उन मोड़ों से मिलता है जब हम अपनी छोटी समस्याओं के सामने अपना अस्तित्व सूना महसूस करते हैं।"
+  },
+  "11.26": {
+    "id": "11.26",
+    "themes": [
+      "cosmic destruction",
+      "fate",
+      "helplessness"
+    ],
+    "emotions": [
+      "horror",
+      "despair"
+    ],
+    "life_situations": [
+      "doston aur parivar ke saath ladai ho rahi hai",
+      "aesa lag raha hai ki sab kuch kho gaya hai",
+      "aesa lag raha hai ki har taraf se dushman hai",
+      "aesa lag raha hai ki har koi tumhe maar raha hai"
+    ],
+    "example_hi": "दोस्तों और परिवार के साथ लड़ाई हो रही है।",
+    "action_step_hi": "अपने दोस्तों और परिवार के साथ बातचीत करें।",
+    "example_en": "Watching loved ones caught in a conflict you can't stop.",
+    "action_step_en": "Reach out to those you care about and offer your support.",
+    "context_hi": "अर्जुन देख रहे हैं कि कैसे उनके प्रियजन भगवान के विश्वरूप में विलीन हो रहे हैं। यह दृश्य जीवन के उन पलों से मिलता है जब हम देखते हैं कि हमारे प्रियजन हमसे दूर जा रहे हैं।"
+  },
+  "11.27": {
+    "id": "11.27",
+    "themes": [
+      "cosmic destruction",
+      "fate",
+      "helplessness"
+    ],
+    "emotions": [
+      "horror",
+      "despair"
+    ],
+    "life_situations": [
+      "doston aur parivar ke saath ladai ho rahi hai",
+      "aesa lag raha hai ki sab kuch kho gaya hai",
+      "aesa lag raha hai ki har taraf se dushman hai",
+      "aesa lag raha hai ki har koi tumhe maar raha hai"
+    ],
+    "example_hi": "दोस्तों और परिवार के साथ लड़ाई हो रही है।",
+    "action_step_hi": "अपने दोस्तों और परिवार के साथ बातचीत करें।",
+    "example_en": "Watching loved ones caught in a conflict you can't stop.",
+    "action_step_en": "Reach out to those you care about and offer your support.",
+    "context_hi": "अर्जुन देख रहे हैं कि कैसे उनके प्रियजन भगवान के विश्वरूप में विलीन हो रहे हैं। यह दृश्य जीवन के उन पलों से मिलता है जब हम देखते हैं कि हमारे प्रियजन हमसे दूर जा रहे हैं।"
+  },
+  "11.28": {
+    "id": "11.28",
+    "themes": [
+      "cosmic destruction",
+      "fate",
+      "helplessness"
+    ],
+    "emotions": [
+      "horror",
+      "despair"
+    ],
+    "life_situations": [
+      "doston aur parivar ke saath ladai ho rahi hai",
+      "aesa lag raha hai ki sab kuch kho gaya hai",
+      "aesa lag raha hai ki har taraf se dushman hai",
+      "aesa lag raha hai ki har koi tumhe maar raha hai"
+    ],
+    "example_hi": "दोस्तों और परिवार के साथ लड़ाई हो रही है।",
+    "action_step_hi": "अपने दोस्तों और परिवार के साथ बातचीत करें।",
+    "example_en": "Watching loved ones caught in a conflict you can't stop.",
+    "action_step_en": "Reach out to those you care about and offer your support.",
+    "context_hi": "अर्जुन देख रहे हैं कि कैसे उनके प्रियजन भगवान के विश्वरूप में विलीन हो रहे हैं। यह दृश्य जीवन के उन पलों से मिलता है जब हम देखते हैं कि हमारे प्रियजन हमसे दूर जा रहे हैं।"
+  },
+  "11.29": {
+    "id": "11.29",
+    "themes": [
+      "cosmic destruction",
+      "fate",
+      "helplessness"
+    ],
+    "emotions": [
+      "horror",
+      "despair"
+    ],
+    "life_situations": [
+      "doston aur parivar ke saath ladai ho rahi hai",
+      "aesa lag raha hai ki sab kuch kho gaya hai",
+      "aesa lag raha hai ki har taraf se dushman hai",
+      "aesa lag raha hai ki har koi tumhe maar raha hai"
+    ],
+    "example_hi": "दोस्तों और परिवार के साथ लड़ाई हो रही है।",
+    "action_step_hi": "�पने दोस्तों और परिवार के साथ बातचीत करें।",
+    "example_en": "Watching loved ones caught in a conflict you can't stop.",
+    "action_step_en": "Reach out to those you care about and offer your support.",
+    "context_hi": "अर्जुन देख रहे हैं कि कैसे उनके प्रियजन भगवान के विश्वरूप में विलीन हो रहे हैं। यह दृश्य जीवन के उन पलों से मिलता है जब हम देखते हैं कि हमारे प्रियजन हमसे दूर जा रहे हैं।"
+  },
+  "11.30": {
+    "id": "11.30",
+    "themes": [
+      "cosmic destruction",
+      "fate",
+      "helplessness"
+    ],
+    "emotions": [
+      "horror",
+      "despair"
+    ],
+    "life_situations": [
+      "doston aur parivar ke saath ladai ho rahi hai",
+      "aesa lag raha hai ki sab kuch kho gaya hai",
+      "aesa lag raha hai ki har taraf se dushman hai",
+      "aesa lag raha hai ki har koi tumhe maar raha hai"
+    ],
+    "example_hi": "दोस्तों और परिवार के साथ लड़ाई हो रही है।",
+    "action_step_hi": "अपने दोस्तों और परिवार के साथ बातचीत करें।",
+    "example_en": "Watching loved ones caught in a conflict you can't stop.",
+    "action_step_en": "Reach out to those you care about and offer your support.",
+    "context_hi": "अर्जुन देख रहे हैं कि कैसे उनके प्रियजन भगवान के विश्वरूप में विलीन हो रहे हैं। यह दृश्य जीवन के उन पलों से मिलता है जब हम देखते हैं कि हमारे प्रियजन हमसे दूर जा रहे हैं।"
+  },
+  "11.31": {
+    "id": "11.31",
+    "themes": [
+      "divine",
+      "fear",
+      "surrender"
+    ],
+    "emotions": [
+      "fear",
+      "confusion"
+    ],
+    "life_situations": [
+      "bhagwan ka roop dekh kar darr gaya",
+      "kya karun samajh nahi aata",
+      "kuch bhi samajh nahi aa raha"
+    ],
+    "example_hi": "किसी शक्तिशाली व्यक्ति के सामने खड़े होकर अपनी छोटी सी ज़िंदगी का अहसास होता है।",
+    "action_step_hi": "भगवान से प्रार्थना करें कि वे अपना सही रूप दिखाएं।",
+    "example_en": "Standing before someone with immense power and feeling small and uncertain.",
+    "action_step_en": "Ask for clarity about the true nature of the situation.",
+    "context_hi": "अर्जुन कृष्ण के विश्वरूप को देखकर डर गए और उनसे पूछते हैं कि वे कौन हैं। यह आज के जीवन में भी होता है जब हम किसी बड़ी चीज़ से सामना करते हैं।"
+  },
+  "11.33": {
+    "id": "11.33",
+    "themes": [
+      "duty",
+      "destiny",
+      "instrumentality"
+    ],
+    "emotions": [
+      "doubt",
+      "fear"
+    ],
+    "life_situations": [
+      "kaam karne ka mann nahi hai",
+      "pharak padta hai ki kya karu",
+      "pareshaniyan aa rahi hain"
+    ],
+    "example_hi": "जब बहुत ज़्यादा दबाव आता है तो लोग हार मानने को तैयार हो जाते हैं।",
+    "action_step_hi": "अपना कर्तव्य निभाएं और यह सोचें कि सब कुछ पहले से ही तय है।",
+    "example_en": "When facing overwhelming pressure, people feel like giving up.",
+    "action_step_en": "Focus on your duty, knowing that you are just an instrument in a larger plan.",
+    "context_hi": "कृष्ण अर्जुन को बताते हैं कि युद्ध करना उनका कर्तव्य है और शत्रु पहले ही मारे जा चुके हैं। आज भी हमें अपना कर्तव्य निभाना चाहिए।"
+  },
+  "11.34": {
+    "id": "11.34",
+    "themes": [
+      "destiny",
+      "courage",
+      "surrender"
+    ],
+    "emotions": [
+      "fear",
+      "anxiety"
+    ],
+    "life_situations": [
+      "pareshaniyan bahut badh gayi hain",
+      "darr lag raha hai",
+      "kya hoga yeh sab"
+    ],
+    "example_hi": "जब हमें लगता है कि हमारा भविष्य पहले से ही लिखा हुआ है तो हम डर जाते हैं।",
+    "action_step_hi": "डर को भूलकर अपना काम करें और यकीन रखें कि सब ठीक होगा।",
+    "example_en": "When we feel that our future is already written, we become fearful.",
+    "action_step_en": "Let go of fear and take action, trusting that the outcome is already determined.",
+    "context_hi": "कृष्ण अर्जुन को शत्रुओं के पहले ही मारे जाने की बात कहकर उन्हें युद्ध करने के लिए प्रोत्साहित करते हैं। जीवन में भी हमें यह समझना चाहिए।"
+  },
+  "11.35": {
+    "id": "11.35",
+    "themes": [
+      "divine",
+      "fear",
+      "reverence"
+    ],
+    "emotions": [
+      "awe",
+      "fear"
+    ],
+    "life_situations": [
+      "kisi bade aadmi ke saamne darr lagta hai",
+      "bhagwan ke saamne chhup jaana chahta hun",
+      "kya karu ab"
+    ],
+    "example_hi": "किसी बहुत बड़े व्यक्ति के सामने खड़े होकर हाथ जोड़ना और डरना।",
+    "action_step_hi": "अपनी भावनाओं को सामने लाएं और भगवान से प्रार्थना करें।",
+    "example_en": "Standing before someone great, folding hands, and feeling overwhelmed.",
+    "action_step_en": "Acknowledge your feelings and surrender to the higher power.",
+    "context_hi": "अर्जुन कृष्ण के विश्वरूप को देखकर डर गए और उनके सामने झुक गए। यह आज भी होता है जब हम किसी बड़ी शक्ति के सामने आते हैं।"
+  },
+  "11.36": {
+    "id": "11.36",
+    "themes": [
+      "divine",
+      "reverence",
+      "nature"
+    ],
+    "emotions": [
+      "awe",
+      "reverence"
+    ],
+    "life_situations": [
+      "bhagwan ke gunon ka charcha hota hai",
+      "logon ko bhagwan se pyar hota hai",
+      "kisi bade aadmi ka naam chal raha hai"
+    ],
+    "example_hi": "जब किसी बड़े व्यक्ति के गुणों की चर्चा होती है तो सब उसके प्रभाव में आ जाते हैं।",
+    "action_step_hi": "भगवान के गुणों की चर्चा करें और उनसे प्रेम करें।",
+    "example_en": "When someone's greatness is spoken of, people are drawn to them.",
+    "action_step_en": "Focus on the divine qualities and let them inspire you.",
+    "context_hi": "अर्जुन कहते हैं कि जगत् कृष्ण के गुणों से प्रेम कर रहा है और राक्षस डर रहे हैं। यह आज भी होता है जब हम किसी बड़ी शक्ति के प्रभाव को देखते हैं।"
+  },
+  "11.37": {
+    "id": "11.37",
+    "themes": [
+      "divine",
+      "omnipotence",
+      "reverence"
+    ],
+    "emotions": [
+      "awe",
+      "reverence"
+    ],
+    "life_situations": [
+      "kisi bade aadmi ke saamne chhup jaana chahta hun",
+      "kya karu ab",
+      "bhagwan se pyar karna hai"
+    ],
+    "example_hi": "जब हम किसी बहुत बड़ी चीज़ के सामने आते हैं तो हम उसके सामने झुक जाते हैं।",
+    "action_step_hi": "भगवान के बड़ेपन को समझें और उनसे प्रेम करें।",
+    "example_en": "When faced with something immense, we feel small and humble.",
+    "action_step_en": "Recognize the greatness of the divine and surrender to it.",
+    "context_hi": "अर्जुन कहते हैं कि कृष्ण सबसे बड़े हैं और ब्रह्मा से भी बड़े हैं। यह आज भी होता है जब हम किसी बड़ी शक्ति के सामने आते हैं।"
+  },
+  "11.38": {
+    "id": "11.38",
+    "themes": [
+      "divine",
+      "omnipresence",
+      "reverence"
+    ],
+    "emotions": [
+      "awe",
+      "reverence"
+    ],
+    "life_situations": [
+      "bhagwan har cheez mein hai",
+      "sab kuch bhagwan se hai",
+      "bhagwan sab jaante hain"
+    ],
+    "example_hi": "जब हमें लगता है कि भगवान हर जगह है और हर चीज़ उनसे जुड़ी है।",
+    "action_step_hi": "भगवान की उपस्थिति महसूस करें और उनसे जुड़ें।",
+    "example_en": "When we feel that the divine is present everywhere and in everything.",
+    "action_step_en": "Connect with the divine presence in all aspects of life.",
+    "context_hi": "अर्जुन कहते हैं कि कृष्ण सबसे पहले देवता हैं और संसार का आधार हैं। यह आज भी होता है जब हम भगवान की व्यापकता को समझते हैं।"
+  },
+  "11.39": {
+    "id": "11.39",
+    "themes": [
+      "divine",
+      "reverence",
+      "surrender"
+    ],
+    "emotions": [
+      "awe",
+      "reverence"
+    ],
+    "life_situations": [
+      "bhagwan ko baar baar pranam karna",
+      "bhagwan se pyar karna",
+      "bhagwan ke saamne chhup jaana chahta hun"
+    ],
+    "example_hi": "जब हम किसी बहुत बड़े व्यक्ति के सामने आते हैं तो हम उनके सामने झुक जाते हैं।",
+    "action_step_hi": "भगवान को बार-बार प्रणाम करें और उनसे प्रेम करें।",
+    "example_en": "When in the presence of someone great, we bow repeatedly.",
+    "action_step_en": "Offer repeated salutations to the divine with love and devotion.",
+    "context_hi": "अर्जुन कृष्ण को हजारों बार प्रणाम करते हैं क्योंकि वे सब कुछ हैं। यह आज भी होता है जब हम किसी बड़ी शक्ति के सामने आते हैं।"
+  },
+  "11.25": {
+    "id": "11.25",
+    "themes": [
+      "divine_fear",
+      "surrender"
+    ],
+    "emotions": [
+      "fear",
+      "anxiety"
+    ],
+    "life_situations": [
+      "जब भगवान का भयानक रूप दिखता है",
+      "जीवन में अनिश्चितता का सामना करना",
+      "भय से अचेत हो जाना"
+    ],
+    "example_hi": "किसी बड़ी समस्या का सामना करते समय जब आपको अपने भगवान का भयानक रूप दिखता है।",
+    "action_step_hi": "भय के सामने प्रणाम करके शांति की प्रार्थना करें।",
+    "example_en": "When facing a major crisis and seeing the terrifying aspect of God.",
+    "action_step_en": "Bow in reverence and pray for peace despite fear.",
+    "context_hi": "अर्जुन ने कृष्ण के विश्वरूप को देखा और भय से अपना ध्यान खो दिया। यह आज के जीवन में भी होता है जब हम अपने दैवीय अंश को भूल जाते हैं।"
+  },
+  "11.40": {
+    "id": "11.40",
+    "themes": [
+      "divine_omnipresence",
+      "reverence"
+    ],
+    "emotions": [
+      "awe",
+      "devotion"
+    ],
+    "life_situations": [
+      "जब परमात्मा के सामने नमस्कार करना",
+      "जब समझ नहीं आता कि कैसे पूजन करें",
+      "जब भगवान के सभी रूपों का अहसास होता है"
+    ],
+    "example_hi": "किसी मंदिर में खड़े होकर भगवान के सभी रूपों के सामने नमस्कार करना।",
+    "action_step_hi": "भगवान के सभी रूपों को सम्मान दें और उनकी अनन्त शक्ति को स्वीकारें।",
+    "example_en": "Standing in a temple and bowing to all forms of God.",
+    "action_step_en": "Respect all manifestations of the divine and acknowledge their infinite power.",
+    "context_hi": "अर्जुन ने कृष्ण के विश्वरूप को सभी दिशाओं से देखा और उनकी अनन्त शक्ति का अनुभव किया। यह आज के जीवन में हमारे द्वारा भगवान की व्यापकता को समझने जैसा है।"
+  },
+  "11.41": {
+    "id": "11.41",
+    "themes": [
+      "repentance",
+      "ignorance"
+    ],
+    "emotions": [
+      "guilt",
+      "remorse"
+    ],
+    "life_situations": [
+      "जब परमात्मा की गहराई समझ नहीं आती",
+      "जब भगवान का अपमान कर देते हैं",
+      "जब भौतिक दृष्टिकोण से देखते हैं"
+    ],
+    "example_hi": "जब हम भगवान को केवल मित्र के रूप में देखते हैं और उनकी दिव्यता को नजरअंदाज करते हैं।",
+    "action_step_hi": "अपनी भूलों के लिए क्षमा माँगें और भगवान की वास्तविक प्रकृति को समझने की कोशिश करें।",
+    "example_en": "When we see God only as a friend and ignore their divine nature.",
+    "action_step_en": "Ask forgiveness for our ignorance and strive to understand God's true nature.",
+    "context_hi": "अर्जुन ने कृष्ण को सामान्य मित्र के रूप में देखा था और अब उसकी गलती महसूस कर रहा है। यह आज के जीवन में हमारी भौतिक सोच और आध्यात्मिक सत्य के बीच के अंतर को दर्शाता है।"
+  },
+  "11.42": {
+    "id": "11.42",
+    "themes": [
+      "repentance",
+      "forgiveness"
+    ],
+    "emotions": [
+      "remorse",
+      "humility"
+    ],
+    "life_situations": [
+      "जब भगवान का मजाक बनाते हैं",
+      "जब आपकी गलतियों का एहसास होता है",
+      "जब भगवान के सामने अपनी बेवफाई करते हैं"
+    ],
+    "example_hi": "जब हम भगवान के साथ खेलते समय उनका अपमान कर देते हैं।",
+    "action_step_hi": "भगवान से क्षमा माँगें और उनकी अनन्त कृपा को स्वीकारें।",
+    "example_en": "When we disrespect God while playing or joking with them.",
+    "action_step_en": "Ask for forgiveness and accept God's infinite compassion despite our mistakes.",
+    "context_hi": "अर्जुन ने कृष्ण के सामने अपनी बेवफाई की और उनसे क्षमा माँग रहा है। यह आज के जीवन में हमारी भगवान के प्रति असावधानी और उसे जानने की इच्छा को दर्शाता है।"
+  },
+  "11.43": {
+    "id": "11.43",
+    "themes": [
+      "divine_supremacy",
+      "reverence"
+    ],
+    "emotions": [
+      "awe",
+      "devotion"
+    ],
+    "life_situations": [
+      "जब भगवान की महिमा का अनुभव होता है",
+      "जब उनकी अद्वितीयता का एहसास होता है",
+      "जब उनकी शक्ति से प्रभावित होते हैं"
+    ],
+    "example_hi": "जब किसी बड़ी घटना के बाद भगवान की शक्ति का अहसास होता है।",
+    "action_step_hi": "भगवान की अद्वितीयता को स्वीकारें और उनकी पूजा करें।",
+    "example_en": "When experiencing the power of God after a major event.",
+    "action_step_en": "Acknowledge God's uniqueness and worship them as the supreme teacher.",
+    "context_hi": "अर्जुन ने कृष्ण को संसार का पिता और सबसे बड़ा गुरु माना है। यह आज के जीवन में हमारे द्वारा भगवान की श्रेष्ठता को समझने और उनका सम्मान करने की आवश्यकता को दर्शाता है।"
+  },
+  "11.44": {
+    "id": "11.44",
+    "themes": [
+      "forgiveness",
+      "devotion"
+    ],
+    "emotions": [
+      "humility",
+      "repentance"
+    ],
+    "life_situations": [
+      "जब अपनी गलतियों का एहसास होता है",
+      "जब भगवान से क्षमा माँगनी होती है",
+      "जब अपनी बेवफाई का पश्चाताप होता है"
+    ],
+    "example_hi": "जब हम भगवान के प्रति अपनी बेवफाई का पश्चाताप करते हैं।",
+    "action_step_hi": "भगवान के सामने झुककर उनसे क्षमा माँगें और उनकी कृपा को स्वीकारें।",
+    "example_en": "When we repent for our unfaithfulness towards God.",
+    "action_step_en": "Bow before God and ask for forgiveness, accepting their divine compassion.",
+    "context_hi": "अर्जुन ने कृष्ण से क्षमा माँगी है जैसे बाप अपने बच्चे की गलतियों को क्षमा करता है। यह आज के जीवन में हमारी भगवान के प्रति नम्रता और उनकी कृपा को स्वीकारने की आवश्यकता को दर्शाता है।"
+  },
+  "11.45": {
+    "id": "11.45",
+    "themes": [
+      "divine_fear",
+      "devotion"
+    ],
+    "emotions": [
+      "fear",
+      "awe"
+    ],
+    "life_situations": [
+      "जब भगवान का भयानक रूप दिखता है",
+      "जब अपनी सीमाओं का एहसास होता है",
+      "जब अपने भय को दूर करना होता है"
+    ],
+    "example_hi": "जब किसी बड़ी समस्या का सामना करते समय भगवान का भयानक रूप दिखता है।",
+    "action_step_hi": "भगवान के सौम्य रूप को देखने की प्रार्थना करें और शांति की कामना करें।",
+    "example_en": "When seeing the terrifying aspect of God while facing a major crisis.",
+    "action_step_en": "Pray to see God's gentle form and seek peace amidst fear.",
+    "context_hi": "अर्जुन ने कृष्ण के विश्वरूप को देखकर भय और हर्ष दोनों महसूस किया है। यह आज के जीवन में हमारे द्वारा भगवान के भयावन और सौम्य दोनों रूपों को समझने की आवश्यकता को दर्शाता है।"
+  },
+  "11.46": {
+    "id": "11.46",
+    "themes": [
+      "devotion",
+      "divine_love"
+    ],
+    "emotions": [
+      "love",
+      "devotion"
+    ],
+    "life_situations": [
+      "जब भगवान के प्रिय रूप को देखना चाहते हैं",
+      "जब भगवान के साथ घनिष्ठता का अनुभव करना चाहते हैं",
+      "जब भगवान की मूर्तियों को देखना चाहते हैं"
+    ],
+    "example_hi": "जब किसी मंदिर में भगवान की मूर्ति को देखकर शांति मिलती है।",
+    "action_step_hi": "भगवान के प्रिय रूप को देखें और उनकी शांति का अनुभव करें।",
+    "example_en": "When finding peace by seeing the idol of God in a temple.",
+    "action_step_en": "Focus on God's beloved form and experience their calming presence.",
+    "context_hi": "अर्जुन ने कृष्ण से उनके प्रिय रूप को दिखाने की प्रार्थना की है। यह आज के जीवन में हमारे द्वारा भगवान के प्रिय रूप को देखकर शांति पाने की इच्छा को दर्शाता है।"
+  },
+  "11.55": {
+    "id": "11.55",
+    "themes": [
+      "bhakti",
+      "detachment",
+      "duty"
+    ],
+    "emotions": [
+      "devotion",
+      "confusion"
+    ],
+    "life_situations": [
+      "कर्म करने का उद्देश्य नहीं पता",
+      "फल की चिंता है",
+      "भक्ति और कर्म का टकराव है"
+    ],
+    "example_hi": "ऑफिस में काम करते समय बार-बार सोचते हैं कि ये सब कर्म मेरे लिए है या फल के लिए।",
+    "action_step_hi": "आज से हर कर्म को ईश्वर के लिए करें, फल की चिंता न करें।",
+    "example_en": "At work, constantly wondering if your actions are for your own benefit or for a higher purpose.",
+    "action_step_en": "Today, perform all actions as an offering to the divine, without attachment to results.",
+    "context_hi": "यह श्लोक महाभारत युद्ध के दौरान कृष्ण द्वारा अर्जुन को दिया गया है। आज के जीवन में, जब हम किसी काम का फल चाहते हैं तो यह श्लोक हमें सही दिशा देता है।"
+  },
+  "11.47": {
+    "id": "11.47",
+    "themes": [
+      "divine revelation",
+      "spiritual vision"
+    ],
+    "emotions": [
+      "awe",
+      "curiosity"
+    ],
+    "life_situations": [
+      "जीवन में कभी ऐसा दृश्य दिखा जो अब तक कभी नहीं था",
+      "अविश्वसनीय दृश्य का सामना करना",
+      "जीवन में ऐसा क्षण जो बदल दे"
+    ],
+    "example_hi": "किसी अविश्वसनीय दृश्य का सामना करना, जो पहले कभी नहीं देखा गया हो।",
+    "action_step_hi": "आज अपनी आंखों से एक नया दृश्य देखें, जो आपको हैरान करे।",
+    "example_en": "Witnessing something so extraordinary it defies your previous understanding.",
+    "action_step_en": "Today, consciously notice something in your world that feels new or wondrous.",
+    "context_hi": "यह श्लोक कृष्ण ने अर्जुन को अपना विश्वरूप दिखाते समय बोला। आज के जीवन में, यह हमें याद दिलाता है कि जीवन में कुछ ऐसे क्षण आते हैं जो हमें एक नई दृष्टि देते हैं।"
+  },
+  "11.48": {
+    "id": "11.48",
+    "themes": [
+      "divine grace",
+      "spiritual knowledge"
+    ],
+    "emotions": [
+      "gratitude",
+      "specialness"
+    ],
+    "life_situations": [
+      "जीवन में खास अनुभव का सामना करना",
+      "ज्ञान के लिए तप करना",
+      "अचूक अनुभव का अनुभव करना"
+    ],
+    "example_hi": "किसी खास ज्ञान या अनुभव का हकदार होना जो दूसरों को नहीं मिलता।",
+    "action_step_hi": "आज उस अनुभव पर ध्यान दें जो आपको दूसरों से अलग बनाता है।",
+    "example_en": "Having an experience that seems reserved for you alone.",
+    "action_step_en": "Reflect on an insight that feels uniquely yours today.",
+    "context_hi": "कृष्ण कहते हैं कि इस विश्वरूप का दर्शन केवल अर्जुन को ही मिला है। आज के जीवन में, यह हमें याद दिलाता है कि कुछ अनुभव और ज्ञान हमें विशेष रूप से मिलते हैं।"
+  },
+  "11.50": {
+    "id": "11.50",
+    "themes": [
+      "divine compassion",
+      "comfort in fear"
+    ],
+    "emotions": [
+      "fear",
+      "comfort",
+      "relief"
+    ],
+    "life_situations": [
+      "डर के बाद आराम मिलना",
+      "किसी की मदद से आराम पाना",
+      "भयभीत होने के बाद सामान्यता में वापस आना"
+    ],
+    "example_hi": "किसी डरावनी स्थिति के बाद किसी की मदद से आराम पाना।",
+    "action_step_hi": "आज किसी भी डर के सामने आने पर धैर्य बनाए रखें।",
+    "example_en": "Finding comfort after being scared by someone's gentleness.",
+    "action_step_en": "When scared today, seek comfort in familiar, gentle surroundings.",
+    "context_hi": "कृष्ण अपना सौम्य रूप दिखाकर अर्जुन को शांत करते हैं। आज के जीवन में, यह हमें याद दिलाता है कि किसी की दयालुता हमें डर से बाहर निकाल सकती है।"
+  },
+  "11.51": {
+    "id": "11.51",
+    "themes": [
+      "return to normalcy",
+      "self-realization"
+    ],
+    "emotions": [
+      "relief",
+      "clarity",
+      "peace"
+    ],
+    "life_situations": [
+      "असामान्य अनुभव के बाद सामान्यता में वापस आना",
+      "अपनी स्वाभाविक स्थिति को पहचानना",
+      "अविश्वसनीय दृश्य के बाध शांति पाना"
+    ],
+    "example_hi": "अविश्वसनीय अनुभव के बाध घर आकर आराम महसूस करना।",
+    "action_step_hi": "आज अपनी सामान्य दिनचर्या में शांति महसूस करें।",
+    "example_en": "Returning to your normal self after an extraordinary experience.",
+    "action_step_en": "Today, appreciate the comfort of your ordinary routine.",
+    "context_hi": "अर्जुन कृष्ण के सौम्य रूप को देखकर शांत हो जाते हैं। आज के जीवन में, यह हमें याद दिलाता है कि असामान्य अनुभवों के बाद सामान्यता में वापस आना एक अच्छा अनुभव हो सकता है।"
+  },
+  "11.52": {
+    "id": "11.52",
+    "themes": [
+      "divine rarity",
+      "spiritual privilege"
+    ],
+    "emotions": [
+      "gratitude",
+      "wonder",
+      "humility"
+    ],
+    "life_situations": [
+      "किसी विशेष अनुभव का हकदार होना",
+      "जीवन में किसी अद्भुत दृश्य का सामना करना",
+      "अपने अनुभव की दुर्लभता को समझना"
+    ],
+    "example_hi": "किसी अद्भुत दृश्य का सामना करना जो दूसरों को नहीं मिलता।",
+    "action_step_hi": "आज उस विशेष अनुभव के लिए आभार व्यक्त करें।",
+    "example_en": "Witnessing something rare that others long to see.",
+    "action_step_en": "Today, appreciate a unique experience you've had.",
+    "context_hi": "कृष्ण कहते हैं कि उनका विश्वरूप देखना बहुत दुर्लभ है। आज के जीवन में, यह हमें याद दिलाता है कि कुछ अनुभव इतने विशेष होते हैं कि उनके लिए आभार महसूस करना चाहिए।"
+  },
+  "11.54": {
+    "id": "11.54",
+    "themes": [
+      "devotion",
+      "spiritual path"
+    ],
+    "emotions": [
+      "devotion",
+      "clarity",
+      "purpose"
+    ],
+    "life_situations": [
+      "जीवन में अपने लक्ष्य को समझना",
+      "अपने मार्ग को स्पष्ट करना",
+      "भक्ति के माध्यम से शांति पाना"
+    ],
+    "example_hi": "किसी विशेष लक्ष्य के लिए अपने मन को लगाना।",
+    "action_step_hi": "आज अपने लक्ष्य के लिए एक कदम उठाएं।",
+    "example_en": "Focusing completely on your purpose with devotion.",
+    "action_step_en": "Today, devote yourself fully to one meaningful task.",
+    "context_hi": "कृष्ण कहते हैं कि वे अनन्य भक्ति से ही जाने और देखे जा सकते हैं। आज के जीवन में, यह हमें याद दिलाता है कि जब हम अपने लक्ष्य के प्रति पूर्ण लगन दिखाते हैं, तो हम उसे प्राप्त करने के लिए सही दिशा में चल पाते हैं।"
+  },
+  "11.53": {
+    "id": "11.53",
+    "themes": [
+      "divine vision",
+      "spiritual knowledge"
+    ],
+    "emotions": [
+      "confusion",
+      "doubt"
+    ],
+    "life_situations": [
+      "spiritual knowledge kaise milega",
+      "sabse aasaan tareeka kya hai",
+      "bhagwan ko kaise dekhe",
+      "sadhana se kya milega"
+    ],
+    "example_hi": "जीवन में सफलता पाने के लिए क्या करना चाहिए।",
+    "action_step_hi": "भक्ति के माध्यम से ईश्वर को प्राप्त करें।",
+    "example_en": "Wondering how to truly understand or connect with the divine in a simple way.",
+    "action_step_en": "Practice devotion rather than just rituals or knowledge.",
+    "context_hi": "यह श्लोक अर्जुन को बताता है कि ईश्वर को देखने का सबसे आसान तरीका उन्हें कृपा से मिला है। आज के जीवन में, लोग अक्सर ज्ञान या कर्म से भगवान को पाने की कोशिश करते हैं, पर भक्ति की अनदेखी करते हैं।"
+  },
+  "11.49": {
+    "id": "11.49",
+    "themes": [
+      "fear",
+      "divine form"
+    ],
+    "emotions": [
+      "anxiety",
+      "bewilderment"
+    ],
+    "life_situations": [
+      "कुछ देखकर डर गए हैं",
+      "अजीब सी स्थिति आ गई है",
+      "घबराहट सतारही है",
+      "भगवान का रूप देखकर हैरानी हुई"
+    ],
+    "example_hi": "कोई बीमारी या दुखद घटना देखकर घबरा उठना।",
+    "action_step_hi": "अपने डर को स्वीकार करें और शांत होकर देखें।",
+    "example_en": "Seeing a scary diagnosis or a traumatic event and feeling overwhelmed.",
+    "action_step_en": "Acknowledge your fear and take a deep breath before acting.",
+    "context_hi": "अर्जुन को भगवान का भयानक विश्वरूप दिखाया गया था और वे डर गए थे। आज भी किसी भयानक स्थिति से घबराना स्वाभाविक है।"
+  }
+}

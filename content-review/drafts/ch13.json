@@ -1,1 +1,768 @@
-{}
+{
+  "13.1": {
+    "id": "13.1",
+    "themes": [
+      "knowledge",
+      "self-realization"
+    ],
+    "emotions": [
+      "curiosity",
+      "confusion"
+    ],
+    "life_situations": [
+      "apne jeevan ka matlab khoj rahe hain",
+      "atma aur sharir ke beech ka antar samajhna chahte hain",
+      "life ke purpose ko samajhna chahte hain",
+      "dharma aur karma ki samajh chahiye"
+    ],
+    "example_hi": "जब आप अपने जीवन के उद्देश्य और आत्मा की खोज में लगे हों।",
+    "action_step_hi": "आज अपने जीवन के बारे में एक प्रश्न लिखें और उसका जवाब खोजने की कोशिश करें।",
+    "example_en": "Questioning the purpose of life and the nature of the self.",
+    "action_step_en": "Contemplate one question about your life's purpose today.",
+    "context_hi": "यह श्लोक अर्जुन द्वारा श्रीकृष्ण से प्रकृति और पुरुष, क्षेत्र और क्षेत्रज्ञ के ज्ञान के बारे में पूछा गया है। आज के दौर में, यह आत्म-ज्ञान की खोज के लिए एक महत्वपूर्ण प्रश्न है।"
+  },
+  "13.2": {
+    "id": "13.2",
+    "themes": [
+      "knowledge",
+      "self-realization"
+    ],
+    "emotions": [
+      "confusion",
+      "curiosity"
+    ],
+    "life_situations": [
+      "apne sharir aur atma mein antar samajhna chahte hain",
+      "jeevi aur shareeri roop mein fark karna nahi aata",
+      "body aur soul ke beech ka relation samajhna hai",
+      "apki identity ki khoj hai"
+    ],
+    "example_hi": "जब आप शरीर और आत्मा के बीच का अंतर समझने में परेशान हों।",
+    "action_step_hi": "आज अपने शरीर को 'क्षेत्र' और अपनी आत्मा को 'क्षेत्रज्ञ' के रूप में समझने की कोशिश करें।",
+    "example_en": "Confused about the difference between body and soul.",
+    "action_step_en": "Reflect on your body as the field and your consciousness as the knower.",
+    "context_hi": "श्रीकृष्ण ने इस श्लोक में शरीर (क्षेत्र) और उसे जानने वाले (क्षेत्रज्ञ) के बारे में समझाया है। आज की वैज्ञानिक दुनिया में भी, यह एक महत्वपूर्ण दार्शनिक पहलू है।"
+  },
+  "13.3": {
+    "id": "13.3",
+    "themes": [
+      "knowledge",
+      "self-realization"
+    ],
+    "emotions": [
+      "confusion",
+      "clarity"
+    ],
+    "life_situations": [
+      "apne jeevan ki saari situations mein ek samaan roop dekhna chahte hain",
+      "atma ko har situation mein recognize karna hai",
+      "jeevan ki saari cheezon mein ek nadiyan samajhna hai",
+      "apni true nature ko samajhna hai"
+    ],
+    "example_hi": "जब आप अपनी सभी स्थितियों में एक ही आत्मा को देखने की कोशिश कर रहे हैं।",
+    "action_step_hi": "आज अपनी हर गतिविधि में अपनी आत्मा की उपस्थिति महसूस करें।",
+    "example_en": "Trying to see the same consciousness in all life situations.",
+    "action_step_en": "Recognize your consciousness in every activity you do today.",
+    "context_hi": "श्रीकृष्ण ने यह श्लोक अर्जुन को बताया है कि क्षेत्र (शरीर) और क्षेत्रज्ञ (आत्मा) का ज्ञान सच्ची समझ है। आज के तनावपूर्ण जीवन में, यह समझ हमें आंतरिक शांति दे सकती है।"
+  },
+  "13.4": {
+    "id": "13.4",
+    "themes": [
+      "knowledge",
+      "self",
+      "nature"
+    ],
+    "emotions": [
+      "confusion",
+      "curiosity"
+    ],
+    "life_situations": [
+      "kya main hoon?",
+      "apna aur duniya alag hai kya?",
+      "maya aur atma mein fark kya hai?"
+    ],
+    "example_hi": "जब तुम अपने शरीर को अपनी पहचान समझते हो।",
+    "action_step_hi": "आज एक बार अपने शरीर से अलग होकर सोचो।",
+    "example_en": "When you identify yourself with your body and possessions.",
+    "action_step_en": "Today, take a moment to observe yourself as separate from your physical body.",
+    "context_hi": "श्रीकृष्ण क्षेत्र (शरीर) और क्षेत्रज्ञ (आत्मा) के बीच अंतर समझाने लगे हैं। आज की जीवन शैली में यह अहंकार और सत्य को अलग करने का आधार है।"
+  },
+  "13.5": {
+    "id": "13.5",
+    "themes": [
+      "scripture",
+      "wisdom",
+      "tradition"
+    ],
+    "emotions": [
+      "doubt",
+      "seeking"
+    ],
+    "life_situations": [
+      "life ka answer kaha hai?",
+      "kitne tareeke se padha gaya hai?",
+      "vedon ki baatein mushkil samajh aati hai"
+    ],
+    "example_hi": "जब तुम किताबों में एक ही बात कई अलग तरीकों से पढ़ते हो।",
+    "action_step_hi": "आज किसी एक गीता वचन पर ध्यान दो।",
+    "example_en": "When you find the same truth explained in many different books and philosophies.",
+    "action_step_en": "Today, focus on understanding one verse deeply rather than reading many.",
+    "context_hi": "कृष्ण बताते हैं कि ज्ञान कई ऋषियों ने वेदों में बताया है। आज के समय में यह बताता है कि सभी धर्म और दर्शन एक ही सत्य की ओर इशारा करते हैं।"
+  },
+  "13.6": {
+    "id": "13.6",
+    "themes": [
+      "elements",
+      "mind",
+      "senses"
+    ],
+    "emotions": [
+      "overwhelm",
+      "disconnection"
+    ],
+    "life_situations": [
+      "mind bahut chalta hai",
+      "indriyon ka kalaal hai",
+      "apna body aur alag lagta hai"
+    ],
+    "example_hi": "जब तुम कहते हो 'मेरा मन नहीं मान रहा' या 'मेरा शरीर थक गया'।",
+    "action_step_hi": "आज अपने शरीर के 24 तत्वों को ध्यान से महसूस करो।",
+    "example_en": "When you feel disconnected from your body or when your mind wanders uncontrollably.",
+    "action_step_en": "Today, take 5 minutes to observe how your body elements (earth, water, fire, air, space) feel.",
+    "context_hi": "श्रीकृष्ण शरीर के 24 तत्वों को समझाते हैं। आज के तेजी भरे जीवन में यह हमें अपने शारीरिक और मानसिक अस्तित्व को समझने में मदद करता है।"
+  },
+  "13.7": {
+    "id": "13.7",
+    "themes": [
+      "mind",
+      "emotions",
+      "desire"
+    ],
+    "emotions": [
+      "craving",
+      "aversion",
+      "suffering"
+    ],
+    "life_situations": [
+      "ichcha aur dwesh se pareshan hai",
+      "sukh dukh ke dhoke khaye",
+      "mind always fluctuates"
+    ],
+    "example_hi": "जब तुम चाहते हो कि कुछ रहे और डरते हो कि कुछ न रहे।",
+    "action_step_hi": "आज एक बार अपनी चाह और डर को बिना न्याय के देखो।",
+    "example_en": "When you're caught in cycles of wanting and not wanting, pleasure and pain.",
+    "action_step_en": "Today, observe your desires and aversions without judgment.",
+    "context_hi": "कृष्ण इन 7 विकारों से भरे क्षेत्र (मन) का वर्णन करते हैं। आज की जीवन शैली में यह हमें अपनी मानसिक गतिविधियों को समझने में मदद करता है।"
+  },
+  "13.8": {
+    "id": "13.8",
+    "themes": [
+      "virtues",
+      "discipline",
+      "spirituality"
+    ],
+    "emotions": [
+      "ego",
+      "pride",
+      "humility"
+    ],
+    "life_situations": [
+      "log mujhe kyun nahi samjhte?",
+      "mere paas sab kuch hai",
+      "main hi sab kuch hoon"
+    ],
+    "example_hi": "जब तुम लोगों को अपनी बात मनाने की कोशिश करते हो।",
+    "action_step_hi": "आज एक बार बिना किसी बात के बस रहने की कोशिश करो।",
+    "example_en": "When you feel the need to prove yourself or defend your opinions.",
+    "action_step_en": "Today, practice humility by listening more than speaking.",
+    "context_hi": "श्रीकृष्ण आध्यात्मिक गुणों की सूची देते हैं। आज के समाज में ये गुण हमें अपने अहं को शांत करने और आंतरिक शांति पाने में मदद करते हैं।"
+  },
+  "13.9": {
+    "id": "13.9",
+    "themes": [
+      "detachment",
+      "ego",
+      "impermanence"
+    ],
+    "emotions": [
+      "attachment",
+      "fear",
+      "anxiety"
+    ],
+    "life_situations": [
+      "mere paas jitna jyada hai utna zyada darr lagta hai",
+      "janmaratri ka dar hai",
+      "bachchon se chhutkara paana mushkil hai"
+    ],
+    "example_hi": "जब तुम अपनी संपत्ति या प्यार को हाथ से न जाना चाहो।",
+    "action_step_hi": "आज एक बार जन्म-मृत्यु के तथ्य को स्वीकार करो।",
+    "example_en": "When you're afraid of losing what you have or facing aging and death.",
+    "action_step_en": "Today, reflect on the impermanence of all material possessions and relationships.",
+    "context_hi": "कृष्ण वैराग्य और अहंकार के बिना जीने की बात करते हैं। आज की जीवन शैली में यह अस्थायी सुख-दुख से ऊपर उठकर देखने की कला सिखाता है।"
+  },
+  "13.10": {
+    "id": "13.10",
+    "themes": [
+      "non-attachment",
+      "equanimity",
+      "mindfulness"
+    ],
+    "emotions": [
+      "greed",
+      "disappointment",
+      "excitement"
+    ],
+    "life_situations": [
+      "paas nahi to door hai",
+      "isse milega to wahi milega",
+      "iska matlab kya hai?"
+    ],
+    "example_hi": "जब तुम किसी चीज को पाने या खोने पर उतावले होते हो।",
+    "action_step_hi": "आज एक बार अपनी सफलता और असफलता को बराबर से देखो।",
+    "example_en": "When you're overly excited about getting something or disappointed when you don't.",
+    "action_step_en": "Today, maintain equal-mindedness in both success and failure.",
+    "context_hi": "श्रीकृष्ण अनुराग रहित जीवन और समता की बात करते हैं। आज के समय में यह हमें सोशल मीडिया की तुलना और चिंताओं से मुक्त करता है।"
+  },
+  "13.11": {
+    "id": "13.11",
+    "themes": [
+      "devotion",
+      "solitude",
+      "inner peace"
+    ],
+    "emotions": [
+      "loneliness",
+      "restlessness",
+      "longing"
+    ],
+    "life_situations": [
+      "logon se akela rehna pareshan karta hai",
+      "sabse alag lagta hai",
+      "kya main sachme yaha sahi hoon?"
+    ],
+    "example_hi": "जब तुम लोगों के समूह में अकेला महसूस करते हो।",
+    "action_step_hi": "आज 10 मिनट अकेले बैठकर कृष्ण की याद करो।",
+    "example_en": "When you feel lonely in a crowd or restless in social situations.",
+    "action_step_en": "Today, spend 10 minutes in quiet solitude connecting with your inner self.",
+    "context_hi": "कृष्ण अनन्य भक्ति और एकांत की महता बताते हैं। आज की भीड़-भाड़ भरी जिंदगी में यह हमें आंतरिक शांति और दिशा देता है।"
+  },
+  "13.12": {
+    "id": "13.12",
+    "themes": [
+      "self-knowledge",
+      "wisdom",
+      "ignorance"
+    ],
+    "emotions": [
+      "confusion"
+    ],
+    "life_situations": [
+      "life mein dhyaan nahi lag raha",
+      "sachchi pehchaan nahi paa raha",
+      "gyaan vs ignorance mein fark nahi samajh pa raha"
+    ],
+    "example_hi": "कभी आप सोचते हैं कि आपने काफी किया, लेकिन अंदर से खाली महसूस होते हैं।",
+    "action_step_hi": "आज एक घंटा शांत समय निकलें और अपने विचारों को देखें कि कौन सा आपको आगे ले जाता है।",
+    "example_en": "Sometimes you feel you've done enough, but still feel empty inside.",
+    "action_step_en": "Take one hour today to observe which thoughts truly serve your growth.",
+    "context_hi": "यह श्लोक गीता के क्षेत्र-क्षेत्रज्ञ विभाग योग में आता है, जहाँ कृष्ण ज्ञान और अज्ञान के बीच अंतर समझाते हैं। आज के जीवन में, यह हमें सही और गलत ज्ञान के बीच अंतर करने में मदद करता है।"
+  },
+  "13.13": {
+    "id": "13.13",
+    "themes": [
+      "immortality",
+      "brahman",
+      "truth"
+    ],
+    "emotions": [
+      "curiosity",
+      "longing"
+    ],
+    "life_situations": [
+      "death ki darr hai",
+      "life ka matlab kya hai",
+      "permanent solution kho rahe hain"
+    ],
+    "example_hi": "आप जीवन में स्थायी खुशी की तलाश में लगे हुए हैं लेकिन अस्थायी चीजों से प्रभावित होते हैं।",
+    "action_step_hi": "आज एक ऐसी चीज पर ध्यान दें जो आपको शाश्वत सुख दे सके, न कि अस्थायी मोह से भरी हुई।",
+    "example_en": "You seek permanent happiness in life but get caught in temporary pleasures.",
+    "action_step_en": "Today, focus on one aspect that brings you lasting peace, not fleeting desires.",
+    "context_hi": "यह श्लोक अमरता को समझाता है, जो ब्रह्म को जानने से प्राप्त होती है। आज के जीवन में, यह हमें अस्थायी और स्थायी चीजों के बीच अंतर करने में मदद करता है।"
+  },
+  "13.14": {
+    "id": "13.14",
+    "themes": [
+      "omnipresence",
+      "divine",
+      "consciousness"
+    ],
+    "emotions": [
+      "wonder",
+      "awe"
+    ],
+    "life_situations": [
+      "lonely feel karte hain",
+      "kisi se milne ka mann nahi karta",
+      "god kaha hai dhoondh rahe hain"
+    ],
+    "example_hi": "आप घर में अकेले महसूस करते हैं, लेकिन अंदाजा नहीं लगा पा रहे हैं कि आप कहाँ हैं।",
+    "action_step_hi": "आज घूमते हुए एक पेड़ को अपने हाथों से छूएं और महसूस करें कि आप सब कुछ से जुड़े हैं।",
+    "example_en": "You feel alone at home, unable to sense your connection with everything around you.",
+    "action_step_en": "Today, touch a tree while walking and feel your connection with all existence.",
+    "context_hi": "यह श्लोक परमात्मा के सर्वव्यापी स्वरूप का वर्णन करता है। आज के जीवन में, यह हमें एकांत में भी अकेला महसूस न करने और सब कुछ से जुड़ाव महसूस करने में मदद करता है।"
+  },
+  "13.15": {
+    "id": "13.15",
+    "themes": [
+      "detachment",
+      "witness",
+      "equanimity"
+    ],
+    "emotions": [
+      "attachment",
+      "desire"
+    ],
+    "life_situations": [
+      "iska wala hai, uska wala hai",
+      "bahut cheezo se jyada attached hain",
+      "control karna mushkil lag raha hai"
+    ],
+    "example_hi": "आपके पास कई चीजें हैं जिनसे आप जुड़े हुए हैं, लेकिन उनसे दूरी बनाने में परेशानी हो रही है।",
+    "action_step_hi": "आज एक ऐसी चीज छोड़ें जिससे आप ज्यादा जुड़े हुए हैं और उसके बिना दिन गुजराने का अनुभव करें।",
+    "example_en": "You have many possessions you're attached to, and find it hard to let go.",
+    "action_step_en": "Today, release one thing you're overly attached to and experience a day without it.",
+    "context_hi": "यह श्लोक परमात्मा के द्वंद्व से परे होने का वर्णन करता है। आज के जीवन में, यह हमें बाहरी चीजों से जुड़ाव को संभालने और एक साक्षी बनने में मदद करता है।"
+  },
+  "13.16": {
+    "id": "13.16",
+    "themes": [
+      "immanence",
+      "transcendence",
+      "subtlety"
+    ],
+    "emotions": [
+      "search",
+      "frustration"
+    ],
+    "life_situations": [
+      "god ko dhoondh rahe hain",
+      "life ka matlab kya hai",
+      "kuch zyada hi complex lag raha hai"
+    ],
+    "example_hi": "आप जीवन के गहरे रहस्य की तलाश में हैं लेकिन उसे समझने में असमर्थ हैं।",
+    "action_step_hi": "आज शांति से ध्यान करें और अपने अंदर एक शक्ति को महसूस करने की कोशिश करें जो हर जगह है।",
+    "example_en": "You're searching for life's deep mysteries but can't grasp them.",
+    "action_step_en": "Today, sit in silence and try to sense a presence within that is everywhere.",
+    "context_hi": "यह श्लोक परमात्मा के सूक्ष्म और अविज्ञेय स्वरूप का वर्णन करता है। आज के जीवन में, यह हमें अपने आपको खोजने और ब्रह्म को समझने में मदद करता है।"
+  },
+  "13.17": {
+    "id": "13.17",
+    "themes": [
+      "unity",
+      "creation",
+      "destruction"
+    ],
+    "emotions": [
+      "confusion",
+      "wonder"
+    ],
+    "life_situations": [
+      "sab kuch kyun hota hai",
+      "life ka cycle kya hai",
+      "kya sach mein koi power hai jo sab kuch chala raha hai"
+    ],
+    "example_hi": "आप सोचते हैं कि जीवन एक अनियंत्रित चक्कर है और इसके पीछे कोई नियंत्रण नहीं है।",
+    "action_step_hi": "आज एक पेड़ को देखें और समझें कि कैसे वह एक ही बीज से उगता है, फल देता है और फिर मरता है।",
+    "example_en": "You feel life is an uncontrollable cycle with no guiding force behind it.",
+    "action_step_en": "Today, observe a tree and see how it grows from a seed, bears fruit, and returns to earth.",
+    "context_hi": "यह श्लोक परमात्मा के एकांत और विविध स्वरूप का वर्णन करता है। आज के जीवन में, यह हमें जीवन के चक्र को समझने और एक नियंत्रित शक्ति को महसूस करने में मदद करता है।"
+  },
+  "13.18": {
+    "id": "13.18",
+    "themes": [
+      "light",
+      "wisdom",
+      "inner-guide"
+    ],
+    "emotions": [
+      "darkness",
+      "confusion"
+    ],
+    "life_situations": [
+      "andhera me kho gaye hain",
+      "sachchai nahi pata chal rahi",
+      "life me direction nahi mil raha"
+    ],
+    "example_hi": "आप जीवन में एक रास्ता ढूंढ रहे हैं लेकिन अंधेरे में उलझे हुए हैं।",
+    "action_step_hi": "आज अपने हृदय पर ध्यान केंद्रित करें और अपने अंदर एक ज्योति को महसूस करने की कोशिश करें।",
+    "example_en": "You're searching for direction in life but feel lost in darkness.",
+    "action_step_en": "Today, focus on your heart and try to sense an inner light guiding you.",
+    "context_hi": "यह श्लोक परमात्मा को सभी ज्योतियों की ज्योति के रूप में वर्णित करता है। आज के जीवन में, यह हमें अंधकार से उजागर होने और अपने अंदर एक निर्देशक को पाने में मदद करता है।"
+  },
+  "13.19": {
+    "id": "13.19",
+    "themes": [
+      "devotion",
+      "self-realization",
+      "union"
+    ],
+    "emotions": [
+      "devotion",
+      "longing"
+    ],
+    "life_situations": [
+      "bhagwan se judna chahte hain",
+      "life ka matlab kya hai",
+      "permanent solution kho rahe hain"
+    ],
+    "example_hi": "आप भगवान से जुड़ना चाहते हैं लेकिन नहीं समझ पा रहे हैं कि कैसे।",
+    "action_step_hi": "आज गीता के कुछ श्लोक पढ़ें और उन्हें अपने जीवन में लागू करने की कोशिश करें।",
+    "example_en": "You want to connect with the divine but don't know how to achieve it.",
+    "action_step_en": "Today, read a few verses of the Gita and try to apply them in your life.",
+    "context_hi": "यह श्लोक गीता के इस अध्याय का सार है और भक्ति के माध्यम से परमात्मा से जुड़ने का रास्ता दिखाता है। आज के जीवन में, यह हमें ज्ञान को अपने दैनिक जीवन में लागू करने और भगवान से जुड़ने में मदद करता है।"
+  },
+  "13.20": {
+    "id": "13.20",
+    "themes": [
+      "duality",
+      "nature",
+      "spirit"
+    ],
+    "emotions": [
+      "confusion"
+    ],
+    "life_situations": [
+      "karma aur sharir ki pehchan nahi",
+      "paap punya mein fark nahi samajh aata",
+      "duniya ki cheezon aur aatma mein fark kya hai"
+    ],
+    "example_hi": "जैसे हम अपने शरीर को प्रकृति और उसमें जी रहे आत्मा को पुरुष मानते हैं।",
+    "action_step_hi": "आज की मेहनत यह समझने की करें कि तुम क्या कर रहे हो और वह किसका है।",
+    "example_en": "Like considering your body as matter and the consciousness within as spirit.",
+    "action_step_en": "Today, reflect on what actions are yours and what belongs to nature.",
+    "context_hi": "यह श्लोक भगवान कृष्ण अर्जुन को प्रकृति और पुरुष के भेद समझाते हैं। आज की ज़िंदगी में यह हमें अपने व्यवहार और उसके परिणामों को समझने में मदद करता है।"
+  },
+  "13.21": {
+    "id": "13.21",
+    "themes": [
+      "cause and effect",
+      "experience"
+    ],
+    "emotions": [
+      "disillusionment"
+    ],
+    "life_situations": [
+      "kaam ka fal nahi mil raha",
+      "sukh dukh ka reason nahi pata",
+      "kya main hi kar raha hoon ya cheezon ka khel hai"
+    ],
+    "example_hi": "जैसे फल खाने की क्रिया में पेड़ प्रकृति है और फल खाने वाला पुरुष।",
+    "action_step_hi": "आज अपने सुख-दुख के अनुभव को स्वीकार करें और उसके कारण की तलाश करें।",
+    "example_en": "Like a tree is nature that bears fruits, and the one who eats them is the spirit experiencing the results.",
+    "action_step_en": "Today, acknowledge your experiences and identify their true sources.",
+    "context_hi": "भगवान यह समझाते हैं कि कार्य-कारण में प्रकृति ही हेतु है और सुख-दुख के भोग में पुरुष। आज की ज़िंदगी में यह हमें अपने कर्मों की जिम्मेदारी समझने में मदद करता है।"
+  },
+  "13.22": {
+    "id": "13.22",
+    "themes": [
+      "attachment",
+      "rebirth"
+    ],
+    "emotions": [
+      "regret"
+    ],
+    "life_situations": [
+      "bandhan mein phas gaya hun",
+      "gunaon se juda rehta hun",
+      "janma janma ki chakkar se nikalna hai"
+    ],
+    "example_hi": "जैसे हम गुणों से जुड़कर उनके अनुसार जीवन जीते हैं और नए जन्म का कारण बनते हैं।",
+    "action_step_hi": "आज किसी भी गुण से जुड़ने से पहले एक बार सोचें कि क्या यह जुड़ाव जरूरी है।",
+    "example_en": "Like being attached to qualities and thus experiencing cycles of birth and rebirth.",
+    "action_step_en": "Today, observe your attachments without getting entangled in them.",
+    "context_hi": "यह श्लोक बताता है कि आत्मा गुणों के साथ जुड़ने से जन्मों का चक्र चलता रहता है। आज की ज़िंदगी में यह हमें अपने आसक्तियों को समझने और उनसे मुक्त होने में मदद करता है।"
+  },
+  "13.23": {
+    "id": "13.23",
+    "themes": [
+      "supreme self",
+      "observer"
+    ],
+    "emotions": [
+      "awe"
+    ],
+    "life_situations": [
+      "main kya hoon",
+      "sharir se alag kya hai",
+      "jeevan ka kartavya kya hai"
+    ],
+    "example_hi": "जैसे एक नौकर घर में रहता है लेकिन घर का स्वामी तो कोई और होता है।",
+    "action_step_hi": "आज कम से कम 5 मिनट के लिए अपने शरीर के भीतर बैठकर अपने आत्मा को देखने की कोशिश करें।",
+    "example_en": "Like a tenant in a house who is not the owner but experiences everything within it.",
+    "action_step_en": "Today, take a moment to observe yourself as the witness of your body's experiences.",
+    "context_hi": "भगवान यह समझाते हैं कि शरीर में रहता हुआ भी पुरुष शरीर से पूर्ण रूप से अलग है। आज की ज़िंदगी में यह हमें अपने आत्मिक स्वरूप को समझने में मदद करता है।"
+  },
+  "13.24": {
+    "id": "13.24",
+    "themes": [
+      "liberation",
+      "self-knowledge"
+    ],
+    "emotions": [
+      "hope"
+    ],
+    "life_situations": [
+      "janm chakra se chutna hai",
+      "atma gyan ki khoj",
+      "sansar se mukt hona"
+    ],
+    "example_hi": "जैसे एक विद्वान व्यक्ति समझ जाता है कि सपने में दिखने वाले दृश्य वास्तविक नहीं हैं और उनसे प्रभावित नहीं होता।",
+    "action_step_hi": "आज किसी भी स्थिति में याद रखें कि आप प्रकृति और उसके गुणों के भोक्ता हैं और उससे अलग हैं।",
+    "example_en": "Like a wise person who understands that dream experiences are not real and remains unaffected by them.",
+    "action_step_en": "Today, remind yourself that you are not bound by the experiences of life.",
+    "context_hi": "यह श्लोक बताता है कौन सा ज्ञान व्यक्ति को मृत्यु और जन्म के चक्र से मुक्त करता है। आज की ज़िंदगी में यह हमें अपनी स्थिति को समझने और मुक्ति की ओर अग्रसर होने में मदद करता है।"
+  },
+  "13.25": {
+    "id": "13.25",
+    "themes": [
+      "paths to self-realization",
+      "meditation"
+    ],
+    "emotions": [
+      "curiosity"
+    ],
+    "life_situations": [
+      "atma ki khoj kaise kare",
+      "dhyan se kya milega",
+      "gyan ka rasta kya hai"
+    ],
+    "example_hi": "जैसे कोई रोजाना व्यायाम करता है, कोई योग करता है और कोई विचार करता है, सभी एक ही लक्ष्य के लिए अलग-अलग तरीके हैं।",
+    "action_step_hi": "आज किसी एक रास्ते पर ध्यान दें- चाहे वह ध्यान हो, ज्ञान हो या कर्म।",
+    "example_en": "Like different people choosing different paths to reach the same destination.",
+    "action_step_en": "Today, choose one path that resonates with you - meditation, knowledge, or action.",
+    "context_hi": "भगवान यह समझाते हैं कि आत्मा को समझने के लिए कई रास्ते हैं। आज की ज़िंदगी में यह हमें अपने अनुसार एक उपयुक्त मार्ग चुनने में मदद करता है।"
+  },
+  "13.26": {
+    "id": "13.26",
+    "themes": [
+      "faith",
+      "surrender"
+    ],
+    "emotions": [
+      "devotion"
+    ],
+    "life_situations": [
+      "puraano se seekhna",
+      "guru se seekhna",
+      "shravan se siddhi"
+    ],
+    "example_hi": "जैसे कोई बिना बाजार की कीमत जाने खरीददारी कर लेता है, केवल दूसरों की बात पर भरोसा करता है।",
+    "action_step_hi": "आज किसी भी गुरु या विद्वान के वचन पर विश्वास करें और उनके अनुसार चलें।",
+    "example_en": "Like trusting a guide's directions without knowing the path yourself.",
+    "action_step_en": "Today, trust and follow the wisdom you've received from others.",
+    "context_hi": "यह श्लोक बताता है कि जो लोग सीधे ज्ञान नहीं पा पाते वे भी श्रवण और उपासना से मुक्ति पा सकते हैं। आज की ज़िंदगी में यह हमें दूसरों के ज्ञान पर भरोसा करने में मदद करता है।"
+  },
+  "13.27": {
+    "id": "13.27",
+    "themes": [
+      "creation",
+      "consciousness"
+    ],
+    "emotions": [
+      "wonder"
+    ],
+    "life_situations": [
+      "srishti ka raaz",
+      "jiva kaise paida hota hai",
+      "prakriti aur purush ka milan"
+    ],
+    "example_hi": "जैसे एक फोटोग्राफर और उसके कैमरे के बीच का संबंध, जिससे तस्वीर बनती है।",
+    "action_step_hi": "आज किसी भी जीव को देखकर यह सोचें कि उसमें भी एक चेतना है जो प्रकृति के साथ जुड़ी है।",
+    "example_en": "Like the connection between a photographer and their camera that creates images.",
+    "action_step_en": "Today, see consciousness in every living being around you.",
+    "context_hi": "भगवान अर्जुन को बता रहे हैं कि स्थावर और जंगम सभी प्राणी क्षेत्र (प्रकृति) और क्षेत्रज्ञ (चेतना) के संयोग से बनते हैं। आज की ज़िंदगी में यह हमें सभी जीवों में एकता देखने में मदद करता है।"
+  },
+  "13.28": {
+    "id": "13.28",
+    "themes": [
+      "impermanence",
+      "self-realization",
+      "divinity"
+    ],
+    "emotions": [
+      "confusion",
+      "disillusionment"
+    ],
+    "life_situations": [
+      "duniya mein sab kuch badal raha hai",
+      "logon mein alag alag dekhte hain",
+      "kya sach hai kya nahi",
+      "maya se phas gaye hain"
+    ],
+    "example_hi": "बाजार में दिन-रात बदलते रहने वाले मूल्यों को देखकर उनमें स्थिरता कहाँ मिलेगी।",
+    "action_step_hi": "सब में एक समान आत्मा को देखने की प्रयास करें।",
+    "example_en": "Seeing how relationships and circumstances keep changing in life.",
+    "action_step_en": "Look for the unchanging divine in all beings.",
+    "context_hi": "यह श्लोक क्षेत्र-क्षेत्रज्ञ योग में आता है। आज की भटकन भरी जिंदगी में यह हमें सारे परिवर्तनों के पीछे स्थिर आत्मा को देखने की सीख देता है।"
+  },
+  "13.29": {
+    "id": "13.29",
+    "themes": [
+      "non-violence",
+      "unity",
+      "self-realization"
+    ],
+    "emotions": [
+      "anger",
+      "frustration"
+    ],
+    "life_situations": [
+      "logon se nafrat hai",
+      "apne aap ko khatra samajhte hain",
+      "dusro se ladte hain",
+      "apne aap ko nuksan kar rahe hain"
+    ],
+    "example_hi": "जब किसी व्यक्ति से नाराजगी करके उसके साथ क्रूरता करते हैं तो वास्तव में स्वयं को ही नुकसान पहुँचा रहे होते हैं।",
+    "action_step_hi": "सभी में एक ही ईश्वर को देखकर हिंसा से दूर रहें।",
+    "example_en": "When we harm others, we are actually harming ourselves.",
+    "action_step_en": "See the same divine presence in everyone to avoid harming others.",
+    "context_hi": "यह श्लोक क्षेत्र-क्षेत्रज्ञ योग में आता है। आज की विभाजित सोच में यह हमें सभी में एकता को देखने की प्रेरणा देता है।"
+  },
+  "13.30": {
+    "id": "13.30",
+    "themes": [
+      "detachment",
+      "karma",
+      "self-realization"
+    ],
+    "emotions": [
+      "guilt",
+      "attachment"
+    ],
+    "life_situations": [
+      "karma se phas gaye hain",
+      "apne kajon par ekda rahna chahte hain",
+      "kya karu kya na karu",
+      "paap punya ki chinta"
+    ],
+    "example_hi": "किसी बड़े प्रोजेक्ट को पूरा करने के बाद भी उसके लिए लगातार चिंतित रहना।",
+    "action_step_hi": "सभी क्रियाओं को प्रकृति का काम समझें और अपने को अकर्ता मानें।",
+    "example_en": "Feeling responsible for everything that happens in your life.",
+    "action_step_en": "Recognize that actions are performed by nature, and you are the witness.",
+    "context_hi": "यह श्लोक क्षेत्र-क्षेत्रज्ञ योग में आता है। आज की चिंता भरी जिंदगी में यह हमें कर्म से उदासीन रहने की सीख देता है।"
+  },
+  "13.31": {
+    "id": "13.31",
+    "themes": [
+      "unity",
+      "self-realization",
+      "brahman"
+    ],
+    "emotions": [
+      "separation",
+      "loneliness"
+    ],
+    "life_situations": [
+      "alag rehne ka ehsas",
+      "logon mein farak dekhte hain",
+      "koi apna nahi lagta",
+      "ekatva khoj rahe hain"
+    ],
+    "example_hi": "जब हम सभी लोगों को अलग-अलग देखते हैं और उनमें अलगाव महसूस करते हैं।",
+    "action_step_hi": "सभी प्राणियों को एक ईश्वर से उत्पन्न मानकर उनमें एकता देखें।",
+    "example_en": "Seeing differences between people and feeling disconnected.",
+    "action_step_en": "See all beings as manifestations of the same divine source.",
+    "context_hi": "यह श्लोक क्षेत्र-क्षेत्रज्ञ योग में आता है। आज की विभाजित दुनिया में यह हमें सभी में एकता को देखने का रास्ता दिखाता है।"
+  },
+  "13.32": {
+    "id": "13.32",
+    "themes": [
+      "self-realization",
+      "detachment",
+      "impermanence"
+    ],
+    "emotions": [
+      "fear",
+      "anxiety"
+    ],
+    "life_situations": [
+      "marna darr hai",
+      "sharir ke pareshaniyan",
+      "badlav se dar lagta hai",
+      "apne aap se dar"
+    ],
+    "example_hi": "शरीर में बीमारी या बदलाव का डर महसूस करना।",
+    "action_step_hi": "शरीर से परे अविनाशी आत्मा को समझें और उस पर विश्वास करें।",
+    "example_en": "Fear of aging, illness, or death of the physical body.",
+    "action_step_en": "Remember that the true self is beyond the body and untouched by worldly changes.",
+    "context_hi": "यह श्लोक क्षेत्र-क्षेत्रज्ञ योग में आता है। आज की शारीरिक चिंताओं से भरी जिंदगी में यह हमें आत्मिक सत्य को समझने की प्रेरणा देता है।"
+  },
+  "13.33": {
+    "id": "13.33",
+    "themes": [
+      "self-realization",
+      "detachment",
+      "impermanence"
+    ],
+    "emotions": [
+      "guilt",
+      "shame"
+    ],
+    "life_situations": [
+      "paap-punya ki chinta",
+      "karm bandhan se dar",
+      "apne aap ko gunaahgar samajhna",
+      "doshon se pareshani"
+    ],
+    "example_hi": "अपने किए गए गलत कामों के लिए लगातार दोषी महसूस करना।",
+    "action_step_hi": "आत्मा को शरीर से अलग और अपरिवर्तनीय समझें।",
+    "example_en": "Feeling guilty about past mistakes and feeling tainted by them.",
+    "action_step_en": "Understand that your true self is pure and untouched by actions.",
+    "context_hi": "यह श्लोक क्षेत्र-क्षेत्रज्ञ योग में आता है। आज की गलतियों और दोषों से भरी जिंदगी में यह हमें शुद्ध आत्मा को समझने की सीख देता है।"
+  },
+  "13.35": {
+    "id": "13.35",
+    "themes": [
+      "self-realization",
+      "knowledge",
+      "liberation"
+    ],
+    "emotions": [
+      "curiosity",
+      "search"
+    ],
+    "life_situations": [
+      "jeevan ka arth khoj rahe hain",
+      "atma-vishwas ki khoj",
+      "moksha ka raasta",
+      "gyan ki talash"
+    ],
+    "example_hi": "अपने जीवन के उद्देश्य और सार को समझने की लगातार खोज करना।",
+    "action_step_hi": "क्षेत्र (शरीर) और क्षेत्रज्ञ (आत्मा) के बीच अंतर को समझने के लिए ज्ञान की प्राप्ति करें।",
+    "example_en": "Searching for the meaning and purpose of life.",
+    "action_step_en": "Develop the eye of knowledge to distinguish between the body and the true self.",
+    "context_hi": "यह श्लोक क्षेत्र-क्षेत्रज्ञ योग के अंत में आता है। आज की ज्ञान की दुनिया में यह हमें सही ज्ञान को प्राप्त करने का मार्ग दिखाता है।"
+  },
+  "13.34": {
+    "id": "13.34",
+    "themes": [
+      "self-realization",
+      "consciousness"
+    ],
+    "emotions": [
+      "clarity",
+      "wonder"
+    ],
+    "life_situations": [
+      "atma kya hai",
+      "jeevan ka lakshun kya hai",
+      "kshetra kshetrajna kya hai",
+      "jeevan ka arth kya hai"
+    ],
+    "example_hi": "अंधेरे कमरे में एक दीया जलाने से पूरा कमरा प्रकाशित हो जाता है।",
+    "action_step_hi": "अपने भीतर की ज्ञान की रौशनी को पहचानें।",
+    "example_en": "Like a single candle illuminating a dark room.",
+    "action_step_en": "Look within to find the light of consciousness that illuminates your life.",
+    "context_hi": "यह श्लोक शरीर (क्षेत्र) और आत्मा (क्षेत्रज्ञ) के बारे में बताता है। आज के जीवन में, हम अपने शरीर की देखभाल करते हैं पर आत्मा की ओर ध्यान नहीं देते, जो वास्तविक प्रकाश है।"
+  }
+}

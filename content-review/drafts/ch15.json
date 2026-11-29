@@ -1,1 +1,426 @@
-{}
+{
+  "15.1": {
+    "id": "15.1",
+    "themes": [
+      "cosmic order",
+      "knowledge",
+      "wisdom"
+    ],
+    "emotions": [
+      "curiosity",
+      "confusion",
+      "awe"
+    ],
+    "life_situations": [
+      "जीवन का इरारा नहीं समझ आ रहा",
+      "धर्म-कर्म की बातें सुन रहा हूँ",
+      "वेदों का ज्ञान नहीं है"
+    ],
+    "example_hi": "किसी कॉम्प्लेक्स प्रोजेक्ट की समझ नहीं होना।",
+    "action_step_hi": "आज एक छोटी बात की गहराई समझने की कोशिश करें।",
+    "example_en": "Feeling lost in the complexity of life's purpose.",
+    "action_step_en": "Try to understand the deeper meaning of one simple thing today.",
+    "context_hi": "यह श्लोक पुरुषोत्तम योग (Purushottama Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "15.3": {
+    "id": "15.3",
+    "themes": [
+      "non-attachment",
+      "liberation",
+      "self-realization"
+    ],
+    "emotions": [
+      "fear",
+      "resistance",
+      "longing"
+    ],
+    "life_situations": [
+      "पुराने रिश्तों से नहीं उठ पा रहा",
+      "जीवन को काटने का डर है",
+      "आध्यात्मिक रूप से निकल नहीं पा रहा हूँ"
+    ],
+    "example_hi": "एक बुरे रिश्ते से निकलने के लिए तैयारी नहीं होना।",
+    "action_step_hi": "आज एक छोटी बात से अपने को अलग करने की कोशिश करें।",
+    "example_en": "Struggling to leave a toxic relationship or job.",
+    "action_step_en": "Make one small decision today based on detachment rather than attachment.",
+    "context_hi": "यह श्लोक पुरुषोत्तम योग (Purushottama Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।"
+  },
+  "15.6": {
+    "id": "15.6",
+    "themes": [
+      "impermanence",
+      "divine",
+      "liberation"
+    ],
+    "emotions": [
+      "longing",
+      "confusion"
+    ],
+    "life_situations": [
+      "जीवन में लौटने का डर",
+      "मृत्यु से डर",
+      "अस्थायी सुख की तलाश",
+      "निराशा"
+    ],
+    "example_hi": "जीवन की यात्रा को जारी रखे बिना एक स्थायी शांति की तलाश।",
+    "action_step_hi": "आज एक क्षण के लिए भी चिंता से बाहर निकलें और आत्मा की शांति महसूस करें।",
+    "example_en": "Searching for lasting peace in a world of temporary pleasures and fears of death.",
+    "action_step_en": "Take a moment today to step away from anxiety and connect with inner peace.",
+    "context_hi": "श्रीकृष्ण परमात्मा के अविनाशी धाम का वर्णन कर रहे हैं, जहाँ कोई लौटने की जरूरत नहीं है। यह आज के जीवन में भी लागू होता है जहाँ हम अस्थायी से स्थायी की तलाश में घूमते रहते हैं।"
+  },
+  "15.7": {
+    "id": "15.7",
+    "themes": [
+      "self",
+      "mind",
+      "senses"
+    ],
+    "emotions": [
+      "distraction",
+      "attachment"
+    ],
+    "life_situations": [
+      "मन और इंद्रियों का शिकार",
+      "विचारों मेउलग्न रहना",
+      "बाहरी आकर्षण में खोना",
+      "अनियंत्रित इच्छाएं"
+    ],
+    "example_hi": "फोन और सोशल मीडिया की लत जिसे रोका नहीं जा सकता।",
+    "action_step_hi": "आज कम से कम 5 मिनट के लिए अपने मन को शांत करें और ध्यान केंद्रित करें।",
+    "example_en": "Being constantly distracted by notifications and social media, unable to focus.",
+    "action_step_en": "Take 5 minutes today to sit quietly and focus your mind without distraction.",
+    "context_hi": "श्रीकृष्ण बता रहे हैं कि हमारा आत्मा ईश्वर का अंश है लेकिन प्रकृति में स्थित मन और इंद्रिय हमें बाहरी विषयों की ओर खींचते हैं। यह आज के जीवन में हमारी भौतिक इच्छाओं का कारण बनता है।"
+  },
+  "15.8": {
+    "id": "15.8",
+    "themes": [
+      "soul",
+      "death",
+      "rebirth"
+    ],
+    "emotions": [
+      "fear",
+      "curiosity"
+    ],
+    "life_situations": [
+      "मृत्यु का डर",
+      "जन्म-मरण चक्र",
+      "शरीर की अस्थायिता",
+      "आत्मा की यात्रा"
+    ],
+    "example_hi": "किसी की मौत के बाद उनके अंतिम संस्कार में उनकी यादों को लेकर जाना।",
+    "action_step_hi": "आज अपने शरीर को एक उपकरण के रूप में देखें, न कि स्वयं के रूप में।",
+    "example_en": "Attending a funeral and contemplating what happens to the soul after death.",
+    "action_step_en": "View your body as a temporary vessel for your journey today.",
+    "context_hi": "श्रीकृष्ण आत्मा के शरीर से जुड़ने और अलग होने की प्रक्रिया का वर्णन कर रहे हैं, जैसे वायु फूलों से सुगंध लेकर ले जाती है। यह आज के जीवन में हमारी भौतिकता की सीमा को समझने में मदद करता है।"
+  },
+  "15.9": {
+    "id": "15.9",
+    "themes": [
+      "senses",
+      "mind",
+      "enjoyment"
+    ],
+    "emotions": [
+      "desire",
+      "gratification"
+    ],
+    "life_situations": [
+      "इंद्रियों की लत",
+      "भोग की तृप्ति",
+      "लालसा का पीछा करना",
+      "सुख की तलाश"
+    ],
+    "example_hi": "रेस्टोरेंट में नए खाद्य पदार्थों को चखने का आनंद।",
+    "action_step_hi": "आज किसी एक भोजन को ध्यान से चखें और उसके स्वाद का पूरी तरह से आनंद लें।",
+    "example_en": "Trying new foods at a restaurant, enjoying the taste and aroma.",
+    "action_step_en": "Mindfully savor one meal today, focusing on each sense experience.",
+    "context_hi": "श्रीकृष्ण बता रहे हैं कि आत्मा मन के माध्यम से इंद्रियों के द्वारा विषयों का अनुभव करता है। यह आज के जीवन में हमारी भौतिक अनुभवों की व्याख्या करता है, जब हम खाना, संगीत या किसी अन्य इंद्रिय आनंद का आनंद लेते हैं।"
+  },
+  "15.10": {
+    "id": "15.10",
+    "themes": [
+      "wisdom",
+      "ignorance",
+      "perception"
+    ],
+    "emotions": [
+      "confusion",
+      "clarity"
+    ],
+    "life_situations": [
+      "जीवन का उद्देश्य न पाना",
+      "आत्म-ज्ञान की कमी",
+      "भ्रम में घूमना",
+      "ज्ञान की प्राप्ति"
+    ],
+    "example_hi": "किसी बीमारी के बाद जीवन के नए अर्थ को समझना।",
+    "action_step_hi": "आज किसी भी परिस्थिति में आत्म-ज्ञान की ओर ध्यान दें।",
+    "example_en": "Finding new meaning in life after recovering from an illness.",
+    "action_step_en": "Look for the deeper meaning in today's experiences rather than just surface-level events.",
+    "context_hi": "श्रीकृष्ण बता रहे हैं कि अज्ञानी लोग आत्मा को नहीं देख पाते, जबकि ज्ञानी लोग उसे हर स्थिति में देखते हैं। यह आज के जीवन में हमारी दृष्टिकोण के महत्व को दर्शाता है।"
+  },
+  "15.11": {
+    "id": "15.11",
+    "themes": [
+      "spiritual effort",
+      "self-purification",
+      "wisdom"
+    ],
+    "emotions": [
+      "determination",
+      "frustration"
+    ],
+    "life_situations": [
+      "आत्म-विकास का संघर्ष",
+      "ध्यान में लगातार प्रयास",
+      "आंतरिक शुद्धि की आवश्यकता",
+      "ज्ञान की तलाश"
+    ],
+    "example_hi": "योग और ध्यान का अभ्यास करने में लगना जब भी वक्त मिले।",
+    "action_step_hi": "आज कम से कम 10 मिनट के लिए ध्यान करें और अपने विचारों को शांत करें।",
+    "example_en": "Dedicating time daily to meditation and yoga despite a busy schedule.",
+    "action_step_en": "Commit to 10 minutes of meditation today to quiet your mind and seek inner clarity.",
+    "context_hi": "श्रीकृष्ण बता रहे हैं कि केवल जो लोग अपना अंतर मन शुद्ध करते हैं और ज्ञान की ओर प्रयास करते हैं, ही आत्मा को पाते हैं। यह आज के जीवन में आत्म-विकास और आंतरिक शुद्धि के महत्व को दर्शाता है।"
+  },
+  "15.12": {
+    "id": "15.12",
+    "themes": [
+      "divine light",
+      "cosmic energy",
+      "presence"
+    ],
+    "emotions": [
+      "wonder",
+      "reverence"
+    ],
+    "life_situations": [
+      "प्रकाश की उपस्थिति में आभार महसूस करना",
+      "प्रकृति की सुंदरता का आनंद लेना",
+      "ब्रह्मांडीय शक्ति का अनुभव",
+      "आध्यात्मिक जागरूकता"
+    ],
+    "example_hi": "सूरोदय के समय प्रकाश के प्रसार से प्रेरित महसूस करना।",
+    "action_step_hi": "आज किसी एक प्रकाश के स्रोत को देखें और उसमें ईश्वरीय शक्ति का अनुभव करें।",
+    "example_en": "Feeling inspired by the beauty of sunrise and the light it brings to the world.",
+    "action_step_en": "Observe the light around you today and recognize the divine presence within it.",
+    "context_hi": "श्रीकृष्ण बता रहे हैं कि सूर्य, चंद्रमा और अग्नि में जो प्रकाश है वह उनकी ही शक्ति है। यह आज के जीवन में प्रकाश और ज्ञान के प्रति हमारी समझ को दर्शाता है।"
+  },
+  "15.14": {
+    "id": "15.14",
+    "themes": [
+      "divine_presence",
+      "nourishment"
+    ],
+    "emotions": [
+      "gratitude",
+      "wonder"
+    ],
+    "life_situations": [
+      "khaana peetaraha hai",
+      "pet dard ho raha hai",
+      "ann se pyaar hai",
+      "roj ki roti ka tension hai"
+    ],
+    "example_hi": "खाना पकाते समय याद आए कि खुद भगवान इस अन्न को हमारे शरीर में पचा रहे हैं।",
+    "action_step_hi": "आज खाने से पहले एक पल रुककर आभार ज्ञापित करें।",
+    "example_en": "While cooking, remember that God is the one who digests this food within us.",
+    "action_step_en": "Before eating today, pause for a moment to express gratitude.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि वे ही जीवों के शरीर में रहकर भोजन को पचाते हैं। यह आज भी हमारी आहार प्रक्रिया में दिखाई देता है।"
+  },
+  "15.15": {
+    "id": "15.15",
+    "themes": [
+      "divine_within",
+      "knowledge"
+    ],
+    "emotions": [
+      "inspiration",
+      "clarity"
+    ],
+    "life_situations": [
+      "bhool gaya tha",
+      "doubt mein tha",
+      "confused hai",
+      "seeking truth"
+    ],
+    "example_hi": "जब भी आपको कोई याद आता है, या कोई ज्ञान प्राप्त होता है, यह सब उस अंतरात्मा से आता है।",
+    "action_step_hi": "आज एक बार मन में पूछें कि 'यह ज्ञान कहाँ से आया?'।",
+    "example_en": "When you suddenly remember something or gain insight, it comes from the divine within.",
+    "action_step_en": "Today, pause to ask where your sudden insight or memory came from.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि सभी ज्ञान, स्मृति और शंका निवारण उन्हीं से आता है। आज भी हमारी सोच और ज्ञान का स्रोत यही है।"
+  },
+  "15.16": {
+    "id": "15.16",
+    "themes": [
+      "impermanence",
+      "eternal_self"
+    ],
+    "emotions": [
+      "acceptance",
+      "peace"
+    ],
+    "life_situations": [
+      "maut ka dar hai",
+      "badal rahi zindagi",
+      "body pain ho raha hai",
+      "relationships changing"
+    ],
+    "example_hi": "शरीर बढ़ता-घटता है और बीमार होता है, लेकिन जो हमें समझता है, वह अपरिवर्तित है।",
+    "action_step_hi": "आज शरीर की कमज़ोरी पर ध्यान देने की बजाय अपने अंतर्मन को पहचानें।",
+    "example_en": "The body changes and ages, but the consciousness that experiences it remains constant.",
+    "action_step_en": "Instead of focusing on your body's limitations, recognize your unchanging inner self.",
+    "context_hi": "श्रीकृष्ण दो प्रकार के पुरुषों के बारे में बता रहे हैं - क्षर (नाशवान शरीर) और अक्षर (अविनाशी आत्मा)। यह आज भी हमारी दैनिक जिंदगी में दिखाई देता है।"
+  },
+  "15.17": {
+    "id": "15.17",
+    "themes": [
+      "supreme_self",
+      "sustainer"
+    ],
+    "emotions": [
+      "reverence",
+      "awe"
+    ],
+    "life_situations": [
+      "world mein order kaise hai",
+      "nature ka beauty dekha hai",
+      "life support system"
+    ],
+    "example_hi": "जैसे कि बिना किसी इंजीनियर के एक मशीन चलती रहे, वैसे ही तीनों लोकों का संचालन एक अदृश्य शक्ति से होता है।",
+    "action_step_hi": "आज पेड़-पौधों को देखकर सोचें कि ये सब किसने भर रखा है।",
+    "example_en": "Like a machine running without an engineer, the universe functions through an unseen sustainer.",
+    "action_step_en": "Today, observe nature and recognize the unseen force that maintains it.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि जो सब कुछ संचालित करता है वही परमात्मा है। आज भी हम इस सृष्टि के नियमों को देखकर इसे समझ सकते हैं।"
+  },
+  "15.18": {
+    "id": "15.18",
+    "themes": [
+      "supreme_excellence",
+      "transcendence"
+    ],
+    "emotions": [
+      "humility",
+      "wonder"
+    ],
+    "life_situations": [
+      "success mila hai",
+      "compare kar rahe hai",
+      "limits feel kar rahe hai"
+    ],
+    "example_hi": "जैसे कि एक चमेली के फूल की खुशबू से भी बढ़कर खुशबूदार होता है, वैसे ही परमात्मा सब कुछ से बढ़कर है।",
+    "action_step_hi": "आज अपनी सफलता पर गर्व करने के बजाय उस स्रोत को सम्मान दें जिससे आप आए हैं।",
+    "example_en": "Like a fragrance that transcends even the most beautiful flower, the Supreme Self is beyond all.",
+    "action_step_en": "Today, instead of taking pride in your achievements, honor the source of all existence.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि वे क्षर और अक्षर दोनों से बढ़कर पुरुषोत्तम हैं। आज भी हम जब किसी की उपलब्धियों से प्रेरित होते हैं, तो यह याद रखना महत्वपूर्ण है।"
+  },
+  "15.19": {
+    "id": "15.19",
+    "themes": [
+      "devotion",
+      "knowledge"
+    ],
+    "emotions": [
+      "devotion",
+      "clarity"
+    ],
+    "life_situations": [
+      "dhyaan mein dikkat hai",
+      "bhagwan ko samajhna chahte hain",
+      "confusion hai"
+    ],
+    "example_hi": "जैसे कि एक छायाचित्र जब फोकस हो जाता है तो साफ दिखता है, वैसे ही जब मोह दूर होता है तो परमात्मा साफ दिखता है।",
+    "action_step_hi": "आज एक बार पूछें कि मेरे मन में कौन सा विचार मोह बन गया है?।",
+    "example_en": "Like a photograph that comes into focus when blurred, the Self becomes clear when delusion is removed.",
+    "action_step_en": "Today, identify one thought that is causing confusion and let it go.",
+    "context_hi": "श्रीकृष्ण कहते हैं कि जो उन्हें पुरुषोत्तम के रूप में समझता है, वह सब कुछ जानता है। आज भी हमारी आंतरिक स्पष्टता इसी पर निर्भर करती है।"
+  },
+  "15.20": {
+    "id": "15.20",
+    "themes": [
+      "secret_knowledge",
+      "duty"
+    ],
+    "emotions": [
+      "curiosity",
+      "purpose"
+    ],
+    "life_situations": [
+      "life mein direction chahiye",
+      "purpose dhundh rahe hain",
+      "goals unclear hain"
+    ],
+    "example_hi": "जैसे कि कोई रहस्यमयी नक्शा जब समझ में आ जाता है, तो राह मिल जाती है, वैसे ही जब यह ज्ञान समझ में आता है, तो जीवन का लक्ष्य स्पष्ट हो जाता है।",
+    "action_step_hi": "आज एक कार्य करें जो आपको अपने उद्देश्य के करीब ले जाए।",
+    "example_en": "Like a mysterious map that becomes clear, this knowledge gives direction to life.",
+    "action_step_en": "Today, take one action that aligns with your true purpose.",
+    "context_hi": "श्रीकृष्ण अर्जुन को यह गुप्त ज्ञान दे रहे हैं जो सारे कर्तव्यों को समझने में मदद करता है। आज भी हम अपने जीवन का लक्ष्य जानने के लिए इसी तरह की खोज करते हैं।"
+  },
+  "15.2": {
+    "id": "15.2",
+    "themes": [
+      "illusion",
+      "material world",
+      "cycle of life"
+    ],
+    "emotions": [
+      "confusion",
+      "disillusionment"
+    ],
+    "life_situations": [
+      "sansaar se tired ho gaya",
+      "jeevan ka cycle kya hai",
+      "maya kya hai",
+      "karm bandhan se chutna kaise"
+    ],
+    "example_hi": "किसी पेड़ की शाखाएँ और जड़ें जो उसे धरती से जोड़ती हैं।",
+    "action_step_hi": "अपने कर्मों के प्रभाव को समझें और उनसे मुक्ति पाएं।",
+    "example_en": "Like a tree with branches and roots connecting it to the earth.",
+    "action_step_en": "Recognize how your actions bind you to the cycle of life.",
+    "context_hi": "यह श्लोक जीवन के वृक्ष की तरह संसार का वर्णन करता है। आज के जीवन में, हम कर्मों के कारण इस वृक्ष में फंसे रहते हैं और निरंतर जन्म-मरण के चक्र में घूमते रहते हैं।"
+  },
+  "15.4": {
+    "id": "15.4",
+    "themes": [
+      "liberation",
+      "spiritual goal"
+    ],
+    "emotions": [
+      "longing",
+      "determination"
+    ],
+    "life_situations": [
+      "jeevan ka ultimate goal kya hai",
+      "moksha kaise paaye",
+      "sansaar se chutna kaise",
+      "parampad kya hai"
+    ],
+    "example_hi": "किसी गंतव्य पर पहुँचने के बाद वापस न आना।",
+    "action_step_hi": "अपने जीवन का लक्ष्य परमात्मा को पाना रखें।",
+    "example_en": "Like reaching a destination from which there is no return.",
+    "action_step_en": "Set your goal on spiritual liberation and work towards it.",
+    "context_hi": "यह श्लोक बताता है कि जो लक्ष्य प्राप्त करने के बाद व्यक्ति वापस नहीं आता, वही सच्ची मुक्ति है। आज के जीवन में, हम अक्सर अस्थायी लक्ष्यों की तलाश में रहते हैं पर सच्ची मुक्ति की ओर ध्यान नहीं देते।"
+  },
+  "15.5": {
+    "id": "15.5",
+    "themes": [
+      "spiritual liberation",
+      "detachment"
+    ],
+    "emotions": [
+      "peace",
+      "contentment"
+    ],
+    "life_situations": [
+      "jeevan se tired ho gaya",
+      "maya se chutna kaise",
+      "sukh dukh se kaise rahe",
+      "atma se judna kaise"
+    ],
+    "example_hi": "किसी बात से पूरी तरह मुक्त होना और अपने आपको शांत महसूस करना।",
+    "action_step_hi": "अपनी सभी कामनाओं को त्यागकर आत्मा में लग जाएं।",
+    "example_en": "Letting go of all desires and finding peace within.",
+    "action_step_en": "Practice detachment from worldly desires and focus on your inner self.",
+    "context_hi": "यह श्लोक बताता है कि कैसे मोह-माया से मुक्त होकर ईश्वर को प्राप्त किया जा सकता है। आज के जीवन में, हम अपनी इच्छाओं के गुलाम बने रहते हैं पर सच्ची शांति की ओर ध्यान नहीं देते।"
+  }
+}

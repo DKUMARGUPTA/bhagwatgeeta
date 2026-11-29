@@ -620,5 +620,297 @@
     "example_en": "When you follow rules and regulations to maintain order in society.",
     "action_step_en": "Today, fulfill your daily duties with sincerity and discipline.",
     "context_hi": "यह श्लोक विश्व के शासकों और नियमों के रखवालों के रूप में भगवान की विभूतियों का वर्णन करता है। आज के जीवन में, यह हमें याद दिलाता है कि व्यक्तिगत और सामाजिक व्यवस्था के लिए नियमों का पालन करना महत्वपूर्ण है।"
+  },
+  "10.8": {
+    "id": "10.8",
+    "themes": [
+      "divinity",
+      "creation",
+      "source"
+    ],
+    "emotions": [
+      "confusion",
+      "search for meaning"
+    ],
+    "life_situations": [
+      "kya zindagi ka matlab hai?",
+      "kya sab kuch kahaan se aaya?",
+      "main kis cheez ka hissa hoon?"
+    ],
+    "example_hi": "जब जीवन का उद्देश्य और सार ढूंढते हैं और अपने स्थान के बारे में संदेह होता है।",
+    "action_step_hi": "आज एक बार सोचें कि सारी चीजें एक ही स्रोत से आई हैं।",
+    "example_en": "Questioning the meaning of life and wondering where everything comes from.",
+    "action_step_en": "Today, reflect on the source of all existence in your daily life.",
+    "context_hi": "श्रीकृष्ण ने अपने दिव्य स्वरूप का प्रकट करते हुए कहा कि वह सब कुछ का स्रोत हैं। आज के वैज्ञानिक युग में यह दृष्टिकोण सहायक है।"
+  },
+  "10.30": {
+    "id": "10.30",
+    "themes": [
+      "divinity",
+      "universality",
+      "examples"
+    ],
+    "emotions": [
+      "wonder",
+      "awe"
+    ],
+    "life_situations": [
+      "kya sab mein ek hai?",
+      "kya har cheez mein ek power hai?",
+      "main kis cheez se juda hoon?"
+    ],
+    "example_hi": "जब प्रकृति की अद्भुत रचनाओं का अध्ययन करते हैं और उनमें एक शक्ति का अनुभव करते हैं।",
+    "action_step_hi": "आज एक प्राकृतिक चीज को देखकर सोचें कि वह भी ईश्वर का एक रूप है।",
+    "example_en": "Seeing the beauty in nature and wondering if there's a divine force behind it.",
+    "action_step_en": "Today, recognize the divine in one natural element you encounter.",
+    "context_hi": "श्रीकृष्ण ने अपने विभूतियों के रूप में विभिन्न प्राणियों और चीजों का उल्लेख किया। आज के प्रदूषित जीवन में प्रकृति के माध्यम से यह संदेश आज भी प्रासंगिक है।"
+  },
+  "10.31": {
+    "id": "10.31",
+    "themes": [
+      "divinity",
+      "examples",
+      "sacredness"
+    ],
+    "emotions": [
+      "reverence",
+      "wonder"
+    ],
+    "life_situations": [
+      "kya sab kuch pavan hai?",
+      "kya ek power sab ko control karti hai?",
+      "main kis cheez se juda hoon?"
+    ],
+    "example_hi": "जब गंगा नदी के किनारे बैठकर उसकी पवित्रता महसूस करते हैं और उसमें कोई शक्ति का अनुभव करते हैं।",
+    "action_step_hi": "आज एक पवित्र स्थान या वस्तु को देखकर उसमें ईश्वर का ध्यान करें।",
+    "example_en": "Feeling a sense of holiness when visiting a sacred river or temple.",
+    "action_step_en": "Today, find something sacred in your environment and contemplate its divine nature.",
+    "context_hi": "श्रीकृष्ण ने विभिन्न प्राकृतिक तत्वों में अपना वर्तमान बताया। आज के तेजी से जीवन में यह संदेश हमें शांति देता है।"
+  },
+  "10.32": {
+    "id": "10.32",
+    "themes": [
+      "divinity",
+      "completeness",
+      "knowledge"
+    ],
+    "emotions": [
+      "incompleteness",
+      "search for truth"
+    ],
+    "life_situations": [
+      "kya zindagi ka matlab hai?",
+      "kya sab kuch seekh liya?",
+      "main kis cheez se juda hoon?"
+    ],
+    "example_hi": "जब जीवन के अर्थ की तलाश में रहते हैं और समझने की कोशिश करते हैं कि हम कहाँ से आए और कहाँ जा रहे हैं।",
+    "action_step_hi": "आज अपने जीवन को एक बड़ी कहानी का हिस्सा मानें जिसका आरंभ और अंत एक ही है।",
+    "example_en": "Questioning the purpose of life and seeking understanding of your place in the universe.",
+    "action_step_en": "Today, view your life as part of a complete cycle with a divine beginning and end.",
+    "context_hi": "श्रीकृष्ण ने अपने स्वरूप को संपूर्णता के रूप में वर्णित किया। आज के टूटे-फूटे रिश्तों और जीवन में यह संदेश एकता लाता है।"
+  },
+  "10.33": {
+    "id": "10.33",
+    "themes": [
+      "divinity",
+      "omnipresence"
+    ],
+    "emotions": [
+      "wonder"
+    ],
+    "life_situations": [
+      "जीवन की शुरुआत कहां से होती है",
+      "समय का दबाव महसूस होता है",
+      "काम का अचूक फल चाहिए"
+    ],
+    "example_hi": "किसी बड़े प्रोजेक्ट की शुरुआत करते समय या एक नए शब्द का प्रयोग करते समय।",
+    "action_step_hi": "आज एक छोटे काम की शुरुआत करें और उसके पूरा होने पर समय की महत्व को महसूस करें।",
+    "example_en": "Starting a new project or learning a new word in your daily life.",
+    "action_step_en": "Begin one small task today and observe how time shapes its completion.",
+    "context_hi": "श्रीकृष्ण अपनी विभूतियों का वर्णन कर रहे हैं। यह श्लोक उनकी अनन्त और सर्वव्यापी प्रकृति को दर्शाता है, जो हमारे जीवन की सभी शुरुआतों और समय के प्रवाह का मूल है।"
+  },
+  "10.34": {
+    "id": "10.34",
+    "themes": [
+      "divinity",
+      "feminine"
+    ],
+    "emotions": [
+      "acceptance"
+    ],
+    "life_situations": [
+      "मृत्यु का डर लगता है",
+      "सफलता की चाह है",
+      "अपनी बुराइयों से लड़ना है"
+    ],
+    "example_hi": "किसी नौकरी या परीक्षा में सफलता पाने के लिए जुटे रहना या किसी बीमारी से लड़ते समय।",
+    "action_step_hi": "आज अपनी कमजोरियों को स्वीकार करें और उन्हें बेहतर बनाने के लिए क्षमा का उपयोग करें।",
+    "example_en": "Struggling with a challenge or working towards success in your career.",
+    "action_step_en": "Accept your weaknesses today and practice forgiveness towards yourself.",
+    "context_hi": "श्रीकृष्ण अपनी विभूतियों का वर्णन कर रहे हैं। यह श्लोक जीवन और मृत्यु के चक्र तथा स्त्री गुणों की शक्ति को दर्शाता है, जो हमारे जीवन में सफलता और स्थिरता लाते हैं।"
+  },
+  "10.35": {
+    "id": "10.35",
+    "themes": [
+      "divinity",
+      "beauty"
+    ],
+    "emotions": [
+      "joy"
+    ],
+    "life_situations": [
+      "जीवन की बारीकियों का आनंद लेना",
+      "सही समय का इंतज़ार करना",
+      "कला और संस्कृति का आनंद लेना"
+    ],
+    "example_hi": "वसंत ऋतु में खिले हुए फूलों का आनंद लेना या किसी त्योहार का इंतज़ार करना।",
+    "action_step_hi": "आज किसी छोटी बात में खुशी ढूंढें और उसका आनंद लें।",
+    "example_en": "Waiting for the spring season or appreciating the beauty of flowers.",
+    "action_step_en": "Find joy in a small detail of your day today.",
+    "context_hi": "श्रीकृष्ण अपनी विभूतियों का वर्णन कर रहे हैं। यह श्लोक उनकी कलात्मक और सौंदर्यमय पहलुओं को दर्शाता है, जो हमारे जीवन के विभिन्न पहलुओं और समय के चक्र में पाए जाते हैं।"
+  },
+  "10.36": {
+    "id": "10.36",
+    "themes": [
+      "divinity",
+      "strength"
+    ],
+    "emotions": [
+      "determination"
+    ],
+    "life_situations": [
+      "आपसी मतभेद होना",
+      "किसी लक्ष्य को प्राप्त करने की लड़ाई",
+      "अपने निश्चय पर अडिग रहना"
+    ],
+    "example_hi": "किसी प्रतियोगिता में जीतने के लिए मेहनत करना या किसी विवाद में न्याय का सहारा लेना।",
+    "action_step_hi": "आज अपने लक्ष्य के लिए एक छोटा कदम उठाएं और उस पर अडिरहें।",
+    "example_en": "Competing in a contest or seeking justice in a dispute.",
+    "action_step_en": "Take one small step towards your goal today and stand firm in your decision.",
+    "context_hi": "श्रीकृष्ण अपनी विभूतियों का वर्णन कर रहे हैं। यह श्लोक उनकी नैतिक और शक्तिशाली पहलुओं को दर्शाता है, जो हमारे जीवन में जीत, निश्चय और धर्म का स्रोत हैं।"
+  },
+  "10.37": {
+    "id": "10.37",
+    "themes": [
+      "divinity",
+      "leadership"
+    ],
+    "emotions": [
+      "inspiration"
+    ],
+    "life_situations": [
+      "अपनी टीम का नेतृत्व करना",
+      "अपने परिवार की जिम्मेदारी उठाना",
+      "किसी समुदाय का मार्गदर्शन करना"
+    ],
+    "example_hi": "किसी टीम प्रोजेक्ट का नेतृत्व करना या अपने परिवार के सदस्यों का मार्गदर्शन करना।",
+    "action_step_hi": "आज अपने घर या कार्यस्थल पर एक सकारात्मक नेता बनें।",
+    "example_en": "Leading a team project or guiding your family members.",
+    "action_step_en": "Take on a leadership role in your home or workplace today.",
+    "context_hi": "श्रीकृष्ण अपनी विभूतियों का वर्णन कर रहे हैं। यह श्लोक उनकी नेतृत्व और ज्ञान की शक्ति को दर्शाता है, जो हमारे जीवन में विभिन्न भूमिकाओं में मौजूद है।"
+  },
+  "10.38": {
+    "id": "10.38",
+    "themes": [
+      "divinity",
+      "wisdom"
+    ],
+    "emotions": [
+      "calm"
+    ],
+    "life_situations": [
+      "किसी गलती को सुधारना",
+      "गोपनीय रूप से कोई बात रखनी है",
+      "ज्ञान प्राप्त करना"
+    ],
+    "example_hi": "किसी गलती को सुधारने के लिए सही नीति का पालन करना या किसी गुप्त जानकारी को बनाए रखना।",
+    "action_step_hi": "आज अपने विचारों पर ध्यान केंद्रित करें और एक मौन अवसर का लाभ उठाएं।",
+    "example_en": "Correcting a mistake with proper policy or keeping a secret.",
+    "action_step_en": "Practice silence for a few minutes today to focus your thoughts.",
+    "context_hi": "श्रीकृष्ण अपनी विभूतियों का वर्णन कर रहे हैं। यह श्लोक उनकी शासन और ज्ञान की शक्ति को दर्शाता है, जो हमारे जीवन में नीति, शांति और गोपनीयता का स्रोत हैं।"
+  },
+  "10.39": {
+    "id": "10.39",
+    "themes": [
+      "divinity",
+      "existence"
+    ],
+    "emotions": [
+      "gratitude"
+    ],
+    "life_situations": [
+      "जीवन के उद्देश्य की तलाश",
+      "अपनी उपस्थिति का महत्व समझना",
+      "सब कुछ से जुड़ा होना"
+    ],
+    "example_hi": "किसी बड़े विचार योजना की शुरुआत करना या किसी नए जीवन की शुरुआत करना।",
+    "action_step_hi": "आज अपने जीवन के लिए एक छोटा आभार व्यक्त करें।",
+    "example_en": "Starting a new life phase or beginning a new creative project.",
+    "action_step_en": "Take a moment to acknowledge your place in the universe today.",
+    "context_hi": "श्रीकृष्ण अपनी विभूतियों का वर्णन कर रहे हैं। यह श्लोक उनकी सृष्टि करने की शक्ति को दर्शाता है, जो हमारे जीवन की उत्पत्ति और अस्तित्व का मूल है।"
+  },
+  "10.40": {
+    "id": "10.40",
+    "themes": [
+      "divinity",
+      "infinite"
+    ],
+    "emotions": [
+      "humility"
+    ],
+    "life_situations": [
+      "अपनी कमजोरियों को समझना",
+      "अपनी सीमाओं को स्वीकार करना",
+      "जीवन की बारीकियों को समझना"
+    ],
+    "example_hi": "किसी बड़ी जिम्मेदारी के सामने खड़े होना या किसी बड़े ज्ञान का सामना करना।",
+    "action_step_hi": "आज अपनी जानकारी की सीमाओं को स्वीकार करें और सीखने के लिए खुले दिल से रहें।",
+    "example_en": "Facing a huge responsibility or encountering vast knowledge.",
+    "action_step_en": "Acknowledge the limits of your understanding today and remain open to learning.",
+    "context_hi": "श्रीकृष्ण अपनी विभूतियों का वर्णन कर रहे हैं। यह श्लोक उनकी अनंत और अविश्वनीय प्रकृति को दर्शाता है, जो हमारी समझ से परे है और हमारे जीवन की गहराई को दर्शाता है।"
+  },
+  "10.41": {
+    "id": "10.41",
+    "themes": [
+      "divinity",
+      "immanence"
+    ],
+    "emotions": [
+      "wonder",
+      "humility"
+    ],
+    "life_situations": [
+      "success mila hai",
+      "talent hai",
+      "money/power hai",
+      "kisi ne kaha tu special hai"
+    ],
+    "example_hi": "जब कोई उपलब्धि होती है तो लोग कहते हैं 'तुम्हारा तेज़ है'।",
+    "action_step_hi": "आज अपनी सफलता को किसी अंश में भगवान के तेज़ का प्रतीक समझो।",
+    "example_en": "When someone achieves success, people say 'you have that spark'.",
+    "action_step_en": "Today, see your success as a spark of the divine.",
+    "context_hi": "यह श्लोक कृष्ण अर्जुन को समझाते हैं कि सारा सौभाग्य और शक्ति उन्हीं का अंश है। आज भी हम अपनी प्रतिभा और सफलता को इसी रूप में समझ सकते हैं।"
+  },
+  "10.42": {
+    "id": "10.42",
+    "themes": [
+      "divinity",
+      "omnipresence"
+    ],
+    "emotions": [
+      "confusion",
+      "curiosity"
+    ],
+    "life_situations": [
+      "bahut padh liya",
+      "bahut janna chahta hun",
+      "gyan ka khoj hai",
+      "kitna padna chahiye"
+    ],
+    "example_hi": "जब किसी विषय की जानकारी बहुत अधिक हो जाती है तो थकान महसूस होती है।",
+    "action_step_hi": "आज एक बात पर ध्यान केंद्रित करें, बहुत सी बातों की चिंता न करें।",
+    "example_en": "When you try to know everything about something, you feel overwhelmed.",
+    "action_step_en": "Today, focus on one thing rather than chasing all knowledge.",
+    "context_hi": "कृष्ण अर्जुन से कहते हैं कि बहुत जानने की आवश्यकता नहीं है क्योंकी वे सम्पूर्ण जगत् को अपने एक अंश से धारण करते हैं। आज की ज़िन्दगी में भी हमें यह सरलता सीखनी चाहिए।"
   }
 }

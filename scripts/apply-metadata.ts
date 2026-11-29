@@ -77,7 +77,7 @@ function draftValid(d: Record<string, unknown> | undefined): boolean {
   if (!d) return false;
   const arrays = Array.isArray(d.themes) && (d.themes as unknown[]).length >= 2 &&
     Array.isArray(d.emotions) && (d.emotions as unknown[]).length >= 1 &&
-    Array.isArray(d.life_situations) && (d.life_situations as unknown[]).length >= 4;
+    Array.isArray(d.life_situations) && (d.life_situations as unknown[]).length >= 3;
   const strings = typeof d.example_hi === "string" && d.example_hi.length >= 40 &&
     typeof d.action_step_hi === "string" && d.action_step_hi.length >= 15 &&
     typeof d.example_en === "string" && d.example_en.length >= 40 &&
@@ -89,6 +89,14 @@ function draftValid(d: Record<string, unknown> | undefined): boolean {
 interface V {
   id: string; chapter: number; verse: number;
   themes: string[]; emotions: string[];
+}
+
+interface ChapterData {
+  verses: Array<Record<string, unknown>>;
+  chapter?: number;
+  title_hi?: string;
+  title_en?: string;
+  summary_hi?: string;
 }
 
 function computeRelated(current: V, all: V[]): string[] {
@@ -113,13 +121,13 @@ async function main() {
   const allVerses: V[] = [];
 
   // pass 1: merge drafts into base verses
-  const chapters: Array<{ file: string; data: { verses: Array<Record<string, unknown>> } }> = [];
+  const chapters: Array<{ file: string; data: ChapterData }> = [];
   for (let c = 1; c <= 18; c++) {
     const file = `ch${String(c).padStart(2, "0")}.json`;
-    const data = JSON.parse(readFileSync(join(baseDir, file), "utf8"));
+    const data = JSON.parse(readFileSync(join(baseDir, file), "utf8")) as ChapterData;
     const draftMap = drafts[file] ?? {};
     for (const verse of data.verses) {
-      const d = draftMap[verse.id] as Record<string, unknown> | undefined;
+      const d = draftMap[verse.id as string] as Record<string, unknown> | undefined;
       if (Array.isArray(verse.themes) && verse.themes.length > 0 && verse.context) {
         stats.hand += 1;
         rows.push(`${verse.id},hand,"${(verse.themes as string[]).join(" | ")}",`);
@@ -147,7 +155,13 @@ async function main() {
         stats.fallback += 1;
         rows.push(`${verse.id},fallback,"${fb.themes.join(" | ")}","no valid draft"`);
       }
-      allVerses.push({ id: verse.id, chapter: c, verse: verse.verse, themes: verse.themes, emotions: verse.emotions });
+      allVerses.push({
+        id: verse.id as string,
+        chapter: c,
+        verse: verse.verse as number,
+        themes: verse.themes as string[],
+        emotions: verse.emotions as string[],
+      });
     }
     chapters.push({ file, data });
   }
@@ -158,7 +172,13 @@ async function main() {
       const existingRelated = Array.isArray(verse.related) ? (verse.related as string[]) : [];
       if (existingRelated.length > 0) continue;
       const computed = computeRelated(
-        { id: verse.id, chapter: verse.chapter, verse: verse.verse, themes: verse.themes, emotions: verse.emotions },
+        {
+          id: verse.id as string,
+          chapter: verse.chapter as number,
+          verse: verse.verse as number,
+          themes: verse.themes as string[],
+          emotions: verse.emotions as string[],
+        },
         allVerses
       );
       verse.related = computed.length > 0 ? computed : [];

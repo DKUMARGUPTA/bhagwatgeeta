@@ -1098,7 +1098,7 @@
       "related": [
         "2.12",
         "2.26",
-        "2.10"
+        "5.22"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1211,7 +1211,7 @@
       "related": [
         "2.11",
         "2.13",
-        "2.14"
+        "8.26"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1484,7 +1484,7 @@
       "related": [
         "2.14",
         "2.16",
-        "2.13"
+        "2.30"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -1864,7 +1864,7 @@
       "related": [
         "2.18",
         "2.20",
-        "2.17"
+        "9.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2560,8 +2560,8 @@
       "action_step_en": "Remember that the soul is eternal, only the body perishes.",
       "related": [
         "2.26",
-        "2.13",
-        "2.15"
+        "2.30",
+        "2.13"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2658,7 +2658,7 @@
       "related": [
         "2.25",
         "2.27",
-        "2.11"
+        "2.30"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2830,8 +2830,8 @@
       "action_step_en": "Understand that all goes through birth, life, and death.",
       "related": [
         "2.27",
-        "2.11",
-        "2.15"
+        "2.30",
+        "2.11"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -2958,8 +2958,8 @@
       "example_en": "Trying to comprehend the mysterious nature of life.",
       "action_step_en": "Accept the wonder of existence and seek self-knowledge.",
       "related": [
-        "2.30",
         "2.28",
+        "2.30",
         "2.66"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
@@ -3031,30 +3031,28 @@
       ],
       "hindi": "हे भरतवंशोद्भव अर्जुन! सबके देहमें यह देही नित्य ही अवध्य है। इसलिये सम्पूर्ण प्राणियोंके लिये अर्थात् किसी भी प्राणीके लिये तुम्हें शोक नहीं करना चाहिये।",
       "english": "This indweller in the body of everyone is ever indestructible, O Arjuna; therefore, you should not grieve for any creature.",
-      "context": "यह श्लोक अध्याय 2 (30) में आता है। अर्जुन की उलझन के उत्तर में बोले गए इस श्लोक का सार आज के जीवन में भी वैसा ही काम करता है जैसा रणभूमि में था — स्पष्टता, धैर्य और सही काम पर अटलता।",
+      "context": "यह श्लोक अर्जुन को उनके दादा भीष्म और गुरु द्रोण की मृत्यु पर शोक करने से रोकता है। आज के जीवन में यह हमें नई नौकरी या प्यार से जुड़े लोगों के जाने पर शोक से बचाता है।",
       "themes": [
-        "karma",
-        "soul",
-        "equanimity"
+        "impermanence",
+        "detachment"
       ],
       "emotions": [
-        "confusion",
+        "grief",
         "anxiety"
       ],
       "life_situations": [
-        "kya sahi hai kya galat samajh nahi aa raha",
-        "result ki chinta ho rahi hai",
-        "mann shift ho raha hai baar baar",
-        "dukh sukh ka pal pal hona"
+        "देखभाल वाले का निधान",
+        "बचपन का दोस्त गायब",
+        "करियर फेल होना"
       ],
-      "example_hi": "kya sahi hai kya galat samajh nahi aa raha — ऐसे पल में यह श्लोक मन को एक स्पष्ट दिशा देता है: कर्तव्य को गहराई से जानकर, निरंतर करते रहना।",
-      "action_step_hi": "आज के लिए एक छोटा कदम: इस श्लोक का भाव अपने किसी एक रूटीन काम में आज़माकर देखें और बदलाव नोट करें।",
-      "example_en": "kya sahi hai kya galat samajh nahi aa raha — in such moments this verse gives the mind one clear direction: understand the duty deeply, and keep doing your part.",
-      "action_step_en": "One small step today: try the spirit of this verse in one routine task and note the change.",
+      "example_hi": "दादाजी का निधान हो गया, उन्हें याद करके आप रो रहे हैं।",
+      "action_step_hi": "सोचें कि उनकी आत्मा अविनाशी है, सिर्फ शरीर चला गया।",
+      "example_en": "A loved one passed away, and you're grieving deeply.",
+      "action_step_en": "Remember their soul is eternal; only their body perished.",
       "related": [
-        "5.2",
-        "5.3",
-        "5.4"
+        "2.15",
+        "2.25",
+        "2.26"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3150,8 +3148,8 @@
       "action_step_en": "Be ready to fulfill your duty and righteousness.",
       "related": [
         "2.32",
-        "2.30",
-        "3.1"
+        "3.1",
+        "3.16"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3235,7 +3233,7 @@
       "related": [
         "2.31",
         "2.33",
-        "1.1"
+        "11.33"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3323,8 +3321,8 @@
       "action_step_en": "Accept your responsibility and face the challenge.",
       "related": [
         "2.32",
-        "1.42",
-        "1.44"
+        "11.33",
+        "1.42"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3409,7 +3407,7 @@
       "related": [
         "2.35",
         "2.33",
-        "1.34"
+        "13.33"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3852,9 +3850,9 @@
       "example_en": "When performing a major task while staying detached from its outcome.",
       "action_step_en": "Focus on your actions while remaining detached from results.",
       "related": [
-        "2.11",
-        "2.38",
-        "2.40"
+        "4.33",
+        "5.16",
+        "15.10"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -3951,7 +3949,7 @@
       "related": [
         "2.39",
         "2.41",
-        "1.28"
+        "8.2"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -4307,7 +4305,7 @@
       "related": [
         "2.45",
         "2.41",
-        "6.35"
+        "6.12"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -4994,9 +4992,9 @@
       "example_en": "After achieving success, still feeling empty and chasing more goals.",
       "action_step_en": "Find peace by letting go of the need for results.",
       "related": [
+        "17.25",
         "2.50",
-        "2.57",
-        "3.25"
+        "5.28"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -5250,8 +5248,8 @@
       "action_step_en": "Practice mindfulness to achieve inner stability.",
       "related": [
         "2.53",
-        "2.55",
-        "4.25"
+        "13.35",
+        "2.55"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -5522,8 +5520,8 @@
       "action_step_en": "Stay detached from all things, maintain equanimity.",
       "related": [
         "2.56",
-        "2.38",
-        "2.48"
+        "13.15",
+        "12.18"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -5867,8 +5865,8 @@
       "action_step_en": "Choose one task today and give it your undivided attention for 30 minutes.",
       "related": [
         "2.60",
-        "2.62",
-        "3.41"
+        "8.14",
+        "9.34"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -6739,8 +6737,8 @@
       "action_step_en": "Set a timer for 15 minutes and focus on just one task without switching.",
       "related": [
         "3.40",
-        "2.66",
-        "2.68"
+        "15.7",
+        "13.6"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -6909,8 +6907,8 @@
       "action_step_en": "Take one moment today to observe where others are focused versus where you are.",
       "related": [
         "2.46",
-        "13.1",
-        "13.2"
+        "15.13",
+        "2.49"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -7097,9 +7095,9 @@
       "example_en": "Like water that falls and becomes part of the river without resisting.",
       "action_step_en": "Do one task today without expecting anything in return.",
       "related": [
+        "13.9",
         "2.70",
-        "2.64",
-        "4.20"
+        "2.64"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     },
@@ -7188,8 +7186,8 @@
       "action_step_en": "Contemplate the idea that you are part of something larger today.",
       "related": [
         "2.71",
-        "4.32",
-        "2.51"
+        "4.16",
+        "4.32"
       ],
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
     }

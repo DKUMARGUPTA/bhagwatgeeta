@@ -1,1 +1,444 @@
-{}
+{
+  "12.1": {
+    "id": "12.1",
+    "themes": [
+      "bhakti",
+      "paths to god",
+      "confusion"
+    ],
+    "emotions": [
+      "curiosity",
+      "doubt"
+    ],
+    "life_situations": [
+      "सगुण और निर्गुण भगवान में कौन बेहतर है",
+      "भगवान की उपासना कैसे करें",
+      "किस पथ पर चलना है"
+    ],
+    "example_hi": "कई लोगों को लगता है कि भगवान की मूर्ति की पूजा करना बेहतर है, तो कुछ लोग अमूर्त भगवान की उपासना करते हैं।",
+    "action_step_hi": "आज अपने मन से पूछें कि आपको भगवान की किस विशेषता से ज्यादा आकर्षण है।",
+    "example_en": "Wondering whether it's better to worship God in form or as the formless, infinite reality.",
+    "action_step_en": "Today, reflect on which aspect of the divine resonates more with your heart.",
+    "context_hi": "अर्जुन द्वारा कृष्ण से पूछा गया प्रश्न है। आज के जीवन में, जब हम अपने आध्यात्मिक पथ का चयन कर रहे होते हैं, तो यह श्लोक हमारी सोच को स्पष्ट करता है।"
+  },
+  "12.2": {
+    "id": "12.2",
+    "themes": [
+      "bhakti",
+      "faith",
+      "devotion"
+    ],
+    "emotions": [
+      "devotion",
+      "clarity"
+    ],
+    "life_situations": [
+      "भगवान के प्रति अटूट श्रद्धा",
+      "भक्ति का सही तरीका",
+      "ध्यान केंद्रित करना"
+    ],
+    "example_hi": "जब भी तनाव में पड़ते हैं, तो भगवान का ध्यान करके शांति पाते हैं।",
+    "action_step_hi": "आज के दिन में कम से कम 5 मिनट भगवान पर ध्यान करें।",
+    "example_en": "Feeling peace by focusing on the divine whenever anxiety or stress arises.",
+    "action_step_en": "Today, spend at least 5 minutes in meditation focused on the divine.",
+    "context_hi": "कृष्ण द्वारा अर्जुन को दिया गया उत्तर है। आज के जीवन में, जब हम भक्ति के विभिन्न रूपों के बीच भ्रमित होते हैं, तो यह श्लोक हमें सही मार्ग दिखाता है।"
+  },
+  "12.3": {
+    "id": "12.3",
+    "themes": [
+      "bhakti",
+      "impermanence",
+      "detachment"
+    ],
+    "emotions": [
+      "wonder",
+      "detachment"
+    ],
+    "life_situations": [
+      "अमूर्त भगवान की उपासना करना",
+      "इंद्रियों का वशीकरण",
+      "समबुद्धि बनाए रखना"
+    ],
+    "example_hi": "जब भी दूसरों के बारे में नकारात्मक सोचते हैं, तो याद करें कि भगवान सब में है।",
+    "action_step_hi": "आज हर व्यक्ति को भगवान का एक अंश मानकर देखें।",
+    "example_en": "Struggling to see the divine in everyone, especially when someone has hurt you.",
+    "action_step_en": "Today, try to see the divine essence in every person you meet.",
+    "context_hi": "कृष्ण द्वारा निर्गुण भगवान की उपासना के बारे में बताया गया है। आज के जीवन में, जब हम अपनी नकारात्मक भावनाओं से लड़ रहे होते हैं, तो यह श्लोक हमें मार्गदर्शन देता है।"
+  },
+  "12.4": {
+    "id": "12.4",
+    "themes": [
+      "bhakti",
+      "detachment",
+      "equanimity"
+    ],
+    "emotions": [
+      "peace",
+      "equanimity"
+    ],
+    "life_situations": [
+      "इंद्रियों पर नियंत्रण रखना",
+      "सभी के प्रति समान भाव रखना",
+      "सर्वभूतहित की चिंता"
+    ],
+    "example_hi": "काम या लालच की इच्छा आने पर उसे नियंत्रित करने की कोशिश करें।",
+    "action_step_hi": "आज किसी को भी न्याय या अन्याय न करें, सभी के साथ समान व्यवहार करें।",
+    "example_en": "Struggling to control your desires or maintain equal-mindedness when faced with different people.",
+    "action_step_en": "Today, practice equal treatment of all, regardless of your personal feelings.",
+    "context_hi": "कृष्ण द्वारा अपने उपदेश में जारी रखा गया है। आज के जीवन में, जब हम अपनी इंद्रियों और भावनाओं को नियंत्रित करने की कोशिश कर रहे होते हैं, तो यह श्लोक हमें मार्गदर्शन देता है।"
+  },
+  "12.5": {
+    "id": "12.5",
+    "themes": [
+      "bhakti",
+      "spiritual struggle",
+      "impermanence"
+    ],
+    "emotions": [
+      "frustration",
+      "determination"
+    ],
+    "life_situations": [
+      "अमूर्त ब्रह्म को समझना मुश्किल है",
+      "आध्यात्मिक यात्रा में थक जाना",
+      "शरीर की सीमाएं महसूस होना"
+    ],
+    "example_hi": "जब भी ध्यान करने की कोशिश करते हैं तो मन विचलित हो जाता है, ऐसे में निराश हो जाते हैं।",
+    "action_step_hi": "आज ध्यान करते समय यह सोचें कि भगवान सब में है, न कि केवल ध्यान में।",
+    "example_en": "Feeling discouraged when trying to meditate on the formless divine, as the mind keeps wandering.",
+    "action_step_en": "Today, instead of forcing meditation, simply contemplate the presence of the divine in everything.",
+    "context_hi": "कृष्ण द्वारा अमूर्त भगवान की उपासना के कठिनाई के बारे में बताया गया है। आज के जीवन में, जब हम आध्यात्मिक अनुभव की तलाश में निराश हो रहे होते हैं, तो यह श्लोक हमें समझाता है।"
+  },
+  "12.6": {
+    "id": "12.6",
+    "themes": [
+      "bhakti",
+      "surrender",
+      "devotion"
+    ],
+    "emotions": [
+      "surrender",
+      "devotion"
+    ],
+    "life_situations": [
+      "सभी कर्मों को ईश्वर को समर्पित करना",
+      "एकाग्रता से भगवान का ध्यान करना",
+      "भगवान पर पूरी भरोसा रखना"
+    ],
+    "example_hi": "जब भी कोई काम करते हैं, तो उसका फल न चाहकर उसे ईश्वर को समर्पित कर दें।",
+    "action_step_hi": "आज का कोई भी काम ईश्वर के लिए करें, फल की चिंता न करें।",
+    "example_en": "Doing your daily tasks with the mindset that they are offerings to the divine, rather than for personal gain.",
+    "action_step_en": "Today, perform one routine task as if it's a sacred offering to the divine.",
+    "context_hi": "कृष्ण द्वारा अर्जुन को भक्ति योग का मार्ग बताया गया है। आज के जीवन में, जब हम कर्म और भक्ति के बीच संतुलन बनाने की कोशिश कर रहे होते हैं, तो यह श्लोक हमें मार्गदर्शन देता है।"
+  },
+  "12.7": {
+    "id": "12.7",
+    "themes": [
+      "bhakti",
+      "divine grace",
+      "liberation"
+    ],
+    "emotions": [
+      "hope",
+      "devotion"
+    ],
+    "life_situations": [
+      "जीवन के कष्टों से छुटकारा पाना",
+      "भगवान पर भरोसा करना",
+      "संसार से मुक्ति की इच्छा"
+    ],
+    "example_hi": "जब भी जीवन की मुसीबतों से घबराते हैं, तो याद करें कि भगवान हमेशा हमारे साथ हैं।",
+    "action_step_hi": "आज किसी भी कष्ट के समय भगवान के नाम का जाप करें।",
+    "example_en": "Feeling overwhelmed by life's challenges and seeking assurance of divine support.",
+    "action_step_en": "Today, in moments of distress, repeat a divine name or mantra for comfort.",
+    "context_hi": "कृष्ण द्वारा भक्तों की रक्षा का वादा किया गया है। आज के जीवन में, जब हम निराश और थके हुए होते हैं, तो यह श्लोक हमें नई ऊर्जा और आशा देता है।"
+  },
+  "12.8": {
+    "id": "12.8",
+    "themes": [
+      "bhakti",
+      "devotion",
+      "focus"
+    ],
+    "emotions": [
+      "doubt",
+      "disconnection"
+    ],
+    "life_situations": [
+      "life mein kya hoga",
+      "kuch bhi stable nahi lagta",
+      "god se door feel ho raha hai",
+      "aage kya hoga tension"
+    ],
+    "example_hi": "Office mein pressure hai, aur aapko lagta hai ki aapki life control mein nahi hai.",
+    "action_step_hi": "Aaj ek baar dhyan mein sirf ek hi cheez yaad karein - Krishna.",
+    "example_en": "Feeling overwhelmed with life's uncertainties and disconnected from your purpose.",
+    "action_step_en": "Today, spend 5 minutes focusing solely on one thing that grounds you.",
+    "context_hi": "Yeh Krishna ne Arjuna ko bataya hai ki agar aap apna mann aur buddhi ek jagah laga dein toh aapki life stable ho jaayegi. Aaj ki jindagi mein yeh focus se anxiety door hoti hai."
+  },
+  "12.9": {
+    "id": "12.9",
+    "themes": [
+      "practice",
+      "discipline",
+      "spiritual growth"
+    ],
+    "emotions": [
+      "frustration",
+      "inability"
+    ],
+    "life_situations": [
+      "mann stable nahi hota",
+      "dhyan mein dikkat aati hai",
+      "practice karte rehte hain par koi farak nahi padta"
+    ],
+    "example_hi": "Aap dhyan karne ki koshish karte hain, par mann har pal ghumte rehta hai.",
+    "action_step_hi": "Aaj sirf ek chhoti practice shuru karein - roz 5 minute se zyada dhyan nahi.",
+    "example_en": "Trying to meditate but your mind keeps wandering, making you feel like you're failing.",
+    "action_step_en": "Start small today - commit to just 5 minutes of practice without expecting perfection.",
+    "context_hi": "Arjune ko mann ko stable karne mein dikkat ho rahi thi, toh Krishna ne kaha ki agar aapko abhi tak mann stable nahi kar paaye toh abhyasa yoga se shuru karein. Aaj ki life mein yeh consistent practice se aage badh sakte hain."
+  },
+  "12.10": {
+    "id": "12.10",
+    "themes": [
+      "selfless action",
+      "dedication"
+    ],
+    "emotions": [
+      "overwhelm",
+      "lack of motivation"
+    ],
+    "life_situations": [
+      "practice bhi nahi ho rahi",
+      "kuch bhi karne ka mann nahi hai",
+      "mehnat ka farak nahi lagta"
+    ],
+    "example_hi": "Aap bahut try karte hain par aage badhne ka mann nahi karta ya energy nahi milti.",
+    "action_step_hi": "Aaj ek kaam sirf dusro ki help ke liye karein, farak nahi padta chota ho ya bada.",
+    "example_en": "Even trying to practice feels too overwhelming, and you're stuck in inaction.",
+    "action_step_en": "Do one small thing today for someone else without expecting anything in return.",
+    "context_hi": "Arjune ko practice karne bhi nahi ho rahi thi, toh Krishna ne kaha ki sirf mere liye karm karein. Aaj ki jindagi mein jab aap apne kaam ko dusro ke liye karte hain toh burden kam hota hai."
+  },
+  "12.11": {
+    "id": "12.11",
+    "themes": [
+      "surrender",
+      "letting go",
+      "detachment"
+    ],
+    "emotions": [
+      "anxiety",
+      "control issues"
+    ],
+    "life_situations": [
+      "result ka tension bahut hai",
+      "har cheez control karna chahte hain",
+      "outcome se dar lagta hai"
+    ],
+    "example_hi": "Aap har kaam ka result control karna chahte hain, aur usse tension hoti hai.",
+    "action_step_hi": "Aaj ek kaam aise karein jiska result aap chhod dein.",
+    "example_en": "Constantly worrying about outcomes and trying to control every aspect of your life.",
+    "action_step_en": "Today, consciously let go of the need to control the results of one action.",
+    "context_hi": "Arjune ko bahut saadhan nahi ho rahe the, toh Krishna ne kaha ki sab karm phal se tyag kar dein. Aaj ki life mein jab aap results se door rehte hain toh aapki peace badhti hai."
+  },
+  "12.12": {
+    "id": "12.12",
+    "themes": [
+      "spiritual progression",
+      "inner peace"
+    ],
+    "emotions": [
+      "restlessness",
+      "seeking"
+    ],
+    "life_situations": [
+      "kuch missing feel hota hai",
+      "aaram nahi milta",
+      "inner peace chahiye"
+    ],
+    "example_hi": "Aap bahut try karte hain par aaram ya shanti nahi milti.",
+    "action_step_hi": "Aaj sirf 5 minute dhyan karke uska phal chhod dein.",
+    "example_en": "Trying everything to find peace but still feeling restless and unfulfilled.",
+    "action_step_en": "Today, practice meditation and then consciously release any attachment to its benefits.",
+    "context_hi": "Neeta ne bataya ki abhyasa se jyada bada hai jnana, jnana se jyada bada hai dhyan, aur dhyan se jyada bada hai phal tyag. Aaj ki life mein yeh hierarchy samajhne se aapki direction clear ho jaati hai."
+  },
+  "12.13": {
+    "id": "12.13",
+    "themes": [
+      "equanimity",
+      "compassion",
+      "non-attachment"
+    ],
+    "emotions": [
+      "hatred",
+      "judgment",
+      "ego"
+    ],
+    "life_situations": [
+      "logon se nafrat hoti hai",
+      "har cheez se attached rehta hoon",
+      "sukh dukh mein balance nahi hota"
+    ],
+    "example_hi": "Aap logo ke galti dekhkar gussa ate hain ya apne aap ko bahut samajhte hain.",
+    "action_step_hi": "Aaj kisi ke galti ko maaf karein ya usmein koi galti nahi dekhein.",
+    "example_en": "Feeling irritated by others' mistakes, being overly critical, or struggling with emotional ups and downs.",
+    "action_step_en": "Today, practice seeing the good in one person you usually judge.",
+    "context_hi": "Krishna ne bataya hai ki jo sabse prem karta hai, sabke dukron mein dukhti hai, aur sukh dukh mein samajhta hai, woh bhakt mujhse pyara hota hai. Aaj ki life mein yeh qualities se relationships better hote hain."
+  },
+  "12.14": {
+    "id": "12.14",
+    "themes": [
+      "contentment",
+      "steadfastness",
+      "dedication"
+    ],
+    "emotions": [
+      "dissatisfaction",
+      "inconsistency"
+    ],
+    "life_situations": [
+      "har pal kuch nahi milta",
+      "mann stable nahi hota",
+      "aage kya hoga tension"
+    ],
+    "example_hi": "Aap har pal kuch nahi milne se naraz rehte hain ya mann ghumte rehta hai.",
+    "action_step_hi": "Aaj sirf ek cheez par dhyan dijiye aur usmein hi sukha paayein.",
+    "example_en": "Always wanting more, feeling restless, and struggling to stay focused on your goals.",
+    "action_step_en": "Today, find contentment in one small thing you usually take for granted.",
+    "context_hi": "Krishna ne kaha hai ki jo sada santoshit, dhyan mein stable, aur mann buddhi se mere liye jude huye hai, woh mujhse pyara hota hai. Aaj ki life mein yeh stability se stress kam hota hai."
+  },
+  "12.15": {
+    "id": "12.15",
+    "themes": [
+      "inner peace",
+      "equanimity",
+      "freedom"
+    ],
+    "emotions": [
+      "anxiety",
+      "fear",
+      "excitement"
+    ],
+    "life_situations": [
+      "logon ki reaction se darr lagta hai",
+      "har pal emotions change hote hain",
+      "stable rahne mein dikkat hoti hai"
+    ],
+    "example_hi": "Aap logo ki reaction se affected hote hain ya har pal emotions se ghumte rehte hain.",
+    "action_step_hi": "Aaj kisi ki reaction se affected hone ki jagah apni reactivity check karein.",
+    "example_en": "Being easily affected by others' opinions, swinging between emotions, and feeling constantly anxious.",
+    "action_step_en": "Today, observe your emotional reactions without acting on them immediately.",
+    "context_hi": "Krishna ne kaha hai jo logon se affected nahi hota, aur har pal stable rehta hai, woh mujhse pyara hota hai. Aaj ki life mein yeh emotional stability se confidence aata hai."
+  },
+  "12.16": {
+    "id": "12.16",
+    "themes": [
+      "bhakti",
+      "detachment"
+    ],
+    "emotions": [
+      "desire",
+      "anxiety"
+    ],
+    "life_situations": [
+      "kaam chahat hai",
+      "result ka tension hai",
+      "naye kaam shuru karne ke irade hai",
+      "paap-punya se pareshani hai"
+    ],
+    "example_hi": "जब आप कोई नया प्रोजेक्ट शुरू करते हैं और उसके फल की चिंता सताती है।",
+    "action_step_hi": "आज का काम करें और इसका फल चिंता न करें।",
+    "example_en": "Starting a new project and worrying about its outcome.",
+    "action_step_en": "Focus on the effort, not the result.",
+    "context_hi": "यह श्लोक श्रीकृष्ण ने भक्त के गुणों के बारे में कहा है। आज की दुनिया में यह समझना महत्वपूर्ण है कि कैसे अपने कर्मों से जुड़ाव कम करके शांति प्राप्त कर सकते हैं।"
+  },
+  "12.17": {
+    "id": "12.17",
+    "themes": [
+      "bhakti",
+      "equanimity"
+    ],
+    "emotions": [
+      "anger",
+      "grief",
+      "desire"
+    ],
+    "life_situations": [
+      "kisi se nafrat hai",
+      "kuchh nahi milne par dukh hai",
+      "sukh-dukh mein phas gaye hain",
+      "aas-paas ki baatein chhupti nahi"
+    ],
+    "example_hi": "किसी तरह की तारीफ सुनकर उत्साहित होना या आलोचना सुनकर चिढ़ना।",
+    "action_step_hi": "आज तारीफ और आलोचना दोनों को एक समान रूप से स्वीकार करें।",
+    "example_en": "Getting excited about praise or upset by criticism.",
+    "action_step_en": "Treat praise and criticism with equal indifference.",
+    "context_hi": "श्रीकृष्ण ने यह श्लोक भक्त के मन की शांति के बारे में बताया है। आधुनिक जीवन में, सोशल मीडिया पर लाइक्स और कमेंट्स के लिए उत्साहित रहना या निराश होना एक सामानी समस्या है।"
+  },
+  "12.18": {
+    "id": "12.18",
+    "themes": [
+      "equanimity",
+      "detachment"
+    ],
+    "emotions": [
+      "pride",
+      "attachment"
+    ],
+    "life_situations": [
+      "dushman ya dost ke sath alag behave karna",
+      "maan-apmaan mein fas gaye hain",
+      "sukh-dukh se jude huye hain",
+      "ghar ya kaam par atyachar hai"
+    ],
+    "example_hi": "दोस्त के साथ मिलकर खुशी और दुश्मन के साथ मिलकर चिंता महसूस करना।",
+    "action_step_hi": "आज दोस्त और दुश्मन दोनों के साथ एक जैसा व्यवहार करें।",
+    "example_en": "Feeling happy with friends and anxious with enemies.",
+    "action_step_en": "Treat friend and enemy with the same equanimity.",
+    "context_hi": "यह श्लोक श्रीकृष्ण ने भक्त के समभावी व्यवहार के बारे में कहा है। आज की रफ़्तार-भरी जिंदगी में, लोगों के अलग-अलग रिश्तों के साथ अलग-अलग रूप से व्यवहार करना आम बात है।"
+  },
+  "12.19": {
+    "id": "12.19",
+    "themes": [
+      "equanimity",
+      "detachment"
+    ],
+    "emotions": [
+      "pride",
+      "attachment"
+    ],
+    "life_situations": [
+      "tuhadi-shuhadi mein fas gaye hain",
+      "kisi ki taareef ya naaraazgi se affected hain",
+      "ghar ya paiso ke liye chakkar me hain",
+      "kuchh na milne par restless hain"
+    ],
+    "example_hi": "किसी की तारीफ सुनकर खुश होना और आलोचना सुनकर नाराज़ होना।",
+    "action_step_hi": "आज तारीफ और आलोचना दोनों को एक जैसे अनदेखा करें।",
+    "example_en": "Being pleased with praise and upset with criticism.",
+    "action_step_en": "Ignore both praise and criticism equally.",
+    "context_hi": "श्रीकृष्ण ने यह श्लोक एक स्थिर और संतुष्ट भक्त के गुणों का वर्णन किया है। आज की दुनिया में, लोग लगातार अपने प्रदर्शन के लिए अन्य लोगों की प्रशंसा या निंदा पर निर्भर करते हैं।"
+  },
+  "12.20": {
+    "id": "12.20",
+    "themes": [
+      "bhakti",
+      "faith"
+    ],
+    "emotions": [
+      "doubt",
+      "devotion"
+    ],
+    "life_situations": [
+      "dharm ke path mein doubt hai",
+      "kisi cheez par pura yaqeen nahi hai",
+      "apne faith ko test kar rahe hain",
+      "spiritual journey mein confused hain"
+    ],
+    "example_hi": "जब कोई अपने आस्था और धर्म के मार्ग पर यकीन नहीं कर पा रहा है।",
+    "action_step_hi": "आज अपने आस्था के मार्ग पर यकीन करें और उसका पालन करें।",
+    "example_en": "Doubting one's faith and spiritual path.",
+    "action_step_en": "Reaffirm your faith and follow your spiritual path.",
+    "context_hi": "श्रीकृष्ण ने यह श्लोक उन भक्तों की प्रशंसा की जो उनकी भक्ति में अटल रहते हैं। आज की जटिल दुनिया में, अपने आस्था को बनाए रखना एक बड़ी चुनौती है।"
+  }
+}

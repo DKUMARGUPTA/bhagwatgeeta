@@ -585,5 +585,51 @@
     "example_en": "Questioning the results of religious and spiritual practices.",
     "action_step_en": "Do one selfless action today with no expectation of reward.",
     "context_hi": "यह श्लोक योगी के द्वारा सभी पुण्यफलों को पार करने के बारे में है। आज के जीवन में, जब हम निष्कर्मता को समझते हैं तो हमें वास्तविक मुक्ति मिलती है।"
+  },
+  "8.4": {
+    "id": "8.4",
+    "themes": [
+      "impermanence",
+      "divinity",
+      "soul",
+      "sacrifice"
+    ],
+    "emotions": [
+      "confusion",
+      "doubt"
+    ],
+    "life_situations": [
+      "kya meri atma hai ya shareer?",
+      "maya vs brahma ka tension hai",
+      "kya main apni mehnat ka phal dekh paunga?"
+    ],
+    "example_hi": "किसी नौकरी के लिए जब दिन-रात मेहनत करते हैं और सफलता नहीं मिलती, तब आत्मा या शरीर पर विचार आता है।",
+    "action_step_hi": "आज से अपने काम को ईश्वर के नाम से करने की कोशिश करें।",
+    "example_en": "When working hard for a promotion but not seeing results, questioning whether your efforts are in your body or soul.",
+    "action_step_en": "Today, offer your work to a higher purpose.",
+    "context_hi": "अर्जुन को शरीर और आत्मा में अंतर समझाने के लिए श्रीकृष्ण ने यह श्लोक कहा। आज भी हम अपने कर्मों के फल के लिए चिंतित रहते हैं।"
+  },
+  "8.8": {
+    "id": "8.8",
+    "themes": [
+      "meditation",
+      "focus",
+      "supreme soul"
+    ],
+    "emotions": [
+      "distraction",
+      "restlessness"
+    ],
+    "life_situations": [
+      "mind keeps wandering",
+      "can't focus on one thing",
+      "social media addiction hai",
+      "kaam mein dikkat aa rahi hai"
+    ],
+    "example_hi": "जब भी ध्यान करने की कोशिश करते हैं, तो मन बार-बार फेसबुक या अन्य चीजों पर चला जाता है।",
+    "action_step_hi": "आज 5 मिनट के लिए एक ही बात पर ध्यान केंद्रित करें।",
+    "example_en": "Trying to study but getting distracted by notifications and social media.",
+    "action_step_en": "Today, practice 5 minutes of single-pointed meditation.",
+    "context_hi": "श्रीकृष्ण ने मोक्ष पाने के लिए ध्यान के महत्व को समझाया। आज के भटकने वाले जीवन में यह बहुत उपयोगी है।"
   }
 }

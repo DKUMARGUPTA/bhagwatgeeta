@@ -1,1 +1,225 @@
-{}
+{
+  "18.1": {
+    "id": "18.1",
+    "themes": [
+      "renunciation",
+      "wisdom",
+      "self-knowledge"
+    ],
+    "emotions": [
+      "curiosity",
+      "confusion"
+    ],
+    "life_situations": [
+      "संन्यास और त्याग का अर्थ नहीं आ रहा",
+      "जीवन का उद्देश्य नहीं पता",
+      "कर्म और त्याग का भ्रम"
+    ],
+    "example_hi": "कोई संन्यास करने की सोचता है पर नहीं समझता कि इसका क्या मतलब है।",
+    "action_step_hi": "आज अपने जीवन के किसी एक क्षेत्र में त्याग करने का फैसला करें।",
+    "example_en": "Desiring to renounce worldly life but not understanding what true renunciation means.",
+    "action_step_en": "Today, identify one attachment you can begin to let go of.",
+    "context_hi": "अर्जुन श्रीकृष्ण से संन्यास और त्याग का वास्तविक अर्थ पूछ रहे हैं। वह चाहते हैं कि वे इन दोनों के बीच का अंतर समझाएं।"
+  },
+  "18.2": {
+    "id": "18.2",
+    "themes": [
+      "renunciation",
+      "detachment",
+      "selfless action"
+    ],
+    "emotions": [
+      "attachment",
+      "desire"
+    ],
+    "life_situations": [
+      "कर्म से जुड़े हुए हैं",
+      "फल की चिंता रहती है",
+      "संन्यास का भ्रम"
+    ],
+    "example_hi": "कोई काम करता है पर उसका फल चाहता है, यह संन्यास नहीं है।",
+    "action_step_hi": "आज की किसी एक बात को फल के बिना करें।",
+    "example_en": "Renouncing actions but still desiring their fruits.",
+    "action_step_en": "Perform one action today without any expectation of reward.",
+    "context_hi": "श्रीकृष्ण अर्जुन को बता रहे हैं कि संन्यास का सही मतलब कर्म करने से नहीं, बल्कि फल के लिए करने से त्याग करना है। ज्ञानी लोग ऐसा कहते हैं।"
+  },
+  "18.3": {
+    "id": "18.3",
+    "themes": [
+      "duty",
+      "detachment",
+      "karma"
+    ],
+    "emotions": [
+      "confusion",
+      "doubt"
+    ],
+    "life_situations": [
+      "multiple opinions confuse me",
+      "what is right action",
+      "different people say different things",
+      "how to know which path to follow",
+      "too much advice from everyone"
+    ],
+    "example_hi": "किसी नौकरी में आपके बॉस और मित्र दोनों अलग-अलग सलाह देते हैं।",
+    "action_step_hi": "आज एक निर्णय लेने के लिए अपनी आंतरिक आवाज़ को सुनें।",
+    "example_en": "Your boss and friend give conflicting advice about a career decision.",
+    "action_step_en": "Today, take one small action based on your own values, not external opinions.",
+    "context_hi": "अर्जुन को विभिन्न त्याग की परिभाषाओं से भ्रम है। यह श्लोक आज के जीवन में भी उसी तरह के भ्रम को दर्शाता है जब हमें बार-बार अलग-अलग राय मिलती है।"
+  },
+  "18.4": {
+    "id": "18.4",
+    "themes": [
+      "clarity",
+      "wisdom"
+    ],
+    "emotions": [
+      "curiosity",
+      "seeking"
+    ],
+    "life_situations": [
+      "too many choices in life",
+      "which path to choose",
+      "feeling lost",
+      "need clear guidance",
+      "confused between options"
+    ],
+    "example_hi": "आपके पास कई करियर विकल्प हैं और आप अनिश्चित हैं कि कौन सा सही है।",
+    "action_step_hi": "आज अपने सबसे विश्वसनीय संसाधन से सलाँग मांगें।",
+    "example_en": "You have multiple career options and feel uncertain about which to choose.",
+    "action_step_en": "Today, seek clarity from one trusted source about a decision you're facing.",
+    "context_hi": "कृष्ण अर्जुन को बताते हैं कि त्याग के तीन प्रकार हैं। यह आज के जीवन में भी है जब हमें अपने विकल्पों को समझने की जरूरत होती है।"
+  },
+  "18.5": {
+    "id": "18.5",
+    "themes": [
+      "purification",
+      "selfless action"
+    ],
+    "emotions": [
+      "inspiration",
+      "devotion"
+    ],
+    "life_situations": [
+      "want to purify mind",
+      "how to do good karma",
+      "what actions are meaningful",
+      "feeling stuck in negativity"
+    ],
+    "example_hi": "आप अपने जीवन में कुछ अच्छा करना चाहते हैं लेकिन नहीं जानते कि क्या करें।",
+    "action_step_hi": "आज किसी की मदद करें बिना किसी इच्छा के कि उन्हें कुछ मिले।",
+    "example_en": "You want to do something good but don't know where to start.",
+    "action_step_en": "Today, perform one selfless act without expecting anything in return.",
+    "context_hi": "कृष्ण कहते हैं कि यज्ञ, दान और तप जैसे कर्म मनीषियों को पवित्र करते हैं। आज के जीवन में भी ऐसे कर्म हमें आंतरिक शुद्धि देते हैं।"
+  },
+  "18.6": {
+    "id": "18.6",
+    "themes": [
+      "detachment",
+      "duty"
+    ],
+    "emotions": [
+      "anxiety",
+      "pressure"
+    ],
+    "life_situations": [
+      "work pressure too much",
+      "doing work for results",
+      "fear of failure",
+      "stress about outcomes"
+    ],
+    "example_hi": "आप किसी परीक्षा की तैयारी कर रहे हैं और नतीजे के बारे में चिंतित हैं।",
+    "action_step_hi": "आज कोई काम फल की चिंता किए बिना करें।",
+    "example_en": "You're preparing for an exam and worried about the results.",
+    "action_step_en": "Today, do your best on one task without worrying about the outcome.",
+    "context_hi": "कृष्ण कहते हैं कि कर्म को फल के बारे में चिंता किए बिना करना चाहिए। आज के जीवन में भी यह समझ हमें दबाव से राहत देती है।"
+  },
+  "18.7": {
+    "id": "18.7",
+    "themes": [
+      "delusion",
+      "ignorance"
+    ],
+    "emotions": [
+      "fear",
+      "avoidance"
+    ],
+    "life_situations": [
+      "running from responsibilities",
+      "avoiding duties",
+      "fear of hard work",
+      "procrastination"
+    ],
+    "example_hi": "आप एक महत्वपूर्ण काम से बचने के लिए कोई बहाना ढूंढ रहे हैं।",
+    "action_step_hi": "आज उस काम को करें जिससे आप बच रहे हैं।",
+    "example_en": "You're finding excuses to avoid an important responsibility.",
+    "action_step_en": "Today, face one task you've been avoiding due to fear or laziness.",
+    "context_hi": "कृष्ण कहते हैं कि अपनी जिम्मेदारियों से भागना तामसिक है। आज के जीवन में भी ऐसा बचाव असली समस्या को हल नहीं करता।"
+  },
+  "18.8": {
+    "id": "18.8",
+    "themes": [
+      "fear",
+      "weakness"
+    ],
+    "emotions": [
+      "cowardice",
+      "discomfort"
+    ],
+    "life_situations": [
+      "giving up due to difficulty",
+      "avoiding challenges",
+      "escaping from problems",
+      "physical discomfort"
+    ],
+    "example_hi": "किसी व्यायाम रूटीन से आप बोरियत के कारण छुट्टी ले रहे हैं।",
+    "action_step_hi": "आज उस काम को करें जिससे आप आरामदायक महसूस नहीं करते।",
+    "example_en": "You're skipping a workout routine because it's uncomfortable.",
+    "action_step_en": "Today, do one thing that challenges you physically or mentally.",
+    "context_hi": "कृष्ण कहते हैं कि किसी काम से भागना डर के कारण उसका फल नहीं देता। आज के जीवन में भी ऐसी राजसिक त्याग से कोई लाभ नहीं होता।"
+  },
+  "18.9": {
+    "id": "18.9",
+    "themes": [
+      "duty",
+      "selflessness"
+    ],
+    "emotions": [
+      "determination",
+      "clarity"
+    ],
+    "life_situations": [
+      "doing work without expectations",
+      "focusing on duty",
+      "letting go of results",
+      "finding purpose in action"
+    ],
+    "example_hi": "आप किसी प्रोजेक्ट में अपनी मेहनत कर रहे हैं बिना प्रोमोशन की चिंता किए।",
+    "action_step_hi": "आज कोई काम फल की चिंता किए बिना पूरा करें।",
+    "example_en": "You're working on a project without worrying about promotion or recognition.",
+    "action_step_en": "Today, perform one action purely for its own sake, not for reward.",
+    "context_hi": "कृष्ण कहते हैं कि अपनी जिम्मेदारी को फल की चिंता किए बिना निभाना सात्विक है। आज के जीवन में भी यह समझ हमें शांति देती है।"
+  },
+  "18.10": {
+    "id": "18.10",
+    "themes": [
+      "equanimity",
+      "wisdom"
+    ],
+    "emotions": [
+      "peace",
+      "balance"
+    ],
+    "life_situations": [
+      "emotional ups and downs",
+      "liking and disliking",
+      "reacting to situations",
+      "finding inner peace"
+    ],
+    "example_hi": "आप अपने काम में अच्छे और बुरे दोनों प्रकार के काम मिलते हैं और उनसे भावुक हो जाते हैं।",
+    "action_step_hi": "आज एक ऐसे काम को बिना भावना के करें जिसे आप पसंद नहीं करते।",
+    "example_en": "You receive both pleasant and unpleasant tasks at work and react emotionally to both.",
+    "action_step_en": "Today, perform one task you dislike with equanimity, without emotional reaction.",
+    "context_hi": "कृष्ण कहते हैं कि स्वयं को संतुलित रखने वाला व्यक्ति न तो अच्छे काम से लगा रहता है और न ही बुरे से घृणा करता है। आज के जीवन में भी यह संतुलन हमें आंतरिक शांति देता है।"
+  }
+}
