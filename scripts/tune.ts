@@ -12,13 +12,13 @@ import ch11 from "../public/data/ch11.json";
 import ch18 from "../public/data/ch18.json";
 
 const verses: GitaVerse[] = [
-  ...ch02.verses,
-  ...ch03.verses,
-  ...ch04.verses,
-  ...ch06.verses,
-  ...ch09.verses,
-  ...ch11.verses,
-  ...ch18.verses,
+  ...(ch02.verses as unknown as GitaVerse[]),
+  ...(ch03.verses as unknown as GitaVerse[]),
+  ...(ch04.verses as unknown as GitaVerse[]),
+  ...(ch06.verses as unknown as GitaVerse[]),
+  ...(ch09.verses as unknown as GitaVerse[]),
+  ...(ch11.verses as unknown as GitaVerse[]),
+  ...(ch18.verses as unknown as GitaVerse[]),
 ];
 
 const syn = synonyms as unknown as Synonyms;

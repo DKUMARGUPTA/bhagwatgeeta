@@ -113,7 +113,10 @@ function scoreConcepts(
         if (token.length < 4) continue;
         const maxDist = token.length >= 6 ? 2 : 1;
         if (Math.abs(token.length - entry.alias.length) > maxDist) continue;
-        if (editDistance(token, entry.alias, maxDist) <= maxDist) {
+        const dist = editDistance(token, entry.alias, maxDist);
+        // A distance-2 match is only trusted when the first letter agrees —
+        // otherwise unrelated words slip through ("kharab" ~ "sharam").
+        if (dist <= maxDist && (dist <= 1 || token[0] === entry.alias[0])) {
           const positionBonus = 0.45 * (1 - i / Math.max(tokens.length, 1));
           add(entry, entry.weight * 0.85 * (1 + positionBonus));
           break;
@@ -255,7 +258,7 @@ export function understand(raw: string, synonyms: Synonyms, _options: NluOptions
     if (!def) continue;
     const aliases = [...def.aliases]
       .map((a) => normalizeText(a))
-      .filter((a) => a.length > 0 && !a.includes(" "))
+      .filter((a) => a.length > 0 && !a.includes(" ") && !stop.has(a))
       .sort((a, b) => a.length - b.length)
       .slice(0, 6);
     for (const alias of aliases) {

@@ -3,7 +3,7 @@ import type { Intent, NluResult } from "./nlu";
 import { understand } from "./nlu";
 import { buildSafetyBlock, assessSafety } from "./safety";
 import type { VerseSearchIndex } from "./search";
-import { pickStable, verseRef } from "./text";
+import { normalizeText, pickStable, tokenize, verseRef } from "./text";
 
 export interface ChatSession {
   verseId: string | null;
@@ -311,12 +311,16 @@ export function composeMessage(input: string, ctx: ComposerContext): ComposedMes
   }
 
   // 4. Normal question -> search.
+  const phraseStopwords = [...ctx.synonyms.stopwords.hi, ...ctx.synonyms.stopwords.en].map(normalizeText);
+  const phraseTokens = tokenize(nlu.normalized);
   const results = ctx.index.search(nlu.tokens.join(" "), {
     emotion: nlu.emotion,
     domain: nlu.domain,
     limit: 6,
     extraTokens: nlu.topicTokens,
     emotionTokens: nlu.emotionTokens,
+    phraseStopwords,
+    phraseTokens,
   });
 
   if (results.length === 0) {
@@ -327,6 +331,8 @@ export function composeMessage(input: string, ctx: ComposerContext): ComposedMes
       requireMatch: false,
       extraTokens: nlu.topicTokens,
       emotionTokens: nlu.emotionTokens,
+      phraseStopwords,
+      phraseTokens,
     });
     const verses = fallback.length
       ? fallback.map((r) => r.verse)

@@ -1,5 +1,5 @@
 import type { GitaVerse } from "./types";
-import { normalizeText, tokenize } from "./text";
+import { editDistance, normalizeText, tokenize } from "./text";
 
 interface FieldSpec {
   weight: number;
@@ -39,6 +39,10 @@ export interface SearchOptions {
   prefixExpansion?: boolean;
   /** Require at least one matching token (default true). */
   requireMatch?: boolean;
+  /** Normalized stopwords, used to strip filler from life-situation phrases. */
+  phraseStopwords?: string[];
+  /** Raw normalized query tokens (pre-stopword) for situation-phrase matching. */
+  phraseTokens?: string[];
 }
 
 interface PreparedDoc {
@@ -47,7 +51,33 @@ interface PreparedDoc {
 }
 
 const K1 = 1.45;
-const B = 0.72;
+/**
+ * Per-field BM25 length-normalisation strength. Life situations are curated
+ * phrase bags — a verse that lists many situations must not be punished for
+ * being rich, so its field gets a much softer B than the prose fields.
+ */
+const B_FIELDS = [0.3, 0.6, 0.72, 0.72, 0.72, 0.72];
+
+/**
+ * Tokens shorter than this only match the curated fields (life situations and
+ * theme/emotion labels). Two- and three-letter Hindi/English fragments
+ * ("du", "jee", "lag") otherwise produce noisy hits in long prose fields.
+ */
+const SHORT_TOKEN = 4;
+
+/** Weight of the life-situation phrase-coverage boost. */
+const PHRASE_WEIGHT = 6;
+
+/**
+ * Words that are stopwords for BM25 but still carry sentiment inside a
+ * curated situation phrase ("papa NAHI RAHE", "mann nahi LAGTA"). They are
+ * kept when matching life-situation phrases.
+ */
+const PHRASE_KEEP = new Set([
+  "nahi", "na", "raha", "rahi", "rahe", "gaya", "gayi", "gaye",
+  "karta", "karti", "karu", "mila", "jee", "hua", "hui",
+  "lagta", "lage", "lagi", "hota", "hoti", "hote",
+]);
 
 /**
  * Only real-world domains get the theme boost. Meta concepts such as "mind"
@@ -113,8 +143,8 @@ export class VerseSearchIndex {
     return this.n;
   }
 
-  private bm25(tf: number, dl: number, avgdl: number, idf: number): number {
-    const norm = tf + K1 * (1 - B + B * (dl / (avgdl || 1)));
+  private bm25(tf: number, dl: number, avgdl: number, idf: number, b: number): number {
+    const norm = tf + K1 * (1 - b + b * (dl / (avgdl || 1)));
     return idf * ((tf * (K1 + 1)) / (norm || 1));
   }
 
@@ -139,13 +169,15 @@ export class VerseSearchIndex {
     for (let fi = 0; fi < FIELDS.length; fi++) {
       const field = doc.fields[fi];
       const avgdl = this.avgdl[fi];
+      const shortAllowed = fi < 2;
       for (const { token, weight } of weighted) {
+        if (!shortAllowed && token.length < SHORT_TOKEN) continue;
         const tf = field.tf.get(token) ?? 0;
         if (tf === 0) continue;
         const df = this.df[fi].get(token) ?? 0;
         const idf = Math.log(1 + (this.n - df + 0.5) / (df + 0.5));
         if (idf <= 0) continue;
-        score += FIELDS[fi].weight * weight * this.bm25(tf, field.length, avgdl, idf);
+        score += FIELDS[fi].weight * weight * this.bm25(tf, field.length, avgdl, idf, B_FIELDS[fi]);
         matched.add(token);
       }
     }
@@ -185,8 +217,22 @@ export class VerseSearchIndex {
     const conceptTokens: string[] = [];
     if (options.emotion) conceptTokens.push(normalizeText(options.emotion));
     if (options.domain) conceptTokens.push(normalizeText(options.domain));
+    for (const token of topicTokens) {
+      if (!conceptTokens.includes(token)) conceptTokens.push(token);
+    }
 
     const exclude = new Set(options.exclude ?? []);
+    const phraseStop = new Set(
+      (options.phraseStopwords ?? []).filter((w) => !PHRASE_KEEP.has(w))
+    );
+    const phraseQuery = new Set<string>();
+    for (const t of [
+      ...(options.phraseTokens ?? []),
+      ...topicTokens,
+      ...emotionTokens,
+    ]) {
+      if (t.length >= 2 && !phraseStop.has(t)) phraseQuery.add(t);
+    }
     const scored: SearchResult[] = [];
 
     for (const doc of this.docs) {
@@ -194,13 +240,66 @@ export class VerseSearchIndex {
       const { score, matched } = this.scoreDoc(doc, primaryTokens, topicTokens, emotionTokens);
 
       let boosted = score;
-      if (options.emotion && doc.verse.emotions.includes(options.emotion)) boosted += 1.2;
+      // Emotion boosts tolerate taxonomy drift: the detected concept "grief"
+      // should still recognise a verse tagged "sadness" or "sukh-dukh".
+      if (options.emotion) {
+        const emoAliases = emotionTokens.filter((t) => t.length >= 3);
+        const inEmotions =
+          doc.verse.emotions.includes(options.emotion) ||
+          emoAliases.some((t) => doc.verse.emotions.some((e) => normalizeText(e).includes(t)));
+        const inThemes =
+          doc.verse.themes.includes(options.emotion) ||
+          emoAliases.some((t) => doc.verse.themes.some((e) => normalizeText(e).includes(t)));
+        if (inEmotions) boosted += 2.2;
+        if (inThemes) boosted += 2.6;
+      }
       if (options.domain && TOPICAL_DOMAINS.has(options.domain) && doc.verse.themes.includes(options.domain)) {
         boosted += 2.2;
       }
-      if (options.emotion && doc.verse.themes.includes(options.emotion)) boosted += 1.3;
       for (const token of conceptTokens) {
         if (doc.verse.life_situations.some((s) => normalizeText(s).includes(token))) boosted += 0.6;
+      }
+      for (const token of emotionTokens) {
+        if (token.length >= 4 && doc.verse.life_situations.some((s) => normalizeText(s).includes(token))) {
+          boosted += 0.6;
+        }
+      }
+
+      // Curated life situations are the phrases users actually type. Reward a
+      // verse whose situation phrase overlaps the query, with fuzzy tolerance
+      // for Hinglish spelling variants ("dub" ~ "doob").
+      if (phraseQuery.size > 0) {
+        let bestPhrase = 0;
+        for (const sit of doc.verse.life_situations) {
+          const sitTokens = tokenize(normalizeText(sit)).filter(
+            (t) => t.length >= 2 && !phraseStop.has(t)
+          );
+          if (sitTokens.length === 0) continue;
+          const matchedQ = new Set<string>();
+          for (const t of sitTokens) {
+            if (phraseQuery.has(t)) {
+              matchedQ.add(t);
+              continue;
+            }
+            if (t.length >= 4) {
+              for (const q of phraseQuery) {
+                if (q.length >= 4 && Math.abs(q.length - t.length) <= 1 && editDistance(q, t, 1) <= 1) {
+                  matchedQ.add(q);
+                  break;
+                }
+              }
+            }
+          }
+          const hit = matchedQ.size;
+          if (hit === 0) continue;
+          // Prefer phrases that the query explains fully: "koi meri value nahi
+          // karta" (4 tokens, 3 hits) over a long situation with a stray
+          // "koi ... nahi". Precision keeps generic negations in check.
+          const precision = Math.min(1, hit / sitTokens.length);
+          const strength = (hit / phraseQuery.size) * Math.min(hit, 3) * (0.4 + 0.6 * precision);
+          if (strength > bestPhrase) bestPhrase = strength;
+        }
+        boosted += bestPhrase * PHRASE_WEIGHT;
       }
 
       if (options.requireMatch !== false && matched.length === 0 && boosted <= score) continue;
