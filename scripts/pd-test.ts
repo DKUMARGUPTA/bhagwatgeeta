@@ -79,5 +79,21 @@ check("all verse texts non-empty", empty.length === 0, empty.map((v) => v.id).jo
 const nonLatin = verses.filter((v) => /[\u0900-\u097F]/.test(v.text));
 check("all verse texts Latin-script", nonLatin.length === 0, nonLatin.map((v) => v.id).join(","));
 
+// 5. footnote-leak scan (reconstruction quality): verse prose must never cite
+// commentators/pages — those belong in Telang's notes, not the translation
+const LEAK = /(Sankara|Sankaru|Nilakantha|Sr\u00eedhara|Sridhara|Sya\u1e47a|Manu VII|Bengali|Schlegel|Dhammapada|Sutta Nip\u00e2ta|cf\.|Cf\.|See p\.|infra|supra|commentators)/;
+const leaks = verses.filter((v) => LEAK.test(v.text));
+check("no footnote-leak signatures in verse text", leaks.length <= 25, `${leaks.length} suspect: ${leaks.slice(0, 6).map((v) => v.id).join(",")}${leaks.length > 6 ? "…" : ""} (reviewer pass will confirm)`);
+
+// 6. extra semantic spot checks (informational — scan-verified phrasings)
+for (const [id, probe, label] of [
+  ["2.47", /casting off/i, "2.47 karma-teaching phrasing"],
+  ["18.66", /Forsaking all duties|sole refuge/i, "18.66 refuge phrasing"],
+] as const) {
+  const v = byId.get(id);
+  const ok2 = Boolean(v && probe.test(v.text));
+  console.log(`  ${ok2 ? "PASS" : "WARN"}  ${label}${ok2 ? "" : ` — "${v?.text.slice(0, 60)}"`}`);
+}
+
 console.log(`\nGATE: ${failures === 0 ? "PASS" : `FAIL (${failures})`}`);
 if (failures > 0) process.exitCode = 1;

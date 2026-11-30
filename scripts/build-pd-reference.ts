@@ -195,10 +195,16 @@ function align(sbe: SbeVerse[], gp: number[]): { verses: AlignedVerse[]; notes: 
         }
       }
       if (k === -1) {
-        notes.push(`ch${c}: SBE ${theirs.length} vs GP ${gpN} — merge point undetectable by length heuristic`);
-        ok = false;
-        for (const t of theirs) verses.push({ id: `${c}.${t.verse}`, chapter: c, verse: t.verse, sbe_id: `${c}.${t.verse}`, text: t.text });
-        continue;
+        // fallback: use the LONGEST verse as the merge point (documented
+        // approximation when the length heuristic is inconclusive)
+        k = wc.indexOf(Math.max(...wc));
+        if (wc[k] <= median * 1.2) {
+          notes.push(`ch${c}: SBE ${theirs.length} vs GP ${gpN} — no plausible merge point; mapping 1:1 by position`);
+          ok = false;
+          for (const t of theirs) verses.push({ id: `${c}.${t.verse}`, chapter: c, verse: t.verse, sbe_id: `${c}.${t.verse}`, text: t.text });
+          continue;
+        }
+        notes.push(`ch${c}: merge point undetectable by ratio heuristic — using the longest verse (SBE ${c}.${theirs[k].verse}, ${wc[k]} words)`);
       }
       notes.push(`ch${c} offset: SBE ${c}.${theirs[k].verse} renders BOTH GP ${c}.${k + 1} and GP ${c}.${k + 2} (length ${wc[k]} > median ${median})`);
       let gpVerse = 1;
@@ -263,14 +269,29 @@ function main() {
     return;
   }
   const djvu = join(PD_DIR, "sbe08_djvu.txt");
+  const recon = join(PD_DIR, "scan-ocr", "reconstructed.json");
   const sbe: SbeVerse[] = [];
   if (existsSync(djvu)) {
     console.log(`source: ${djvu}`);
     sbe.push(...parseDjvu(readFileSync(djvu, "utf8")));
+  } else if (existsSync(recon)) {
+    // format C: verse-level reconstruction from the Commons scan OCR
+    // (tesseract block structure + google line text + recto-head anchors;
+    // see content-source/pd/scan-ocr/README.md and reconstruction-report.md)
+    const data = JSON.parse(readFileSync(recon, "utf8")) as {
+      verses: { chapter: number; verse: number; text: string; confidence: string }[];
+    };
+    console.log(`source: ${recon} (format C — scan OCR reconstruction)`);
+    for (const v of data.verses) {
+      sbe.push({ chapter: v.chapter, verse: v.verse, text: v.text });
+    }
+    const conf = new Map<string, number>();
+    for (const v of data.verses) conf.set(v.confidence, (conf.get(v.confidence) ?? 0) + 1);
+    console.log(`  confidence: ${[...conf.entries()].map(([k, n]) => `${k}=${n}`).join(", ")}`);
   } else {
     const htmlFiles = readdirSync(PD_DIR).filter((f) => /^sbe08\d{2}\.htm(l)?$/i.test(f));
     if (htmlFiles.length === 0) {
-      console.error("NO PD SOURCE FOUND. Upload content-source/pd/sbe08_djvu.txt or sbe0802.htm..sbe0819.htm (see content-source/pd/README.md).");
+      console.error("NO PD SOURCE FOUND. Upload content-source/pd/sbe08_djvu.txt or sbe0802.htm..sbe0819.htm, or run scripts/reconstruct-pd-verse-text.ts to build scan-ocr/reconstructed.json (see content-source/pd/README.md).");
       process.exitCode = 1;
       return;
     }
@@ -319,7 +340,7 @@ function main() {
     license_status: "pd",
     shipped: false,
     role: "generator_input_and_reviewer_aid_only",
-    note: "Public-domain reference translation (K. T. Telang, tr., The Bhagavadgita, SBE vol. 8, 1882). Generator input + independent check. sacred-texts/archive.org files carry a non-commercial-use notice — this aligned JSON never ships in release data.",
+    note: "Public-domain reference translation (K. T. Telang, tr., The Bhagavadgita, SBE vol. 8, 1882). Generator input + independent check. The scan-derived reconstruction (format C) comes from the Wikimedia Commons scan of SBE vol. 8 (pages 43-137) via the WikimediaOCR service; raw OCR pages and the audit trail live in content-source/pd/scan-ocr/. This aligned JSON never ships in release data (shipped: false).",
     numbering: "aligned to Gita Press (701 verses)",
     alignment_notes: notes,
     verses: verses.map((v) => ({ id: v.id, chapter: v.chapter, verse: v.verse, sbe_id: v.sbe_id, text: v.text.trim() })),

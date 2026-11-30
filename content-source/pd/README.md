@@ -4,10 +4,18 @@ This folder holds **public-domain (PD)** translations used as grounding input fo
 the clean-room meaning generator and as an independent cross-check (FIX PASS
 2.5, Task 1).
 
-## Status: AWAITING UPLOAD
+## Status: ACQUIRED via Wikimedia Commons scan (2026-11-30)
 
-The sandbox could not download the Telang 1882 text. Every reachable route was
-blocked (2026-11-30):
+The archive.org / sacred-texts / Gutenberg routes stayed blocked from the
+sandbox, but the Wikimedia Commons scan used by en.wikisource
+("Sacred Books of the East - Volume VIII.djvu", MD5 path 0/07) WAS reachable
+via the WikimediaOCR service (ocr.wmcloud.org), which fetches page images
+server-side. Two passes were taken (google engine = clean line text,
+tesseract = blank-line block structure); the verse-level reconstruction lives
+in `scan-ocr/reconstructed.json` (built by `scripts/reconstruct-pd-verse-text.ts`)
+and feeds this builder as **format C**. Provenance: `license_status: "pd"`,
+`shipped: false` — see `scan-ocr/README.md`. The ORIGINAL upload request below
+is kept for reference (format A/B remain supported):
 
 | Source | Result |
 | --- | --- |
