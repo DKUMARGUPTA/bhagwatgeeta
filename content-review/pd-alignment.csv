@@ -607,8 +607,8 @@ id,det_flags,judge_pick,verdict
 17.11,"",,ok
 17.12,"",,ok
 17.13,"",,ok
-17.14,"",,ok
-17.15,"",,ok
+17.14,"spec_listed",,suspect
+17.15,"spec_listed",,suspect
 17.16,"",,ok
 17.17,"",,ok
 17.18,"",,ok

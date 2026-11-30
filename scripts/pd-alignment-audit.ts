@@ -78,7 +78,13 @@ const FOOTNOTE = /(\^|\bfootnote\b|\bvide\b|\bpp\.\s*\d+|\bp\.\s*\d+\b|\bv\.l\.|
 // verses the FIX PASS 2.6 spec names explicitly for review (16.24); the
 // leak-suspect set is whatever the deterministic regex hits — computed, not
 // hand-copied, so the counts in reports always come from the data (Task 0c).
-const SPEC_LISTED = new Set(["16.24"]);
+// 17.14 + 17.15: CONFIRMED SWAPPED by inspection (2.6 Task 5) — the PD text
+// under 17.15 is the mental-austerity verse (dataset 17.14) and the PD text
+// under 17.14 is the speech-austerity verse (dataset 17.15); the grounded v2
+// pilot meaning for 17.15 therefore describes the wrong verse. The judge
+// shift test (blocked: JUDGE_* unset) is the systematic detector for this
+// class; these two are pre-flagged so no reviewer accepts them blind.
+const SPEC_LISTED = new Set(["16.24", "17.14", "17.15"]);
 
 function csvEscape(s: string): string {
   return `"${String(s).replace(/"/g, '""').replace(/\r?\n/g, " ")}"`;

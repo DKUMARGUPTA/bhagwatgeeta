@@ -2383,8 +2383,10 @@
       "pd_reference": "Calmness of mind, mildness, taci- turnity, self-restraint, and purity of heart, this is called the penance mental.",
       "translit_iast": "anudvegakaraṃ vākyaṃ satyaṃ priyahitaṃ ca yat|svādhyāyābhyasanaṃ caiva vāṅmayaṃ tapa ucyate\n||15||",
       "ref_alignment": {
-        "flags": [],
-        "verdict": "ok"
+        "flags": [
+          "spec_listed"
+        ],
+        "verdict": "suspect"
       }
     },
     {
