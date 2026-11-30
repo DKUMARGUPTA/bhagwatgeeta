@@ -274,5 +274,9 @@
       "meaning": "Meaning?",
       "related": "Related story"
     }
+  },
+  "chapter_ref": {
+    "hi": "अध्याय संदर्भ",
+    "en": "Chapter context"
   }
 }

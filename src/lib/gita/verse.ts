@@ -3,13 +3,10 @@
  * The dataset stores `context` in two shapes (see ADDENDUM v2 §2):
  *   - a plain Hindi string (chapter-level/generic note) for most verses,
  *   - an object {setting, arjun_state, situation_hi} for hand-authored verses.
- * normalizeVerse folds both into one runtime shape at load time.
+ * normalizeVerse folds both into one runtime shape at load time, so no
+ * consumer ever sees a raw string context or an undefined field.
  */
-import type { GitaVerse } from "./types";
-
-export type VerseContextLike =
-  | { kind: "verse"; setting: string; arjun_state: string; situation_hi: string }
-  | { kind: "chapter"; note_hi: string };
+import type { GitaVerse, VerseContext } from "./types";
 
 function cleanText(value: unknown): string {
   if (typeof value !== "string") return "";
@@ -18,7 +15,7 @@ function cleanText(value: unknown): string {
 }
 
 /** Fold the two stored shapes of `context` into one runtime union. */
-export function normalizeContext(raw: unknown): VerseContextLike {
+export function normalizeContext(raw: unknown): VerseContext {
   if (raw && typeof raw === "object" && !Array.isArray(raw)) {
     const o = raw as Record<string, unknown>;
     const setting = cleanText(o.setting);
@@ -37,8 +34,5 @@ export function normalizeContext(raw: unknown): VerseContextLike {
 
 /** Normalize one verse record at load time (context shape, meta passthrough). */
 export function normalizeVerse(raw: Record<string, unknown>): GitaVerse {
-  return {
-    ...(raw as unknown as GitaVerse),
-    context: normalizeContext(raw.context) as unknown as GitaVerse["context"],
-  };
+  return { ...(raw as unknown as GitaVerse), context: normalizeContext(raw.context) };
 }

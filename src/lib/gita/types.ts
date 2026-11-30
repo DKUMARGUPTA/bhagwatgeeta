@@ -5,11 +5,19 @@ export interface GitaWord {
   m: string;
 }
 
-export interface GitaContext {
-  setting: string;
-  arjun_state: string;
-  situation_hi: string;
-}
+/**
+ * Context is stored in two shapes (ADDENDUM v2 §2) and normalized at load
+ * time by `normalizeVerse`:
+ *  - kind "verse": verse-specific {setting, arjun_state, situation_hi}
+ *    (hand-authored verses) — may be shown as Arjuna's parallel;
+ *  - kind "chapter": chapter-level/generic Hindi note (dataset string) —
+ *    labelled "अध्याय संदर्भ", NEVER presented as Arjuna's situation.
+ */
+export type VerseContext =
+  | { kind: "verse"; setting: string; arjun_state: string; situation_hi: string }
+  | { kind: "chapter"; note_hi: string };
+
+export type MetaStatus = "curated" | "draft" | "fallback";
 
 export interface GitaVerse {
   id: string;
@@ -21,7 +29,7 @@ export interface GitaVerse {
   words: GitaWord[];
   hindi: string;
   english: string;
-  context: GitaContext;
+  context: VerseContext;
   themes: string[];
   emotions: string[];
   life_situations: string[];
@@ -31,6 +39,10 @@ export interface GitaVerse {
   action_step_en?: string;
   related: string[];
   source_note?: string;
+  /** Metadata provenance (ADDENDUM v2 §3): curated = hand-authored, draft = LLM-drafted, fallback = template. */
+  meta_status?: MetaStatus;
+  meta_source?: string;
+  meta_reviewed_at?: string | null;
   /** Optional hand-authored scene DSL (phase 3). */
   scene?: Record<string, unknown>;
 }
@@ -109,6 +121,7 @@ export interface Templates {
   empathy: Record<string, { hi: string[]; en: string[] }>;
   parallel_intro: { hi: string; en: string };
   arjun_parallel: { hi: string; en: string };
+  chapter_ref: { hi: string; en: string };
   clarify: { hi: { text: string; chips: string[] }; en: { text: string; chips: string[] } };
   no_match: { hi: string; en: string };
   low_confidence: { hi: string; en: string };

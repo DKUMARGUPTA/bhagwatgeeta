@@ -219,16 +219,31 @@ export function ShlokaCard({
           </div>
         )}
 
-        {!compact && showContext && (
+        {!compact && showContext && verse.context.kind === "verse" && (verse.context.setting || verse.context.situation_hi) && (
           <div className="mt-4 rounded-xl border border-dashed border-saffron/40 bg-saffron/[0.06] p-4">
             <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-saffron">
               {t(UI.read.context)}
             </p>
-            <p className="mt-1.5 text-[13px] leading-6 text-muted-foreground">
-              {verse.context.setting}
+            {verse.context.setting && (
+              <p className="mt-1.5 text-[13px] leading-6 text-muted-foreground">
+                {verse.context.setting}
+              </p>
+            )}
+            {verse.context.situation_hi && (
+              <p className="mt-2 text-[13px] leading-6 text-muted-foreground">
+                {verse.context.situation_hi}
+              </p>
+            )}
+          </div>
+        )}
+
+        {!compact && showContext && verse.context.kind === "chapter" && verse.context.note_hi && (
+          <div className="mt-4 rounded-xl border border-dashed border-border bg-muted/40 p-4">
+            <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
+              {t(UI.read.chapterContext)}
             </p>
-            <p className="mt-2 text-[13px] leading-6 text-muted-foreground">
-              {verse.context.situation_hi}
+            <p className="mt-1.5 text-[13px] leading-6 text-muted-foreground">
+              {verse.context.note_hi}
             </p>
           </div>
         )}

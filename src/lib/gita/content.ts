@@ -1,5 +1,6 @@
 import { DATA_BASE } from "./config";
 import { idbGet, idbSet } from "./idb";
+import { normalizeVerse } from "./verse";
 import type {
   GitaChapter,
   GitaIndex,
@@ -76,7 +77,9 @@ export function getChapter(chapter: number): Promise<GitaChapter | null> {
     const meta = index.chapters.find((c) => c.chapter === chapter);
     if (!meta || !meta.available) return null;
     try {
-      return await fetchJson<GitaChapter>(meta.file);
+      const ch = await fetchJson<GitaChapter>(meta.file);
+      // Normalize verse records at load time (context union, ADDENDUM v2 §2b).
+      return { ...ch, verses: ch.verses.map((v) => normalizeVerse(v as unknown as Record<string, unknown>)) };
     } catch {
       return null;
     }

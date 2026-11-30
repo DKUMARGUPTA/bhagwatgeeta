@@ -575,8 +575,22 @@ function BlockRenderer({
           <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-saffron">
             {block.title}
           </p>
-          <p className="mt-2 text-[13px] leading-6 text-muted-foreground">{block.setting}</p>
-          <p className="mt-1.5 text-[13px] leading-6 text-foreground/85">{block.text}</p>
+          {block.setting && (
+            <p className="mt-2 text-[13px] leading-6 text-muted-foreground">{block.setting}</p>
+          )}
+          {block.text && (
+            <p className="mt-1.5 text-[13px] leading-6 text-foreground/85">{block.text}</p>
+          )}
+        </div>
+      );
+
+    case "chapter_note":
+      return (
+        <div className="rounded-2xl border border-border bg-muted/40 p-4">
+          <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
+            {block.title}
+          </p>
+          <p className="mt-2 text-[13px] leading-6 text-muted-foreground">{block.text}</p>
         </div>
       );
 

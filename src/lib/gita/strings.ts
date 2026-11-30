@@ -157,6 +157,7 @@ export const UI = {
     hindiMeaning: { hi: "हिन्दी अर्थ", en: "Hindi meaning" },
     sourceNote: { hi: "स्रोत", en: "Source" },
     context: { hi: "कथा-संदर्भ", en: "Context" },
+    chapterContext: { hi: "अध्याय संदर्भ", en: "Chapter context" },
     actionStep: { hi: "आज के लिए", en: "For today" },
     modernExample: { hi: "आज का उदाहरण", en: "Modern example" },
   },

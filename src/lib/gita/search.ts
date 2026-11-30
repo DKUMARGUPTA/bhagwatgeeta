@@ -8,12 +8,13 @@ interface FieldSpec {
 
 /**
  * BM25 field weights. Life situations carry the most signal because they are
- * the phrases users actually type.
+ * the phrases users actually type. Context is NOT indexed (ADDENDUM v2 §2d):
+ * the chapter-level notes diluted BM25 (A/B tested worse) and most verses
+ * carried no verse-specific context at all.
  */
 const FIELDS: FieldSpec[] = [
   { weight: 3.4, text: (v) => v.life_situations.join(" ") },
   { weight: 2.2, text: (v) => `${v.themes.join(" ")} ${v.emotions.join(" ")}` },
-  { weight: 1.9, text: (v) => `${v.context.situation_hi} ${v.context.arjun_state}` },
   { weight: 1.3, text: (v) => v.hindi },
   { weight: 1.1, text: (v) => `${v.example_hi} ${v.action_step_hi}` },
   { weight: 0.9, text: (v) => v.english },
@@ -56,7 +57,7 @@ const K1 = 1.45;
  * phrase bags — a verse that lists many situations must not be punished for
  * being rich, so its field gets a much softer B than the prose fields.
  */
-const B_FIELDS = [0.3, 0.6, 0.72, 0.72, 0.72, 0.72];
+const B_FIELDS = [0.3, 0.6, 0.72, 0.72, 0.72];
 
 /**
  * Tokens shorter than this only match the curated fields (life situations and

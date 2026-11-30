@@ -38,6 +38,7 @@ export interface Chip {
 export type ChatBlock =
   | { kind: "empathy"; text: string }
   | { kind: "parallel"; title: string; text: string; setting: string }
+  | { kind: "chapter_note"; title: string; text: string }
   | { kind: "shloka"; verse: GitaVerse; expanded?: boolean }
   | { kind: "example"; title: string; text: string }
   | { kind: "action"; title: string; text: string }
@@ -115,12 +116,22 @@ function answerBlocks(
   const lang = ctx.lang;
   const blocks: ChatBlock[] = [];
   blocks.push({ kind: "empathy", text: empathyFor(verse, emotion, ctx, seed) });
-  blocks.push({
-    kind: "parallel",
-    title: ctx.templates.arjun_parallel[lang],
-    text: verse.context.situation_hi,
-    setting: verse.context.setting,
-  });
+
+  // Context schema (ADDENDUM v2 §2b): only verse-specific context becomes the
+  // Arjuna parallel; chapter-level notes are labelled "अध्याय संदर्भ" and kept
+  // out of that block. Empty blocks are never emitted (§2c).
+  const c = verse.context;
+  if (c.kind === "verse" && (c.situation_hi || c.arjun_state || c.setting)) {
+    blocks.push({
+      kind: "parallel",
+      title: ctx.templates.arjun_parallel[lang],
+      text: c.situation_hi || c.arjun_state,
+      setting: c.setting,
+    });
+  } else if (c.kind === "chapter" && c.note_hi) {
+    blocks.push({ kind: "chapter_note", title: ctx.templates.chapter_ref[lang], text: c.note_hi });
+  }
+
   blocks.push({ kind: "shloka", verse });
   blocks.push({
     kind: "example",
@@ -132,7 +143,13 @@ function answerBlocks(
     title: ACTION_TITLE[lang],
     text: lang === "en" && verse.action_step_en ? verse.action_step_en : verse.action_step_hi,
   });
-  return blocks;
+  return blocks.filter((b) => {
+    if (b.kind === "parallel") return Boolean(b.text || b.setting);
+    if (b.kind === "chapter_note" || b.kind === "empathy" || b.kind === "example" || b.kind === "action") {
+      return Boolean(b.text);
+    }
+    return true;
+  });
 }
 
 function makeMessage(
