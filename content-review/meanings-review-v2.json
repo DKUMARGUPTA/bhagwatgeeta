@@ -73,7 +73,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Dhvitardshéra said :\nWhat did my (people) and the Pandavas do, O Sangaya! when they assembled together on the holy field of Kurukshetra, desirous to do battle?",
-      "translit_iast": "dhṛtarāṣṭra uvāca\ndharmakṣetre kurukṣetre samavetā yuyutsavaḥ|\nmāmakāḥ pāṇḍavāścaiva kimakurvata sañjaya\n||1||"
+      "translit_iast": "dhṛtarāṣṭra uvāca\ndharmakṣetre kurukṣetre samavetā yuyutsavaḥ|\nmāmakāḥ pāṇḍavāścaiva kimakurvata sañjaya\n||1||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "1.30",
@@ -132,7 +136,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Even those, for whose sake we desire sovereignty, enjoyments, and plea- sures, are standing here for battle, abandoning life and wealth-preceptors, fathers, sons as well as grandfathers, maternal uncles, fathers-in-law, grand- sons, brothers-in-law, as also (other) relatives.",
-      "translit_iast": "gāṇḍīvaṃ sraṃsate hastāttvakcaiva paridahyate|\nna ca śaknomyavasthātuṃ bhramatīva ca me manaḥ\n||30||"
+      "translit_iast": "gāṇḍīvaṃ sraṃsate hastāttvakcaiva paridahyate|\nna ca śaknomyavasthātuṃ bhramatīva ca me manaḥ\n||30||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "2.7",
@@ -195,7 +203,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Having spoken thus to Hrishikesa, O terror of (your) foes! Gudâkesa said to Govinda, 'I shall not engage in battle;' and verily remained silent.",
-      "translit_iast": "kārpaṇyadoṣopahatasvabhāvaḥ\npṛcchāmi tvāṃ dharmasaṃmūḍhacetāḥ|\nyacchreyaḥ syānniśicataṃ brūhi tanme\nśiṣyaste'haṃ śādhi māṃ tvāṃ prapannam\n||7||"
+      "translit_iast": "kārpaṇyadoṣopahatasvabhāvaḥ\npṛcchāmi tvāṃ dharmasaṃmūḍhacetāḥ|\nyacchreyaḥ syānniśicataṃ brūhi tanme\nśiṣyaste'haṃ śādhi māṃ tvāṃ prapannam\n||7||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "2.13",
@@ -236,7 +248,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "And the (correct) conclusion about both\" is perceived by those who perceive the truth. Know that to be indestructible which pervades all this: the destruction of that inexhaustible (principle) none can bring about.",
-      "translit_iast": "dehino'sminyathā dehe kaumāraṃ yauvanaṃ jarā|\ntathā dehāntaraprāptirdhīrastatra na muhyati\n||13||"
+      "translit_iast": "dehino'sminyathā dehe kaumāraṃ yauvanaṃ jarā|\ntathā dehāntaraprāptirdhīrastatra na muhyati\n||13||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "2.14",
@@ -278,7 +294,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "These bodies appertaining to the embodied (self) which is eternal, indestructible, and indefinable, are said to be perishable; therefore do engage in battle, O descendant of Bharata! He who thinks it to be the killer and he who thinks 4",
-      "translit_iast": "mātrāsparśāstu kaunteya śītoṣṇasukhaduḥkhadāḥ|\nāgamāpāyino'nityāstāṃstitikṣasva bhārata\n||14||"
+      "translit_iast": "mātrāsparśāstu kaunteya śītoṣṇasukhaduḥkhadāḥ|\nāgamāpāyino'nityāstāṃstitikṣasva bhārata\n||14||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "2.22",
@@ -337,7 +357,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "As a man, casting off old clothes, puts on others and new ones, so the embodied (self) casting off old bodies, goes to others and new ones. Weapons do not divide it (into pieces); fire does not burn it; waters do not moisten it; the wind does not dry it up.",
-      "translit_iast": "vāsāṃsi jīrṇāni yathā vihāya\nnavāni gṛhṇāti naro'parāṇi|\ntathā śarīrāṇi vihāya jīrṇā\nnyanyāni saṃyāti navāni dehī\n||22||"
+      "translit_iast": "vāsāṃsi jīrṇāni yathā vihāya\nnavāni gṛhṇāti naro'parāṇi|\ntathā śarīrāṇi vihāya jīrṇā\nnyanyāni saṃyāti navāni dehī\n||22||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "2.47",
@@ -379,7 +403,13 @@
       ],
       "status": "needs_review",
       "pd_reference": "Keeping the mind from worldly objects.",
-      "translit_iast": "karmaṇyevādhikāraste mā phaleṣu kadācana|\nmā karmaphalaheturbhūrmā te saṅgo'stvakarmaṇi\n||47||"
+      "translit_iast": "karmaṇyevādhikāraste mā phaleṣu kadācana|\nmā karmaphalaheturbhūrmā te saṅgo'stvakarmaṇi\n||47||",
+      "ref_alignment": {
+        "flags": [
+          "len_ratio(0.67vs2.78)"
+        ],
+        "verdict": "suspect"
+      }
     },
     {
       "id": "2.48",
@@ -433,7 +463,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "The meaning here is not easily apprehended. I suggest the following explanation:-Having said that the Vedas are concerned with actions for special benefits, Krishna compares them to a reservoir which provides water for various special purposes, drinking, bathing, &c.",
-      "translit_iast": "yogasthaḥ kuru karmāṇi saṅgaṃ tyaktvā dhanañjaya|\nsiddhyasiddhyoḥ samo bhūtvā samatvaṃ yoga ucyate\n||48||"
+      "translit_iast": "yogasthaḥ kuru karmāṇi saṅgaṃ tyaktvā dhanañjaya|\nsiddhyasiddhyoḥ samo bhūtvā samatvaṃ yoga ucyate\n||48||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "2.54",
@@ -492,7 +526,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Arguna said:\nWhat are the characteristics, O Kesava! of one whose mind is steady, and who is intent on con- templation? How should one of steady mind speak, how sit, how move?",
-      "translit_iast": "arjuna uvāca\nsthitaprajñasya kā bhāṣā samādhisthasya keśava|\nsthitadhīḥ kiṃ prabhāṣeta kimāsīta vrajeta kim\n||54||"
+      "translit_iast": "arjuna uvāca\nsthitaprajñasya kā bhāṣā samādhisthasya keśava|\nsthitadhīḥ kiṃ prabhāṣeta kimāsīta vrajeta kim\n||54||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "2.56",
@@ -542,7 +580,13 @@
       ],
       "status": "needs_review",
       "pd_reference": "[8] E\ndesires of his heart, and is pleased in his self only and by his self, he is then called one of steady mind. He whose heart is not agitated in the midst of calamities, who has no longing for pleasures, and from whom (the feelings of) affection, fear, and wrath have departed, is called a sage of steady mind.",
-      "translit_iast": "duḥkheṣvanudvignamanāḥ sukheṣu vigataspṛhaḥ|\nvītarāgabhayakrodhaḥ sthitadhīrmunirucyate\n||56||"
+      "translit_iast": "duḥkheṣvanudvignamanāḥ sukheṣu vigataspṛhaḥ|\nvītarāgabhayakrodhaḥ sthitadhīrmunirucyate\n||56||",
+      "ref_alignment": {
+        "flags": [
+          "len_ratio(10.17vs2.78)"
+        ],
+        "verdict": "suspect"
+      }
     },
     {
       "id": "2.58",
@@ -593,7 +637,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "A man's mind is steady, when he withdraws his senses from (all) objects of sense, as the tortoise (withdraws) its limbs from all sides.",
-      "translit_iast": "yadā saṃharate cāyaṃ kūrmo'ṅgānīva sarvaśaḥ|\nindriyāṇīndriyārthebhyastasya prajñā pratiṣṭhitā\n||58||"
+      "translit_iast": "yadā saṃharate cāyaṃ kūrmo'ṅgānīva sarvaśaḥ|\nindriyāṇīndriyārthebhyastasya prajñā pratiṣṭhitā\n||58||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "2.62",
@@ -634,7 +682,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "But the self-restrained man who moves among¹ objects with senses under the control of his own self, and free from affection and aversion, obtains tranquillity 2.",
-      "translit_iast": "dhyāyato viṣayānpuṃsaḥ saṅgasteṣūpajāyate|\nsaṅgāt saṃjāyate kāmaḥ kāmātkrodho'bhijāyate\n||62||"
+      "translit_iast": "dhyāyato viṣayānpuṃsaḥ saṅgasteṣūpajāyate|\nsaṅgāt saṃjāyate kāmaḥ kāmātkrodho'bhijāyate\n||62||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "2.63",
@@ -676,7 +728,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "When there is tranquillity, all his miseries are de- stroyed, for the mind of him whose heart is tranquil soon becomes steady.",
-      "translit_iast": "krodhādbhavati saṃmohaḥ saṃmohātsmṛtivibhramaḥ|\nsmṛtibhraṃśād buddhināśo buddhināśātpraṇaśyati\n||63||"
+      "translit_iast": "krodhādbhavati saṃmohaḥ saṃmohātsmṛtivibhramaḥ|\nsmṛtibhraṃśād buddhināśo buddhināśātpraṇaśyati\n||63||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "2.69",
@@ -737,7 +793,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "The self-restrained man is awake, when it is night for all beings; and when all beings are awake, that is the night of the right-seeing sage.",
-      "translit_iast": "yā niśā sarvabhūtānāṃ tasyāṃ jāgarti saṃyamī|\nyasyāṃ jāgrati bhūtāni sā niśā paśyato muneḥ\n||69||"
+      "translit_iast": "yā niśā sarvabhūtānāṃ tasyāṃ jāgarti saṃyamī|\nyasyāṃ jāgrati bhūtāni sā niśā paśyato muneḥ\n||69||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "2.71",
@@ -786,7 +846,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Spiritual matters are dark as night to the common run of men, while they are wide awake in all worldly pursuits.",
-      "translit_iast": "vihāya kāmānyaḥ sarvānpumāṃścarati niḥspṛhaḥ|\nnirmamo nirahaṃkāraḥ sa śāṃtimadhigacchati\n||71||"
+      "translit_iast": "vihāya kāmānyaḥ sarvānpumāṃścarati niḥspṛhaḥ|\nnirmamo nirahaṃkāraḥ sa śāṃtimadhigacchati\n||71||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "2.72",
@@ -842,7 +906,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "With the sage the case is exactly the reverse.\nE 2\n52 pHacavapeirA.",
-      "translit_iast": "eṣā brāhmī sthitiḥ pārtha naināṃ prāpya vimuhyati|\nsthitvā'syāmantakāle'pi brahmanirvāṇamṛcchati\n||72||"
+      "translit_iast": "eṣā brāhmī sthitiḥ pārtha naināṃ prāpya vimuhyati|\nsthitvā'syāmantakāle'pi brahmanirvāṇamṛcchati\n||72||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "3.9",
@@ -889,7 +957,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "The Creator, having in olden times created men together with the sacrifice, said: 'Propagate with this. May it be the giver to you of the things you desire.",
-      "translit_iast": "yajñārthātkarmaṇo'nyatra loko'yaṃ karmabandhanaḥ|\ntadarthaṃ karma kaunteya muktasaṃgaḥ samācara\n||9||"
+      "translit_iast": "yajñārthātkarmaṇo'nyatra loko'yaṃ karmabandhanaḥ|\ntadarthaṃ karma kaunteya muktasaṃgaḥ samācara\n||9||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "3.35",
@@ -948,7 +1020,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Of actions, or of the Brahman in its various forms.",
-      "translit_iast": "śreyānsvadharmo viguṇaḥ paradharmātsvanuṣṭhitāt|\nsvadharme nidhanaṃ śreyaḥ paradharmo bhayāvahaḥ\n||35||"
+      "translit_iast": "śreyānsvadharmo viguṇaḥ paradharmātsvanuṣṭhitāt|\nsvadharme nidhanaṃ śreyaḥ paradharmo bhayāvahaḥ\n||35||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "3.36",
@@ -1001,7 +1077,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "As fire is enveloped by smoke, a mirror by dust, the foetus by the womb, so is this enveloped by desire. Knowledge, O son of Kunti! is enveloped by this constant foe of the man of knowledge, in the shape of desire, which is like a fire and insatiable.",
-      "translit_iast": "arjuna uvāca\natha kena prayukto'yaṃ pāpaṃ carati pūruṣaḥ|\nanicchannapi vārṣṇeya balādiva niyojitaḥ\n||36||"
+      "translit_iast": "arjuna uvāca\natha kena prayukto'yaṃ pāpaṃ carati pūruṣaḥ|\nanicchannapi vārṣṇeya balādiva niyojitaḥ\n||36||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "3.43",
@@ -1036,7 +1116,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "\"Knowledge is from books or teachers, experience is the result of personal perception.",
-      "translit_iast": "evaṃ buddheḥ paraṃ buddhvā saṃstabhyātmānamātmanā|\njahi śatruṃ mahābāho kāmarūpaṃ durāsadam\n||43||"
+      "translit_iast": "evaṃ buddheḥ paraṃ buddhvā saṃstabhyātmānamātmanā|\njahi śatruṃ mahābāho kāmarūpaṃ durāsadam\n||43||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "4.7",
@@ -1078,7 +1162,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "It is delusive because he is still really 'unborn.'",
-      "translit_iast": "yadā yadā hi dharmasya glānirbhavati bhārata|\nabhyutthānamadharmasya tadā''tmānaṃ sṛjāmyaham\n||7||"
+      "translit_iast": "yadā yadā hi dharmasya glānirbhavati bhārata|\nabhyutthānamadharmasya tadā''tmānaṃ sṛjāmyaham\n||7||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "4.8",
@@ -1130,7 +1218,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Whoever truly knows thus my divine birth and work, casts off (this) body and is not born again. He comes to me, O Arguna!",
-      "translit_iast": "paritrāṇāya sādhūnāṃ vināśāya ca duṣkṛtām|\ndharmasaṃsthāpanārthāya saṃbhavāmi yuge yuge\n||8||"
+      "translit_iast": "paritrāṇāya sādhūnāṃ vināśāya ca duṣkṛtām|\ndharmasaṃsthāpanārthāya saṃbhavāmi yuge yuge\n||8||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "4.42",
@@ -1168,7 +1260,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "This is called Brahmayagña, Âsvalâyana Grihya-sutra III, 1, 3. BHacavapeira,",
-      "translit_iast": "tasmādajñānasaṃbhūtaṃ hṛtsthaṃ jñānāsinā''tmanaḥ|\nchittvainaṃ saṃśayaṃ yogamātiṣṭhottiṣṭha bhārata\n||42||"
+      "translit_iast": "tasmādajñānasaṃbhūtaṃ hṛtsthaṃ jñānāsinā''tmanaḥ|\nchittvainaṃ saṃśayaṃ yogamātiṣṭhottiṣṭha bhārata\n||42||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "6.5",
@@ -1206,7 +1302,13 @@
       ],
       "status": "needs_review",
       "pd_reference": "man) should elevate his self by his self*; he should not debase his self, for even (a man's) own self is his P. 57 and Kathopanishad, p. 157.",
-      "translit_iast": "uddharedātmanā''tmānaṃ nātmānamavasādayet|\nātmaiva hyātmano bandhurātmaiva ripurātmanaḥ\n||5||"
+      "translit_iast": "uddharedātmanā''tmānaṃ nātmānamavasādayet|\nātmaiva hyātmano bandhurātmaiva ripurātmanaḥ\n||5||",
+      "ref_alignment": {
+        "flags": [
+          "footnote_leak"
+        ],
+        "verdict": "suspect"
+      }
     },
     {
       "id": "6.16",
@@ -1235,7 +1337,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Devotion is not his, O Arguna! who eats too much, nor his who eats not at all; not his who is addicted to too much sleep, nor his who is (ever) awake.",
-      "translit_iast": "nātyaśnatastu yogo'sti na caikāntamanaśnataḥ|\nna cātisvapnaśīlasya jāgrato naiva cārjuna\n||16||"
+      "translit_iast": "nātyaśnatastu yogo'sti na caikāntamanaśnataḥ|\nna cātisvapnaśīlasya jāgrato naiva cārjuna\n||16||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "6.19",
@@ -1276,7 +1382,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "the self; in which one experiences that infinite happi- ness which transcends the senses, and which can be grasped by the understanding only; and",
-      "translit_iast": "yathā dīpo nivātastho neṅgate sopamā smṛtā|\nyogino yatacittasya yuñjato yogamātmanaḥ\n||19||"
+      "translit_iast": "yathā dīpo nivātastho neṅgate sopamā smṛtā|\nyogino yatacittasya yuñjato yogamātmanaḥ\n||19||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "6.35",
@@ -1335,7 +1445,13 @@
       ],
       "status": "needs_review",
       "pd_reference": "He has access to me, and I am kind to him.",
-      "translit_iast": "śrī bhagavānuvāca\nasaṃśayaṃ mahābāho mano durnigrahaṃ calaṃ|\nabhyāsena tu kaunteya vairāgyeṇa ca gṛhyate\n||35||"
+      "translit_iast": "śrī bhagavānuvāca\nasaṃśayaṃ mahābāho mano durnigrahaṃ calaṃ|\nabhyāsena tu kaunteya vairāgyeṇa ca gṛhyate\n||35||",
+      "ref_alignment": {
+        "flags": [
+          "len_ratio(0.79vs3.00)"
+        ],
+        "verdict": "suspect"
+      }
     },
     {
       "id": "7.7",
@@ -1396,7 +1512,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "I am the producer and the destroyer of the whole universe. There is nothing else, O Dhanañgaya! higher than myself; all this is woven upon me, like numbers of pearls upon a thread.",
-      "translit_iast": "mattaḥ parataraṃ nānyatkiñcidasti dhanañjaya|\nmayi sarvamidaṃ protaṃ sūtre maṇigaṇā iva\n||7||"
+      "translit_iast": "mattaḥ parataraṃ nānyatkiñcidasti dhanañjaya|\nmayi sarvamidaṃ protaṃ sūtre maṇigaṇā iva\n||7||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "8.6",
@@ -1447,7 +1567,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "And the Adhiyagña, O best of embodied (beings)! is I myself in this body*.",
-      "translit_iast": "yaṃ yaṃ vāpi smaranbhāvaṃ tyajatyante kalevaram|\ntaṃ tamevaiti kaunteya sadā tadbhāvabhāvitaḥ\n||6||"
+      "translit_iast": "yaṃ yaṃ vāpi smaranbhāvaṃ tyajatyante kalevaram|\ntaṃ tamevaiti kaunteya sadā tadbhāvabhāvitaḥ\n||6||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "9.22",
@@ -1508,7 +1632,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Thus those who wish for objects of desire, and resort to the ordinances of the three (Vedas), obtain (as the fruit) going and coming.",
-      "translit_iast": "ananyāścintayanto māṃ ye janāḥ paryupāsate|\nteṣāṃ nityābhiyuktānāṃ yogakṣemaṃ vahāmyaham\n||22||"
+      "translit_iast": "ananyāścintayanto māṃ ye janāḥ paryupāsate|\nteṣāṃ nityābhiyuktānāṃ yogakṣemaṃ vahāmyaham\n||22||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "9.26",
@@ -1560,7 +1688,13 @@
       ],
       "status": "needs_review",
       "pd_reference": "I e. return to the mortal world.",
-      "translit_iast": "patraṃ puṣpaṃ phalaṃ toyaṃ yo me bhaktyā prayacchati|\ntadahaṃ bhaktyupahṛtamaśnāmi prayatātmanaḥ\n||26||"
+      "translit_iast": "patraṃ puṣpaṃ phalaṃ toyaṃ yo me bhaktyā prayacchati|\ntadahaṃ bhaktyupahṛtamaśnāmi prayatātmanaḥ\n||26||",
+      "ref_alignment": {
+        "flags": [
+          "len_ratio(0.58vs2.42)"
+        ],
+        "verdict": "suspect"
+      }
     },
     {
       "id": "11.32",
@@ -1612,7 +1746,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Karma was told of his true origin by Bhishma on his deathbed, and advised to join the Pândavas, but he declined. but having been immediately on birth abandoned by Kunti, was",
-      "translit_iast": "śrī bhagavānuvāca\nkālo'smi lokakṣayakṛtpravṛddho\nlokānsamāhartumiha pravṛttaḥ|\nṛte'pi tvāṃ na bhaviṣyanti sarve\nye'vasthitāḥ pratyanīkeṣu yodhāḥ\n||32||"
+      "translit_iast": "śrī bhagavānuvāca\nkālo'smi lokakṣayakṛtpravṛddho\nlokānsamāhartumiha pravṛttaḥ|\nṛte'pi tvāṃ na bhaviṣyanti sarve\nye'vasthitāḥ pratyanīkeṣu yodhāḥ\n||32||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "11.36",
@@ -1672,7 +1810,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Sangaya said:\nHearing these words of Kesava, the wearer of the coronet, trembling, and with joined hands, bowed down; and sorely afraid, and with throat choked up, he again spoke to Krishna after saluting him.",
-      "translit_iast": "arjuna uvāca\nsthāne hṛṣīkeśa tava prakīrtyā\njagat prahṛṣyatyanurajyate ca|\nrakṣāṃsi bhītāni diśo dravanti\nsarve namasyanti ca siddhasaṅghāḥ\n||36||"
+      "translit_iast": "arjuna uvāca\nsthāne hṛṣīkeśa tava prakīrtyā\njagat prahṛṣyatyanurajyate ca|\nrakṣāṃsi bhītāni diśo dravanti\nsarve namasyanti ca siddhasaṅghāḥ\n||36||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "11.40",
@@ -1713,7 +1855,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "By you is this universe per- vaded, O you of infinite forms! You are the wind, Yama, fire, Varuna, the moon, you Pragâpati, and the great grandsire 2. Obeisance be to thee a thou- sand times, and again and again obeisance to thee!",
-      "translit_iast": "namaḥ purastādatha pṛṣṭhataste\nnamo'stu te sarvata eva sarva|\nanantavīryāmitavikramastvaṃ\nsarvaṃ samāpnoṣi tato'si sarvaḥ\n||40||"
+      "translit_iast": "namaḥ purastādatha pṛṣṭhataste\nnamo'stu te sarvata eva sarva|\nanantavīryāmitavikramastvaṃ\nsarvaṃ samāpnoṣi tato'si sarvaḥ\n||40||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "12.13",
@@ -1767,7 +1913,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "That devotee of mine, who hates no being, who is friendly and compas- sionate, who is free from egoism, and from (the idea that this or that is) mine, to whom happiness and misery are alike, who is forgiving, contented, constantly devoted, self-restrained, and firm in his determinations, and whose mind and understanding are devoted to me, he is dear to me.",
-      "translit_iast": "adveṣṭā sarvabhūtānāṃ maitraḥ karuṇa eva ca|nirmamo nirahaṅkāraḥ samaduḥkhasukhaḥ kṣamī\n||13||"
+      "translit_iast": "adveṣṭā sarvabhūtānāṃ maitraḥ karuṇa eva ca|nirmamo nirahaṅkāraḥ samaduḥkhasukhaḥ kṣamī\n||13||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "12.15",
@@ -1813,7 +1963,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "That devotee of mine, who is unconcerned, pure, assiduous, impartial, free from distress*, who abandons all actions (for fruit 5), he is dear to me.",
-      "translit_iast": "yasmānnodvijate loko lokānnodvijate ca yaḥ|harṣāmarṣabhayodvegairmukto yaḥ sa ca me priyaḥ\n||15||"
+      "translit_iast": "yasmānnodvijate loko lokānnodvijate ca yaḥ|harṣāmarṣabhayodvegairmukto yaḥ sa ca me priyaḥ\n||15||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "12.19",
@@ -1856,7 +2010,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Indifferent to worldly objects.\nReady to do work as it arises. Not feeling afflicted by other people's doing an injury to him.",
-      "translit_iast": "tulyanindāstutirmaunī santuṣṭo yenakenacit|aniketaḥ sthiramatirbhakitamānme priyo naraḥ\n||19||"
+      "translit_iast": "tulyanindāstutirmaunī santuṣṭo yenakenacit|aniketaḥ sthiramatirbhakitamānme priyo naraḥ\n||19||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "13.1",
@@ -1901,7 +2059,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "The Deity, said: This body, O son of Kunti! is called Kshetra¹, and the learned call him who knows it the Kshe- tragfia®, And know me also, O descendant of Bha- rata to be the Kshetragña in all Kshetras.",
-      "translit_iast": "arjuna uvāca\nprakṛtiṃ puruṣaṃ caiva kṣetraṃ kṣetrajñameva ca|\netadveditumicchāmi jñānaṃ jñeyaṃ ca keśava\n||1||"
+      "translit_iast": "arjuna uvāca\nprakṛtiṃ puruṣaṃ caiva kṣetraṃ kṣetrajñameva ca|\netadveditumicchāmi jñānaṃ jñeyaṃ ca keśava\n||1||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "13.3",
@@ -1964,7 +2126,13 @@
       ],
       "status": "needs_review",
       "pd_reference": "Now hear from me in brief what that",
-      "translit_iast": "kṣetrajñaṃ cāpi māṃ viddhi sarvakṣetreṣu bhārata|\nkṣetrakṣetrajñayorjñānaṃ yattajjñānaṃ mataṃ mama\n||3||"
+      "translit_iast": "kṣetrajñaṃ cāpi māṃ viddhi sarvakṣetreṣu bhārata|\nkṣetrakṣetrajñayorjñānaṃ yattajjñānaṃ mataṃ mama\n||3||",
+      "ref_alignment": {
+        "flags": [
+          "len_ratio(0.73vs2.79)"
+        ],
+        "verdict": "suspect"
+      }
     },
     {
       "id": "14.21",
@@ -2004,7 +2172,13 @@
       ],
       "status": "needs_review",
       "pd_reference": "Lower creation, such as birds, beasts, &c.",
-      "translit_iast": "arjuna uvācakairliṃgaistrīnguṇānetānatīto bhavati prabho|kimācāraḥ kathaṃ caitāṃstrīnguṇānativartate\n||21||"
+      "translit_iast": "arjuna uvācakairliṃgaistrīnguṇānetānatīto bhavati prabho|kimācāraḥ kathaṃ caitāṃstrīnguṇānativartate\n||21||",
+      "ref_alignment": {
+        "flags": [
+          "len_ratio(1.00vs2.91)"
+        ],
+        "verdict": "suspect"
+      }
     },
     {
       "id": "15.1",
@@ -2056,7 +2230,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "He who knows it knows the Vedas. Upwards and downwards extend its branches, which are enlarged by the qualities, and the sprouts of which are sensuous objects. And downwards to this human world are continued its roots which lead on to action.",
-      "translit_iast": "śrī bhagavānuvācaūrdhvamūlamadhaḥśākhamaśvatthaṃ prāhuravyayam|chandāṃsi yasya parṇāni yastaṃ veda sa vedavit\n||1||"
+      "translit_iast": "śrī bhagavānuvācaūrdhvamūlamadhaḥśākhamaśvatthaṃ prāhuravyayam|chandāṃsi yasya parṇāni yastaṃ veda sa vedavit\n||1||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "16.1",
@@ -2107,7 +2285,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Ostentatiousness, pride, vanity\", anger, and also harshness and ignorance (are) his, O son of Prithâ! who is born to demoniac\" endowments. Godlike endowments are deemed to be (means) for",
-      "translit_iast": "śrī bhagavānuvāca\nabhayaṃ sattvasaṃśuddhiḥ jñānayogavyavasthitiḥ|\ndānaṃ damaśca yajñaśca svādhyāyastapa ārjavam\n||1||"
+      "translit_iast": "śrī bhagavānuvāca\nabhayaṃ sattvasaṃśuddhiḥ jñānayogavyavasthitiḥ|\ndānaṃ damaśca yajñaśca svādhyāyastapa ārjavam\n||1||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "16.24",
@@ -2150,7 +2332,13 @@
       ],
       "status": "needs_review",
       "pd_reference": "one has not; arrogance proud dis- dain of others.",
-      "translit_iast": "tasmācchāstraṃ pramāṇaṃ te kāryākāryavyavasthitau|jñātvā śāstravidhānoktaṃ karma kartumihārhasi\n||24||"
+      "translit_iast": "tasmācchāstraṃ pramāṇaṃ te kāryākāryavyavasthitau|jñātvā śāstravidhānoktaṃ karma kartumihārhasi\n||24||",
+      "ref_alignment": {
+        "flags": [
+          "spec_listed"
+        ],
+        "verdict": "suspect"
+      }
     },
     {
       "id": "17.15",
@@ -2193,7 +2381,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Calmness of mind, mildness, taci- turnity, self-restraint, and purity of heart, this is called the penance mental.",
-      "translit_iast": "anudvegakaraṃ vākyaṃ satyaṃ priyahitaṃ ca yat|svādhyāyābhyasanaṃ caiva vāṅmayaṃ tapa ucyate\n||15||"
+      "translit_iast": "anudvegakaraṃ vākyaṃ satyaṃ priyahitaṃ ca yat|svādhyāyābhyasanaṃ caiva vāṅmayaṃ tapa ucyate\n||15||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "18.1",
@@ -2255,7 +2447,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Arguna said: O you of mighty arms! O Hrishikesa! O de- stroyer of Kesin! I wish to know the truth about renunciation and abandonment distinctly.",
-      "translit_iast": "arjuna uvāca\nsaṃnyāsasya mahābāho tattvamicchāmi veditum|\ntyāgasya ca hṛṣīkeśa pṛthakkeśiniṣūdana\n||1||"
+      "translit_iast": "arjuna uvāca\nsaṃnyāsasya mahābāho tattvamicchāmi veditum|\ntyāgasya ca hṛṣīkeśa pṛthakkeśiniṣūdana\n||1||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "18.62",
@@ -2314,7 +2510,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Even performing all actions, always depending on me, he, through my favour, obtains the imperishable and eternal seat.",
-      "translit_iast": "tameva śaraṇaṃ gaccha sarvabhāvena bhārata|tatprasādātparāṃ śāntiṃ sthānaṃ prāpsyasi śāśvatam\n||62||"
+      "translit_iast": "tameva śaraṇaṃ gaccha sarvabhāvena bhārata|tatprasādātparāṃ śāntiṃ sthānaṃ prāpsyasi śāśvatam\n||62||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "18.65",
@@ -2376,7 +2576,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Nature will constrain you. That, O son of Kunti! which through delu- sion you do not wish to do, you will do involuntarily,\ntied down by your own duty, flowing from your nature.",
-      "translit_iast": "manmanā bhava madbhakto madyājī māṃ namaskuru|māmevaiṣyasi satyaṃ te pratijāne priyo'si me\n||65||"
+      "translit_iast": "manmanā bhava madbhakto madyājī māṃ namaskuru|māmevaiṣyasi satyaṃ te pratijāne priyo'si me\n||65||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "18.66",
@@ -2433,7 +2637,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "On me (place) your mind, become my devotee, sacrifice to me, reverence me, you will certainly come to me. I declare to you truly, you are dear to me. Forsaking all duties\", come to me as (your) sole refuge. I will release you from all sins. Be not grieved.",
-      "translit_iast": "sarvadharmānparityajya māmekaṃ śaraṇaṃ vraja|ahaṃ tvā sarvapāpebhyo mokṣayiṣyāmi mā śucaḥ\n||66||"
+      "translit_iast": "sarvadharmānparityajya māmekaṃ śaraṇaṃ vraja|ahaṃ tvā sarvapāpebhyo mokṣayiṣyāmi mā śucaḥ\n||66||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "18.73",
@@ -2480,7 +2688,11 @@
       ],
       "status": "needs_review",
       "pd_reference": "Arguna said:\nDestroyed is my delusion; by your favour, O undegraded one! I (now) recollect 3 myself. I stand freed from doubts. I will do your bidding.",
-      "translit_iast": "arjuna uvācanaṣṭo mohaḥ smṛtirlabdhā tvatprasādānmayācyuta|sthito'smi gatasandehaḥ kariṣye vacanaṃ tava\n||73||"
+      "translit_iast": "arjuna uvācanaṣṭo mohaḥ smṛtirlabdhā tvatprasādānmayācyuta|sthito'smi gatasandehaḥ kariṣye vacanaṃ tava\n||73||",
+      "ref_alignment": {
+        "flags": [],
+        "verdict": "ok"
+      }
     },
     {
       "id": "18.78",
@@ -2531,7 +2743,13 @@
       ],
       "status": "needs_review",
       "pd_reference": "Prosperity is the greater development of fortune.",
-      "translit_iast": "yatra yogeśvaraḥ kṛṣṇo yatra pārtho dhanurdharaḥ|\ntatra śrīrvijayo bhūtirdhruvā nītirmatirmama||18.78|\n||78||"
+      "translit_iast": "yatra yogeśvaraḥ kṛṣṇo yatra pārtho dhanurdharaḥ|\ntatra śrīrvijayo bhūtirdhruvā nītirmatirmama||18.78|\n||78||",
+      "ref_alignment": {
+        "flags": [
+          "len_ratio(0.64vs2.75)"
+        ],
+        "verdict": "suspect"
+      }
     }
   ]
 }
