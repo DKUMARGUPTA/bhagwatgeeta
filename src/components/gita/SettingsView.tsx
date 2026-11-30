@@ -1,9 +1,10 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { useTheme } from "next-themes";
 import {
   AlertTriangle,
+  BookMarked,
   Database,
   Download,
   Info,
@@ -35,7 +36,8 @@ import {
 import { useContent } from "./ContentProvider";
 import { UI, useT } from "@/lib/gita/strings";
 import { useGitaStore, type FontScale, type Lang, type ThemeMode } from "@/lib/gita/store";
-import { APP_VERSION } from "@/lib/gita/config";
+import { APP_VERSION, CONTENT_MODE } from "@/lib/gita/config";
+import type { LicenseStatus } from "@/lib/gita/types";
 import { cn } from "@/lib/utils";
 
 function Section({
@@ -94,9 +96,33 @@ function Segmented<T extends string | number>({
   );
 }
 
+const LICENSE_LABEL: Record<LicenseStatus, { hi: string; en: string }> = {
+  pd: { hi: "सार्वजनिक स्रोत (दस्तावेज़ित)", en: "pd (documented)" },
+  original: { hi: "मूल (ऐप का)", en: "original" },
+  permission: { hi: "अनुमति प्राप्त", en: "permission" },
+  unverified: { hi: "असत्यापित", en: "unverified" },
+  restricted: { hi: "प्रतिबंधित", en: "restricted" },
+};
+
+function LicenseBadge({ status, lang }: { status: LicenseStatus; lang: "hi" | "en" }) {
+  const risky = status === "unverified" || status === "restricted";
+  return (
+    <span
+      className={cn(
+        "shrink-0 rounded-full px-2 py-0.5 text-[10px] font-medium",
+        risky ? "bg-destructive/15 text-destructive" : "bg-saffron/10 text-saffron"
+      )}
+    >
+      {lang === "hi" ? LICENSE_LABEL[status].hi : LICENSE_LABEL[status].en}
+    </span>
+  );
+}
+
 export function SettingsView() {
   const { lang, t } = useT();
-  const { index } = useContent();
+  const { index, aux } = useContent();
+  const provenance = aux?.provenance ?? null;
+  const [showProvenance, setShowProvenance] = useState(false);
   const {
     theme,
     fontScale,
@@ -287,6 +313,76 @@ export function SettingsView() {
                 </AlertDialogFooter>
               </AlertDialogContent>
             </AlertDialog>
+          </div>
+        </Section>
+
+        <Section icon={<BookMarked className="h-4 w-4" />} title={t(UI.settings.provenanceTitle)} body={t(UI.settings.provenanceBody)}>
+          <div className="space-y-2">
+            <div className="rounded-xl border border-border bg-muted/40 p-3 text-[12px] leading-5">
+              <p className="font-medium">{lang === "hi" ? provenance?.numbering_edition.name_hi ?? "गीता प्रेस परम्परा — 701 श्लोक" : provenance?.numbering_edition.name_en ?? "Gita Press tradition — 701 verses"}</p>
+              {index?.meta_status_counts && (
+                <p className="mt-1 text-muted-foreground">
+                  {lang === "hi"
+                    ? `मेटाडेटा: ${index.meta_status_counts.curated} हस्तलिखित · ${index.meta_status_counts.draft} प्रारूप · ${index.meta_status_counts.fallback} टेम्पलेट`
+                    : `Metadata: ${index.meta_status_counts.curated} curated · ${index.meta_status_counts.draft} draft · ${index.meta_status_counts.fallback} fallback`}
+                </p>
+              )}
+            </div>
+
+            <button
+              type="button"
+              onClick={() => setShowProvenance((v) => !v)}
+              aria-expanded={showProvenance}
+              className="text-[12px] font-medium text-saffron hover:underline"
+            >
+              {showProvenance ? t(UI.settings.provenanceHide) : t(UI.settings.provenanceShow)}
+            </button>
+
+            {showProvenance && provenance && (
+              <div className="space-y-2">
+                {Object.entries(provenance.classes)
+                  .filter(([name, cls]) => cls.shipped || CONTENT_MODE === "dev")
+                  .map(([name, cls]) => {
+                    const notForRelease =
+                      cls.license_status === "unverified" || cls.license_status === "restricted";
+                    return (
+                      <div
+                        key={name}
+                        className={cn(
+                          "rounded-xl border p-3 text-[12px] leading-5",
+                          notForRelease && CONTENT_MODE === "dev"
+                            ? "border-destructive/50 bg-destructive/[0.06]"
+                            : "border-border bg-card"
+                        )}
+                      >
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <span className="font-medium">{lang === "hi" ? cls.label_hi : cls.label_en}</span>
+                          <LicenseBadge status={cls.license_status} lang={lang} />
+                        </div>
+                        <p className="mt-1 text-muted-foreground">{cls.author}</p>
+                        {cls.edition && <p className="text-muted-foreground">{cls.edition}</p>}
+                        {notForRelease && CONTENT_MODE === "dev" && (
+                          <p className="mt-1 inline-flex items-center gap-1 rounded-full bg-destructive px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white">
+                            <AlertTriangle className="h-3 w-3" />
+                            NOT-FOR-RELEASE
+                          </p>
+                        )}
+                        {!notForRelease && !cls.shipped && (
+                          <p className="mt-1 text-[10px] text-muted-foreground">
+                            {lang === "hi" ? "रिलीज़ डेटा में नहीं" : "not in release data"}
+                          </p>
+                        )}
+                        {cls.evidence && (
+                          <p className="mt-1 text-[10px] leading-4 text-muted-foreground/80">{cls.evidence}</p>
+                        )}
+                      </div>
+                    );
+                  })}
+              </div>
+            )}
+            {showProvenance && !provenance && (
+              <p className="text-[12px] text-muted-foreground">{t(UI.settings.provenanceUnavailable)}</p>
+            )}
           </div>
         </Section>
 

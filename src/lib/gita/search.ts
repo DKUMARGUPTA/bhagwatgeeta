@@ -15,9 +15,9 @@ interface FieldSpec {
 const FIELDS: FieldSpec[] = [
   { weight: 3.4, text: (v) => v.life_situations.join(" ") },
   { weight: 2.2, text: (v) => `${v.themes.join(" ")} ${v.emotions.join(" ")}` },
-  { weight: 1.3, text: (v) => v.hindi },
-  { weight: 1.1, text: (v) => `${v.example_hi} ${v.action_step_hi}` },
-  { weight: 0.9, text: (v) => v.english },
+  { weight: 1.3, text: (v) => v.hindi ?? "" },
+  { weight: 1.1, text: (v) => `${v.example_hi ?? ""} ${v.action_step_hi ?? ""}` },
+  { weight: 0.9, text: (v) => v.english ?? "" },
 ];
 
 export interface SearchResult {

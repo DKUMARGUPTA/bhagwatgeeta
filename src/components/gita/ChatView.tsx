@@ -182,10 +182,14 @@ export function ChatView({
       setSpeakingId(null);
       return;
     }
+    // Absence-safe (ADDENDUM v2 §4d): speak the meaning when present,
+    // otherwise the Sanskrit text.
+    const text = (lang === "en" ? verse.english || verse.hindi : verse.hindi || verse.english) || verse.sanskrit;
+    if (!text.trim()) return;
     cancelSpeech();
     setSpeakingId(verse.id);
     try {
-      await speak(lang === "en" ? verse.english : verse.hindi, lang === "en" ? "en" : "hi", {
+      await speak(text, lang === "en" ? "en" : "hi", {
         rate: ttsRate,
         gender: ttsGender,
       });

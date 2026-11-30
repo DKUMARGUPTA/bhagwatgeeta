@@ -4,11 +4,13 @@
  * in public/data and writes them back into public/data/index.json.
  *
  * Run: bun run scripts/build-content-index.mjs
+ *      bun run scripts/build-content-index.mjs --release   (also runs release-check.ts)
  */
 import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync, readdirSync, statSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { execFileSync } from "node:child_process";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = join(root, "public", "data");
@@ -52,4 +54,14 @@ for (const f of Object.values(files)) total += f.bytes;
 console.log(`Indexed ${Object.keys(files).length} content files (${(total / 1024).toFixed(1)} KB) -> index.json`);
 for (const [name, meta] of Object.entries(files)) {
   console.log(`  ${name.padEnd(18)} ${String(meta.bytes).padStart(6)} B  ${meta.sha256.slice(0, 12)}`);
+}
+
+if (process.argv.includes("--release")) {
+  console.log("\nRunning release gate (scripts/release-check.ts)...");
+  try {
+    execFileSync("bun", ["scripts/release-check.ts"], { stdio: "inherit", cwd: root });
+  } catch {
+    console.error("RELEASE GATE FAILED — do not ship this data.");
+    process.exitCode = 1;
+  }
 }

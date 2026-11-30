@@ -79,6 +79,8 @@ export interface GitaIndex {
   aux_files: Record<string, string>;
   files: Record<string, { sha256: string; bytes: number }>;
   storage: { type: string; note: string };
+  meta_status_counts?: { curated: number; draft: number; fallback: number };
+  numbering_edition?: { name_hi: string; name_en: string; total_verses: number };
 }
 
 export type StorySourceType = "gita_context" | "mahabharata" | "modern";
@@ -127,6 +129,32 @@ export interface Templates {
   low_confidence: { hi: string; en: string };
   followups: Record<string, { hi: string; en: string }>;
   chips: { hi: Record<string, string>; en: Record<string, string> };
+}
+
+export type LicenseStatus = "pd" | "original" | "permission" | "unverified" | "restricted";
+
+/** Provenance class record (ADDENDUM v2 §6). */
+export interface ProvenanceClass {
+  label_hi: string;
+  label_en: string;
+  source: string;
+  author: string;
+  edition?: string;
+  license_status: LicenseStatus;
+  status: string;
+  evidence?: string;
+  shipped?: boolean;
+}
+
+/** provenance.json — per-field provenance for the content database. */
+export interface Provenance {
+  version: number;
+  note: string;
+  mode?: "release" | "dev";
+  numbering_edition: { name_hi: string; name_en: string; total_verses: number; note?: string };
+  classes: Record<string, ProvenanceClass>;
+  verse_fields: Record<string, string>;
+  verse_overrides: Record<string, Record<string, ProvenanceClass>>;
 }
 
 export interface MotifDef {

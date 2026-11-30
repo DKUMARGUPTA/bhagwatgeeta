@@ -11,6 +11,8 @@
     "test:persona": "bun scripts/persona-test.ts",
     "test:crisis": "bun scripts/crisis-test.ts",
     "test:blind": "bun scripts/blind-test.ts",
+    "test:release": "bun scripts/release-check.ts",
+    "build:release-data": "node scripts/build-release-data.mjs && node scripts/build-content-index.mjs --release",
     "db:push": "prisma db push --accept-data-loss",
     "db:generate": "prisma generate",
     "db:migrate": "prisma migrate dev",

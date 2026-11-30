@@ -52,3 +52,5 @@ prompt
 server.log
 # Skills directory
 /skills/
+# release-gate dev data (generated locally, never committed)
+/public/data-dev

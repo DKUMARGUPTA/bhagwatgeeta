@@ -7,6 +7,7 @@ import type {
   GitaVerse,
   GitaStoryFile,
   Motifs,
+  Provenance,
   Synonyms,
   Templates,
 } from "./types";
@@ -21,6 +22,7 @@ export interface GitaAux {
   templates: Templates;
   stories: GitaStoryFile;
   motifs: Motifs;
+  provenance: Provenance | null;
 }
 
 /**
@@ -118,16 +120,27 @@ export async function getVerse(id: string): Promise<GitaVerse | null> {
 export function getAux(): Promise<GitaAux> {
   if (!auxPromise) {
     auxPromise = (async () => {
-      const [synonyms, templates, stories, motifs] = await Promise.all([
+      const [synonyms, templates, stories, motifs, provenance] = await Promise.all([
         fetchJson<Synonyms>("synonyms.json"),
         fetchJson<Templates>("templates.json"),
         fetchJson<GitaStoryFile>("stories.json"),
         fetchJson<Motifs>("motifs.json"),
+        // provenance.json is hashed in index.json; older cached indexes may
+        // not carry it, so a load failure is tolerated.
+        fetchJsonSafe<Provenance>("provenance.json"),
       ]);
-      return { synonyms, templates, stories, motifs };
+      return { synonyms, templates, stories, motifs, provenance };
     })();
   }
   return auxPromise;
+}
+
+async function fetchJsonSafe<T>(file: string): Promise<T | null> {
+  try {
+    return await fetchJson<T>(file);
+  } catch {
+    return null;
+  }
 }
 
 /** Parse "2.47", "2-47", "Gita 2.47", "गीता २.४७" into "2.47". */

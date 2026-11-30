@@ -21,6 +21,7 @@ import { useGitaStore } from "@/lib/gita/store";
 import { UI, useT } from "@/lib/gita/strings";
 import { cancelSpeech, isSpeechSupported, speak, type SpeechLang } from "@/lib/gita/tts";
 import { verseRef } from "@/lib/gita/text";
+import { copyPayload, hasTranslit, hasWords, meaningText, speechOptions } from "@/lib/gita/verseText";
 import type { GitaVerse } from "@/lib/gita/types";
 import { cn } from "@/lib/utils";
 
@@ -59,6 +60,12 @@ export function ShlokaCard({
 
   const saved = isBookmarked(verse.id);
   const sanskritLines = verse.sanskrit.split("\n").filter(Boolean);
+  const meaning = meaningText(verse, lang);
+  const showEnglishToggle = Boolean(verse.hindi?.trim() && verse.english?.trim());
+  const meaningLang: "hi" | "en" = lang === "en"
+    ? (verse.english?.trim() ? "en" : "hi")
+    : (verse.hindi?.trim() ? "hi" : "en");
+  const availableSpeech = speechOptions(verse).filter((o) => o.available);
 
   async function handleListen(speechLang: SpeechLang) {
     if (!isSpeechSupported()) {
@@ -73,6 +80,7 @@ export function ShlokaCard({
     }
     const text =
       speechLang === "en" ? verse.english : speechLang === "hi" ? verse.hindi : verse.sanskrit;
+    if (!text?.trim()) return;
     setSpeaking(true);
     setSpeakingLine(null);
     try {
@@ -98,7 +106,7 @@ export function ShlokaCard({
   }
 
   async function handleCopy() {
-    const payload = `${verse.sanskrit}\n\n${verse.hindi}\n\n— ${verseRef(verse, lang)}`;
+    const payload = `${copyPayload(verse, lang)}\n\n— ${verseRef(verse, lang)}`;
     try {
       await navigator.clipboard.writeText(payload);
       toast.success(t(UI.common.copied));
@@ -108,7 +116,7 @@ export function ShlokaCard({
   }
 
   async function handleShare() {
-    const payload = `${verse.sanskrit}\n\n${verse.hindi}\n\n— ${verseRef(verse, lang)}`;
+    const payload = `${copyPayload(verse, lang)}\n\n— ${verseRef(verse, lang)}`;
     try {
       if (navigator.share) {
         await navigator.share({ title: verseRef(verse, lang), text: payload });
@@ -180,32 +188,44 @@ export function ShlokaCard({
           ))}
         </div>
 
-        <p className="mt-3 text-[13px] italic leading-relaxed text-muted-foreground">
-          {verse.translit.replace(/\n/g, " ")}
-        </p>
+        {hasTranslit(verse) && (
+          <p className="mt-3 text-[13px] italic leading-relaxed text-muted-foreground">
+            {verse.translit.replace(/\n/g, " ")}
+          </p>
+        )}
 
         <OrnamentRule className="my-4" />
 
         <div className="rounded-xl bg-muted/55 p-4">
           <div className="mb-2 flex items-center justify-between gap-2">
             <span className="text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
-              {showEnglish ? t(UI.read.englishMeaning) : t(UI.read.hindiMeaning)}
+              {meaning === null
+                ? t(UI.read.meaning)
+                : meaningLang === "en"
+                  ? t(UI.read.englishMeaning)
+                  : t(UI.read.hindiMeaning)}
             </span>
-            <button
-              type="button"
-              onClick={() => setShowEnglish((v) => !v)}
-              className="inline-flex items-center gap-1 rounded-full px-2 py-1 text-[11px] font-medium text-saffron transition-colors hover:bg-saffron/10"
-            >
-              <Languages className="h-3 w-3" />
-              {showEnglish ? "हिन्दी" : "English"}
-            </button>
+            {showEnglishToggle && (
+              <button
+                type="button"
+                onClick={() => setShowEnglish((v) => !v)}
+                className="inline-flex items-center gap-1 rounded-full px-2 py-1 text-[11px] font-medium text-saffron transition-colors hover:bg-saffron/10"
+              >
+                <Languages className="h-3 w-3" />
+                {showEnglish ? "हिन्दी" : "English"}
+              </button>
+            )}
           </div>
-          <p className="text-[15px] leading-7 text-foreground/90">
-            {showEnglish ? verse.english : verse.hindi}
-          </p>
+          {meaning === null ? (
+            <p className="text-[14px] italic leading-7 text-muted-foreground">
+              {t(UI.read.meaningPending)}
+            </p>
+          ) : (
+            <p className="text-[15px] leading-7 text-foreground/90">{meaning}</p>
+          )}
         </div>
 
-        {(!compact || initialWords) && verse.words.length > 0 && (
+        {(!compact || initialWords) && hasWords(verse) && (
           <div className="mt-3">
             <button
               type="button"
@@ -281,13 +301,7 @@ export function ShlokaCard({
                 {t(UI.chat.listenOptions)}
               </p>
               <div className="flex flex-col gap-1">
-                {(
-                  [
-                    { id: "sa", label: UI.common.sanskrit },
-                    { id: "hi", label: UI.common.hindi },
-                    { id: "en", label: UI.common.english },
-                  ] as const
-                ).map((opt) => (
+                {availableSpeech.map((opt) => (
                   <Button
                     key={opt.id}
                     variant="ghost"
@@ -296,7 +310,7 @@ export function ShlokaCard({
                     onClick={() => handleListen(opt.id)}
                   >
                     <Volume2 className="mr-2 h-3.5 w-3.5 text-saffron" />
-                    {t(opt.label)}
+                    {t(opt.id === "sa" ? UI.common.sanskrit : opt.id === "hi" ? UI.common.hindi : UI.common.english)}
                   </Button>
                 ))}
               </div>

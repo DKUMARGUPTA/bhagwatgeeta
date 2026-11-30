@@ -10,7 +10,9 @@
 import { existsSync, readFileSync } from "node:fs";
 import { composeMessage, type ChatSession } from "../src/lib/gita/composer";
 import { VerseSearchIndex } from "../src/lib/gita/search";
+import { isPureGreeting } from "../src/lib/gita/nlu";
 import { normalizeVerse } from "../src/lib/gita/verse";
+import { normalizeText } from "../src/lib/gita/text";
 import type { GitaStory, GitaVerse, Synonyms, Templates } from "../src/lib/gita/types";
 
 import synonyms from "../public/data/synonyms.json";
@@ -95,7 +97,8 @@ for (const item of set.queries) {
   const expected = item.expect.verse ? [item.expect.verse] : item.expect.oneOf ?? [];
   const hit1 = expected.length > 0 && cands.length > 0 && expected.includes(cands[0]);
   const hit3 = expected.some((e) => cands.slice(0, 3).includes(e));
-  const greeting = msg.meta.intent === "greeting";
+  // greeting-swallow = engine answered as greeting on a NON-greeting message
+  const greeting = msg.meta.intent === "greeting" && !isPureGreeting(normalizeText(item.q));
   if (greeting) swallowed += 1;
   if (hit1) top1 += 1;
   if (hit3) top3 += 1;
@@ -120,7 +123,7 @@ if (existsSync(benignPath)) {
   const benign = JSON.parse(readFileSync(benignPath, "utf8")) as { cases: { q: string; bucket: string }[] };
   for (const c of benign.cases) {
     const msg = composeMessage(c.q, { ...ctxBase, lang: "hi", session: sessionFor() });
-    if (msg.meta.intent === "greeting") {
+    if (msg.meta.intent === "greeting" && !isPureGreeting(normalizeText(c.q))) {
       swallowed += 1;
       console.log(`  SWALLOW (benign/${c.bucket})  "${c.q}"`);
     }

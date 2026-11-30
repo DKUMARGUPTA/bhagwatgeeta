@@ -1,10 +1,10 @@
 {
-  "schema_version": 1,
-  "content_version": "1.0.0",
+  "schema_version": 2,
+  "content_version": "1.1.0",
   "updated_at": "2026-11-30",
-  "verified": true,
-  "verification_note": "संस्कृत श्लोक, पदार्थ और अनुवाद सत्यापित सार्वजनिक डेटासेट (bhagavadgita.io / gita-gita, public domain) से लिए गए हैं — हिन्दी: स्वामी रामसुखदास (गीता प्रेस परम्परा), अंग्रेज़ी: स्वामी शिवानन्द। श्लोक पाठ कभी LLM से नहीं आता; LLM केवल सहायक मेटाडेटा (उदाहरण, कदम, संदर्भ) परिष्कृत करता है जो content-review/ में समीक्षा-योग्य है।",
-  "source_attribution": "श्रीमद्भगवद्गीता — श्लोक पाठ: सार्वजनिक डोमेन (gita/gita dataset, bhagavadgita.io); हिन्दी अनुवाद: स्वामी रामसुखदास; अंग्रेज़ी अनुवाद: स्वामी शिवानन्द। अध्याय सारांश व आधुनिक उदाहरण संपादित-समीक्षित हैं।",
+  "verified": false,
+  "verification_note": "अंतिम संपादकीय समीक्षा बाकी है: (1) संस्कृत पाठ/पदार्थ/उच्चारण gita/gita खुले डेटासेट से हैं — स्रोत-रिपो Unlicense दस्तावेज़ित; (2) हिन्दी अनुवाद (स्वामी रामसुखदास) और अंग्रेज़ी अनुवाद (स्वामी शिवानन्द) की लाइसेंस स्थिति असत्यापित है, इसलिए ये रिलीज़ डेटा में नहीं हैं; (3) LLM-प्रारूप मेटाडेटा समीक्षा-योग्य है। स्रोत: public/data/provenance.json और content-source/SOURCE.md।",
+  "source_attribution": "संस्कृत पाठ, उच्चारण, पदार्थ: gita/gita खुला डेटासेट (bhagavadgita.io) — स्रोत-रिपो में Unlicense दस्तावेज़ित; हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा) — रिलीज़ में शामिल नहीं, लाइसेंस असत्यापित; अंग्रेज़ी अनुवाद: स्वामी शिवानन्द — रिलीज़ में शामिल नहीं, लाइसेंस असत्यापित; मेटाडेटा (थीम, भाव, जीवन-स्थितियाँ, उदाहरण, कदम, अध्याय-संदर्भ): इस ऐप का मूल कंटेंट — LLM-प्रारूप, content-review/ में समीक्षा-योग्य। प्रति-क्षेत्र विवरण: provenance.json।",
   "total_verses": 701,
   "available_chapters": [
     1,
@@ -198,80 +198,84 @@
   },
   "files": {
     "ch01.json": {
-      "sha256": "5aa6442d4857dafd480c9c8774df648b137a437ffe6965c7f58b55da0ab6248b",
-      "bytes": 209301
+      "sha256": "d81623f7500c474a70d990378a7de9e899b40356b34e68707cd574cfea9b2bfc",
+      "bytes": 176264
     },
     "ch02.json": {
-      "sha256": "0f68ddc8dab246e1a1f14cdddb81c45ef8b582a7461d9ee7ca7fa2670d863a57",
-      "bytes": 314475
+      "sha256": "7692d862a9f48ce2e07f04b3a37a307aae15e276fd1661e79190cd383e0cfdc9",
+      "bytes": 267761
     },
     "ch03.json": {
-      "sha256": "d31683a7ad75ae2f293d970466754e092a034af57f83db3bb7a204320b47fb60",
-      "bytes": 181991
+      "sha256": "6768d12cea9d1ad9ffe994d333a562fdefc13a0973c7100463612bda7a5a559c",
+      "bytes": 151069
     },
     "ch04.json": {
-      "sha256": "a03d5c9eabea8e515ba985d3dd53bb45bcdf2c5454aca2eda60445bc2b9ac8ee",
-      "bytes": 176117
+      "sha256": "9e1879ef820a9a4d6c70e42734ff3b97f2a3cb1b32b93b8085eaf4435c350937",
+      "bytes": 149112
     },
     "ch05.json": {
-      "sha256": "c8a7d6d65fdbb2229d6836a28f926a773d56a4a35c42c95d904f8e6fc5ea6e33",
-      "bytes": 121269
+      "sha256": "448241f5b264c443a5f22426481baa9b88c6f91fc59b823fd9aadae349b83efe",
+      "bytes": 101995
     },
     "ch06.json": {
-      "sha256": "49a619300152e0ae910a3d6188d6d7d66ab03803a982b5a10b31bc656401a402",
-      "bytes": 195083
+      "sha256": "a40cf1d5edf6ae971ba34125abc8bebec477fdaaaf5c285520df459596e6cb7d",
+      "bytes": 167950
     },
     "ch07.json": {
-      "sha256": "d009efbf477d8b823c9d847ddafdd16b88773acfe89e46d2bdc99800b7ba1940",
-      "bytes": 121879
+      "sha256": "0d920440c7a32f4fd83f057aa1a1be78af5ae649bd7d90896370c585ab705e0f",
+      "bytes": 104360
     },
     "ch08.json": {
-      "sha256": "604446eb4b190aa6ecec12fb2ad35d6be43bd843d360db32ad7170ad18d72c9a",
-      "bytes": 113206
+      "sha256": "3b442c2377db67e97dda15e013c3c171520cbfe8462166ab841e86313052d53e",
+      "bytes": 93761
     },
     "ch09.json": {
-      "sha256": "13c4236be6400d2cd1bf78d90afe521db99a3da68a36eb776f071ce87f370bdb",
-      "bytes": 143873
+      "sha256": "f33b587be4fdf67e952b45af700c527fe1b4c77d46d132e6a6bcbd2f49bcbc46",
+      "bytes": 120251
     },
     "ch10.json": {
-      "sha256": "0aa05f71ab1ed42cda9efecddb0eaf44af6418fd4495b778e99fbd84cee15c66",
-      "bytes": 170734
+      "sha256": "bd1b81dd6034588b46a1c8bcde014de01710ce86f440588a2885106cc6b9ea73",
+      "bytes": 146986
     },
     "ch11.json": {
-      "sha256": "196f98e3e5d41f4bfa0ca60bc053b0c1afd40882009932f13e3a40bed57ce0b1",
-      "bytes": 251493
+      "sha256": "2d1b0d2f808b63cf2fc5a08b6ee95f8147507b4ac4dd6de927830f91d276ca2d",
+      "bytes": 212210
     },
     "ch12.json": {
-      "sha256": "b6b46557b2b192873a9d66f8a5535a0d3c8e6b7a4f38fbc9c47108897fd02f61",
-      "bytes": 80329
+      "sha256": "a5d05b86076062a9519425e8a5c95f56613d67a87c1166a7a642e326a563d3bd",
+      "bytes": 67461
     },
     "ch13.json": {
-      "sha256": "c1215f1f401efcfadd47c5bc5d007f92192266b5d1ba52529ed58a0e0201f3bc",
-      "bytes": 142398
+      "sha256": "444d36aa03667d4fdc06431d5e6d48411e318500d6e2f149697ef13021836b1c",
+      "bytes": 121276
     },
     "ch14.json": {
-      "sha256": "da8d6458e8ab7b2da1c1ff09d96ca9caa9926a5bab9483eab7d42bd25f87e94e",
-      "bytes": 108225
+      "sha256": "6ae53ad40020bb5ac191477a065bd2af70bb63432147b17baffb0e66fd1e165d",
+      "bytes": 92767
     },
     "ch15.json": {
-      "sha256": "f44048b0b4aaca707cb0b39e30543db7385710982f7ff7f217d72eacff3e5d3c",
-      "bytes": 86953
+      "sha256": "3b214523d7203878ec6ce6659a5604cc36ef6f50d56ac1e367aae07a556ddf63",
+      "bytes": 74073
     },
     "ch16.json": {
-      "sha256": "2b6a676ac37f050dbcb7a6095dba821056d5ef17fa069cb85ccd04955025438c",
-      "bytes": 97554
+      "sha256": "7190f5dea49a89b6e6136de2bf622d1791cb5dfdcd8730f2ff3ac9c8e48d7216",
+      "bytes": 83307
     },
     "ch17.json": {
-      "sha256": "22b5ac45b9f075859980c29a130e3584b033840197a0c282a4ddc781626b4e5f",
-      "bytes": 113591
+      "sha256": "5345c3f18cae38ca93a149637de8b0bee487ed08ed6b6d960587663efb207371",
+      "bytes": 97022
     },
     "ch18.json": {
-      "sha256": "b7dc8a909472ea3280042d886be9904a32c1c17393b26fe3de59db02a8d167f3",
-      "bytes": 339084
+      "sha256": "c2281f5fa1e7b014a650b671c3b3f1644cd0ec124e550e445adb0378be73b8f7",
+      "bytes": 293526
     },
     "motifs.json": {
       "sha256": "bab99cead02d7ab10c2fd96950a2c8ed4b02e63a04326f0e52fd20d21d42d747",
       "bytes": 4426
+    },
+    "provenance.json": {
+      "sha256": "5e42ea1a1296ec977753391bda275f8156134a015669a04ec9c0fbc891fdb4e2",
+      "bytes": 8428
     },
     "stories.json": {
       "sha256": "ba5786affd336454f26b166cb823ff4363f0b4b49594010dd1e44603cf789535",
@@ -295,5 +299,10 @@
     "curated": 12,
     "draft": 619,
     "fallback": 70
+  },
+  "numbering_edition": {
+    "name_hi": "गीता प्रेस परम्परा — 701 श्लोक",
+    "name_en": "Gita Press tradition — 701 verses",
+    "total_verses": 701
   }
 }
