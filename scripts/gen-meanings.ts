@@ -321,8 +321,17 @@ function saveState(state: { verses: Record<string, MeaningRecord> }) {
 
 // ---------- pacing ----------
 let cooldownUntil = 0;
+// FIX PASS 2.6 Task 2 rule: THREE CONSECUTIVE 429 events (no successful call
+// in between) abort the run. Progress stays checkpointed after every verse;
+// re-running the same command resumes. No workarounds, no scraping.
+let consecutive429 = 0;
+let abortReason: string | null = null;
 function noteRateLimited() {
   cooldownUntil = Math.max(cooldownUntil, Date.now() + 45000);
+  consecutive429 += 1;
+  if (consecutive429 >= 3 && !abortReason) {
+    abortReason = "3 consecutive 429 rate-limit events";
+  }
 }
 let lastCallAt = 0;
 async function pace() {
@@ -417,6 +426,7 @@ async function processVerse(
   let attempts = 0;
   let lastError = "";
   while (attempts < MAX_ATTEMPTS && !parsed) {
+    if (abortReason) break;
     attempts += 1;
     await pace();
     try {
@@ -589,6 +599,13 @@ async function main() {
   console.log(`restricted translators loaded: ${restricted.translators.join(", ")}`);
   const llm = await getLLM();
   const judge = await getJudgeLLM();
+  // any SUCCESSFUL call resets the 429 breaker (FIX PASS 2.6)
+  const baseChat = llm.chat.bind(llm);
+  llm.chat = async (messages, temperature) => {
+    const out = await baseChat(messages, temperature);
+    consecutive429 = 0;
+    return out;
+  };
   console.log(
     `generator: ${llm.name}  temperature=${TEMPERATURE}  concurrency=${CONCURRENCY}  max_attempts=${MAX_ATTEMPTS}\njudge: ${judge ? judge.name : "UNAVAILABLE — no record may pass fidelity (needs_review / judge_unavailable)"}`
   );
@@ -600,6 +617,7 @@ async function main() {
   let done = 0;
   async function worker() {
     while (true) {
+      if (abortReason) return;
       const item = pending.shift();
       if (!item) return;
       const existing = state.verses[item.clean.id];
@@ -622,6 +640,13 @@ async function main() {
   console.log(`csv written: ${CSV_PATH}`);
   console.log(`review json written: ${reviewJsonPath}`);
   console.log(`\nreport tables (Task 0c rule — always script-computed): bun scripts/report-meanings.ts --state=${STATE_PATH.replace(root + "/", "")}`);
+
+  if (abortReason) {
+    const remaining = worklist.filter((w) => !state.verses[w.clean.id]).map((w) => w.clean.id);
+    console.log(`\nSTOPPED: ${abortReason} — checkpoint saved; ${remaining.length} verse(s) remain: ${remaining.join(", ")}`);
+    console.log("re-run the same command to resume from the checkpoint (no workaround, no scraping)");
+    process.exitCode = 2;
+  }
 }
 
 export function countGates(records: MeaningRecord[]) {
