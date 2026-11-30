@@ -1,0 +1,1059 @@
+{
+  "verses": {
+    "2.14": {
+      "id": "2.14",
+      "priority": "curated",
+      "sanskrit": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः।\nआगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत\n॥१४॥",
+      "meaning_hi": "कौन्तेय, शरीर अस्थायी हैं जो ठंडे-गर्म, सुख और दुःख का अनुभव करते हैं। इन्हें झेलो, भारत के वंशज।",
+      "meaning_en": "Kunteya, these bodies are temporary and experience cold, heat, pleasure, and pain. Endure them, O descendant of Bharata!",
+      "key_terms": [
+        {
+          "sa": "शीतोष्णसुखदुःखदाः",
+          "hi": "ठंडे-गर्म, सुख-दुःख",
+          "en": "cold, heat, pleasure, pain"
+        },
+        {
+          "sa": "तितिक्षस्व",
+          "hi": "झेलो",
+          "en": "endure"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:शीतोष्णसुखदुःखदाः:hi",
+        "nonword?ठंडे,गर्म,इन्हें,झेलो,वंशज",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.22": {
+      "id": "2.22",
+      "priority": "curated",
+      "sanskrit": "वासांसि जीर्णानि यथा विहाय\nनवानि गृह्णाति नरोऽपराणि।\nतथा शरीराणि विहाय जीर्णा\nन्यन्यानि संयाति नवानि देही\n॥२२॥",
+      "meaning_hi": "जैसे आदमी पुराने कपड़े उतारकर नए कपड़े पहनता है, वैसे ही आत्मा पुराने शरीर छोड़कर नए शरीर में जाता है।",
+      "meaning_en": "As a person discards old clothes and wears new ones, so the soul discards old bodies and enters new ones.",
+      "key_terms": [
+        {
+          "sa": "वासांसि",
+          "hi": "पुराने कपड़े",
+          "en": "old clothes"
+        },
+        {
+          "sa": "जीर्णानि",
+          "hi": "पुराने",
+          "en": "worn-out"
+        },
+        {
+          "sa": "गृह्णाति",
+          "hi": "पहनता है",
+          "en": "puts on"
+        },
+        {
+          "sa": "शरीराणि",
+          "hi": "शरीर",
+          "en": "bodies"
+        },
+        {
+          "sa": "देही",
+          "hi": "आत्मा",
+          "en": "embodied self"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:जीर्णानि:en",
+        "anchor:गृह्णाति:en",
+        "anchor:देही:en",
+        "nonword?आदमी,उतारकर,पहनता",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.47": {
+      "id": "2.47",
+      "priority": "curated",
+      "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि\n॥४७॥",
+      "meaning_hi": "आपका कर्म करने का अधिकार है, फलों पर नहीं। फल के लिए कर्म न करें, और कर्म में लगे रहें।",
+      "meaning_en": "You have a right to perform your duty, but not to the results. Don't work for rewards, and don't avoid your duty.",
+      "key_terms": [
+        {
+          "sa": "कर्मण्येवाधिकारस्ते",
+          "hi": "कर्म का अधिकार",
+          "en": "right to perform duty"
+        },
+        {
+          "sa": "मा फलेषु कदाचन",
+          "hi": "फलों पर न मत",
+          "en": "not to the results"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:मा फलेषु कदाचन:hi",
+        "nonword?रहें",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.62": {
+      "id": "2.62",
+      "priority": "curated",
+      "sanskrit": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते।\nसङ्गात् संजायते कामः कामात्क्रोधोऽभिजायते\n॥६२॥",
+      "meaning_hi": "जो इंद्रियों को नियंत्रित रखकर विषयों पर ध्यान देता है, वह शांति प्राप्त करता है।",
+      "meaning_en": "A person who controls their senses and focuses on objects attains peace.",
+      "key_terms": [
+        {
+          "sa": "विषयान्",
+          "hi": "विषयों",
+          "en": "objects"
+        },
+        {
+          "sa": "पुंसः",
+          "hi": "व्यक्ति",
+          "en": "person"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:पुंसः:hi",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "3.35": {
+      "id": "3.35",
+      "priority": "curated",
+      "sanskrit": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्।\nस्वधर्मे निधनं श्रेयः परधर्मो भयावहः\n॥३५॥",
+      "meaning_hi": "अपने धर्म का पालन करना बेहतर है, भले ही वह दोषपूर्ण हो। दूसरे के धर्म का पालन करना खतरनाक है।",
+      "meaning_en": "Following one's own duty is better, even if flawed. Following another's duty is dangerous.",
+      "key_terms": [
+        {
+          "sa": "स्वधर्मो",
+          "hi": "अपना धर्म",
+          "en": "one's own duty"
+        },
+        {
+          "sa": "विगुणः",
+          "hi": "दोषपूर्ण",
+          "en": "flawed"
+        },
+        {
+          "sa": "परधर्मात्",
+          "hi": "दूसरे का धर्म",
+          "en": "another's duty"
+        },
+        {
+          "sa": "भयावहः",
+          "hi": "खतरनाक",
+          "en": "dangerous"
+        },
+        {
+          "sa": "निधनं",
+          "hi": "मृत्यु",
+          "en": "death"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:स्वधर्मो:hi",
+        "anchor:निधनं:hi",
+        "anchor:निधनं:en",
+        "nonword?खतरनाक",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "4.7": {
+      "id": "4.7",
+      "priority": "curated",
+      "sanskrit": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत।\nअभ्युत्थानमधर्मस्य तदाऽऽत्मानं सृजाम्यहम्\n॥७॥",
+      "meaning_hi": "भारत, जब धर्म का लोप होता है और अधर्म का उदय होता है, तो मैं अपना आत्मा अवतरित करता हूँ।",
+      "meaning_en": "Whenever righteousness declines and unrighteousness grows, I manifest myself to protect the good and destroy evil.",
+      "key_terms": [
+        {
+          "sa": "धर्मस्य",
+          "hi": "धर्म का",
+          "en": "righteousness"
+        },
+        {
+          "sa": "भारत",
+          "hi": "भारत",
+          "en": "Arjuna"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:भारत:en",
+        "nonword?लोप",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.63": {
+      "id": "2.63",
+      "priority": "curated",
+      "sanskrit": "क्रोधाद्भवति संमोहः संमोहात्स्मृतिविभ्रमः।\nस्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति\n॥६३॥",
+      "meaning_hi": "क्रोध से भ्रम होता है, भ्रम से स्मरण शक्ति बिगड़ती है, और स्मरण शक्ति खराब होने से बुद्धि नष्ट हो जाती है।",
+      "meaning_en": "Anger leads to confusion, confusion destroys memory, and memory loss destroys wisdom.",
+      "key_terms": [
+        {
+          "sa": "संमोहः",
+          "hi": "भ्रम",
+          "en": "confusion"
+        },
+        {
+          "sa": "स्मृतिविभ्रमः",
+          "hi": "स्मरण शक्ति बिगाड़ना",
+          "en": "memory loss"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:स्मृतिविभ्रमः:hi",
+        "nonword?बिगड़ती,खराब",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "9.22": {
+      "id": "9.22",
+      "priority": "curated",
+      "sanskrit": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते।\nतेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्\n॥२२॥",
+      "meaning_hi": "जो लोग मुझे अकेले ही चिंता करते हैं और मेरी पूजा करते हैं, उनकी नित्य चिंता मैं खुद उठाता हूँ।",
+      "meaning_en": "Those who constantly think of me alone and worship me, I myself take care of their well-being and worries.",
+      "key_terms": [
+        {
+          "sa": "अनन्याश्चिन्तयन्तो",
+          "hi": "अकेले चिंता करते हुए",
+          "en": "thinking of me alone"
+        },
+        {
+          "sa": "जनाः",
+          "hi": "लोग",
+          "en": "people"
+        },
+        {
+          "sa": "पर्युपासते",
+          "hi": "पूजा करते हैं",
+          "en": "worship"
+        },
+        {
+          "sa": "नित्याभियुक्तानां",
+          "hi": "नित्य चिंता वाले",
+          "en": "constantly worried"
+        },
+        {
+          "sa": "योगक्षेमं",
+          "hi": "चिंता और भलाई",
+          "en": "well-being and worries"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:अनन्याश्चिन्तयन्तो:hi",
+        "anchor:जनाः:en",
+        "anchor:नित्याभियुक्तानां:en",
+        "anchor:योगक्षेमं:hi",
+        "anchor:योगक्षेमं:en",
+        "nonword?उठाता",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "6.5": {
+      "id": "6.5",
+      "priority": "curated",
+      "sanskrit": "उद्धरेदात्मनाऽऽत्मानं नात्मानमवसादयेत्।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः\n॥५॥",
+      "meaning_hi": "व्यक्ति अपने आत्मा से अपने आत्मा को उठाए और उसे नीचा न बनाए। आत्मा ही आत्मा का मित्र और शत्रु है।",
+      "meaning_en": "A person should elevate their self through their self; they should not degrade themselves, for one's own self is both friend and foe to oneself.",
+      "key_terms": [
+        {
+          "sa": "उद्धरेद",
+          "hi": "उठाए",
+          "en": "elevate"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Tejomayananda (12 words)"
+        ],
+        "anchors": "pass",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "6.35": {
+      "id": "6.35",
+      "priority": "curated",
+      "sanskrit": "श्री भगवानुवाच\nअसंशयं महाबाहो मनो दुर्निग्रहं चलं।\nअभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते\n॥३५॥",
+      "meaning_hi": "महाबाहो, मन को नियंत्रित करना बहुत कठिन है। कौन्तेय, अभ्यास और वैराग्य से यह नियंत्रण संभव है।",
+      "meaning_en": "O mighty one, controlling the mind is very difficult. O Kaunteya, this control is possible through practice and detachment.",
+      "key_terms": [
+        {
+          "sa": "मनो",
+          "hi": "मन",
+          "en": "mind"
+        },
+        {
+          "sa": "दुर्निग्रहं",
+          "hi": "नियंत्रण",
+          "en": "control"
+        },
+        {
+          "sa": "अभ्यासेन",
+          "hi": "अभ्यास",
+          "en": "practice"
+        },
+        {
+          "sa": "वैराग्येण",
+          "hi": "वैराग्य",
+          "en": "detachment"
+        },
+        {
+          "sa": "गृह्यते",
+          "hi": "संभव है",
+          "en": "possible"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Ramsukhdas (7 words)",
+          "run>=7 with Swami Tejomayananda (8 words)"
+        ],
+        "anchors": "pass",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "11.32": {
+      "id": "11.32",
+      "priority": "curated",
+      "sanskrit": "श्री भगवानुवाच\nकालोऽस्मि लोकक्षयकृत्प्रवृद्धो\nलोकान्समाहर्तुमिह प्रवृत्तः।\nऋतेऽपि त्वां न भविष्यन्ति सर्वे\nयेऽवस्थिताः प्रत्यनीकेषु योधाः\n॥३२॥",
+      "meaning_hi": "मैं समय हूँ जो लोकों का विनाश करने के लिए आया हूँ। तुम्हारे शत्रुओं में खड़े सभी योद्धा मर जाएँगे।",
+      "meaning_en": "I am Time, the destroyer of worlds. All your enemies in battle will be killed.",
+      "key_terms": [
+        {
+          "sa": "लोकक्षयकृत्",
+          "hi": "लोकों का विनाश करने वाला",
+          "en": "destroyer of worlds"
+        },
+        {
+          "sa": "प्रवृत्तः",
+          "hi": "आया हूँ",
+          "en": "come"
+        },
+        {
+          "sa": "योधाः",
+          "hi": "योद्धा",
+          "en": "warriors"
+        },
+        {
+          "sa": "प्रत्यनीकेषु",
+          "hi": "शत्रुओं में",
+          "en": "enemies"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:प्रवृत्तः:en",
+        "anchor:योधाः:en",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.13": {
+      "id": "2.13",
+      "priority": "hero",
+      "sanskrit": "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा।\nतथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति\n॥१३॥",
+      "meaning_hi": "शरीर बदलते हैं जैसे बचपन, युवावस्था और बुढ़ापा। बुद्धिमान व्यक्ति इस शरीर परिवर्तन से उलझता नहीं है।",
+      "meaning_en": "The body changes through childhood, youth, and old age. A wise person does not get confused by this body change.",
+      "key_terms": [
+        {
+          "sa": "देहे",
+          "hi": "शरीर में",
+          "en": "in the body"
+        },
+        {
+          "sa": "न मुह्यति",
+          "hi": "न उलझता",
+          "en": "does not get confused"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "nonword?बुढ़ापा,उलझता",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "18.66": {
+      "id": "18.66",
+      "priority": "curated",
+      "sanskrit": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः\n॥६६॥",
+      "meaning_hi": "सभी धर्मों को छोड़कर मुझे एकमात्र शरण आओ। मैं तुम्हें सभी पापों से मुक्त करूँगा, चिंता मत करो।",
+      "meaning_en": "Give up all duties and take me as your only refuge. I will free you from all sins, don't worry.",
+      "key_terms": [
+        {
+          "sa": "सर्वधर्मान्",
+          "hi": "सभी धर्म",
+          "en": "all duties"
+        },
+        {
+          "sa": "शरणं",
+          "hi": "शरण",
+          "en": "refuge"
+        },
+        {
+          "sa": "मोक्षयिष्यामि",
+          "hi": "मुक्त करूँगा",
+          "en": "will free"
+        },
+        {
+          "sa": "मा शुचः",
+          "hi": "चिंता मत करो",
+          "en": "don't worry"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Ramsukhdas (7 words)",
+          "run>=7 with Swami Tejomayananda (7 words)",
+          "run>=7 with Swami Gambirananda (7 words)",
+          "run>=7 with Dr. S. Sankaranarayan (7 words)"
+        ],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "nonword?एकमात्र",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "1.1": {
+      "id": "1.1",
+      "priority": "hero",
+      "sanskrit": "धृतराष्ट्र उवाच\nधर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः।\nमामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय\n॥१॥",
+      "meaning_hi": "धृतराष्ट्र ने संजय से पूछा: कुरुक्षेत्र के धर्म क्षेत्र पर पांडव और हमारे लोग मिलकर युद्ध करने के इच्छुक थे, तो उन्होंने क्या किया?",
+      "meaning_en": "Dhritarashtra asked Sanjaya: When the Pandavas and my people met on the field of Kurukshetra, eager to fight, what did they do?",
+      "key_terms": [
+        {
+          "sa": "धृतराष्ट्र",
+          "hi": "धृतराष्ट्र",
+          "en": "Dhritarashtra"
+        },
+        {
+          "sa": "समवेता",
+          "hi": "मिलकर",
+          "en": "assembled together"
+        },
+        {
+          "sa": "युयुत्सवः",
+          "hi": "युद्ध करने इच्छुक",
+          "en": "desirous to fight"
+        },
+        {
+          "sa": "कुरुक्षेत्रे",
+          "hi": "कुरुक्षेत्र पर",
+          "en": "on Kurukshetra field"
+        },
+        {
+          "sa": "सञ्जय",
+          "hi": "संजय",
+          "en": "Sanjaya"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "pass_after_regen",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:समवेता:en",
+        "anchor:युयुत्सवः:en",
+        "nonword?पूछा,पांडव",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.48": {
+      "id": "2.48",
+      "priority": "hero",
+      "sanskrit": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय।\nसिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते\n॥४८॥",
+      "meaning_hi": "योग में तत्पर रहकर कर्म करो, धनञ्जय। सफलता और असफलता में समता बनाए रखो, यही योग है।",
+      "meaning_en": "Perform actions while established in yoga, Dhannjay. Maintain equanimity in success and failure, that is yoga.",
+      "key_terms": [
+        {
+          "sa": "योगस्थः",
+          "hi": "योग में तत्पर",
+          "en": "established in yoga"
+        },
+        {
+          "sa": "कर्माणि",
+          "hi": "कर्म",
+          "en": "actions"
+        },
+        {
+          "sa": "सङ्गं",
+          "hi": "संलग्नता",
+          "en": "attachment"
+        },
+        {
+          "sa": "समो भूत्वा",
+          "hi": "समता बनाए रखकर",
+          "en": "maintaining equanimity"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:सङ्गं:hi",
+        "anchor:सङ्गं:en",
+        "anchor:समो भूत्वा:hi",
+        "nonword?असफलता,रखो",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.54": {
+      "id": "2.54",
+      "priority": "hero",
+      "sanskrit": "अर्जुन उवाच\nस्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव।\nस्थितधीः किं प्रभाषेत किमासीत व्रजेत किम्\n॥५४॥",
+      "meaning_hi": "अर्जुन बोले: केशव! स्थितप्रज्ञ का व्यवहार कैसा होता है? वह कैसे बोलता, बैठता और चलता है?",
+      "meaning_en": "Arjuna asked: O Keshava! How does a person of steady mind behave? How do they speak, sit, and move?",
+      "key_terms": [
+        {
+          "sa": "स्थितप्रज्ञस्य",
+          "hi": "स्थितप्रज्ञ का",
+          "en": "steady mind's"
+        },
+        {
+          "sa": "समाधिस्थस्य",
+          "hi": "समाधिस्थ का",
+          "en": "absorbed in meditation's"
+        },
+        {
+          "sa": "भाषा",
+          "hi": "व्यवहार",
+          "en": "behavior"
+        },
+        {
+          "sa": "प्रभाषेत",
+          "hi": "बोले",
+          "en": "should speak"
+        },
+        {
+          "sa": "व्रजेत",
+          "hi": "चले",
+          "en": "should move"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "pass_after_regen",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:समाधिस्थस्य:hi",
+        "anchor:समाधिस्थस्य:en",
+        "anchor:भाषा:en",
+        "anchor:व्रजेत:hi",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.56": {
+      "id": "2.56",
+      "priority": "hero",
+      "sanskrit": "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः।\nवीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते\n॥५६॥",
+      "meaning_hi": "दुख में उदास न होता है, सुख में लालच नहीं रखता। उसे राग, भय और क्रोध से मुक्त कहते हैं।",
+      "meaning_en": "He is not disturbed in sorrow and has no craving for pleasure. Free from attachment, fear, and anger, he is called a steady-minded sage.",
+      "key_terms": [
+        {
+          "sa": "सुखेषु",
+          "hi": "सुख में",
+          "en": "in pleasure"
+        },
+        {
+          "sa": "विगतस्पृहः",
+          "hi": "लालच नहीं रखता",
+          "en": "no craving"
+        },
+        {
+          "sa": "वीतरागभयक्रोधः",
+          "hi": "राग-भय-क्रोध से मुक्त",
+          "en": "free from attachment, fear, anger"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Tejomayananda (7 words)",
+          "run>=7 with Swami Sivananda (12 words)"
+        ],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "nonword?लालच",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.72": {
+      "id": "2.72",
+      "priority": "hero",
+      "sanskrit": "एषा ब्राह्मी स्थितिः पार्थ नैनां प्राप्य विमुह्यति।\nस्थित्वाऽस्यामन्तकालेऽपि ब्रह्मनिर्वाणमृच्छति\n॥७२॥",
+      "meaning_hi": "पार्थ, यह ब्रह्म की स्थिति है, जिसे पाकर व्यक्ति भ्रम में नहीं पड़ता। अंतकाल में भी इसे पकड़े रहने पर वह मोक्ष की प्राप्ति करता है।",
+      "meaning_en": "Partha, this is the state of Brahman; attaining it, one does not get confused. Even at death, if one remains in it, they attain liberation.",
+      "key_terms": [
+        {
+          "sa": "ब्राह्मी",
+          "hi": "ब्रह्म की",
+          "en": "of Brahman"
+        },
+        {
+          "sa": "स्थितिः",
+          "hi": "स्थिति",
+          "en": "state"
+        },
+        {
+          "sa": "प्राप्य",
+          "hi": "पाकर",
+          "en": "attaining"
+        },
+        {
+          "sa": "विमुह्यति",
+          "hi": "भ्रम में पड़ता है",
+          "en": "gets confused"
+        },
+        {
+          "sa": "मृच्छति",
+          "hi": "प्राप्ति करता है",
+          "en": "attains"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "pass_after_regen",
+        "similarity_detail": [],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "nonword?अंतकाल,पकड़े",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "3.9": {
+      "id": "3.9",
+      "priority": "hero",
+      "sanskrit": "यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः।\nतदर्थं कर्म कौन्तेय मुक्तसंगः समाचर\n॥९॥",
+      "meaning_hi": "कर्म के बंधन से मुक्त होकर यज्ञ के लिए कर्म करो।",
+      "meaning_en": "Perform actions for sacrifice to be free from karma bondage.",
+      "key_terms": [
+        {
+          "sa": "यज्ञार्थात्",
+          "hi": "यज्ञ के लिए",
+          "en": "for sacrifice"
+        },
+        {
+          "sa": "कर्मबन्धनः",
+          "hi": "कर्म बंधन",
+          "en": "karma bondage"
+        },
+        {
+          "sa": "मुक्तसंगः",
+          "hi": "मुक्त संग",
+          "en": "free from attachment"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:मुक्तसंगः:hi",
+        "anchor:मुक्तसंगः:en",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "3.36": {
+      "id": "3.36",
+      "priority": "hero",
+      "sanskrit": "अर्जुन उवाच\nअथ केन प्रयुक्तोऽयं पापं चरति पूरुषः।\nअनिच्छन्नपि वार्ष्णेय बलादिव नियोजितः\n॥३६॥",
+      "meaning_hi": "अर्जुन बोले, वार्ष्णेय, यह पाप कैसे इंसान को अपना बना लेता है? बल से बाध्य होकर भी वह इच्छा न करते हुए भी ऐसा करता है।",
+      "meaning_en": "Arjuna said, O descendant of Vrishni, how does this sinful act bind a person? Even against his will, he is compelled by force to do it.",
+      "key_terms": [
+        {
+          "sa": "पापं",
+          "hi": "पा�प",
+          "en": "sinful act"
+        },
+        {
+          "sa": "अनिच्छन्नपि",
+          "hi": "इच्छा न करते हुए",
+          "en": "against his will"
+        },
+        {
+          "sa": "बलादिव",
+          "hi": "बल से",
+          "en": "by force"
+        },
+        {
+          "sa": "नियोजितः",
+          "hi": "बाध्य होकर",
+          "en": "compelled"
+        }
+      ],
+      "uncertain": [
+        "वार्ष्णेय"
+      ],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:पापं:hi",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "3.43": {
+      "id": "3.43",
+      "priority": "hero",
+      "sanskrit": "एवं बुद्धेः परं बुद्ध्वा संस्तभ्यात्मानमात्मना।\nजहि शत्रुं महाबाहो कामरूपं दुरासदम्\n॥४३॥",
+      "meaning_hi": "इस तरह समझकर अपने आत्मा को नियंत्रित करो, महाबाहो, और उस दुर्लभ काम के रूप के शत्रु को मारो।",
+      "meaning_en": "Understanding this, control yourself, great hero, and destroy that elusive enemy in the form of desire.",
+      "key_terms": [
+        {
+          "sa": "दुरासदम्",
+          "hi": "दुर्लभ",
+          "en": "elusive"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "pass",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "4.8": {
+      "id": "4.8",
+      "priority": "hero",
+      "sanskrit": "परित्राणाय साधूनां विनाशाय च दुष्कृताम्।\nधर्मसंस्थापनार्थाय संभवामि युगे युगे\n॥८॥",
+      "meaning_hi": "मैं युग-युग में सद्गुणवानों की रक्षा और बुराई का नाश करने, तथा धर्म की स्थापना के लिए अवतरित होता हूँ।",
+      "meaning_en": "I appear in every age to protect the good, destroy the wicked, and establish righteousness.",
+      "key_terms": [
+        {
+          "sa": "परित्राणाय",
+          "hi": "रक्षा के लिए",
+          "en": "for protection"
+        },
+        {
+          "sa": "विनाशाय",
+          "hi": "नाश के लिए",
+          "en": "for destruction"
+        },
+        {
+          "sa": "धर्मसंस्थापनार्थाय",
+          "hi": "धर्म स्थापना के लिए",
+          "en": "to establish righteousness"
+        },
+        {
+          "sa": "संभवामि",
+          "hi": "अवतरित होता हूँ",
+          "en": "I appear"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "pass_after_regen",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:विनाशाय:en",
+        "nonword?सद्गुणवानों,बुराई",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    }
+  }
+}
