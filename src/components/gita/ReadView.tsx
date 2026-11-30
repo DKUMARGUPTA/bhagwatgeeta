@@ -9,6 +9,7 @@ import { LotusMark } from "./motifs";
 import { useContent } from "./ContentProvider";
 import { UI, useT } from "@/lib/gita/strings";
 import { verseRef } from "@/lib/gita/text";
+import { meaningText } from "@/lib/gita/verseText";
 import type { GitaVerse } from "@/lib/gita/types";
 import { cn } from "@/lib/utils";
 
@@ -265,7 +266,7 @@ function VerseListItem({
           </p>
           {detailed && (
             <p className="mt-1.5 line-clamp-2 text-[12px] leading-5 text-muted-foreground">
-              {verse.hindi}
+              {meaningText(verse, lang)}
             </p>
           )}
           <div className="mt-2 flex flex-wrap items-center gap-1.5">

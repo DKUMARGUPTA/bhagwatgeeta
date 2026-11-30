@@ -4,34 +4,93 @@
  * blocks; translations may be absent, in which case the UI shows the neutral
  * "अर्थ जल्द जोड़ा जाएगा" note. Pure functions — unit-tested by
  * scripts/release-check.ts.
+ *
+ * FIX PASS 2 Task 3: the Hindi/English toggle prefers the app-generated clean
+ * meanings (meaning_hi / meaning_en); the dataset translations (hindi/english,
+ * dev mode only) are the fallback. The meaning status drives the label:
+ * draft  -> "सरल अर्थ (ऐप द्वारा तैयार · समीक्षा जारी)"
+ * verified -> "सरल अर्थ (समीक्षित)"
  */
 import type { GitaVerse } from "./types";
 
-/** Best available translation for the UI language, or null when absent. */
+export interface MeaningSource {
+  text: string;
+  lang: "hi" | "en";
+  /** "app" = clean-room meaning_*, "dataset" = restricted hindi/english (dev only) */
+  origin: "app" | "dataset";
+}
+
+export type SpeechOption = { id: "sa" | "hi" | "en"; available: boolean };
+
+/** Best available meaning for the UI language, app-original first, or null. */
 export function meaningText(verse: GitaVerse, lang: "hi" | "en"): string | null {
-  const primary = lang === "en" ? verse.english : verse.hindi;
-  const secondary = lang === "en" ? verse.hindi : verse.english;
-  const text = primary?.trim() ? primary : secondary?.trim() ? secondary : null;
-  return text && text.trim().length > 0 ? text : null;
+  return meaningSource(verse, lang)?.text ?? null;
+}
+
+export function meaningSource(verse: GitaVerse, lang: "hi" | "en"): MeaningSource | null {
+  const appPrimary = lang === "en" ? verse.meaning_en : verse.meaning_hi;
+  const appSecondary = lang === "en" ? verse.meaning_hi : verse.meaning_en;
+  const datasetPrimary = lang === "en" ? verse.english : verse.hindi;
+  const datasetSecondary = lang === "en" ? verse.hindi : verse.english;
+
+  for (const [text, origin] of [
+    [appPrimary?.trim(), "app"],
+    [appSecondary?.trim(), "app"],
+    [datasetPrimary?.trim(), "dataset"],
+    [datasetSecondary?.trim(), "dataset"],
+  ] as const) {
+    if (text) return { text, lang: originTextLang(text), origin: origin as "app" | "dataset" };
+  }
+  return null;
+}
+
+function originTextLang(text: string): "hi" | "en" {
+  // quick script check so a cross-language fallback is labelled correctly
+  return /[\u0900-\u097F]/.test(text) ? "hi" : "en";
 }
 
 export function hasTranslit(verse: GitaVerse): boolean {
   return Boolean(verse.translit && verse.translit.trim().length > 0);
 }
 
+/** Display transliteration: dataset romanization, app IAST as fallback. */
+export function displayTranslit(verse: GitaVerse): string | null {
+  if (verse.translit?.trim()) return verse.translit;
+  if (verse.translit_iast?.trim()) return verse.translit_iast;
+  return null;
+}
+
 export function hasWords(verse: GitaVerse): boolean {
   return Array.isArray(verse.words) && verse.words.length > 0;
 }
 
-export type SpeechOption = { id: "sa" | "hi" | "en"; available: boolean };
+export function hasKeyTerms(verse: GitaVerse): boolean {
+  return Array.isArray(verse.key_terms) && verse.key_terms.length > 0;
+}
 
-/** Which TTS options make sense for this verse. */
+/**
+ * Which TTS options make sense for this verse. Sanskrit always when present;
+ * Hindi/English now also available when the app-generated meanings exist.
+ */
 export function speechOptions(verse: GitaVerse): SpeechOption[] {
   return [
     { id: "sa", available: Boolean(verse.sanskrit?.trim()) },
-    { id: "hi", available: Boolean(verse.hindi?.trim()) },
-    { id: "en", available: Boolean(verse.english?.trim()) },
+    {
+      id: "hi",
+      available: Boolean(verse.hindi?.trim() || verse.meaning_hi?.trim()),
+    },
+    {
+      id: "en",
+      available: Boolean(verse.english?.trim() || verse.meaning_en?.trim()),
+    },
   ];
+}
+
+/** Text spoken for a language: app meaning first, dataset translation second. */
+export function speechText(verse: GitaVerse, lang: "hi" | "en"): string | null {
+  const app = lang === "en" ? verse.meaning_en : verse.meaning_hi;
+  const dataset = lang === "en" ? verse.english : verse.hindi;
+  return app?.trim() ? app : dataset?.trim() ? dataset : null;
 }
 
 /** Share/copy payload built only from available fields. */
@@ -40,4 +99,14 @@ export function copyPayload(verse: GitaVerse, lang: "hi" | "en"): string {
   const meaning = meaningText(verse, lang);
   if (meaning) parts.push(meaning);
   return parts.filter(Boolean).join("\n\n");
+}
+
+/** Label for the meaning block (FIX PASS 2 Task 3). */
+export function meaningStatusLabel(verse: GitaVerse, lang: "hi" | "en"): string {
+  if (verse.meaning_status === "verified") {
+    return lang === "hi" ? "सरल अर्थ (समीक्षित)" : "Simple meaning (reviewed)";
+  }
+  return lang === "hi"
+    ? "सरल अर्थ (ऐप द्वारा तैयार · समीक्षा जारी)"
+    : "Simple meaning (app-prepared · under review)";
 }

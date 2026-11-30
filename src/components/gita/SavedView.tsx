@@ -11,6 +11,7 @@ import { useContent } from "./ContentProvider";
 import { UI, useT } from "@/lib/gita/strings";
 import { useGitaStore } from "@/lib/gita/store";
 import { verseRef } from "@/lib/gita/text";
+import { meaningText } from "@/lib/gita/verseText";
 import { cn } from "@/lib/utils";
 
 export function SavedView({ onOpenVerse }: { onOpenVerse: (id: string) => void }) {
@@ -87,7 +88,7 @@ export function SavedView({ onOpenVerse }: { onOpenVerse: (id: string) => void }
                     <p className="shloka-text mt-2 line-clamp-2 text-[15px] leading-[1.9] text-foreground/90">
                       {verse.sanskrit.split("\n")[0]}
                     </p>
-                    <p className="mt-1 line-clamp-1 text-[12px] text-muted-foreground">{verse.hindi}</p>
+                    <p className="mt-1 line-clamp-1 text-[12px] text-muted-foreground">{meaningText(verse, lang)}</p>
                   </button>
                   <Button
                     variant="ghost"

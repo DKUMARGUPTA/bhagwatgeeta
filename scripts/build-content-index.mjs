@@ -47,6 +47,21 @@ index.updated_at = new Date().toISOString().slice(0, 10);
   index.meta_status_counts = counts;
 }
 
+// meaning_status_counts (FIX PASS 2 Task 3) — clean-room meaning coverage.
+{
+  const counts = { draft: 0, verified: 0, needs_review: 0, none: 0 };
+  for (const name of Object.keys(files)) {
+    const m = /^ch(\d+)\.json$/.exec(name);
+    if (!m) continue;
+    const ch = JSON.parse(readFileSync(join(dataDir, name), "utf8"));
+    for (const v of ch.verses) {
+      if (!v.meaning_hi) counts.none += 1;
+      else counts[v.meaning_status ?? "draft"] = (counts[v.meaning_status ?? "draft"] ?? 0) + 1;
+    }
+  }
+  index.meaning_status_counts = counts;
+}
+
 writeFileSync(indexPath, `${JSON.stringify(index, null, 2)}\n`, "utf8");
 
 let total = 0;

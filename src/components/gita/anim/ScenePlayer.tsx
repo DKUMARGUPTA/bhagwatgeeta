@@ -89,7 +89,7 @@ export function ScenePlayer({
         }
         t += 1.5;
       }
-      beats.push({ at: t, do: "reveal", text: verse.hindi, duration: 1.2, ease: "ease-out" });
+      beats.push({ at: t, do: "reveal", text: verse.hindi || verse.meaning_hi, duration: 1.2, ease: "ease-out" });
       beats.push({
         at: t + 1.8,
         do: "reveal",
@@ -169,11 +169,11 @@ export function ScenePlayer({
       el.style.opacity = "1";
     });
     const lastCaption = [...scene.beats].reverse().find((b) => b.text);
-    setCaption(lastCaption?.text ?? verse.hindi);
+    setCaption(lastCaption?.text ?? (verse.hindi || verse.meaning_hi || null));
     if (progressRef.current) progressRef.current.style.width = "100%";
     setFinished(true);
     setPlaying(false);
-  }, [scene, verse.hindi]);
+  }, [scene, verse.hindi, verse.meaning_hi]);
 
   const fireBeat = useCallback(
     (beat: SceneBeat) => {
@@ -373,7 +373,7 @@ export function ScenePlayer({
       }
     }
     if (narrate && isSpeechSupported()) {
-      void speak(`${verse.sanskrit}। ${verse.hindi}`, "hi", { rate: Math.min(1.2, ttsRate * speed) });
+      void speak(`${verse.sanskrit}। ${verse.hindi || verse.meaning_hi}`, "hi", { rate: Math.min(1.2, ttsRate * speed) });
     }
     stopClock();
     rafRef.current = requestAnimationFrame(() => tickRef.current());
@@ -410,7 +410,7 @@ export function ScenePlayer({
     clock.playing = true;
     setPlaying(true);
     if (narrate && isSpeechSupported()) {
-      void speak(`${verse.sanskrit}। ${verse.hindi}`, "hi", { rate: Math.min(1.2, ttsRate * speed) });
+      void speak(`${verse.sanskrit}। ${verse.hindi || verse.meaning_hi}`, "hi", { rate: Math.min(1.2, ttsRate * speed) });
     }
     stopClock();
     rafRef.current = requestAnimationFrame(() => tickRef.current());
@@ -460,7 +460,7 @@ export function ScenePlayer({
     ctx.fillText(verseRef(verse, lang), 26, 480);
     ctx.fillStyle = "rgba(255,248,231,0.85)";
     ctx.font = "17px system-ui, sans-serif";
-    const meaning = lang === "en" ? verse.english : verse.hindi;
+    const meaning = (lang === "en" ? verse.english || verse.meaning_en : verse.hindi || verse.meaning_hi) ?? "";
     ctx.fillText(meaning.slice(0, 58), 26, 504);
     try {
       const url = canvas.toDataURL("image/png");
@@ -654,7 +654,7 @@ export function ScenePlayer({
       {captions && (caption || playing) && (
         <div className="min-h-[52px] rounded-xl border border-dashed border-saffron/40 bg-saffron/[0.07] px-3.5 py-2.5">
           <p className="text-[12.5px] leading-6 text-foreground/90">
-            {caption ?? (playing ? "…" : verse.hindi)}
+            {caption ?? (playing ? "…" : verse.hindi || verse.meaning_hi)}
           </p>
         </div>
       )}

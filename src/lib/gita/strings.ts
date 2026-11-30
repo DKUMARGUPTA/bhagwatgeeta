@@ -161,6 +161,7 @@ export const UI = {
     comingSoon: { hi: "जल्द", en: "Soon" },
     versesCount: { hi: "श्लोक", en: "verses" },
     wordMeanings: { hi: "शब्दार्थ", en: "Word meanings" },
+    keyTerms: { hi: "मुख्य शब्द", en: "Key terms" },
     transliteration: { hi: "उच्चारण", en: "Transliteration" },
     englishMeaning: { hi: "English", en: "English" },
     hindiMeaning: { hi: "हिन्दी अर्थ", en: "Hindi meaning" },

@@ -34,6 +34,7 @@ import { polishAnswer } from "@/lib/gita/aiPolish";
 import { UI, useT } from "@/lib/gita/strings";
 import { useGitaStore } from "@/lib/gita/store";
 import { verseRef } from "@/lib/gita/text";
+import { speechText } from "@/lib/gita/verseText";
 import type { GitaStory, GitaVerse } from "@/lib/gita/types";
 import { cn } from "@/lib/utils";
 
@@ -182,9 +183,10 @@ export function ChatView({
       setSpeakingId(null);
       return;
     }
-    // Absence-safe (ADDENDUM v2 §4d): speak the meaning when present,
+    // Absence-safe (ADDENDUM v2 §4d) + Task 3: speak the clean meaning
+    // (meaning_hi/meaning_en) when present, else the dataset translation,
     // otherwise the Sanskrit text.
-    const text = (lang === "en" ? verse.english || verse.hindi : verse.hindi || verse.english) || verse.sanskrit;
+    const text = speechText(verse, lang) || verse.sanskrit;
     if (!text.trim()) return;
     cancelSpeech();
     setSpeakingId(verse.id);

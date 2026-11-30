@@ -327,6 +327,13 @@ export function SettingsView() {
                     : `Metadata: ${index.meta_status_counts.curated} curated · ${index.meta_status_counts.draft} draft · ${index.meta_status_counts.fallback} fallback`}
                 </p>
               )}
+              {index?.meaning_status_counts && (
+                <p className="mt-1 text-muted-foreground">
+                  {lang === "hi"
+                    ? `सरल अर्थ: ${index.meaning_status_counts.verified} समीक्षित · ${index.meaning_status_counts.draft} प्रारूप · ${index.meaning_status_counts.none} शेष`
+                    : `Simple meanings: ${index.meaning_status_counts.verified} reviewed · ${index.meaning_status_counts.draft} draft · ${index.meaning_status_counts.none} pending`}
+                </p>
+              )}
             </div>
 
             <button

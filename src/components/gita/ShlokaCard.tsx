@@ -21,7 +21,17 @@ import { useGitaStore } from "@/lib/gita/store";
 import { UI, useT } from "@/lib/gita/strings";
 import { cancelSpeech, isSpeechSupported, speak, type SpeechLang } from "@/lib/gita/tts";
 import { verseRef } from "@/lib/gita/text";
-import { copyPayload, hasTranslit, hasWords, meaningText, speechOptions } from "@/lib/gita/verseText";
+import {
+  copyPayload,
+  displayTranslit,
+  hasKeyTerms,
+  hasTranslit,
+  hasWords,
+  meaningSource,
+  meaningStatusLabel,
+  speechOptions,
+  speechText,
+} from "@/lib/gita/verseText";
 import type { GitaVerse } from "@/lib/gita/types";
 import { cn } from "@/lib/utils";
 
@@ -60,11 +70,13 @@ export function ShlokaCard({
 
   const saved = isBookmarked(verse.id);
   const sanskritLines = verse.sanskrit.split("\n").filter(Boolean);
-  const meaning = meaningText(verse, lang);
-  const showEnglishToggle = Boolean(verse.hindi?.trim() && verse.english?.trim());
-  const meaningLang: "hi" | "en" = lang === "en"
-    ? (verse.english?.trim() ? "en" : "hi")
-    : (verse.hindi?.trim() ? "hi" : "en");
+  const meaningSrc = meaningSource(verse, lang);
+  const meaning = meaningSrc?.text ?? null;
+  // Hindi/English toggle: visible when two languages are available in ANY source
+  const showEnglishToggle = Boolean(
+    (verse.hindi?.trim() || verse.meaning_hi?.trim()) && (verse.english?.trim() || verse.meaning_en?.trim())
+  );
+  const meaningLang: "hi" | "en" = meaningSrc?.lang ?? (lang === "en" ? "hi" : "en");
   const availableSpeech = speechOptions(verse).filter((o) => o.available);
 
   async function handleListen(speechLang: SpeechLang) {
@@ -79,7 +91,9 @@ export function ShlokaCard({
       return;
     }
     const text =
-      speechLang === "en" ? verse.english : speechLang === "hi" ? verse.hindi : verse.sanskrit;
+      speechLang === "sa"
+        ? verse.sanskrit
+        : speechText(verse, speechLang);
     if (!text?.trim()) return;
     setSpeaking(true);
     setSpeakingLine(null);
@@ -188,9 +202,9 @@ export function ShlokaCard({
           ))}
         </div>
 
-        {hasTranslit(verse) && (
+        {displayTranslit(verse) && (
           <p className="mt-3 text-[13px] italic leading-relaxed text-muted-foreground">
-            {verse.translit.replace(/\n/g, " ")}
+            {displayTranslit(verse)!.replace(/\n/g, " ")}
           </p>
         )}
 
@@ -199,11 +213,13 @@ export function ShlokaCard({
         <div className="rounded-xl bg-muted/55 p-4">
           <div className="mb-2 flex items-center justify-between gap-2">
             <span className="text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
-              {meaning === null
-                ? t(UI.read.meaning)
-                : meaningLang === "en"
-                  ? t(UI.read.englishMeaning)
-                  : t(UI.read.hindiMeaning)}
+              {meaningSrc?.origin === "app"
+                ? meaningStatusLabel(verse, lang)
+                : meaning === null
+                  ? t(UI.read.meaning)
+                  : meaningLang === "en"
+                    ? t(UI.read.englishMeaning)
+                    : t(UI.read.hindiMeaning)}
             </span>
             {showEnglishToggle && (
               <button
@@ -224,6 +240,24 @@ export function ShlokaCard({
             <p className="text-[15px] leading-7 text-foreground/90">{meaning}</p>
           )}
         </div>
+
+        {hasKeyTerms(verse) && (
+          <div className="mt-3">
+            <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
+              {t(UI.read.keyTerms)}
+            </p>
+            <dl className="mt-2 grid grid-cols-1 gap-x-4 gap-y-1.5 rounded-xl border border-border/70 p-3 sm:grid-cols-2">
+              {verse.key_terms!.map((term) => (
+                <div key={term.sa} className="flex flex-wrap gap-1.5 text-[13px] leading-6">
+                  <dt className="shrink-0 font-medium text-saffron">{term.sa}</dt>
+                  <dd className="text-muted-foreground">
+                    {lang === "hi" ? term.hi : `${term.en} · ${term.hi}`}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        )}
 
         {(!compact || initialWords) && hasWords(verse) && (
           <div className="mt-3">

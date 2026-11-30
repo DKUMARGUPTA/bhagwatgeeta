@@ -115,6 +115,17 @@
       "status": "fallback",
       "shipped": true
     },
+    "meaning_original": {
+      "label_hi": "सरल अर्थ (ऐप-निर्मित, क्लीन-रूम)",
+      "label_en": "Simple meanings (app-generated, clean-room)",
+      "source": "this app — scripts/gen-meanings.ts; input strictly Devanagari verse text + chapter.verse + speaker; isolation tested by scripts/cleanroom-test.ts; similarity-gated against all restricted translations",
+      "author": "app clean-room pipeline (LLM-assisted, human-reviewable)",
+      "edition": "pilot 30 verses (pass 2); full run pending review",
+      "license_status": "original",
+      "status": "draft",
+      "evidence": "isolation + similarity + fidelity gates; review loop in content-review/meanings-review.csv",
+      "shipped": true
+    },
     "source_note": {
       "label_hi": "स्रोत पंक्ति",
       "label_en": "Source note",
@@ -144,6 +155,10 @@
     "speaker": "speaker",
     "hindi": "translation_hindi",
     "english": "translation_english",
+    "meaning_hi": "meaning_original",
+    "meaning_en": "meaning_original",
+    "key_terms": "meaning_original",
+    "meaning_status": "meaning_original",
     "themes": "meta_status",
     "emotions": "meta_status",
     "life_situations": "meta_status",

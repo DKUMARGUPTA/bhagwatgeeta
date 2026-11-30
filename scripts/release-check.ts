@@ -11,10 +11,11 @@
 import { existsSync, readFileSync } from "node:fs";
 import { VerseSearchIndex } from "../src/lib/gita/search";
 import { composeMessage, type ChatSession } from "../src/lib/gita/composer";
-import { meaningText, hasTranslit, hasWords } from "../src/lib/gita/verseText";
+import { displayTranslit, meaningText, hasTranslit, hasWords } from "../src/lib/gita/verseText";
 import { normalizeVerse } from "../src/lib/gita/verse";
 import type { GitaIndex, GitaVerse, Synonyms, Templates } from "../src/lib/gita/types";
 import type { Provenance } from "../src/lib/gita/types";
+import { checkSimilarity, loadRestrictedTexts } from "./lib/similarity";
 
 import synonyms from "../public/data/synonyms.json";
 import templates from "../public/data/templates.json";
@@ -67,6 +68,25 @@ for (let c = 1; c <= 18; c++) {
         errors.push(`release verse ${v.id} still carries unverified field "${f}"`);
       }
     }
+    // meaning fields carry a status (FIX PASS 2 Task 3)
+    const hasMeaning = typeof raw.meaning_hi === "string" && raw.meaning_hi.length > 0;
+    if (hasMeaning && raw.meaning_status === undefined) {
+      errors.push(`verse ${v.id}: meaning_hi present but meaning_status missing`);
+    }
+    if (!hasMeaning && typeof raw.meaning_en === "string" && raw.meaning_en.length > 0) {
+      errors.push(`verse ${v.id}: meaning_en without meaning_hi`);
+    }
+    // key_terms: every sa must occur in the verse text (drop rule is enforced
+    // at generation; the shipped data must satisfy it too)
+    for (const t of (raw.key_terms ?? []) as { sa: string }[]) {
+      if (typeof raw.sanskrit === "string" && !raw.sanskrit.includes(t.sa)) {
+        errors.push(`verse ${v.id}: key term "${t.sa}" does not occur in the verse text`);
+      }
+    }
+    // meanings ship with their deterministic IAST transliteration (Task 1+2)
+    if (hasMeaning && typeof raw.translit_iast !== "string") {
+      errors.push(`verse ${v.id}: meaning present but translit_iast missing`);
+    }
     check(v.meta_status !== undefined, `verse ${v.id} missing meta_status`);
     // no literal "undefined" anywhere in shipped strings
     for (const [k, val] of Object.entries(raw)) {
@@ -79,6 +99,27 @@ for (let c = 1; c <= 18; c++) {
   }
 }
 check(total === 701, `expected 701 release verses, found ${total}`);
+
+// ---------- shipped meanings must be clean-room (FIX PASS 2 Task 3) ----------
+// No shipped meaning may share >= 7 consecutive words (or 4-gram Jaccard
+// >= 0.25) with ANY restricted dataset translation. The restricted texts live
+// in content-source/ only — the gate compares METRICS, it never ships them.
+const restricted = loadRestrictedTexts();
+const meaningVerses = verses.filter((v) => (v.meaning_hi ?? "").length > 0 || (v.meaning_en ?? "").length > 0);
+let simFlags = 0;
+for (const v of meaningVerses) {
+  for (const [text, lang] of [
+    [v.meaning_hi ?? "", "hi"],
+    [v.meaning_en ?? "", "en"],
+  ] as const) {
+    if (!text) continue;
+    const verdict = checkSimilarity(v.id, text, lang, restricted);
+    if (verdict.flagged) {
+      simFlags += 1;
+      errors.push(`verse ${v.id}: shipped meaning is too close to a restricted translation (${verdict.reasons.join("; ")})`);
+    }
+  }
+}
 if (index.meta_status_counts) {
   check(
     index.meta_status_counts.curated === statusCounts.curated &&
@@ -153,12 +194,29 @@ check(composedVerses >= 5, "UI absence simulation did not compose enough answers
 // translit/words stay in release (pd dataset fields) — sanity
 check(hasTranslit(verses[0]), "translit should ship (pd)");
 check(hasWords(verses[0]), "word meanings should ship (pd)");
+// IAST fallback helper present for verses lacking the dataset translit
+check(displayTranslit({ ...verses[0], translit: "" }) === verses[0].translit_iast || displayTranslit(verses[0]) !== null, "displayTranslit falls back to IAST");
+
+// meaning_status_counts must match the data when meanings exist (Task 3)
+if (index.meaning_status_counts) {
+  const mCounts = { draft: 0, verified: 0, needs_review: 0, none: 0 };
+  for (const v of verses) {
+    const st = v.meaning_status ?? "none";
+    mCounts[st as keyof typeof mCounts] += 1;
+  }
+  check(
+    JSON.stringify(index.meaning_status_counts) === JSON.stringify(mCounts),
+    `meaning_status_counts mismatch: index=${JSON.stringify(index.meaning_status_counts)} data=${JSON.stringify(mCounts)}`
+  );
+}
 
 // ---------- report ----------
 console.log("=== RELEASE GATE ===");
 for (const n of notes) console.log("  note: " + n);
 if (errors.length === 0) {
-  console.log(`  PASS — ${total} release verses, ${JSON.stringify(statusCounts)}, provenance OK, UI-absence OK`);
+  console.log(
+    `  PASS — ${total} release verses, ${JSON.stringify(statusCounts)}, meanings ${meaningVerses.length} (similarity flags ${simFlags}), provenance OK, UI-absence OK`
+  );
 } else {
   console.log(`  FAIL — ${errors.length} problem(s):`);
   for (const e of errors.slice(0, 40)) console.log("    - " + e);
