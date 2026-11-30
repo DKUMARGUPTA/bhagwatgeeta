@@ -1,0 +1,4262 @@
+{
+  "chapter": 1,
+  "title_hi": "अर्जुन विषाद योग",
+  "title_en": "Arjuna Vishada Yoga",
+  "total_verses": 47,
+  "summary_hi": "युद्धभूमि कुरुक्षेत्र में अर्जुन स्वजनों को सामने देखकर विषाद में डूब जाते हैं और युद्ध न करने की बात कहते हैं — गीता के पहले अध्याय की पृष्ठभूमि यही है।",
+  "verses": [
+    {
+      "id": "1.1",
+      "chapter": 1,
+      "verse": 1,
+      "speaker": "धृतराष्ट्र",
+      "sanskrit": "धृतराष्ट्र उवाच\nधर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः।\nमामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय\n॥१॥",
+      "translit": "dhṛitarāśhtra uvācha\ndharma-kṣhetre kuru-kṣhetre samavetā yuyutsavaḥ\nmāmakāḥ pāṇḍavāśhchaiva kimakurvata sañjaya",
+      "words": [
+        {
+          "w": "dhṛitarāśhtraḥ uvācha",
+          "m": "Dhritarashtra said"
+        },
+        {
+          "w": "dharma-kṣhetre",
+          "m": "the land of dharma"
+        },
+        {
+          "w": "kuru-kṣhetre",
+          "m": "at Kurukshetra"
+        },
+        {
+          "w": "samavetāḥ",
+          "m": "having gathered"
+        },
+        {
+          "w": "yuyutsavaḥ",
+          "m": "desiring to fight"
+        },
+        {
+          "w": "māmakāḥ",
+          "m": "my sons"
+        },
+        {
+          "w": "pāṇḍavāḥ",
+          "m": "the sons of Pandu"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "kim",
+          "m": "what"
+        },
+        {
+          "w": "akurvata",
+          "m": "did they do"
+        },
+        {
+          "w": "sañjaya",
+          "m": "Sanjay"
+        }
+      ],
+      "hindi": "धृतराष्ट्र बोले - हे संजय! धर्मभूमि कुरुक्षेत्र में युद्ध की इच्छा से इकट्ठे हुए मेरेे और पाण्डु के पुत्रों ने भी क्या किया?",
+      "english": "Dhritarashtra said, \"What did my people and the sons of Pandu do when they had assembled together, eager for battle, on the holy plain of Kurukshetra, O Sanjaya?\"",
+      "context": "यह श्लोक महाभारत की शुरुआत में है। धृतराष्ट्र, जो कि अपने पुत्रों के पक्ष से युद्ध कर रहा है, अपने सारथी संजय से पाण्डवों की सेना की तैयारियों के बारे में पूछता है। यह एक ऐसी स्थिति का प्रतिनिधित्व करता है जहाँ एक व्यक्ति अपने प्यारे लोगों के खिलाफ लड़ने के लिए मजबूर है।",
+      "themes": [
+        "duty",
+        "conflict"
+      ],
+      "emotions": [
+        "anxiety",
+        "confusion"
+      ],
+      "life_situations": [
+        "kisi badi baat ka faisla karne ka samay hai",
+        "dharma aur kaam ke beech mein duality hai",
+        "pareshani ka samna kar rahe hain",
+        "family mein ladai hai aur uska tension hai",
+        "jo saath hai unse ladna padega",
+        "life mein ek badi war chal rahi hai"
+      ],
+      "example_hi": "किसी बड़े प्रोजेक्ट पर काम करते समय आपको अपने टीम में शामिल लोगों से लड़ना पड़ सकता है, जिनसे आपकी अच्छी भी नजर आती है।",
+      "action_step_hi": "आज अपने दैनिक जीवन में एक ऐसी स्थिति को पहचानें जहाँ आपको अपने कर्तव्य और व्यक्तिगत इच्छाओं के बीच फंसना पड़ रहा है।",
+      "example_en": "Facing a situation where you have to compete against people you respect and care about in your professional or personal life.",
+      "action_step_en": "Today, identify one area where you feel torn between your duties and personal desires.",
+      "related": [
+        "1.25",
+        "1.23",
+        "1.27"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.2",
+      "chapter": 1,
+      "verse": 2,
+      "speaker": "संजय",
+      "sanskrit": "सञ्जय उवाच\nदृष्ट्वा तु पाण्डवानीकं व्यूढं दुर्योधनस्तदा।\nआचार्यमुपसङ्गम्य राजा वचनमब्रवीत्\n॥२॥",
+      "translit": "sañjaya uvācha\ndṛiṣhṭvā tu pāṇḍavānīkaṁ vyūḍhaṁ duryodhanastadā\nāchāryamupasaṅgamya rājā vachanamabravīt",
+      "words": [
+        {
+          "w": "sanjayaḥ uvācha",
+          "m": "Sanjay said"
+        },
+        {
+          "w": "dṛiṣhṭvā",
+          "m": "on observing"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "pāṇḍava-anīkam",
+          "m": "the Pandava army"
+        },
+        {
+          "w": "vyūḍham",
+          "m": "standing in a military formation"
+        },
+        {
+          "w": "duryodhanaḥ",
+          "m": "King Duryodhan"
+        },
+        {
+          "w": "tadā",
+          "m": "then"
+        },
+        {
+          "w": "āchāryam",
+          "m": "teacher"
+        },
+        {
+          "w": "upasaṅgamya",
+          "m": "approached"
+        },
+        {
+          "w": "rājā",
+          "m": "the king"
+        },
+        {
+          "w": "vachanam",
+          "m": "words"
+        },
+        {
+          "w": "abravīt",
+          "m": "spoke"
+        }
+      ],
+      "hindi": "संजय बोले - उस समय वज्रव्यूह-से खड़ी हुई पाण्डव-सेना को देखकर राजा दुर्योधन द्रोणाचार्य के पास जाकर यह वचन बोला।",
+      "english": "Sanjaya said: Having seen the army of the Pandavas drawn up in battle array, King Duryodhana approached his teacher, Drona, and spoke these words.",
+      "context": "यह श्लोक दर्शाता है कि दुर्योधन, जो कि कौरवों का सेनापति है, पाण्डवों की व्यूह रचना को देखकर अपने गुरु द्रोणाचार्य से सलाह लेने जाता है। यह युद्ध की शुरुआत होने से पहले नेतृत्व और रणनीति के महत्व को दर्शाता है।",
+      "themes": [
+        "strategy",
+        "leadership"
+      ],
+      "emotions": [
+        "pride",
+        "arrogance"
+      ],
+      "life_situations": [
+        "dushman ka dekh kar apni tayyari poori kar rahe hain",
+        "competitor ki team dekhkar khud ko taiyar karna hai",
+        "kisi badi war shuru hone wali hai",
+        "business mein competition hai",
+        "apni team ko organize karna hai"
+      ],
+      "example_hi": "अपने बिजनेस के मुकाबले की टीम को देखकर अपनी टीम को और मजबूत करने की योजना बनाना।",
+      "action_step_hi": "आज किसी भी चुनौती का सामना करने से पहले, अपनी रणनीति और अपनी टीम को एकजुट करें।",
+      "example_en": "Seeing your competitor's well-prepared team and then making a strategic move to strengthen your own position.",
+      "action_step_en": "Today, before facing any challenge, take a moment to review your strategy and ensure your team is aligned.",
+      "related": [
+        "1.10",
+        "1.1",
+        "1.3"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.3",
+      "chapter": 1,
+      "verse": 3,
+      "speaker": "संजय",
+      "sanskrit": "पश्यैतां पाण्डुपुत्राणामाचार्य महतीं चमूम्।\nव्यूढां द्रुपदपुत्रेण तव शिष्येण धीमता\n॥३॥",
+      "translit": "paśhyaitāṁ pāṇḍu-putrāṇām āchārya mahatīṁ chamūm\nvyūḍhāṁ drupada-putreṇa tava śhiṣhyeṇa dhīmatā",
+      "words": [
+        {
+          "w": "paśhya",
+          "m": "behold"
+        },
+        {
+          "w": "etām",
+          "m": "this"
+        },
+        {
+          "w": "pāṇḍu-putrāṇām",
+          "m": "of the sons of Pandu"
+        },
+        {
+          "w": "āchārya",
+          "m": "respected teacher"
+        },
+        {
+          "w": "mahatīm",
+          "m": "mighty"
+        },
+        {
+          "w": "chamūm",
+          "m": "army"
+        },
+        {
+          "w": "vyūḍhām",
+          "m": "arrayed in a military formation"
+        },
+        {
+          "w": "drupada-putreṇa",
+          "m": "son of Drupad, Dhrishtadyumna"
+        },
+        {
+          "w": "tava",
+          "m": "by your"
+        },
+        {
+          "w": "śhiṣhyeṇa",
+          "m": "disciple"
+        },
+        {
+          "w": "dhī-matā",
+          "m": "intelligent"
+        }
+      ],
+      "hindi": "हे आचार्य! आपके बुद्धिमान् शिष्य द्रुपदपुत्र धृष्टद्युम्न के द्वारा व्यूहरचना से खड़ी की हुई पाण्डवों की इस बड़ी भारी सेना को देखिये",
+      "english": "Behold, O Teacher! This mighty army of the sons of Pandu, arrayed by the son of Drupada, thy wise disciple.",
+      "context": "यह श्लोक दुर्योधन के मुख से बोलता है, जो अपने गुरु द्रोणाचार्य को बता रहा है कि पाण्डवों की सेना कैसे उनके शिष्य धृष्टद्युम्न द्वारा व्यूह रचना के साथ तैयार की गई है। यह स्थिति उन समयों को दर्शाती है जब हम अपने प्रतिद्वंद्वी की योग्यता को स्वीकार करते हैं।",
+      "themes": [
+        "respect",
+        "acknowledgment"
+      ],
+      "emotions": [
+        "admiration",
+        "respect"
+      ],
+      "life_situations": [
+        "kisi ka kaam dekhkar uska taarif karna",
+        "competitor ki strategy dekhkar uski taareef karna",
+        "kisi ki intelligence ka samman karna",
+        "apne competitor se khud ko compare karna",
+        "kisi ka kaam dekhkar haani karna"
+      ],
+      "example_hi": "अपने किसी प्रतिद्वंद्वी के बेहतरीन काम को देखकर उसकी प्रशंसा करना।",
+      "action_step_hi": "आज किसी के काम की गुणवत्ता को स्वीकार करें, चाहे वह आपका दुश्मन भी क्यों न हो।",
+      "example_en": "Acknowledging the skill and strategy of your opponent, recognizing their strengths without malice.",
+      "action_step_en": "Today, take a moment to genuinely acknowledge the good work or strategy of someone you consider a competitor.",
+      "related": [
+        "1.2",
+        "1.4",
+        "2.4"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.4",
+      "chapter": 1,
+      "verse": 4,
+      "speaker": "संजय",
+      "sanskrit": "अत्र शूरा महेष्वासा भीमार्जुनसमा युधि।\nयुयुधानो विराटश्च द्रुपदश्च महारथः\n॥४॥",
+      "translit": "atra śhūrā maheṣhvāsā bhīmārjuna-samā yudhi\nyuyudhāno virāṭaśhcha drupadaśhcha mahā-rathaḥ",
+      "words": [
+        {
+          "w": "atra",
+          "m": "here"
+        },
+        {
+          "w": "śhūrāḥ",
+          "m": "powerful warriors"
+        },
+        {
+          "w": "mahā-iṣhu-āsāḥ",
+          "m": "great bowmen"
+        },
+        {
+          "w": "bhīma-arjuna-samāḥ",
+          "m": "equal to Bheem and Arjun"
+        },
+        {
+          "w": "yudhi",
+          "m": "in military prowess"
+        },
+        {
+          "w": "yuyudhānaḥ",
+          "m": "Yuyudhan"
+        },
+        {
+          "w": "virāṭaḥ",
+          "m": "Virat"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "drupadaḥ",
+          "m": "Drupad"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "mahā-rathaḥ",
+          "m": "warriors who could single handedly match the strength of ten thousand ordinary warriors"
+        }
+      ],
+      "hindi": "।।1.4 -- 1.6।। यहाँ (पाण्डवों की सेना में) बड़े-बड़े शूरवीर हैं, जिनके बहुत बड़े-बड़े धनुष हैं तथा जो युद्ध में भीम और अर्जुनके समान हैं। उनमें युयुधान (सात्यकि), राजा विराट और महारथी द्रुपद भी हैं। धृष्टकेतु और चेकितान तथा पराक्रमी काशिराज भी हैं। पुरुजित् और कुन्तिभोज--ये दोनों भाई तथा मनुष्योंमें श्रेष्ठ शैब्य भी हैं। पराक्रमी युधामन्यु और पराक्रमी उत्तमौजा भी हैं। सुभद्रापुत्र अभिमन्यु और द्रौपदी के पाँचों पुत्र भी हैं। ये सब-के-सब महारथी हैं।",
+      "english": "Here are heroes, mighty archers, equal in battle to Bhima and Arjuna, Yuyudhana (Satyaki), Virata, and Drupada—all mighty warriors.",
+      "context": "यह श्लोक पाण्डव सेना की शक्ति और क्षमता का वर्णन करता है। यह बताता है कि उनकी सेना में भीम और अर्जुन के समान ही बलवान योद्धा हैं। यह एक ऐसी स्थिति है जब हम अपने दुश्मन या प्रतिद्वंद्वियों की शक्ति और क्षमता को देखकर प्रभावित होते हैं।",
+      "themes": [
+        "power",
+        "capability"
+      ],
+      "emotions": [
+        "awe",
+        "intimidation"
+      ],
+      "life_situations": [
+        "dushman ke power dekhkar dar lagana",
+        "competition mein bahut talented log hain",
+        "apne se zyada capable log mil rahe hain",
+        "kisi badi team ka saamna karna",
+        "apne aas-pass bahut talented logo ko dekhna"
+      ],
+      "example_hi": "किसी बड़ी प्रतियोगिता में अपने मुकाबले करने वाले बहुत तेज़ और क्षमतावान लोगों को देखकर हैरानी होना।",
+      "action_step_hi": "आज उन सभी लोगों के बारे में सोचें जो आपके क्षेत्र में आपसे बेहतर हैं और उनसे सीखने की कोशिश करें।",
+      "example_en": "Facing a situation where you are surrounded by highly capable and skilled individuals in a competitive environment.",
+      "action_step_en": "Today, instead of feeling intimidated by capable people around you, try to learn from their strengths.",
+      "related": [
+        "1.3",
+        "1.5",
+        "10.23"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.5",
+      "chapter": 1,
+      "verse": 5,
+      "speaker": "संजय",
+      "sanskrit": "धृष्टकेतुश्चेकितानः काशिराजश्च वीर्यवान्।\nपुरुजित्कुन्तिभोजश्च शैब्यश्च नरपुङ्गवः\n॥५॥",
+      "translit": "dhṛiṣhṭaketuśhchekitānaḥ kāśhirājaśhcha vīryavān\npurujit kuntibhojaśhcha śhaibyaśhcha nara-puṅgavaḥ\nyudhāmanyuśhcha vikrānta uttamaujāśhcha vīryavān",
+      "words": [
+        {
+          "w": "dhṛiṣhṭaketuḥ",
+          "m": "Dhrishtaketu"
+        },
+        {
+          "w": "chekitānaḥ",
+          "m": "Chekitan"
+        },
+        {
+          "w": "kāśhirājaḥ",
+          "m": "Kashiraj"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "vīrya-vān",
+          "m": "heroic"
+        },
+        {
+          "w": "purujit",
+          "m": "Purujit"
+        },
+        {
+          "w": "kuntibhojaḥ",
+          "m": "Kuntibhoj"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "śhaibyaḥ",
+          "m": "Shaibya"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "nara-puṅgavaḥ",
+          "m": "best of men"
+        },
+        {
+          "w": "yudhāmanyuḥ",
+          "m": "Yudhamanyu"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "vikrāntaḥ",
+          "m": "courageous"
+        },
+        {
+          "w": "uttamaujāḥ",
+          "m": "Uttamauja"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "vīrya-vān",
+          "m": "gallant"
+        }
+      ],
+      "hindi": "।।1.4 -- 1.6।। यहाँ (पाण्डवों की सेना में) बड़े-बड़े शूरवीर हैं, जिनके बहुत बड़े-बड़े धनुष हैं तथा जो युद्ध में भीम और अर्जुनके समान हैं। उनमें युयुधान (सात्यकि), राजा विराट और महारथी द्रुपद भी हैं। धृष्टकेतु और चेकितान तथा पराक्रमी काशिराज भी हैं। पुरुजित् और कुन्तिभोज--ये दोनों भाई तथा मनुष्योंमें श्रेष्ठ शैब्य भी हैं। पराक्रमी युधामन्यु और पराक्रमी उत्तमौजा भी हैं। सुभद्रापुत्र अभिमन्यु और द्रौपदी के पाँचों पुत्र भी हैं। ये सब-के-सब महारथी हैं।",
+      "english": "Dhrishtaketu, Chekitana, the valiant king of Kasi, Purujit, Kuntibhoja, and Saibya—the best of men.",
+      "context": "यह श्लोक पाण्डव सेना में मौजूद और कई योद्धाओं के नामों का उल्लेख करता है। यह दर्शाता है कि पाण्डवों की शक्ति उनके अकेले योद्धाओं में नहीं, बल्कि उनकी बड़ी और विविध सेना में है। यह एक ऐसी स्थिति है जब हम अपनी टीम या समूह की शक्ति को महसूस करते हैं।",
+      "themes": [
+        "alliance",
+        "strength in numbers"
+      ],
+      "emotions": [
+        "confidence",
+        "security"
+      ],
+      "life_situations": [
+        "apni team bahut strong hai",
+        "log ek dusre se saath dete hain",
+        "alliance se power badhti hai",
+        "ek dusre ki support mil rahi hai",
+        "team mein bahut talented log hain"
+      ],
+      "example_hi": "अपनी टीम में बहुत सारे विशेषज्ञ और क्षमतावान लोग होने के कारण अपने प्रोजेक्ट पर आत्मविश्वास करना।",
+      "action_step_hi": "आज अपनी टीम या परिवार के सदस्यों के बारे में सोचें और उनकी ताकत को स्वीकारें।",
+      "example_en": "Being part of a strong team where each member brings unique strengths and capabilities.",
+      "action_step_en": "Today, acknowledge the strengths of people in your immediate circle—family, team, or friends.",
+      "related": [
+        "1.4",
+        "1.6",
+        "1.17"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.6",
+      "chapter": 1,
+      "verse": 6,
+      "speaker": "संजय",
+      "sanskrit": "युधामन्युश्च विक्रान्त उत्तमौजाश्च वीर्यवान्।\nसौभद्रो द्रौपदेयाश्च सर्व एव महारथाः\n॥६॥",
+      "translit": "saubhadro draupadeyāśhcha sarva eva mahā-rathāḥ",
+      "words": [
+        {
+          "w": "saubhadraḥ",
+          "m": "the son of Subhadra"
+        },
+        {
+          "w": "draupadeyāḥ",
+          "m": "the sons of Draupadi"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "sarve",
+          "m": "all"
+        },
+        {
+          "w": "eva",
+          "m": "indeed"
+        },
+        {
+          "w": "mahā-rathāḥ",
+          "m": "warriors who could single handedly match the strength of ten thousand ordinary warriors"
+        }
+      ],
+      "hindi": "।।1.4 -- 1.6।। यहाँ (पाण्डवों की सेना में) बड़े-बड़े शूरवीर हैं, जिनके बहुत बड़े-बड़े धनुष हैं तथा जो युद्ध में भीम और अर्जुनके समान हैं। उनमें युयुधान (सात्यकि), राजा विराट और महारथी द्रुपद भी हैं। धृष्टकेतु और चेकितान तथा पराक्रमी काशिराज भी हैं। पुरुजित् और कुन्तिभोज--ये दोनों भाई तथा मनुष्योंमें श्रेष्ठ शैब्य भी हैं। पराक्रमी युधामन्यु और पराक्रमी उत्तमौजा भी हैं। सुभद्रापुत्र अभिमन्यु और द्रौपदी के पाँचों पुत्र भी हैं। ये सब-के-सब महारथी हैं।",
+      "english": "The strong Yudhamanyu and the brave Uttamaujas, the son of Subhadra (Abhimanyu, the son of Subhadra and Arjuna), and the sons of Draupadi, all of them great charioteers (great heroes).\"",
+      "context": "यह श्लोक पाण्डव सेना में मौजूद योद्धाओं के बारे में और बताता है, जिसमें अभिमन्यु (अर्जुन का पुत्र) और द्रौपदी के पाँच पुत्र भी शामिल हैं। यह युद्ध का एक महत्वपूर्ण पहलू दर्शाता है: यह पीढ़ियों के बीच चल रही लड़ाई है और प्रत्येक पीढ़ी की अपनी जिम्मेदारी है।",
+      "themes": [
+        "legacy",
+        "family bonds"
+      ],
+      "emotions": [
+        "pride",
+        "responsibility"
+      ],
+      "life_situations": [
+        "apne parivar ke log bhi war mein hain",
+        "next generation bhi involved hai",
+        "family legacy ke liye lad rahe hain",
+        "apne bacchon ko dekhkar pareshani ho rahi hai",
+        "parivar ka saath hai"
+      ],
+      "example_hi": "अपने परिवार के युवा सदस्यों को भविष्य की चुनौतियों के लिए तैयार करते देखकर गर्व महसूस करना।",
+      "action_step_hi": "आज अपने परिवार के बारे में सोचें और उन्हें अपनी पीढ़ी की जिम्मेदारी के बारे में बताएं।",
+      "example_en": "Seeing the younger generation of your family stepping up to face challenges, carrying forward the family legacy.",
+      "action_step_en": "Today, reflect on the values you want to pass on to the next generation in your family.",
+      "related": [
+        "1.16",
+        "1.5",
+        "1.7"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.7",
+      "chapter": 1,
+      "verse": 7,
+      "speaker": "संजय",
+      "sanskrit": "अस्माकं तु विशिष्टा ये तान्निबोध द्विजोत्तम।\nनायका मम सैन्यस्य संज्ञार्थं तान्ब्रवीमि ते\n॥७॥",
+      "translit": "asmākaṁ tu viśhiṣhṭā ye tānnibodha dwijottama\nnāyakā mama sainyasya sanjñārthaṁ tānbravīmi te",
+      "words": [
+        {
+          "w": "asmākam",
+          "m": "ours"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "viśhiṣhṭāḥ",
+          "m": "special"
+        },
+        {
+          "w": "ye",
+          "m": "who"
+        },
+        {
+          "w": "tān",
+          "m": "them"
+        },
+        {
+          "w": "nibodha",
+          "m": "be informed"
+        },
+        {
+          "w": "dwija-uttama",
+          "m": "best of Brahmnis"
+        },
+        {
+          "w": "nāyakāḥ",
+          "m": "principal generals"
+        },
+        {
+          "w": "mama",
+          "m": "our"
+        },
+        {
+          "w": "sainyasya",
+          "m": "of army"
+        },
+        {
+          "w": "sanjñā-artham",
+          "m": "for information"
+        },
+        {
+          "w": "tān",
+          "m": "them"
+        },
+        {
+          "w": "bravīmi",
+          "m": "I recount"
+        },
+        {
+          "w": "te",
+          "m": "unto you"
+        }
+      ],
+      "hindi": "हे द्विजोत्तम! हमारे पक्ष में भी जो मुख्य हैं, उनपर भी आप ध्यान दीजिये। आपको याद दिलाने के लिये मेरी सेना के जो नायक हैं, उनको मैं कहता हूँ।",
+      "english": "Know also, O best among the twice-born! the names of those who are the most distinguished amongst ourselves, the leaders of my army; these I name to you for your information.",
+      "context": "यह श्लोक महाभारत के युद्ध के पहले बोला गया है। संजय, जो एक कथाकार हैं, राजा धृतराष्ट्र को कुरु सेना के मुख्य योद्धाओं के नाम बता रहे हैं। यह आज के जीवन में तब उपयोगी है जब हम किसी नए परिवेश में आकर लोगों और उनकी भूमिकाओं को समझने की कोशिश करते हैं।",
+      "themes": [
+        "duty",
+        "leadership"
+      ],
+      "emotions": [
+        "confusion"
+      ],
+      "life_situations": [
+        "kisi team ke bare mein puchna hai",
+        "senior ko details dene hain",
+        "kisi ka role samajhna hai",
+        "team mein naye logon ki introduction",
+        "office mein hierarchy ko samjhna"
+      ],
+      "example_hi": "टीम लीडर को नए जोड़े गए सदस्यों के बारे में बताना होगा। वह सभी के रोल और जिम्मेदारी का विवरण दे रहा है ताकि कोई भ्रम न रहे।",
+      "action_step_hi": "आज अपनी टीम के सभी सदस्यों का नाम और उनकी भूमिका याद करें।",
+      "example_en": "A team leader introducing new members to the rest of the team, ensuring everyone knows their roles and responsibilities.",
+      "action_step_en": "Today, list the names and roles of everyone on your team.",
+      "related": [
+        "3.20",
+        "1.1",
+        "1.6"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.8",
+      "chapter": 1,
+      "verse": 8,
+      "speaker": "संजय",
+      "sanskrit": "भवान्भीष्मश्च कर्णश्च कृपश्च समितिञ्जयः।\nअश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च\n॥८॥",
+      "translit": "bhavānbhīṣhmaśhcha karṇaśhcha kṛipaśhcha samitiñjayaḥ\naśhvatthāmā vikarṇaśhcha saumadattis tathaiva cha",
+      "words": [
+        {
+          "w": "bhavān",
+          "m": "yourself"
+        },
+        {
+          "w": "bhīṣhmaḥ",
+          "m": "Bheeshma"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "karṇaḥ",
+          "m": "Karna"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "kṛipaḥ",
+          "m": "Kripa"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "samitim-jayaḥ",
+          "m": "victorious in battle"
+        },
+        {
+          "w": "aśhvatthāmā",
+          "m": "Ashvatthama"
+        },
+        {
+          "w": "vikarṇaḥ",
+          "m": "Vikarna"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "saumadattiḥ",
+          "m": "Bhurishrava"
+        },
+        {
+          "w": "tathā",
+          "m": "thus"
+        },
+        {
+          "w": "eva",
+          "m": "even"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        }
+      ],
+      "hindi": "आप (द्रोणाचार्य) और पितामह भीष्म तथा कर्ण और संग्रामविजयी कृपाचार्य तथा वैसे ही अश्वत्थामा, विकर्ण और सोमदत्त का पुत्र भूरिश्रवा।",
+      "english": "\"Thou thyself, Bhishma, Karna, Kripa, the victorious in war, Asvatthama, Vikarna, and Bhurisrava, the son of Somadatta—all these are ready for battle.\"",
+      "context": "यह श्लोक कुरु सेना के मुख्य योद्धाओं के नामों का वर्णन करता है। द्रोणाचार्य को बताया जा रहा है कि कौन से वीर युद्ध के लिए तैयार हैं। आज के जीवन में, यह उस स्थिति के समान है जब हम अपने प्रतिद्वंद्वियों या टीम के सदस्यों को जानने की कोशिश करते हैं ताकि हम बेहतर योजना बना सकें।",
+      "themes": [
+        "strength",
+        "warriors"
+      ],
+      "emotions": [
+        "anxiety"
+      ],
+      "life_situations": [
+        "competitive environment mein hona",
+        "saathiyon ki list banana",
+        "office mein tough competitors",
+        "exam mein tough competition",
+        "sports mein strong opponents"
+      ],
+      "example_hi": "कोच अपनी टीम के खिलाड़ियों के बारे में बता रहा है और उनकी ताकत को उजागर कर रहा है। यह सुनकर टीम का मनोबल बढ़ता है।",
+      "action_step_hi": "आज अपने सबसे मजबूत प्रतिद्वंद्वियों के नाम लिखें और उनकी ताकत को समझें।",
+      "example_en": "A coach introducing the star players of the team to boost morale before a big match, highlighting their strengths.",
+      "action_step_en": "Today, list your strongest competitors and understand their strengths.",
+      "related": [
+        "1.7",
+        "1.9",
+        "1.15"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.9",
+      "chapter": 1,
+      "verse": 9,
+      "speaker": "संजय",
+      "sanskrit": "अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः।\nनानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः\n॥९॥",
+      "translit": "anye cha bahavaḥ śhūrā madarthe tyaktajīvitāḥ\nnānā-śhastra-praharaṇāḥ sarve yuddha-viśhāradāḥ",
+      "words": [
+        {
+          "w": "anye",
+          "m": "others"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "bahavaḥ",
+          "m": "many"
+        },
+        {
+          "w": "śhūrāḥ",
+          "m": "heroic warriors"
+        },
+        {
+          "w": "mat-arthe",
+          "m": "for my sake"
+        },
+        {
+          "w": "tyakta-jīvitāḥ",
+          "m": "prepared to lay down their lives"
+        },
+        {
+          "w": "nānā-śhastra-praharaṇāḥ",
+          "m": "equipped with various kinds of weapons"
+        },
+        {
+          "w": "sarve",
+          "m": "all"
+        },
+        {
+          "w": "yuddha-viśhāradāḥ",
+          "m": "skilled in the art of warfare"
+        }
+      ],
+      "hindi": "इनके अतिरिक्त बहुत-से शूरवीर हैं, जिन्होंने मेरे लिये अपने जीने की इच्छा का भी त्याग कर दिया है और जो अनेक प्रकार के शस्त्र-अस्त्रों को चलानेवाले हैं तथा जो सब-के-सब युद्धकला में अत्यन्त चतुर हैं।",
+      "english": "And also many other heroes, ready to give up their lives for my sake, armed with various weapons and missiles, all well-skilled in battle.",
+      "context": "यह श्लोक दुर्योधन की सेना में उन अनगिनत योद्धाओं का जिक्र करता है जो अपनी जान का भी त्याग करने के लिए तैयार हैं। यह आज के जीवन में उस समर्पण और टीम के लिए बलिदान के भाव को दर्शाता है जो किसी भी सामूहिक उद्देश्य को सफल बनाने के लिए आवश्यक है।",
+      "themes": [
+        "sacrifice",
+        "dedication"
+      ],
+      "emotions": [
+        "admiration"
+      ],
+      "life_situations": [
+        "teamwork ka hissa banana",
+        "apni saathiyon ke liye kuch karna",
+        "mission ke liye ready rehna",
+        "leader ke liye sacrifice",
+        "company mein extra mile chalna"
+      ],
+      "example_hi": "कोई भी प्रोजेक्ट सफल होने के लिए उसकी टीम के सदस्यों के बिना अधूरा है। बहुत से लोग गुप्त रूप से योगदान देते हैं और अपनी सारी ऊर्जा लगा देते हैं।",
+      "action_step_hi": "आज अपनी टीम के उन सदस्यों के लिए एक धन्यवाद कहें जिन्होंने किसी काम के लिए अपना समय दिया है।",
+      "example_en": "In a workplace, many team members go above and beyond, sacrificing personal time to ensure a project's success.",
+      "action_step_en": "Today, thank a team member who has made a personal sacrifice for the team's goal.",
+      "related": [
+        "1.8",
+        "1.10",
+        "1.33"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.10",
+      "chapter": 1,
+      "verse": 10,
+      "speaker": "संजय",
+      "sanskrit": "अपर्याप्तं तदस्माकं बलं भीष्माभिरक्षितम्।\nपर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम्\n॥१०॥",
+      "translit": "aparyāptaṁ tadasmākaṁ balaṁ bhīṣhmābhirakṣhitam\nparyāptaṁ tvidameteṣhāṁ balaṁ bhīmābhirakṣhitam",
+      "words": [
+        {
+          "w": "aparyāptam",
+          "m": "unlimited"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "asmākam",
+          "m": "ours"
+        },
+        {
+          "w": "balam",
+          "m": "strength"
+        },
+        {
+          "w": "bhīṣhma",
+          "m": "by Grandsire Bheeshma"
+        },
+        {
+          "w": "abhirakṣhitam",
+          "m": "safely marshalled"
+        },
+        {
+          "w": "paryāptam",
+          "m": "limited"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "idam",
+          "m": "this"
+        },
+        {
+          "w": "eteṣhām",
+          "m": "their"
+        },
+        {
+          "w": "balam",
+          "m": "strength"
+        },
+        {
+          "w": "bhīma",
+          "m": "Bheem"
+        },
+        {
+          "w": "abhirakṣhitam",
+          "m": "carefully marshalled"
+        }
+      ],
+      "hindi": "वह हमारी सेना पाण्डवों पर विजय करने में अपर्याप्त है, असमर्थ है; क्योंकि उसके संरक्षक (उभयपक्षपाती) भीष्म हैं। परन्तु इन पाण्डवों की सेना हमारे पर विजय करने में पर्याप्त है, समर्थ है; क्योंकि इसके संरक्षक (निजसेनापक्षपाती) भीमसेन हैं।",
+      "english": "Our army, marshalled by Bhishma, is insufficient, whereas theirs, marshalled by Bhima, is sufficient.",
+      "context": "यह श्लोक कुरु सेना की ताकत की तुलना करता है। भीष्म के नेतृत्व वाली कौरव सेना को पर्याप्त नहीं माना जा रहा है जबकि भीम के नेतृत्व वाली पांडव सेना को पर्याप्त माना जा रहा है। यह आज के जीवन में उस स्थिति का प्रतिनिधित्व करता है जब हम किसी भी कार्य को आरंम्भ करने से पहले अपनी ताकत और संसाधनों का आकलन करते हैं।",
+      "themes": [
+        "strategy",
+        "leadership"
+      ],
+      "emotions": [
+        "overwhelm"
+      ],
+      "life_situations": [
+        "kisi kaam ko karne se dar lagana",
+        "competitive exam ki taiyaari",
+        "business mein tough competition",
+        "life mein hard decision",
+        "family mein pressure"
+      ],
+      "example_hi": "कोई भी परीक्षा देने से पहले छात्र अपनी तैयारी की ताकत के बारे में सोचता है। अगर उसे लगता है कि उसकी टीम या संसाधन पर्याप्त नहीं हैं तो उसे चिंता होती है।",
+      "action_step_hi": "आज किसी भी महत्वपूर्ण काम को शुरू करने से पहले अपनी ताकत और कमजोरियों की गहराई से जाँच करें।",
+      "example_en": "Before a major presentation, a team assesses whether their resources and leadership are sufficient to face the challenge.",
+      "action_step_en": "Today, assess whether your resources and support are adequate for your upcoming challenge.",
+      "related": [
+        "1.11",
+        "1.2",
+        "1.9"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.11",
+      "chapter": 1,
+      "verse": 11,
+      "speaker": "संजय",
+      "sanskrit": "अयनेषु च सर्वेषु यथाभागमवस्थिताः।\nभीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि\n॥११॥",
+      "translit": "ayaneṣhu cha sarveṣhu yathā-bhāgamavasthitāḥ\nbhīṣhmamevābhirakṣhantu bhavantaḥ sarva eva hi",
+      "words": [
+        {
+          "w": "ayaneṣhu",
+          "m": "at the strategic points"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "sarveṣhu",
+          "m": "all"
+        },
+        {
+          "w": "yathā-bhāgam",
+          "m": "in respective position"
+        },
+        {
+          "w": "avasthitāḥ",
+          "m": "situated"
+        },
+        {
+          "w": "bhīṣhmam",
+          "m": "to Grandsire Bheeshma"
+        },
+        {
+          "w": "eva",
+          "m": "only"
+        },
+        {
+          "w": "abhirakṣhantu",
+          "m": "defend"
+        },
+        {
+          "w": "bhavantaḥ",
+          "m": "you"
+        },
+        {
+          "w": "sarve",
+          "m": "all"
+        },
+        {
+          "w": "eva hi",
+          "m": "even as"
+        }
+      ],
+      "hindi": "आप सब-के-सब लोग सभी मोर्चों पर अपनी-अपनी जगह दृढ़ता से स्थित रहते हुए ही पितामह भीष्म की चारों ओर से रक्षा करें।",
+      "english": "Therefore, do all of you, stationed in your respective positions in the several divisions of the army, protect Bhishma alone.",
+      "context": "यह श्लोक कुरु सेना के सदस्यों को अपनी-अपनी जिम्मेदारी समझाते हुए सुनाया गया है। उन्हें बताया जा रहा है कि वे अपनी-अपनी जगह से भीष्म की रक्षा करें। यह आज के जीवन में टीम वर्क और नेतृत्व के महत्व को दर्शाता है जहाँ हर व्यक्ति को अपनी भूमिका निभानी होती है।",
+      "themes": [
+        "strategy",
+        "unity"
+      ],
+      "emotions": [
+        "determination"
+      ],
+      "life_situations": [
+        "teamwork mein leadership",
+        "project mein role define karna",
+        "business mein strategy banana",
+        "sports mein position banana",
+        "family mein responsibility"
+      ],
+      "example_hi": "किसी बड़े प्रोजेक्ट में हर सदस्य को अपनी-अपनी जिम्मेदारी स्पष्ट रूप से समझाई जाती है ताकि कोई भ्रम न रहे और सब मिलकर काम कर सकें।",
+      "action_step_hi": "आज अपने घर या कार्यस्थल पर हर किसी की भूमिका और जिम्मेदारी स्पष्ट करें।",
+      "example_en": "In a group project, each member is assigned a specific role to ensure everyone works together efficiently.",
+      "action_step_en": "Today, clearly define roles and responsibilities for everyone in your group or family.",
+      "related": [
+        "1.10",
+        "1.12",
+        "1.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.12",
+      "chapter": 1,
+      "verse": 12,
+      "speaker": "संजय",
+      "sanskrit": "तस्य संजनयन्हर्षं कुरुवृद्धः पितामहः।\nसिंहनादं विनद्योच्चैः शङ्खं दध्मौ प्रतापवान्\n॥१२॥",
+      "translit": "tasya sañjanayan harṣhaṁ kuru-vṛiddhaḥ pitāmahaḥ\nsiṁha-nādaṁ vinadyochchaiḥ śhaṅkhaṁ dadhmau pratāpavān",
+      "words": [
+        {
+          "w": "tasya",
+          "m": "his"
+        },
+        {
+          "w": "sañjanayan",
+          "m": "causing"
+        },
+        {
+          "w": "harṣham",
+          "m": "joy"
+        },
+        {
+          "w": "kuru-vṛiddhaḥ",
+          "m": "the grand old man of the Kuru dynasty (Bheeshma)"
+        },
+        {
+          "w": "pitāmahaḥ",
+          "m": "grandfather"
+        },
+        {
+          "w": "sinha-nādam",
+          "m": "lion’s roar"
+        },
+        {
+          "w": "vinadya",
+          "m": "sounding"
+        },
+        {
+          "w": "uchchaiḥ",
+          "m": "very loudly"
+        },
+        {
+          "w": "śhaṅkham",
+          "m": "conch shell"
+        },
+        {
+          "w": "dadhmau",
+          "m": "blew"
+        },
+        {
+          "w": "pratāpa-vān",
+          "m": "the glorious"
+        }
+      ],
+      "hindi": "दुर्योधन के हृदय में हर्ष उत्पन्न करते हुए कुरुवृद्ध प्रभावशाली पितामह भीष्म ने सिंह के समान गरज कर जोर से शंख बजाया।",
+      "english": "His glorious grandsire, the oldest of the Kauravas, roared like a lion to cheer Duryodhana and blew his conch.",
+      "context": "यह श्लोक भीष्म द्वारा दुर्योधन को प्रेरित करने के लिए शंख बजाने का वर्णन करता है। यह आज के जीवन में उस भावना को दर्शाता है जब हम किसी बड़े कार्य को शुरू करने से पहले अपने आप या अपनी टीम को प्रेरित करते हैं। यह एक अच्छी शुरुआत कितनी महत्वपूर्ण है इसका प्रतीक है।",
+      "themes": [
+        "motivation",
+        "inspiration"
+      ],
+      "emotions": [
+        "excitement"
+      ],
+      "life_situations": [
+        "team ko motivate karna",
+        "shuruaat mein energy dene",
+        "exam se pehle confidence",
+        "sports mein team spirit",
+        "presentation se pehle"
+      ],
+      "example_hi": "कोई टीम लीडर बड़े अवसर से पहले अपनी टीम को प्रेरित करने के लिए एक भावुक भाषण दे रहा है और उनका मनोबल बढ़ा रहा है।",
+      "action_step_hi": "आज किसी भी काम को शुरू करने से पहले अपने आप या अपनी टीम को एक नारा देकर प्रेरित करें।",
+      "example_en": "A team captain gives an inspiring speech before a championship game to boost team morale.",
+      "action_step_en": "Today, give an inspiring word or slogan to yourself or your team before starting a task.",
+      "related": [
+        "1.11",
+        "1.13",
+        "12.15"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.13",
+      "chapter": 1,
+      "verse": 13,
+      "speaker": "संजय",
+      "sanskrit": "ततः शङ्खाश्च भेर्यश्च पणवानकगोमुखाः।\nसहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत्\n॥१३॥",
+      "translit": "tataḥ śhaṅkhāśhcha bheryaśhcha paṇavānaka-gomukhāḥ\nsahasaivābhyahanyanta sa śhabdastumulo ’bhavat",
+      "words": [
+        {
+          "w": "tataḥ",
+          "m": "thereafter"
+        },
+        {
+          "w": "śhaṅkhāḥ",
+          "m": "conches"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "bheryaḥ",
+          "m": "bugles"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "paṇava-ānaka",
+          "m": "drums and kettledrums"
+        },
+        {
+          "w": "go-mukhāḥ",
+          "m": "trumpets"
+        },
+        {
+          "w": "sahasā",
+          "m": "suddenly"
+        },
+        {
+          "w": "eva",
+          "m": "indeed"
+        },
+        {
+          "w": "abhyahanyanta",
+          "m": "blared forth"
+        },
+        {
+          "w": "saḥ",
+          "m": "that"
+        },
+        {
+          "w": "śhabdaḥ",
+          "m": "sound"
+        },
+        {
+          "w": "tumulaḥ",
+          "m": "overwhelming"
+        },
+        {
+          "w": "abhavat",
+          "m": "was"
+        }
+      ],
+      "hindi": "उसके बाद शंख, भेरी (नगाड़े), ढोल, मृदङ्ग और नरसिंघे बाजे एक साथ बज उठे। उनका वह शब्द बड़ा भयंकर हुआ।",
+      "english": "Then, suddenly, conches, kettledrums, tabors, drums, and cow horns blared forth from the Kaurava side, and the sound was tremendous.",
+      "context": "यह श्लोक महाभारत युद्ध के शुरू होने से पहले बोला गया है। दोनों पक्षों के सैनिक अपने-अपने शंख बजा रहे हैं, जो युद्ध की शुरुआत का संकेत है। आज भी किसी बड़ी चुनौती या कार्य को शुरू करने से पहले लोग अपनी टीम का मनोबल बढ़ाने के लिए ऐसे कार्य करते हैं।",
+      "themes": [
+        "duty",
+        "preparation",
+        "war"
+      ],
+      "emotions": [
+        "anxiety",
+        "anticipation"
+      ],
+      "life_situations": [
+        "war ke paas ja rahe hain",
+        "important meeting hai",
+        "exam ke din ka tension hai",
+        "kisi badi khel shuru hone wala hai",
+        "kaam shuru hone se pehle ka dhyan hai",
+        "badi bat ka faisla lena hai",
+        "parakki ka samay hai",
+        "challenge aane wala hai"
+      ],
+      "example_hi": "बैंक के मैनेजर ने बड़े फैसले से पहले टीम के साथ मिलकर चर्चा की।",
+      "action_step_hi": "आज कोई एक बड़ी चीज़ शुरू करने से पहले अपनी टीम से बातचीत करें।",
+      "example_en": "Before a major presentation, a team gathers to align their strategy and boost morale.",
+      "action_step_en": "Today, align with your team before starting a significant task.",
+      "related": [
+        "1.20",
+        "1.1",
+        "1.12"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.14",
+      "chapter": 1,
+      "verse": 14,
+      "speaker": "संजय",
+      "sanskrit": "ततः श्वेतैर्हयैर्युक्ते महति स्यन्दने स्थितौ।\nमाधवः पाण्डवश्चैव दिव्यौ शङ्खौ प्रदध्मतुः\n॥१४॥",
+      "translit": "tataḥ śhvetairhayairyukte mahati syandane sthitau\nmādhavaḥ pāṇḍavaśhchaiva divyau śhaṅkhau pradadhmatuḥ",
+      "words": [
+        {
+          "w": "tataḥ",
+          "m": "then"
+        },
+        {
+          "w": "śhvetaiḥ",
+          "m": "by white"
+        },
+        {
+          "w": "hayaiḥ",
+          "m": "horses"
+        },
+        {
+          "w": "yukte",
+          "m": "yoked"
+        },
+        {
+          "w": "mahati",
+          "m": "glorious"
+        },
+        {
+          "w": "syandane",
+          "m": "chariot"
+        },
+        {
+          "w": "sthitau",
+          "m": "seated"
+        },
+        {
+          "w": "mādhavaḥ",
+          "m": "Shree Krishna, the husband of the goddess of fortune, Lakshmi"
+        },
+        {
+          "w": "pāṇḍavaḥ",
+          "m": "Arjun"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "also"
+        },
+        {
+          "w": "divyau",
+          "m": "Divine"
+        },
+        {
+          "w": "śhaṅkhau",
+          "m": "conch shells"
+        },
+        {
+          "w": "pradadhmatuḥ",
+          "m": "blew"
+        }
+      ],
+      "hindi": "उसके बाद सफेद घोड़ों से युक्त महान् रथ पर बैठे हुए लक्ष्मीपति भगवान् श्रीकृष्ण और पाण्डुपुत्र अर्जुन ने दिव्य शंखों को बड़े जोर से बजाया।",
+      "english": "Then, Madhava (Krishna) and the son of Pandu (Arjuna), seated in the magnificent chariot yoked with white horses, blew divine conches.",
+      "context": "यह श्लोक में श्रीकृष्ण और अर्जुन को उनके शानदार रथ पर बैठे हुए दिखाया गया है। वे दोनों ही महान नेता हैं, और उनकी उपस्थिति और नेतृत्व की ऊंचाई दूसरों को प्रेरित करती है। आज भी किसी भी टीम का नेता अपने नेतृत्व और दृष्टिकोण से टीम को एक साथ ले जाता है।",
+      "themes": [
+        "leadership",
+        "divine presence",
+        "focus"
+      ],
+      "emotions": [
+        "inspiration",
+        "calm"
+      ],
+      "life_situations": [
+        "boss ne milna hai",
+        "guru se baat karni hai",
+        "team leader ka role hai",
+        "important decision ke paas hai",
+        "divine guidance chahiye",
+        "leadership ka dhyan hai",
+        "team ko motivate karna hai",
+        "focus banana hai"
+      ],
+      "example_hi": "एक टीम लीडर अपने टीम को एक बड़े प्रोजेक्ट के लिए प्रेरित कर रहा है।",
+      "action_step_hi": "आज अपनी टीम के सामने अपना दृष्टिकोण स्पष्ट रूप से प्रस्तुत करें।",
+      "example_en": "A CEO addresses their team before a major product launch, setting a clear vision.",
+      "action_step_en": "Clearly communicate your vision to your team today.",
+      "related": [
+        "1.13",
+        "1.15",
+        "3.20"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.15",
+      "chapter": 1,
+      "verse": 15,
+      "speaker": "संजय",
+      "sanskrit": "पाञ्चजन्यं हृषीकेशो देवदत्तं धनंजयः।\nपौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः\n॥१५॥",
+      "translit": "pāñchajanyaṁ hṛiṣhīkeśho devadattaṁ dhanañjayaḥ\npauṇḍraṁ dadhmau mahā-śhaṅkhaṁ bhīma-karmā vṛikodaraḥ",
+      "words": [
+        {
+          "w": "pāñchajanyam",
+          "m": "the conch shell named Panchajanya"
+        },
+        {
+          "w": "hṛiṣhīka-īśhaḥ",
+          "m": "Shree Krishna, the Lord of the mind and senses"
+        },
+        {
+          "w": "devadattam",
+          "m": "the conch shell named Devadutta"
+        },
+        {
+          "w": "dhanam-jayaḥ",
+          "m": "Arjun, the winner of wealth"
+        },
+        {
+          "w": "pauṇḍram",
+          "m": "the conch named Paundra"
+        },
+        {
+          "w": "dadhmau",
+          "m": "blew"
+        },
+        {
+          "w": "mahā-śhaṅkham",
+          "m": "mighty conch"
+        },
+        {
+          "w": "bhīma-karmā",
+          "m": "one who performs herculean tasks"
+        },
+        {
+          "w": "vṛika-udaraḥ",
+          "m": "Bheem, the voracious eater"
+        }
+      ],
+      "hindi": "अन्तर्यामी भगवान् श्रीकृष्ण ने पाञ्चजन्य नामक तथा धनञ्जय अर्जुन ने देवदत्त नामक शंख बजाया; और भयानक कर्म करनेवाले वृकोदर भीम ने पौण्ड्र नामक महाशंख बजाया।",
+      "english": "Hrishikesha blew the Panchajanya, Arjuna blew the Devadatta, and Bhima, the wolf-bellied doer of terrible deeds, blew the great conch Paundra.",
+      "context": "यह श्लोक पांडवों के विभिन्न योद्धाओं द्वारा अपने-अपने विशिष्ट शंखों को बजाने का वर्णन करता है। यह दर्शाता है कि प्रत्येक व्यक्ति की अपनी अलग पहचान और शक्ति है, और वे एक साथ मिलकर एक शक्तिशाली बल बनते हैं। आज भी टीम में हर व्यक्ति का अपना योगदान महत्वपूर्ण है।",
+      "themes": [
+        "individuality",
+        "strength",
+        "destiny"
+      ],
+      "emotions": [
+        "determination",
+        "courage"
+      ],
+      "life_situations": [
+        "apna ek alag identity hai",
+        "har ek ki apni shakti hai",
+        "apna dharm nibhana hai",
+        "kisi ke saath milke kaam karna hai",
+        "apna prakriti ka pata hai",
+        "challenge ke saamne khade hain",
+        "apna hissa nibhana hai",
+        "apna path chunna hai"
+      ],
+      "example_hi": "एक बैंड में प्रत्येक सदस्य अपने-अपने वाद्य यंत्र से योगदान दे रहा है।",
+      "action_step_hi": "आज अपनी विशेषताओं और ताकत का प्रयोग करें।",
+      "example_en": "In a group project, each member contributes their unique skills to achieve the common goal.",
+      "action_step_en": "Identify and use your unique strength in a team task today.",
+      "related": [
+        "1.14",
+        "1.16",
+        "10.36"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.16",
+      "chapter": 1,
+      "verse": 16,
+      "speaker": "संजय",
+      "sanskrit": "अनन्तविजयं राजा कुन्तीपुत्रो युधिष्ठिरः।\nनकुलः सहदेवश्च सुघोषमणिपुष्पकौ\n॥१६॥",
+      "translit": "anantavijayaṁ rājā kuntī-putro yudhiṣhṭhiraḥ\nnakulaḥ sahadevaśhcha sughoṣha-maṇipuṣhpakau",
+      "words": [
+        {
+          "w": "ananta-vijayam",
+          "m": "the conch named Anantavijay"
+        },
+        {
+          "w": "rājā",
+          "m": "king"
+        },
+        {
+          "w": "kuntī-putraḥ",
+          "m": "son of Kunti"
+        },
+        {
+          "w": "yudhiṣhṭhiraḥ",
+          "m": "Yudhishthir"
+        },
+        {
+          "w": "nakulaḥ",
+          "m": "Nakul"
+        },
+        {
+          "w": "sahadevaḥ",
+          "m": "Sahadev"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "sughoṣha-maṇipuṣhpakau",
+          "m": "the conche shells named Sughosh and Manipushpak"
+        }
+      ],
+      "hindi": "कुन्तीपुत्र राजा युधिष्ठिर ने अनन्तविजय नामक शंख बजाया तथा नकुल और सहदेव ने सुघोष और मणिपुष्पक नामक शंख बजाये।",
+      "english": "King Yudhishthira, the son of Kunti, blew the Anantavijaya; Nakula and Sahadeva blew the Sughosha and the Manipushpaka.",
+      "context": "यह श्लोक युधिष्ठिर, नकुल और सहदेव द्वारा अपने-अपने शंखों को बजाने का वर्णन करता है। यह पांडवों के भाईयों के बीच एकजुतता और पारिवारिक बंधन को दर्शाता है। युधिष्ठिर ज्येष्ठ भाई हैं, और उनका शंख 'अनंत विजय' कहलाता है, जो उनके न्यायप्रिय स्वभाव का प्रतीक है। आज भी परिवार में प्रत्येक सदस्य की अपनी भूमिका और जिम्मेदारी होती है।",
+      "themes": [
+        "righteousness",
+        "legacy",
+        "family"
+      ],
+      "emotions": [
+        "pride",
+        "responsibility"
+      ],
+      "life_situations": [
+        "family ka naam rakhna hai",
+        "apni sanskriti ka hissa banana hai",
+        "baap ke kaam ko aage badhana hai",
+        "sabse bade bhai ki responsibility hai",
+        "family values ko maintain karna hai",
+        "legacy banana hai",
+        "sanskaron ka palan karna hai",
+        "joint family me kaam karna hai"
+      ],
+      "example_hi": "एक बड़े भाई अपने परिवार की बेटियों की शादी में अपनी भूमिका निभा रहा है।",
+      "action_step_hi": "आप अपने परिवार के एक सदस्य के रूप में अपनी जिम्मेदारी निभाएं।",
+      "example_en": "The eldest sibling takes charge of organizing the family reunion, honoring their parents' legacy.",
+      "action_step_en": "Fulfill your role within your family today.",
+      "related": [
+        "1.6",
+        "1.15",
+        "1.17"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.17",
+      "chapter": 1,
+      "verse": 17,
+      "speaker": "संजय",
+      "sanskrit": "काश्यश्च परमेष्वासः शिखण्डी च महारथः।\nधृष्टद्युम्नो विराटश्च सात्यकिश्चापराजितः\n॥१७॥",
+      "translit": "kāśhyaśhcha parameṣhvāsaḥ śhikhaṇḍī cha mahā-rathaḥ\ndhṛiṣhṭadyumno virāṭaśhcha sātyakiśh chāparājitaḥ",
+      "words": [
+        {
+          "w": "kāśhyaḥ",
+          "m": "King of Kashi"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "parama-iṣhu-āsaḥ",
+          "m": "the excellent archer"
+        },
+        {
+          "w": "śhikhaṇḍī",
+          "m": "Shikhandi"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "mahā-rathaḥ",
+          "m": "warriors who could single handedly match the strength of ten thousand ordinary warriors"
+        },
+        {
+          "w": "dhṛiṣhṭadyumnaḥ",
+          "m": "Dhrishtadyumna"
+        },
+        {
+          "w": "virāṭaḥ",
+          "m": "Virat"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "sātyakiḥ",
+          "m": "Satyaki"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "aparājitaḥ",
+          "m": "invincible"
+        }
+      ],
+      "hindi": "।।1.17 -- 1.18।। हे राजन्! श्रेष्ठ धनुषवाले काशिराज और महारथी शिखण्डी तथा धृष्टद्युम्न एवं राजा विराट और अजेय सात्यकि, राजा द्रुपद और द्रौपदी के पाँचों पुत्र तथा लम्बी-लम्बी भुजाओंवाले सुभद्रा-पुत्र अभिमन्यु - इन सभी ने सब ओर से अलग-अलग (अपने-अपने) शंख बजाये।",
+      "english": "The king of Kasi, an excellent archer, Sikhandi, the mighty car-warrior, Dhrishtadyumna, Virata, and Satyaki, the unconquered.",
+      "context": "यह श्लोक में शिखंडी, धृष्टद्युम्न, विराट और सात्यकि जैसे विभिन्न महारथियों का उल्लेख है। यह पांडवों के पक्ष में जुड़े विभिन्न सहयोगियों की एक सूची है, जो उनकी शक्ति और एकजुतता को दर्शाता है। आज भी किसी बड़े लक्ष्य को प्राप्त करने के लिए विभिन्न लोगों के सहयोग की आवश्यकता होती है।",
+      "themes": [
+        "alliance",
+        "valor",
+        "support"
+      ],
+      "emotions": [
+        "courage",
+        "unity"
+      ],
+      "life_situations": [
+        "dosti aur saath banane ka samay hai",
+        "apne doston ke saath ek saath kaam karna hai",
+        "group me kaam karna hai",
+        "saath chalne ki zaroorat hai",
+        "support system banana hai",
+        "team work karna hai",
+        "saath me ladhna hai",
+        "ek dusre ki madad karna hai"
+      ],
+      "example_hi": "एक नए प्रोजेक्ट के लिए विभिन्न विभागों के लोग मिलकर काम कर रहे हैं।",
+      "action_step_hi": "आज अपने किसी एक काम में किसी की मदद करें।",
+      "example_en": "Different departments collaborate on a company project, bringing their unique expertise together.",
+      "action_step_en": "Collaborate with someone on a shared task today.",
+      "related": [
+        "1.16",
+        "1.18",
+        "1.5"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.18",
+      "chapter": 1,
+      "verse": 18,
+      "speaker": "संजय",
+      "sanskrit": "द्रुपदो द्रौपदेयाश्च सर्वशः पृथिवीपते।\nसौभद्रश्च महाबाहुः शङ्खान्दध्मुः पृथक्पृथक्\n॥१८॥",
+      "translit": "drupado draupadeyāśhcha sarvaśhaḥ pṛithivī-pate\nsaubhadraśhcha mahā-bāhuḥ śhaṅkhāndadhmuḥ pṛithak pṛithak",
+      "words": [
+        {
+          "w": "drupadaḥ",
+          "m": "Drupad"
+        },
+        {
+          "w": "draupadeyāḥ",
+          "m": "the five sons of Draupadi"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "sarvaśhaḥ",
+          "m": "all"
+        },
+        {
+          "w": "pṛithivī-pate",
+          "m": "Ruler of the earth"
+        },
+        {
+          "w": "saubhadraḥ",
+          "m": "Abhimanyu, the son of Subhadra"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "mahā-bāhuḥ",
+          "m": "the mighty-armed"
+        },
+        {
+          "w": "śhaṅkhān",
+          "m": "conch shells"
+        },
+        {
+          "w": "dadhmuḥ",
+          "m": "blew"
+        },
+        {
+          "w": "pṛithak pṛithak",
+          "m": "individually"
+        }
+      ],
+      "hindi": "।।1.17 -- 1.18।। हे राजन्! श्रेष्ठ धनुषवाले काशिराज और महारथी शिखण्डी तथा धृष्टद्युम्न एवं राजा विराट और अजेय सात्यकि, राजा द्रुपद और द्रौपदी के पाँचों पुत्र तथा लम्बी-लम्बी भुजाओंवाले सुभद्रा-पुत्र अभिमन्यु - इन सभी ने सब ओर से अलग-अलग (अपने-अपने) शंख बजाये।",
+      "english": "Drupada and the sons of Draupadi, O Lord of the Earth, and the son of Subhadra, the mighty-armed, blew their conches each separately.",
+      "context": "यह श्लोक में द्रुपद, द्रौपदी के पुत्र, अभिमन्यु और अन्य योद्धाओं का उल्लेख है, जो अपने-अपने शंखों को अलग-अलग बजा रहे हैं। यह संकेत देता है कि हालांकि वे सभी एक सामने हैं, लेकिन उनकी अपनी-अपनी पहचान और भूमिका है। आज भी किसी बड़ी टीम में हर सदस्य की अपनी भूमिका और योगदान होता है।",
+      "themes": [
+        "divine connection",
+        "individual purpose",
+        "collective effort"
+      ],
+      "emotions": [
+        "devotion",
+        "purpose"
+      ],
+      "life_situations": [
+        "apna apna kaam karna hai",
+        "apni prakriti ke mutabik kaam karna hai",
+        "family members apna hissa nibhana hai",
+        "apna dharm nibhana hai",
+        "team me individual role hai",
+        "har ek ka alag kaam hai",
+        "apna swadharma chunna hai",
+        "saath me kaam karne ke baad alag hona hai"
+      ],
+      "example_hi": "एक नाटक में हर कलाकार अपने-अपने किरदार को अलग से निभा रहा है।",
+      "action_step_hi": "आज अपनी टीम के साथ काम करें, लेकिन अपनी व्यक्तिगत जिम्मेदारी को भी याद रखें।",
+      "example_en": "In an orchestra, each musician plays their part individually, yet contributes to the harmony of the whole.",
+      "action_step_en": "Contribute your unique part to a group effort today.",
+      "related": [
+        "1.17",
+        "1.19",
+        "11.54"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.19",
+      "chapter": 1,
+      "verse": 19,
+      "speaker": "संजय",
+      "sanskrit": "स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत्।\nनभश्च पृथिवीं चैव तुमुलो व्यनुनादयन्\n॥१९॥",
+      "translit": "sa ghoṣho dhārtarāṣhṭrāṇāṁ hṛidayāni vyadārayat\nnabhaśhcha pṛithivīṁ chaiva tumulo nunādayan",
+      "words": [
+        {
+          "w": "saḥ",
+          "m": "that"
+        },
+        {
+          "w": "ghoṣhaḥ",
+          "m": "sound"
+        },
+        {
+          "w": "dhārtarāṣhṭrāṇām",
+          "m": "of Dhritarashtra’s sons"
+        },
+        {
+          "w": "hṛidayāni",
+          "m": "hearts"
+        },
+        {
+          "w": "vyadārayat",
+          "m": "shattered"
+        },
+        {
+          "w": "nabhaḥ",
+          "m": "the sky"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "pṛithivīm",
+          "m": "the earth"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "tumulaḥ",
+          "m": "terrific sound"
+        },
+        {
+          "w": "abhyanunādayan",
+          "m": "thundering"
+        }
+      ],
+      "hindi": "पाण्डव-सेना के शंखों के उस भयंकर शब्द ने आकाश और पृथ्वी को भी गुँजाते हुए अन्यायपूर्वक राज्य हड़पनेवाले दुर्योधन आदि के हृदय विदीर्ण कर दिये।",
+      "english": "The tumultuous sound rent the hearts of Dhritarashtra's party, reverberating through both heaven and earth.",
+      "context": "यह श्लोक महाभारत के युद्ध की शुरुआत में है। जब पांडवों के शंख बजे, तो उनकी आवाज इतनी शक्तिशाली थी कि वह आकाश और पृथ्वी तक गूंज उठी। आज भी, किसी बड़े फैसले या शुरुआत के समय, ऐसी ही गूंज महसूस होती है।",
+      "themes": [
+        "conflict",
+        "consequences",
+        "sound"
+      ],
+      "emotions": [
+        "anxiety",
+        "foreboding"
+      ],
+      "life_situations": [
+        "war ke saamne hai",
+        "aag lag gayi hai",
+        "kisi cheez ka dhakka lag raha hai",
+        "kaam shuru hone wala hai",
+        "aankhon dekhi haalat",
+        "jismein nahi lagna",
+        "tension badh rahi hai",
+        "pareshani aa rahi hai"
+      ],
+      "example_hi": "एक बड़ी बैठक में जब टीम लीडर ने फैसला सुनाया, तो उसकी आवाज से सारे कमरे में गूंज मच गई। यह जैसे कोई बड़ा बदलाव आ रहा था।",
+      "action_step_hi": "आज किसी बड़े फैसले से पहले, चुपचाप बैठकर अपने दिल की आवाज सुनें।",
+      "example_en": "In a major meeting, when the team leader announced a decision, the sound of his voice filled the entire room, as if a big change was about to happen.",
+      "action_step_en": "Today, before making a big decision, sit quietly and listen to your own heart's voice.",
+      "related": [
+        "1.20",
+        "1.1",
+        "1.18"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.20",
+      "chapter": 1,
+      "verse": 20,
+      "speaker": "संजय",
+      "sanskrit": "अथ व्यवस्थितान् दृष्ट्वा धार्तराष्ट्रान्कपिध्वजः।\nप्रवृत्ते शस्त्रसंपाते धनुरुद्यम्य पाण्डवः\n॥२०॥",
+      "translit": "atha vyavasthitān dṛiṣhṭvā dhārtarāṣhṭrān kapi-dhwajaḥ\npravṛitte śhastra-sampāte dhanurudyamya pāṇḍavaḥ\nhṛiṣhīkeśhaṁ tadā vākyam idam āha mahī-pate",
+      "words": [
+        {
+          "w": "atha",
+          "m": "thereupon"
+        },
+        {
+          "w": "vyavasthitān",
+          "m": "arrayed"
+        },
+        {
+          "w": "dṛiṣhṭvā",
+          "m": "seeing"
+        },
+        {
+          "w": "dhārtarāṣhṭrān",
+          "m": "Dhritarashtra’s sons"
+        },
+        {
+          "w": "kapi-dwajaḥ",
+          "m": "the Monkey Bannered"
+        },
+        {
+          "w": "pravṛitte",
+          "m": "about to commence"
+        },
+        {
+          "w": "śhastra-sampāte",
+          "m": "to use the weapons"
+        },
+        {
+          "w": "dhanuḥ",
+          "m": "bow"
+        },
+        {
+          "w": "udyamya",
+          "m": "taking up"
+        },
+        {
+          "w": "pāṇḍavaḥ",
+          "m": "Arjun, the son of Pandu"
+        },
+        {
+          "w": "hṛiṣhīkeśham",
+          "m": "to Shree Krishna"
+        },
+        {
+          "w": "tadā",
+          "m": "at that time"
+        },
+        {
+          "w": "vākyam",
+          "m": "words"
+        },
+        {
+          "w": "idam",
+          "m": "these"
+        },
+        {
+          "w": "āha",
+          "m": "said"
+        },
+        {
+          "w": "mahī-pate",
+          "m": "King"
+        }
+      ],
+      "hindi": "हे महीपते! धृतराष्ट्र! अब शस्त्रों के चलने की तैयारी हो ही रही थी कि उस समय अन्यायपूर्वक राज्य को धारण करनेवाले राजाओं और उनके साथियों को व्यवस्थितरूप से सामने खड़े हुए देखकर कपिध्वज पाण्डुपुत्र अर्जुन ने अपना गाण्डीव धनुष उठा लिया और अन्तर्यामी भगवान् श्रीकृष्ण से ये वचन बोले।",
+      "english": "Then, seeing the people of Dhritarashtra's party standing arrayed and the discharge of weapons about to begin, Arjuna, the son of Pandu whose ensign was a monkey, took up his bow and said the following to Krishna, O Lord of the Earth.",
+      "context": "यह श्लोक युद्ध शुरू होने से पहले का दृश्य दर्शाता है। जब दोनों सेनाएं अपनी-अपनी जगह पर तैनार हो गईं और हथियारों का उपयोग शुरू होने वाला था। आज के जीवन में, जब हम कोई बड़ा काम शुरू करते हैं, तो इसी तरह की तैयारी और निश्चय होता है।",
+      "themes": [
+        "duty",
+        "preparation",
+        "conflict"
+      ],
+      "emotions": [
+        "resolve",
+        "anticipation"
+      ],
+      "life_situations": [
+        "kaam shuru hone wala hai",
+        "challenge ke saamne hai",
+        "mehnat ka samay hai",
+        "tyaar karne ka waqt",
+        "pareshani ka samna",
+        "kuchh karne ka faisla",
+        "mushkil ka saamna",
+        "aage badhna hai"
+      ],
+      "example_hi": "जब बिजनेस प्रेजेंटेशन के लिए तैयारी हो रही थी, तो टीम का हर सदस्य अपनी जिम्मेदारी समझ चुका था और तैयार था।",
+      "action_step_hi": "आज किसी बड़ी चुनौती का सामना करने से पहले, अपनी तैयारी और अपनी जिम्मेदारियां अपने आप को याद करें।",
+      "example_en": "When preparing for a major business presentation, every team member knew their role and was ready to face the challenge.",
+      "action_step_en": "Today, before facing a big challenge, take a moment to review your preparation and responsibilities.",
+      "related": [
+        "1.13",
+        "1.19",
+        "1.21"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.21",
+      "chapter": 1,
+      "verse": 21,
+      "speaker": "अर्जुन",
+      "sanskrit": "अर्जुन उवाच\nहृषीकेशं तदा वाक्यमिदमाह महीपते।\nसेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत\n॥२१॥",
+      "translit": "arjuna uvācha\nsenayor ubhayor madhye rathaṁ sthāpaya me ’chyuta",
+      "words": [
+        {
+          "w": "arjunaḥ uvācha",
+          "m": "Arjun said"
+        },
+        {
+          "w": "senayoḥ",
+          "m": "armies"
+        },
+        {
+          "w": "ubhayoḥ",
+          "m": "both"
+        },
+        {
+          "w": "madhye",
+          "m": "in the middle"
+        },
+        {
+          "w": "ratham",
+          "m": "chariot"
+        },
+        {
+          "w": "sthāpaya",
+          "m": "place"
+        },
+        {
+          "w": "me",
+          "m": "my"
+        },
+        {
+          "w": "achyuta",
+          "m": "Shree Krishna, the infallible One"
+        }
+      ],
+      "hindi": "।।1.21 -- 1.22।। अर्जुन बोले - हे अच्युत! दोनों सेनाओं के मध्य में मेरे रथ को आप तब तक खड़ा कीजिये, जब तक मैं युद्धक्षेत्र में खड़े हुए इन युद्ध की इच्छावालों को देख न लूँ कि इस युद्धरूप उद्योग में मुझे किन-किन के साथ युद्ध करना योग्य है।",
+      "english": "Arjuna said, \"O Krishna, place my chariot in the middle between the two armies, so that I may behold those who stand here, desirous to fight, and know with whom I must fight when the battle is about to commence.\"",
+      "context": "अर्जुन युद्ध शुरू होने से पहले अपने रथ को दोनों सेनाओं के बीच खड़ा करने के लिए कृष्ण से कहते हैं। वे चाहते हैं कि वे अपने दुश्मनों को स्पष्ट रूप से देखें। यह हमारे जीवन में भी समान है, जब हम किसी बड़े फैसले के सामने आते हैं और स्थिति को समझने की जरूरत होती है।",
+      "themes": [
+        "awareness",
+        "conflict",
+        "dilemma"
+      ],
+      "emotions": [
+        "confusion",
+        "curiosity"
+      ],
+      "life_situations": [
+        "kisi mushkil ka saamna",
+        "pareshani ka samna",
+        "galat faisla hone se dar",
+        "kya karna hai pata nahi",
+        "aankhon dekhna chahiye",
+        "samajh na aana",
+        "duniya dekhni hai",
+        "kya hoga pata chahiye"
+      ],
+      "example_hi": "जब एक नई जॉब पेशकश आई, तो मैंने अपने सीनियर से कहा, 'मुझे इसके बारे में पूरी जानकारी दीजिए, मैं सब कुछ समझकर ही फैसला करूंगा।'",
+      "action_step_hi": "आज किसी बड़े फैसले लेने से पहले, स्थिति को समझने के लिए अपने 'रथ' को दोनों पक्षों के बीच खड़ा करें।",
+      "example_en": "When a new job offer came, I told my senior, 'Give me all the details so I can make an informed decision after seeing the whole picture.'",
+      "action_step_en": "Today, before making a big decision, take a step back to see the whole picture from all angles.",
+      "related": [
+        "1.22",
+        "1.20",
+        "1.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.22",
+      "chapter": 1,
+      "verse": 22,
+      "speaker": "अर्जुन",
+      "sanskrit": "यावदेतान्निरीक्षेऽहं योद्धुकामानवस्थितान्।\nकैर्मया सह योद्धव्यमस्मिन्रणसमुद्यमे\n॥२२॥",
+      "translit": "yāvadetān nirīkṣhe ’haṁ yoddhu-kāmān avasthitān\nkairmayā saha yoddhavyam asmin raṇa-samudyame",
+      "words": [
+        {
+          "w": "yāvat",
+          "m": "as many as"
+        },
+        {
+          "w": "etān",
+          "m": "these"
+        },
+        {
+          "w": "nirīkṣhe",
+          "m": "look"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "yoddhu-kāmān",
+          "m": "for the battle"
+        },
+        {
+          "w": "avasthitān",
+          "m": "arrayed"
+        },
+        {
+          "w": "kaiḥ",
+          "m": "with whom"
+        },
+        {
+          "w": "mayā",
+          "m": "by me"
+        },
+        {
+          "w": "saha",
+          "m": "together"
+        },
+        {
+          "w": "yoddhavyam",
+          "m": "must fight"
+        },
+        {
+          "w": "asmin",
+          "m": "in this"
+        },
+        {
+          "w": "raṇa-samudyame",
+          "m": "great combat"
+        }
+      ],
+      "hindi": "।।1.21 -- 1.22।। अर्जुन बोले - हे अच्युत! दोनों सेनाओं के मध्य में मेरे रथ को आप तब तक खड़ा कीजिये, जब तक मैं युद्धक्षेत्र में खड़े हुए इन युद्ध की इच्छावालों को देख न लूँ कि इस युद्धरूप उद्योग में मुझे किन-किनके साथ युद्ध करना योग्य है।",
+      "english": "Arjuna said, \"O Krishna, place my chariot in the middle between the two armies, so that I may behold those who stand here, desirous to fight, and know with whom I must fight when the battle is about to commence.\"",
+      "context": "अर्जुन युद्ध शुरू होने से पहले अपने रथ को दोनों सेनाओं के बीच खड़ा करने के लिए कृष्ण से कहते हैं। वे चाहते हैं कि वे अपने दुश्मनों को स्पष्ट रूप से देखें। यह हमारे जीवन में भी समान है, जब हम किसी बड़े फैसले के सामने आते हैं और स्थिति को समझने की जरूरत होती है।",
+      "themes": [
+        "awareness",
+        "conflict",
+        "dilemma"
+      ],
+      "emotions": [
+        "confusion",
+        "curiosity"
+      ],
+      "life_situations": [
+        "kisi mushkil ka saamna",
+        "pareshani ka samna",
+        "galat faisla hone se dar",
+        "kya karna hai pata nahi",
+        "aankhon dekhna chahiye",
+        "samajh na aana",
+        "duniya dekhni hai",
+        "kya hoga pata chahiye"
+      ],
+      "example_hi": "जब एक नई जॉब पेशकश आई, तो मैंने अपने सीनियर से कहा, 'मुझे इसके बारे में पूरी जानकारी दीजिए, मैं सब कुछ समझकर ही फैसला करूंगा।'",
+      "action_step_hi": "आज किसी बड़े फैसले लेने से पहले, स्थिति को समझने के लिए अपने 'रथ' को दोनों पक्षों के बीच खड़ा करें।",
+      "example_en": "When a new job offer came, I told my senior, 'Give me all the details so I can make an informed decision after seeing the whole picture.'",
+      "action_step_en": "Today, before making a big decision, take a step back to see the whole picture from all angles.",
+      "related": [
+        "1.21",
+        "1.23",
+        "1.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.23",
+      "chapter": 1,
+      "verse": 23,
+      "speaker": "अर्जुन",
+      "sanskrit": "योत्स्यमानानवेक्षेऽहं य एतेऽत्र समागताः।\nधार्तराष्ट्रस्य दुर्बुद्धेर्युद्धे प्रियचिकीर्षवः\n॥२३॥",
+      "translit": "yotsyamānān avekṣhe ’haṁ ya ete ’tra samāgatāḥ\ndhārtarāṣhṭrasya durbuddher yuddhe priya-chikīrṣhavaḥ",
+      "words": [
+        {
+          "w": "yotsyamānān",
+          "m": "those who have come to fight"
+        },
+        {
+          "w": "avekṣhe aham",
+          "m": "I desire to see"
+        },
+        {
+          "w": "ye",
+          "m": "who"
+        },
+        {
+          "w": "ete",
+          "m": "those"
+        },
+        {
+          "w": "atra",
+          "m": "here"
+        },
+        {
+          "w": "samāgatāḥ",
+          "m": "assembled"
+        },
+        {
+          "w": "dhārtarāṣhṭrasya",
+          "m": "of Dhritarashtra’s son"
+        },
+        {
+          "w": "durbuddheḥ",
+          "m": "evil-minded"
+        },
+        {
+          "w": "yuddhe",
+          "m": "in the fight"
+        },
+        {
+          "w": "priya-chikīrṣhavaḥ",
+          "m": "wishing to please"
+        }
+      ],
+      "hindi": "दुष्टबुद्धि दुर्योधन का युद्ध में प्रिय करने की इच्छावाले जो ये राजालोग इस सेना में आये हुए हैं, युद्ध करने को उतावले हुए इन सबको मैं देख लूँ।",
+      "english": "For I desire to observe those who are assembled here to fight, wishing to please in battle the evil-minded Duryodhana—the son of Dhritarashtra.",
+      "context": "अर्जुन यह देखना चाहते हैं कि कौन-कौन उनके सामने युद्ध के लिए खड़ा है। वे दुर्योधन के अधीन लड़ने वाले अपने रिश्तेदारों और गुरुओं को देखना चाहते हैं। आज के जीवन में, जब हम किसी विवाद का सामना करते हैं, तो हमें भी यह समझने की जरूरत होती है कि हम किससे लड़ रहे हैं।",
+      "themes": [
+        "conflict",
+        "relationships",
+        "duty"
+      ],
+      "emotions": [
+        "sadness",
+        "confusion"
+      ],
+      "life_situations": [
+        "apne ke saath ladna hai",
+        "dushman ke saamne hona",
+        "pareshani ka samna",
+        "galat faisla hone se dar",
+        "kya karna hai pata nahi",
+        "aankhon dekhna chahiye",
+        "samajh na aana",
+        "duniya dekhni hai"
+      ],
+      "example_hi": "जब एक बड़ी पार्टी में मैंने देखा कि मेरे दोस्त और एक रिश्तेदार एक-दूसरे से नफरत कर रहे हैं, तो मुझे उन दोनों को एक साथ देखना बहुत दुखद लगा।",
+      "action_step_hi": "आज किसी भी तरह के विवाद के सामने आने से पहले, यह समझने की कोशिश करें कि आपके सामने कौन है और आपको उनसे क्या करना है।",
+      "example_en": "At a big family gathering, I saw my friend and a relative openly hostile towards each other, and it was painful to see them both.",
+      "action_step_en": "Today, before getting into any kind of conflict, try to understand who you are facing and what you need to do.",
+      "related": [
+        "1.27",
+        "1.22",
+        "1.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.24",
+      "chapter": 1,
+      "verse": 24,
+      "speaker": "संजय",
+      "sanskrit": "संजय उवाच\nएवमुक्तो हृषीकेशो गुडाकेशेन भारत।\nसेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम्\n॥२४॥",
+      "translit": "sañjaya uvācha\nevam ukto hṛiṣhīkeśho guḍākeśhena bhārata\nsenayor ubhayor madhye sthāpayitvā rathottamam",
+      "words": [
+        {
+          "w": "sañjayaḥ uvācha",
+          "m": "Sanjay said"
+        },
+        {
+          "w": "evam",
+          "m": "thus"
+        },
+        {
+          "w": "uktaḥ",
+          "m": "addressed"
+        },
+        {
+          "w": "hṛiṣhīkeśhaḥ",
+          "m": "Shree Krishna, the Lord of the senses"
+        },
+        {
+          "w": "guḍākeśhena",
+          "m": "by Arjun, the conqueror of sleep"
+        },
+        {
+          "w": "bhārata",
+          "m": "descendant of Bharat"
+        },
+        {
+          "w": "senayoḥ",
+          "m": "armies"
+        },
+        {
+          "w": "ubhayoḥ",
+          "m": "the two"
+        },
+        {
+          "w": "madhye",
+          "m": "between"
+        },
+        {
+          "w": "sthāpayitvā",
+          "m": "having drawn"
+        },
+        {
+          "w": "ratha-uttamam",
+          "m": "magnificent chariot"
+        }
+      ],
+      "hindi": "।।1.24 -- 1.25।। संजय बोले - हे भरतवंशी राजन्! निद्राविजयी अर्जुन के द्वारा इस तरह कहने पर अन्तर्यामी भगवान् श्रीकृष्ण ने दोनों सेनाओं के मध्यभाग में पितामह भीष्म और आचार्य द्रोण के सामने तथा सम्पूर्ण राजाओं के सामने श्रेष्ठ रथ को खड़ा करके इस तरह कहा कि 'हे पार्थ! इन इकट्ठे हुए कुरुवंशियोंको देख'।",
+      "english": "Sanjaya said, Thus addressed by Arjuna, Krishna stationed the best of chariots, O Dhritarashtra, in the midst of the two armies.",
+      "context": "यह श्लोक दर्शाता है कि कैसे कृष्ण ने अर्जुन की इच्छा को समझकर उनके रथ को दोनों सेनाओं के बीच खड़ा कर दिया। यह एक गुरु और शिष्य के बीच का एक अच्छा उदाहरण है, जहां गुरु शिष्य की समझ को बढ़ाने में मदद करता है। आज के जीवन में, जब हम भ्रमित होते हैं, तो किसी अनुभवी व्यक्ति की सलाह हमें सही दिशा दे सकती है।",
+      "themes": [
+        "guidance",
+        "awareness",
+        "perspective"
+      ],
+      "emotions": [
+        "calmness",
+        "clarity"
+      ],
+      "life_situations": [
+        "confusion mein hona",
+        "pareshani ka samna",
+        "galat faisla hone se dar",
+        "kya karna hai pata nahi",
+        "aankhon dekhna chahiye",
+        "samajh na aana",
+        "duniya dekhni hai",
+        "guide chahiye"
+      ],
+      "example_hi": "जब मेरा करियर चुनने में पक्का नहीं था, तो मेरे गुरु ने मुझे कहा, 'दोनों ओर से सोचो और फिर फैसला करो।'",
+      "action_step_hi": "आज किसी भी भ्रम की स्थिति में, अपने गुरु या मार्गदर्शक से सलाह लें और उनकी मदद से अपनी स्थिति को समझें।",
+      "example_en": "When I was confused about my career path, my mentor told me, 'Consider both sides of the coin, then decide.'",
+      "action_step_en": "Today, when in any confusing situation, seek guidance from a mentor to help you see things clearly.",
+      "related": [
+        "1.23",
+        "1.25",
+        "1.21"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.25",
+      "chapter": 1,
+      "verse": 25,
+      "speaker": "संजय",
+      "sanskrit": "भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम्।\nउवाच पार्थ पश्यैतान्समवेतान्कुरूनिति\n॥२५॥",
+      "translit": "bhīṣhma-droṇa-pramukhataḥ sarveṣhāṁ cha mahī-kṣhitām\nuvācha pārtha paśhyaitān samavetān kurūn iti",
+      "words": [
+        {
+          "w": "bhīṣhma",
+          "m": "Grandsire Bheeshma"
+        },
+        {
+          "w": "droṇa",
+          "m": "Dronacharya"
+        },
+        {
+          "w": "pramukhataḥ",
+          "m": "in the presence"
+        },
+        {
+          "w": "sarveṣhām",
+          "m": "all"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "mahī-kṣhitām",
+          "m": "other kings"
+        },
+        {
+          "w": "uvācha",
+          "m": "said"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "paśhya",
+          "m": "behold"
+        },
+        {
+          "w": "etān",
+          "m": "these"
+        },
+        {
+          "w": "samavetān",
+          "m": "gathered"
+        },
+        {
+          "w": "kurūn",
+          "m": "descendants of Kuru"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        }
+      ],
+      "hindi": "।।1.24 -- 1.25।। संजय बोले - हे भरतवंशी राजन्! निद्राविजयी अर्जुन के द्वारा इस तरह कहने पर अन्तर्यामी भगवान् श्रीकृष्ण ने दोनों सेनाओं के मध्यभाग में पितामह भीष्म और आचार्य द्रोण के सामने तथा सम्पूर्ण राजाओं के सामने श्रेष्ठ रथको खड़ा करके इस तरह कहा कि 'हे पार्थ! इन इकट्ठे हुए कुरुवंशियोंको देख'।",
+      "english": "In front of Bhishma and Drona, and all the rulers of the earth, he said: \"O Arjuna, son of Pritha, behold these Kurus gathered together.\"",
+      "context": "यह श्लोक महाभारत के युद्ध के मैदान में बोला गया है। अर्जुन को अपने परिवार के सामने खड़ा होकर युद्ध करना पड़ रहा है। आज भी कई लोगों को अपने पारिवारिक मूल्यों और अपनी जिम्मेदारियों के बीच चुनाव करना पड़ता है।",
+      "themes": [
+        "duty",
+        "family",
+        "conflict"
+      ],
+      "emotions": [
+        "confusion",
+        "anxiety"
+      ],
+      "life_situations": [
+        "family vs duty ka darr hai",
+        "dosti aur rishte mein fas gaye hain",
+        "paap lag raha hai",
+        "sachchai aur nischay mein dobaara",
+        "kya sahi hai kya galat hai"
+      ],
+      "example_hi": "जब आपको अपने परिवार के खिलाफ काम करना पड़ता है। जैसे बिजनेस में पारिवारिक व्यवसाय को बदलने का�फ़ैसला लेना।",
+      "action_step_hi": "आज एक घंटे के लिए इस स्थिति से दूर होकर सोचें कि आपका कर्तव्य क्या है।",
+      "example_en": "When you have to go against your family for your duty. Like deciding to change the family business model.",
+      "action_step_en": "Today, take one hour away from this situation to reflect on what your true duty is.",
+      "related": [
+        "1.1",
+        "1.23",
+        "1.26"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.26",
+      "chapter": 1,
+      "verse": 26,
+      "speaker": "संजय",
+      "sanskrit": "तत्रापश्यत्स्थितान्पार्थः पितृ़नथ पितामहान्।\nआचार्यान्मातुलान्भ्रातृ़न्पुत्रान्पौत्रान्सखींस्तथा\n॥२६॥",
+      "translit": "tatrāpaśhyat sthitān pārthaḥ pitṝīn atha pitāmahān\nāchāryān mātulān bhrātṝīn putrān pautrān sakhīṁs tathā\nśhvaśhurān suhṛidaśh chaiva senayor ubhayor api",
+      "words": [
+        {
+          "w": "tatra",
+          "m": "there"
+        },
+        {
+          "w": "apaśhyat",
+          "m": "saw"
+        },
+        {
+          "w": "sthitān",
+          "m": "stationed"
+        },
+        {
+          "w": "pārthaḥ",
+          "m": "Arjun"
+        },
+        {
+          "w": "pitṝīn",
+          "m": "fathers"
+        },
+        {
+          "w": "atha",
+          "m": "thereafter"
+        },
+        {
+          "w": "pitāmahān",
+          "m": "grandfathers"
+        },
+        {
+          "w": "āchāryān",
+          "m": "teachers"
+        },
+        {
+          "w": "mātulān",
+          "m": "maternal uncles"
+        },
+        {
+          "w": "bhrātṝīn",
+          "m": "brothers"
+        },
+        {
+          "w": "putrān",
+          "m": "sons"
+        },
+        {
+          "w": "pautrān",
+          "m": "grandsons"
+        },
+        {
+          "w": "sakhīn",
+          "m": "friends"
+        },
+        {
+          "w": "tathā",
+          "m": "also"
+        },
+        {
+          "w": "śhvaśhurān",
+          "m": "fathers-in-law"
+        },
+        {
+          "w": "suhṛidaḥ",
+          "m": "well-wishers"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "indeed"
+        },
+        {
+          "w": "senayoḥ",
+          "m": "armies"
+        },
+        {
+          "w": "ubhayoḥ",
+          "m": "in both armies"
+        },
+        {
+          "w": "api",
+          "m": "also"
+        }
+      ],
+      "hindi": "उसके बाद पृथानन्दन अर्जुनने उन दोनों ही सेनाओंमें स्थित पिताओंको, पितामहोंको, आचार्योंको, मामाओंको, भाइयोंको, पुत्रोंको, पौत्रोंको तथा मित्रोंको, ससुरोंको और सुहृदोंको भी देखा।",
+      "english": "Then, Arjuna (son of Pritha) saw there (in the armies) stationed fathers, grandfathers, teachers, maternal uncles, brothers, sons, grandsons, and friends.",
+      "context": "अर्जुन युद्ध के मैदान में अपने पिता, पितामह, गुरु, भाइयों और दोस्तों को देखता है। यह उसके लिए एक बहुत बड़ा झटका है। आज भी लोगों को अपने प्यारे लोगों को खोने का डर सता रहता है।",
+      "themes": [
+        "family",
+        "relationships",
+        "responsibility"
+      ],
+      "emotions": [
+        "overwhelm",
+        "grief"
+      ],
+      "life_situations": [
+        "family mein bahut log hai",
+        "har kisi se rishta hai",
+        "sabse zyada pareshan kiska faisla",
+        "sabko khush kaise rakhein",
+        "log kitne ache ya bure hote hain"
+      ],
+      "example_hi": "जब आपके पास एक बड़ा परिवार हो और उन सभी की अपेक्षाएं आप पर हों। जैसे शादी में सभी से मिलना और सभी को संतुष्ट करना।",
+      "action_step_hi": "आज एक परिवार के सदस्य को याद करें जिससे आपका विशेष लगाव है।",
+      "example_en": "When you have a large family with everyone's expectations on you. Like a wedding where you need to meet everyone and please everyone.",
+      "action_step_en": "Today, remember one family member you share a special bond with.",
+      "related": [
+        "1.25",
+        "1.27",
+        "1.37"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.27",
+      "chapter": 1,
+      "verse": 27,
+      "speaker": "संजय",
+      "sanskrit": "श्वशुरान्सुहृदश्चैव सेनयोरुभयोरपि।\nतान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान्\n॥२७॥",
+      "translit": "tān samīkṣhya sa kaunteyaḥ sarvān bandhūn avasthitān\nkṛipayā parayāviṣhṭo viṣhīdann idam abravīt",
+      "words": [
+        {
+          "w": "tān",
+          "m": "these"
+        },
+        {
+          "w": "samīkṣhya",
+          "m": "on seeing"
+        },
+        {
+          "w": "saḥ",
+          "m": "they"
+        },
+        {
+          "w": "kaunteyaḥ",
+          "m": "Arjun, the son of Kunti"
+        },
+        {
+          "w": "sarvān",
+          "m": "all"
+        },
+        {
+          "w": "bandhūn",
+          "m": "relatives"
+        },
+        {
+          "w": "avasthitān",
+          "m": "present"
+        },
+        {
+          "w": "kṛipayā",
+          "m": "by compassion"
+        },
+        {
+          "w": "parayā",
+          "m": "great"
+        },
+        {
+          "w": "āviṣhṭaḥ",
+          "m": "overwhelmed"
+        },
+        {
+          "w": "viṣhīdan",
+          "m": "deep sorrow"
+        },
+        {
+          "w": "idam",
+          "m": "this"
+        },
+        {
+          "w": "abravīt",
+          "m": "spoke"
+        }
+      ],
+      "hindi": "अपनी-अपनी जगह पर स्थित उन सम्पूर्ण बान्धवों को देखकर वे कुन्तीनन्दन अर्जुन अत्यन्त कायरता से युक्त होकर विषाद करते हुए ये वचन बोले।",
+      "english": "He saw fathers-in-law and friends in both the armies. The son of Kunti, Arjuna, seeing all those kinsmen thus standing arrayed, spoke sorrowfully, deeply filled with pity.",
+      "context": "अर्जुन अपने सभी रिश्तेदारों को देखकर दुखी हो जाता है। वह समझ नहीं पा रहा है कि वह अपने प्यारे लोगों के खिलाफ कैसे युद्ध करे। यह एक ऐसी स्थिति है जो आज भी कई लोगों को सामने आती है।",
+      "themes": [
+        "conflict",
+        "relationships",
+        "duty"
+      ],
+      "emotions": [
+        "sorrow",
+        "pity",
+        "confusion"
+      ],
+      "life_situations": [
+        "dosti aur rishte mein ladai",
+        "kisi ko nuksaan karna nahi chahte",
+        "apne hi logo se ladna",
+        "paap ka darr",
+        "sachchai aur mohabbat mein dobaara"
+      ],
+      "example_hi": "जब आपको अपने दोस्त या परिवार के खिलाफ काम करना पड़े। जैसे किसी कंपनी में अपने दोस्त की नौकरी खतरे में डालनी पड़े।",
+      "action_step_hi": "आज एक मिनट के लिए दूरी बनाकर देखें कि आपका हृदय क्या कह रहा है।",
+      "example_en": "When you have to act against your friend or family. Like having to jeopardize your friend's job at your company.",
+      "action_step_en": "Today, take a moment of distance to listen to what your heart is saying.",
+      "related": [
+        "1.23",
+        "1.1",
+        "1.25"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.28",
+      "chapter": 1,
+      "verse": 28,
+      "speaker": "अर्जुन",
+      "sanskrit": "अर्जुन उवाच\nकृपया परयाऽऽविष्टो विषीदन्निदमब्रवीत्।\nदृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम्\n॥२८॥",
+      "translit": "arjuna uvācha\ndṛiṣhṭvemaṁ sva-janaṁ kṛiṣhṇa yuyutsuṁ samupasthitam",
+      "words": [
+        {
+          "w": "arjunaḥ uvācha",
+          "m": "Arjun said"
+        },
+        {
+          "w": "dṛiṣhṭvā",
+          "m": "on seeing"
+        },
+        {
+          "w": "imam",
+          "m": "these"
+        },
+        {
+          "w": "sva-janam",
+          "m": "kinsmen"
+        },
+        {
+          "w": "kṛiṣhṇa",
+          "m": "Krishna"
+        },
+        {
+          "w": "yuyutsum",
+          "m": "eager to fight"
+        },
+        {
+          "w": "samupasthitam",
+          "m": "present"
+        }
+      ],
+      "hindi": "।।1.28 -- 1.30।। अर्जुन बोले - हे कृष्ण! युद्ध की इच्छावाले इस कुटुम्ब-समुदाय को अपने सामने उपस्थित देखकर मेरे अङ्ग शिथिल हो रहे हैं और मुख सूख रहा है तथा मेरे शरीर में कँपकँपी आ रही है एवं रोंगटे खड़े हो रहे हैं। हाथ से गाण्डीव धनुष गिर रहा है और त्वचा भी जल रही है। मेरा मन भ्रमित-सा हो रहा है और मैं खड़े रहने में भी असमर्थ हो रहा हूँ।",
+      "english": "Arjuna said, \"O Krishna, seeing my kinsmen arrayed here, eager to fight,",
+      "context": "अर्जुन को अपने परिवार के सामने खड़े होकर युद्ध करने का दिल नहीं कर रहा है। उसका शरीर भी इस तनाव से प्रभावित हो रहा है। यह उसकी आंतरिक लड़ाई का प्रारंभ है।",
+      "themes": [
+        "fear",
+        "doubt",
+        "overwhelm"
+      ],
+      "emotions": [
+        "fear",
+        "anxiety",
+        "confusion"
+      ],
+      "life_situations": [
+        "kisi bade kaam se dar lagta hai",
+        "pareshan ho gaye ho",
+        "sambhal nahi pa rahe ho",
+        "hosh kho rahe ho",
+        "kuch karne ki himmat nahi"
+      ],
+      "example_hi": "जब आप एक बड़ी प्रस्तुती के दिन या एक महत्वपूर्ण इंटरव्यू से पहले बेचैन हो जाते हैं। जैसे हाथ कांपने लगें और मुँह सूख जाए।",
+      "action_step_hi": "आज किसी भी तनावपूर्ण स्थिति में 5 मिनट ध्यान लगाएं।",
+      "example_en": "When you're nervous before a big presentation or an important interview. Like your hands shaking and your mouth going dry.",
+      "action_step_en": "Today, take 5 minutes of meditation during any stressful situation.",
+      "related": [
+        "1.29",
+        "1.30",
+        "1.27"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.29",
+      "chapter": 1,
+      "verse": 29,
+      "speaker": "अर्जुन",
+      "sanskrit": "सीदन्ति मम गात्राणि मुखं च परिशुष्यति।\nवेपथुश्च शरीरे मे रोमहर्षश्च जायते\n॥२९॥",
+      "translit": "sīdanti mama gātrāṇi mukhaṁ cha pariśhuṣhyati\nvepathuśh cha śharīre me roma-harṣhaśh cha jāyate",
+      "words": [
+        {
+          "w": "sīdanti",
+          "m": "quivering"
+        },
+        {
+          "w": "mama",
+          "m": "my"
+        },
+        {
+          "w": "gātrāṇi",
+          "m": "limbs"
+        },
+        {
+          "w": "mukham",
+          "m": "mouth"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "pariśhuṣhyati",
+          "m": "is drying up\nvepathuḥ—shuddering"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "śharīre",
+          "m": "on the body"
+        },
+        {
+          "w": "me",
+          "m": "my"
+        },
+        {
+          "w": "roma-harṣhaḥ",
+          "m": "standing of bodily hair on end"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "jāyate",
+          "m": "is happening"
+        }
+      ],
+      "hindi": "।।1.28 -- 1.30।। अर्जुन बोले - हे कृष्ण! युद्ध की इच्छावाले इस कुटुम्ब-समुदाय को अपने सामने उपस्थित देखकर मेरे अङ्ग शिथिल हो रहे हैं और मुख सूख रहा है तथा मेरे शरीर में कँपकँपी आ रही है एवं रोंगटे खड़े हो रहे हैं। हाथ से गाण्डीव धनुष गिर रहा है और त्वचा भी जल रही है। मेरा मन भ्रमित-सा हो रहा है और मैं खड़े रहने में भी असमर्थ हो रहा हूँ।",
+      "english": "My limbs fail, my mouth is parched, my body quivers, and my hair stands on end.",
+      "context": "अर्जुन का शरीर उसकी भावनाओं का दर्पण बन गया है। उसकी शारीरिक प्रतिक्रियाएं उसकी आंतरिक लड़ाई को दर्शाती हैं। यह एक ऐसा अनुभव है जो हर कोई किसी न किसी रूप में अनुभव करता है।",
+      "themes": [
+        "fear",
+        "physical reaction",
+        "anxiety"
+      ],
+      "emotions": [
+        "fear",
+        "panic",
+        "overwhelm"
+      ],
+      "life_situations": [
+        "tan se dar lag raha hai",
+        "kisi bade kaam ke saath josh mein aa gaye ho",
+        "pareshan ho gaye ho",
+        "hosh kho rahe ho",
+        "kisi cheez ko pakad nahi pa rahe ho"
+      ],
+      "example_hi": "जब आप एक बड़ी बात करते समय इतने घबरा जाते हैं कि आपके हाथ कांपने लगते हैं और आपका मुँह सूख जाता है। जैसे स्टेज पर पहली बार बोलना।",
+      "action_step_hi": "आज किसी भी घबराहट का अनुभव करते समय साँस लेने की प्रक्रिया पर ध्यान दें।",
+      "example_en": "When you're so nervous about giving a big speech that your hands shake and your mouth goes dry. Like speaking on stage for the first time.",
+      "action_step_en": "Today, when experiencing any anxiety, focus on your breathing process.",
+      "related": [
+        "1.28",
+        "1.30",
+        "11.31"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.30",
+      "chapter": 1,
+      "verse": 30,
+      "speaker": "अर्जुन",
+      "sanskrit": "गाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्यते।\nन च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः\n॥३०॥",
+      "translit": "gāṇḍīvaṁ sraṁsate hastāt tvak chaiva paridahyate\nna cha śhaknomy avasthātuṁ bhramatīva cha me manaḥ",
+      "words": [
+        {
+          "w": "gāṇḍīvam",
+          "m": "Arjun’s bow"
+        },
+        {
+          "w": "sraṁsate",
+          "m": "is slipping"
+        },
+        {
+          "w": "hastāt",
+          "m": "from (my) hand"
+        },
+        {
+          "w": "tvak",
+          "m": "skin"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "indeed"
+        },
+        {
+          "w": "paridahyate",
+          "m": "is burning all over"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "śhaknomi",
+          "m": "am able"
+        },
+        {
+          "w": "avasthātum",
+          "m": "remain steady"
+        },
+        {
+          "w": "bhramati iva",
+          "m": "whirling like"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "me",
+          "m": "my"
+        },
+        {
+          "w": "manaḥ",
+          "m": "mind"
+        }
+      ],
+      "hindi": "।।1.28 -- 1.30।। अर्जुन बोले - हे कृष्ण! युद्ध की इच्छावाले इस कुटुम्ब-समुदाय को अपने सामने उपस्थित देखकर मेरे अङ्ग शिथिल हो रहे हैं और मुख सूख रहा है तथा मेरे शरीर में कँपकँपी आ रही है एवं रोंगटे खड़े हो रहे हैं। हाथ से गाण्डीव धनुष गिर रहा है और त्वचा भी जल रही है। मेरा मन भ्रमित-सा हो रहा है और मैं खड़े रहने में भी असमर्थ हो रहा हूँ।",
+      "english": "The Gandiva slips from my hand, and my skin burns all over; I am unable to stand, and my mind is reeling, as it were.",
+      "context": "अर्जुन पूरी तरह से अपनी इच्छाओं और जिम्मेदारियों के बीच फंस गया है। उसका धनुष गिर जाना उसकी असहायता का प्रतीक है। यह एक ऐसा अनुभव है जो हर कोई किसी न किसी रूप में अनुभव करता है।",
+      "themes": [
+        "doubt",
+        "fear",
+        "indecision"
+      ],
+      "emotions": [
+        "panic",
+        "confusion",
+        "helplessness"
+      ],
+      "life_situations": [
+        "koyi bhi faisla nahi ho pa raha hai",
+        "hosh kho rahe ho",
+        "apne aap se nahi mil rahe ho",
+        "kuch karne ki himmat nahi",
+        "pareshan ho gaye ho"
+      ],
+      "example_hi": "जब आप इतने घबरा जाते हैं कि आप खड़े नहीं रह पाते और आपका मन भ्रमित हो जाता है। जैसे किसी बड़े फैसले में फंसना।",
+      "action_step_hi": "आज एक छोटा कदम उठाएं, चाहे वह सिर्फ एक साँस लेना हो।",
+      "example_en": "When you're so overwhelmed you can't stand and your mind is reeling. Like being stuck in a major decision.",
+      "action_step_en": "Today, take one small step, even if it's just taking one breath.",
+      "related": [
+        "1.29",
+        "1.28",
+        "1.31"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.31",
+      "chapter": 1,
+      "verse": 31,
+      "speaker": "अर्जुन",
+      "sanskrit": "निमित्तानि च पश्यामि विपरीतानि केशव।\nन च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे\n॥३१॥",
+      "translit": "nimittāni cha paśhyāmi viparītāni keśhava\nna cha śhreyo ’nupaśhyāmi hatvā sva-janam āhave",
+      "words": [
+        {
+          "w": "nimittāni",
+          "m": "omens"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "paśhyāmi",
+          "m": "I see"
+        },
+        {
+          "w": "viparītāni",
+          "m": "misfortune"
+        },
+        {
+          "w": "keśhava",
+          "m": "Shree Krishna, killer of the Keshi demon"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "śhreyaḥ",
+          "m": "good"
+        },
+        {
+          "w": "anupaśhyāmi",
+          "m": "I foresee"
+        },
+        {
+          "w": "hatvā",
+          "m": "from killing"
+        },
+        {
+          "w": "sva-janam",
+          "m": "kinsmen"
+        },
+        {
+          "w": "āhave",
+          "m": "in battle"
+        }
+      ],
+      "hindi": "हे केशव! मैं लक्षणों - (शकुनों) को भी विपरीत देख रहा हूँ और युद्ध में स्वजनोंको मारकर श्रेय (लाभ) भी नहीं देख रहा हूँ।",
+      "english": "And I see ill omens, O Kesava. I do not see any good in slaying my kinsmen in battle.",
+      "context": "यह श्लोक कुरुक्षेत्र युद्ध के मैदान में अर्जुन द्वारा कहा गया है। आज के जीवन में, यह व्यक्तिगत या पेशेवर दायित्वों और व्यक्तिगत संबंधों के बीच टकराहट का प्रतिनिधित्व करता है।",
+      "themes": [
+        "duty",
+        "conflict"
+      ],
+      "emotions": [
+        "anxiety",
+        "grief"
+      ],
+      "life_situations": [
+        "युद्ध जैसी स्थिति में हूँ",
+        "अपने लोगों के खिलाफ खड़ा हूँ",
+        "क्या करें या न करें नहीं समझ पा रहा हूँ",
+        "शकुन बुरे दिख रहे हैं"
+      ],
+      "example_hi": "ऑफिस में बढ़ती पदोन्नति के लिए काम करते समय आपको अपने टीम के लोगों को निकालना पड़े।",
+      "action_step_hi": "आज एक व्यक्ति को धन्यवाद दें जिसने आपके करियर में मदद की है।",
+      "example_en": "Being asked to lay off colleagues for a promotion at work.",
+      "action_step_en": "Today, thank one person who helped you in your career.",
+      "related": [
+        "1.1",
+        "1.25",
+        "1.20"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.32",
+      "chapter": 1,
+      "verse": 32,
+      "speaker": "अर्जुन",
+      "sanskrit": "न काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च।\nकिं नो राज्येन गोविन्द किं भोगैर्जीवितेन वा\n॥३२॥",
+      "translit": "na kāṅkṣhe vijayaṁ kṛiṣhṇa na cha rājyaṁ sukhāni cha\nkiṁ no rājyena govinda kiṁ bhogair jīvitena vā",
+      "words": [
+        {
+          "w": "na",
+          "m": "nor"
+        },
+        {
+          "w": "kāṅkṣhe",
+          "m": "do I desire"
+        },
+        {
+          "w": "vijayam",
+          "m": "victory"
+        },
+        {
+          "w": "kṛiṣhṇa",
+          "m": "Krishna"
+        },
+        {
+          "w": "na",
+          "m": "nor"
+        },
+        {
+          "w": "cha",
+          "m": "as well"
+        },
+        {
+          "w": "rājyam",
+          "m": "kingdom"
+        },
+        {
+          "w": "sukhāni",
+          "m": "happiness"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "kim",
+          "m": "what"
+        },
+        {
+          "w": "naḥ",
+          "m": "to us"
+        },
+        {
+          "w": "rājyena",
+          "m": "by kingdom"
+        },
+        {
+          "w": "govinda",
+          "m": "Krishna, he who gives pleasure to the senses, he who is fond of cows"
+        },
+        {
+          "w": "kim",
+          "m": "what?"
+        },
+        {
+          "w": "bhogaiḥ",
+          "m": "pleasures"
+        },
+        {
+          "w": "jīvitena",
+          "m": "life"
+        },
+        {
+          "w": "vā",
+          "m": "or"
+        }
+      ],
+      "hindi": "हे कृष्ण! मैं न तो विजय चाहता हूँ, न राज्य चाहता हूँ और न सुखों को ही चाहता हूँ। हे गोविन्द! हमलोगों को राज्य से क्या लाभ? भोगों से क्या लाभ? अथवा जीने से भी क्या लाभ?",
+      "english": "I desire not victory, O Krishna, nor kingdom, nor pleasures. What use is dominion to us, O Krishna, or pleasures or even life?",
+      "context": "यह श्लोक अर्जुन द्वारा कहा गया है जो युद्ध के लाभों से वंचित है। आज के जीवन में, यह सफलता, सम्मान और भौतिक सुखों की खोज में उलझे हुए लोगों को दर्शाता है।",
+      "themes": [
+        "desire",
+        "attachment"
+      ],
+      "emotions": [
+        "apathy",
+        "despair"
+      ],
+      "life_situations": [
+        "पद के लिए चल रही हैं",
+        "सफलता की चाह रही है",
+        "धन की तलाश में हैं",
+        "रिश्तों का फायदा उठाना चाहते हैं"
+      ],
+      "example_hi": "काम के लिए रिश्तेदारों का फायदा उठाने के लिए तैयारी कर रहे हैं।",
+      "action_step_hi": "आज एक चीज़ का त्याग करें जो आपको सिर्फ धन या पद देती है।",
+      "example_en": "Preparing to use family connections for career advancement.",
+      "action_step_en": "Today, let go of something that only brings you status or money.",
+      "related": [
+        "1.33",
+        "2.43",
+        "2.62"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.33",
+      "chapter": 1,
+      "verse": 33,
+      "speaker": "अर्जुन",
+      "sanskrit": "येषामर्थे काङ्क्षितं नो राज्यं भोगाः सुखानि च।\nत इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च\n॥३३॥",
+      "translit": "yeṣhām arthe kāṅkṣhitaṁ no rājyaṁ bhogāḥ sukhāni cha\nta ime ’vasthitā yuddhe prāṇāṁs tyaktvā dhanāni cha",
+      "words": [
+        {
+          "w": "yeṣhām",
+          "m": "for whose"
+        },
+        {
+          "w": "arthe",
+          "m": "sake"
+        },
+        {
+          "w": "kāṅkṣhitam",
+          "m": "coveted for"
+        },
+        {
+          "w": "naḥ",
+          "m": "by us"
+        },
+        {
+          "w": "rājyam",
+          "m": "kingdom"
+        },
+        {
+          "w": "bhogāḥ",
+          "m": "pleasures"
+        },
+        {
+          "w": "sukhāni",
+          "m": "happiness"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "te",
+          "m": "they"
+        },
+        {
+          "w": "ime",
+          "m": "these"
+        },
+        {
+          "w": "avasthitāḥ",
+          "m": "situated"
+        },
+        {
+          "w": "yuddhe",
+          "m": "for battle"
+        },
+        {
+          "w": "prāṇān",
+          "m": "lives"
+        },
+        {
+          "w": "tyaktvā",
+          "m": "giving up"
+        },
+        {
+          "w": "dhanāni",
+          "m": "wealth"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        }
+      ],
+      "hindi": "जिनके लिये हमारी राज्य, भोग और सुखकी इच्छा है, वे ही ये सब अपने प्राणों की और धन की आशा का त्याग करके युद्ध में खड़े हैं।",
+      "english": "Those for whose sake we desire kingdom, enjoyments, and pleasures stand here in battle, having renounced life and wealth.",
+      "context": "यह श्लोक युद्ध के मैदान पर अर्जुन द्वारा कहा गया है। आज के जीवन में, यह लोगों को दर्शाता है जो परिवार की सुरक्षा के लिए अपनी स्वास्थ्य और शांति को scarifice करते हैं।",
+      "themes": [
+        "attachment",
+        "sacrifice"
+      ],
+      "emotions": [
+        "confusion",
+        "grief"
+      ],
+      "life_situations": [
+        "अपने परिवार के लिए कुछ भी करने के लिए तैयार हैं",
+        "पद के लिए प्रतिस्पर्धा कर रहे हैं",
+        "जीवन के लिए लड़ रहे हैं",
+        "परिवार का समर्थन करने के लिए कुछ भी करने के लिए तैयार हैं"
+      ],
+      "example_hi": "बच्चों के भविष्य के लिए काम करते समय अपने स्वास्थ्य को नज़रअंदाज़ कर रहे हैं।",
+      "action_step_hi": "आज अपने परिवार के साथ एक घंटे बिना फोन के बिताएं।",
+      "example_en": "Neglecting health while working hard for children's future.",
+      "action_step_en": "Today, spend one hour with family without phones.",
+      "related": [
+        "1.32",
+        "1.34",
+        "3.38"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.34",
+      "chapter": 1,
+      "verse": 34,
+      "speaker": "अर्जुन",
+      "sanskrit": "आचार्याः पितरः पुत्रास्तथैव च पितामहाः।\nमातुलाः श्चशुराः पौत्राः श्यालाः सम्बन्धिनस्तथा\n॥३४॥",
+      "translit": "āchāryāḥ pitaraḥ putrās tathaiva cha pitāmahāḥ\nmātulāḥ śhvaśhurāḥ pautrāḥ śhyālāḥ sambandhinas tathā",
+      "words": [
+        {
+          "w": "āchāryāḥ",
+          "m": "teachers"
+        },
+        {
+          "w": "pitaraḥ",
+          "m": "fathers"
+        },
+        {
+          "w": "putrāḥ",
+          "m": "sons"
+        },
+        {
+          "w": "tathā",
+          "m": "as well"
+        },
+        {
+          "w": "eva",
+          "m": "indeed"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "pitāmahāḥ",
+          "m": "grandfathers"
+        },
+        {
+          "w": "mātulāḥ",
+          "m": "maternal uncles"
+        },
+        {
+          "w": "śhvaśhurāḥ",
+          "m": "fathers-in-law"
+        },
+        {
+          "w": "pautrāḥ",
+          "m": "grandsons"
+        },
+        {
+          "w": "śhyālāḥ",
+          "m": "brothers-in-law"
+        },
+        {
+          "w": "sambandhinaḥ",
+          "m": "kinsmen"
+        },
+        {
+          "w": "tathā",
+          "m": "as well"
+        }
+      ],
+      "hindi": "।।1.34 -- 1.35।। आचार्य, पिता, पुत्र और उसी प्रकार पितामह, मामा, ससुर, पौत्र, साले तथा अन्य जितने भी सम्बन्धी हैं, मुझ पर प्रहार करने पर भी मैं इनको मारना नहीं चाहता, और हे मधुसूदन! मुझे त्रिलोकी का राज्य मिलता हो, तो भी मैं इनको मारना नहीं चाहता, फिर पृथ्वी के लिये तो (मैं इनको मारूँ ही) क्या?",
+      "english": "Teachers, fathers, sons, and grandfathers, maternal uncles, fathers-in-law, grandsons, brothers-in-law, and other relatives—",
+      "context": "यह श्लोक युद्ध के मैदान पर अर्जुन द्वारा कहा गया है। आज के जीवन में, यह व्यक्तिगत और पेशेवर दायित्वों के बीच टकराहट का प्रतिनिधित्व करता है।",
+      "themes": [
+        "family",
+        "duty"
+      ],
+      "emotions": [
+        "guilt",
+        "conflict"
+      ],
+      "life_situations": [
+        "पारिवारिक दायित्वों के बीच फंसे हुए हैं",
+        "काम और परिवार के बीच चुनाव कर रहे हैं",
+        "परिवार के लिए कुछ भी करने के लिए तैयार हैं",
+        "बड़ों का सम्मान करने के लिए प्रयास कर रहे हैं"
+      ],
+      "example_hi": "कंपनी में पद के लिए प्रतिस्पर्धा करते समय अपने बॉस को निकालने का विकल्प है।",
+      "action_step_hi": "आज अपने एक बड़े से बिना किसी उद्देश्य के बात करें।",
+      "example_en": "Deciding whether to sabotage a boss's career for a promotion.",
+      "action_step_en": "Today, call an elder without any agenda, just to connect.",
+      "related": [
+        "1.25",
+        "1.35",
+        "1.37"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.35",
+      "chapter": 1,
+      "verse": 35,
+      "speaker": "अर्जुन",
+      "sanskrit": "एतान्न हन्तुमिच्छामि घ्नतोऽपि मधुसूदन।\nअपि त्रैलोक्यराज्यस्य हेतोः किं नु महीकृते\n॥३५॥",
+      "translit": "etān na hantum ichchhāmi ghnato ’pi madhusūdana\napi trailokya-rājyasya hetoḥ kiṁ nu mahī-kṛite",
+      "words": [
+        {
+          "w": "etān",
+          "m": "these"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "hantum",
+          "m": "to slay"
+        },
+        {
+          "w": "ichchhāmi",
+          "m": "I wish"
+        },
+        {
+          "w": "ghnataḥ",
+          "m": "killed"
+        },
+        {
+          "w": "api",
+          "m": "even though"
+        },
+        {
+          "w": "madhusūdana",
+          "m": "Shree Krishna, killer of the demon Madhu"
+        },
+        {
+          "w": "api",
+          "m": "even though"
+        },
+        {
+          "w": "trai-lokya-rājyasya",
+          "m": "dominion over three worlds"
+        },
+        {
+          "w": "hetoḥ",
+          "m": "for the sake of"
+        },
+        {
+          "w": "kim nu",
+          "m": "what to speak of"
+        },
+        {
+          "w": "mahī-kṛite",
+          "m": "for the earth"
+        }
+      ],
+      "hindi": "।।1.34 -- 1.35।। आचार्य, पिता, पुत्र और उसी प्रकार पितामह, मामा, ससुर, पौत्र, साले तथा अन्य जितने भी सम्बन्धी हैं, मुझपर प्रहार करने पर भी मैं इनको मारना नहीं चाहता, और हे मधुसूदन! मुझे त्रिलोकी का राज्य मिलता हो, तो भी मैं इनको मारना नहीं चाहता, फिर पृथ्वीके लिये तो (मैं इनको मारूँ ही) क्या?",
+      "english": "These I do not wish to kill, O Krishna, even though they kill me, for the sake of dominion over the three worlds; leave alone killing them for the sake of the earth.\"",
+      "context": "यह श्लोक युद्ध के मैदान पर अर्जुन द्वारा कहा गया है। आज के जीवन में, यह व्यक्तिगत सफलता और पारिवारिक बंधनों के बीच टकराहट का प्रतिनिधित्व करता है।",
+      "themes": [
+        "ethics",
+        "sacrifice"
+      ],
+      "emotions": [
+        "conflict",
+        "moral dilemma"
+      ],
+      "life_situations": [
+        "अपने परिवार के लिए कुछ भी करने के लिए तैयार हैं",
+        "सफलता के लिए परिवार का त्याग कर रहे हैं",
+        "परिवार के लिए कुछ भी करने के लिए तैयार हैं",
+        "परिवार के लिए कुछ भी करने के लिए तैयार हैं"
+      ],
+      "example_hi": "बड़े व्यवसाय में प्रवेश के लिए अपने छोटे शहर को छोड़ने का विकल्प है।",
+      "action_step_hi": "आज अपने परिवार के एक सदस्य को याद करें जिसने आपकी मदद की है।",
+      "example_en": "Choosing to leave hometown for big business opportunity.",
+      "action_step_en": "Today, remember one family member who helped you succeed.",
+      "related": [
+        "1.36",
+        "1.34",
+        "2.5"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.36",
+      "chapter": 1,
+      "verse": 36,
+      "speaker": "अर्जुन",
+      "sanskrit": "निहत्य धार्तराष्ट्रान्नः का प्रीतिः स्याज्जनार्दन।\nपापमेवाश्रयेदस्मान्हत्वैतानाततायिनः\n॥३६॥",
+      "translit": "nihatya dhārtarāṣhṭrān naḥ kā prītiḥ syāj janārdana\npāpam evāśhrayed asmān hatvaitān ātatāyinaḥ",
+      "words": [
+        {
+          "w": "nihatya",
+          "m": "by killing"
+        },
+        {
+          "w": "dhārtarāṣhṭrān",
+          "m": "the sons of Dhritarashtra"
+        },
+        {
+          "w": "naḥ",
+          "m": "our"
+        },
+        {
+          "w": "kā",
+          "m": "what"
+        },
+        {
+          "w": "prītiḥ",
+          "m": "pleasure"
+        },
+        {
+          "w": "syāt",
+          "m": "will there be"
+        },
+        {
+          "w": "janārdana",
+          "m": "he who looks after the public, Shree Krishna"
+        },
+        {
+          "w": "pāpam",
+          "m": "vices"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "āśhrayet",
+          "m": "must come upon"
+        },
+        {
+          "w": "asmān",
+          "m": "us"
+        },
+        {
+          "w": "hatvā",
+          "m": "by killing"
+        },
+        {
+          "w": "etān",
+          "m": "all these"
+        },
+        {
+          "w": "ātatāyinaḥ",
+          "m": "aggressors"
+        }
+      ],
+      "hindi": "हे जनार्दन! इन धृतराष्ट्र-सम्बन्धियों को मारकर हमलोगों को क्या प्रसन्नता होगी? इन आततायियों को मारने से तो हमें पाप ही लगेगा।",
+      "english": "By killing these sons of Dhritarashtra, what pleasure could be ours, O Janardana? Only sin would accrue to us from killing these felons.",
+      "context": "यह श्लोक युद्ध के मैदान पर अर्जुन द्वारा कहा गया है। आज के जीवन में, यह नैतिक निर्णय लेने के बारे में है जब किसी को नुकसान पहुंचाने का विकल्प होता है।",
+      "themes": [
+        "ethics",
+        "consequences"
+      ],
+      "emotions": [
+        "guilt",
+        "conflict"
+      ],
+      "life_situations": [
+        "अपने दुश्मनों को नष्ट करने का विकल्प है",
+        "जीवन के लिए लड़ रहे हैं",
+        "अपने दुश्मनों को मारने का विकल्प है",
+        "अपने दुश्मनों को मारने का विकल्प है"
+      ],
+      "example_hi": "काम के लिए अपने प्रतिद्वंद्वी को निकालने का विकल्प है।",
+      "action_step_hi": "आज अपने एक प्रतिद्वंद्वी को एक सकारात्मक तरीके से समझें।",
+      "example_en": "Deciding to eliminate a business competitor for personal gain.",
+      "action_step_en": "Today, try to understand one competitor's perspective positively.",
+      "related": [
+        "1.35",
+        "2.5",
+        "1.37"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.37",
+      "chapter": 1,
+      "verse": 37,
+      "speaker": "अर्जुन",
+      "sanskrit": "तस्मान्नार्हा वयं हन्तुं धार्तराष्ट्रान्स्वबान्धवान्।\nस्वजनं हि कथं हत्वा सुखिनः स्याम माधव\n॥३७॥",
+      "translit": "tasmān nārhā vayaṁ hantuṁ dhārtarāṣhṭrān sa-bāndhavān \nsva-janaṁ hi kathaṁ hatvā sukhinaḥ syāma mādhava",
+      "words": [
+        {
+          "w": "tasmāt",
+          "m": "hence"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "arhāḥ",
+          "m": "behoove"
+        },
+        {
+          "w": "vayam",
+          "m": "we"
+        },
+        {
+          "w": "hantum",
+          "m": "to kill"
+        },
+        {
+          "w": "dhārtarāṣhṭrān",
+          "m": "the sons of Dhritarashtra"
+        },
+        {
+          "w": "sva-bāndhavān",
+          "m": "along with friends"
+        },
+        {
+          "w": "sva-janam",
+          "m": "kinsmen"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "katham",
+          "m": "how"
+        },
+        {
+          "w": "hatvā",
+          "m": "by killing"
+        },
+        {
+          "w": "sukhinaḥ",
+          "m": "happy"
+        },
+        {
+          "w": "syāma",
+          "m": "will we become"
+        },
+        {
+          "w": "mādhava",
+          "m": "Shree Krishna, the husband of Yogmaya"
+        }
+      ],
+      "hindi": "इसलिये अपने बान्धव इन धृतराष्ट्र-सम्बन्धियों को मारने के लिये हम योग्य नहीं हैं; क्योंकि हे माधव! अपने कुटुम्बियों को मारकर हम कैसे सुखी होंगे?",
+      "english": "Therefore, we should not kill the sons of Dhritarashtra, our relatives; for how can we be happy by killing our own kin, O Madhava (Krishna)?",
+      "context": "यह श्लोक युद्ध के मैदान में अर्जुन के भावनात्मक विकल्प पर बोला गया है। आज भी जब हम अपने प्यारे लोगों के खिलाफ जाना हो तो यही द्वंद्व होता है।",
+      "themes": [
+        "duty",
+        "family"
+      ],
+      "emotions": [
+        "grief",
+        "confusion"
+      ],
+      "life_situations": [
+        "family vs duty ka dharma",
+        "khudgarz ka rishta todna",
+        "apne logo se ladna",
+        "khoon ka paani ek ho gaya"
+      ],
+      "example_hi": "किसी बड़े व्यवसाय में पारिवारिक संबंधों की वजह से करियर का फैसला लेना मुश्किल है।",
+      "action_step_hi": "आज किसी भी बड़े फैसले से पहले अपने मूल्यों को समझें।",
+      "example_en": "Deciding between family loyalty and professional advancement in a family business.",
+      "action_step_en": "Today, pause before making a big decision and consider your core values.",
+      "related": [
+        "1.25",
+        "1.34",
+        "1.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.38",
+      "chapter": 1,
+      "verse": 38,
+      "speaker": "अर्जुन",
+      "sanskrit": "यद्यप्येते न पश्यन्ति लोभोपहतचेतसः।\nकुलक्षयकृतं दोषं मित्रद्रोहे च पातकम्\n॥३८॥",
+      "translit": "yady apy ete na paśhyanti lobhopahata-chetasaḥ\nkula-kṣhaya-kṛitaṁ doṣhaṁ mitra-drohe cha pātakam",
+      "words": [
+        {
+          "w": "yadi api",
+          "m": "even though"
+        },
+        {
+          "w": "ete",
+          "m": "they"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "paśhyanti",
+          "m": "see"
+        },
+        {
+          "w": "lobha",
+          "m": "greed"
+        },
+        {
+          "w": "upahata",
+          "m": "overpowered"
+        },
+        {
+          "w": "chetasaḥ",
+          "m": "thoughts"
+        },
+        {
+          "w": "kula-kṣhaya-kṛitam",
+          "m": "in annihilating their relatives"
+        },
+        {
+          "w": "doṣham",
+          "m": "fault"
+        },
+        {
+          "w": "mitra-drohe",
+          "m": "to wreak treachery upon friends"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "pātakam",
+          "m": "sin"
+        }
+      ],
+      "hindi": "।।1.38 -- 1.39।। यद्यपि लोभ के कारण जिनका विवेक-विचार लुप्त हो गया है, ऐसे ये (दुर्योधन आदि) कुल का नाश करने से होनेवाले दोष को और मित्रों के साथ द्वेष करने से होनेवाले पाप को नहीं देखते, (तो भी) हे जनार्दन! कुल का नाश करने से होनेवाले दोष को ठीक-ठीक जाननेवाले हमलोग इस पाप से निवृत्त होने का विचार क्यों न करें?",
+      "english": "Though they, with intelligence overpowered by greed, see no evil in the destruction of families and no sin in hostility to friends,",
+      "context": "अर्जुन कह रहे हैं कि दुर्योधन जैसे लोभी लोग अपने कुल का नास्ता करने का पाप नहीं समझते। आज भी लोग अपनी लालच के कारण बड़ी बातों को अनदेखा करते हैं।",
+      "themes": [
+        "greed",
+        "wisdom"
+      ],
+      "emotions": [
+        "frustration",
+        "disappointment"
+      ],
+      "life_situations": [
+        "log apni galati nahi samjhte",
+        "duniya dekhne ki aankh bandh kar rakhi hai",
+        "sach jaante hain par na maante",
+        "accha-badha samajh nahi aata"
+      ],
+      "example_hi": "जब कोई आपकी सलाह नहीं मानता है और बाद में उसे पता चलता है कि आप सही थे।",
+      "action_step_hi": "आज किसी की गलती पर दोष न लगाएं, बल्कि समझने की कोशिश करें।",
+      "example_en": "When someone ignores your advice and later realizes you were right.",
+      "action_step_en": "Today, try to understand why someone might not see the obvious truth.",
+      "related": [
+        "1.39",
+        "1.37",
+        "2.60"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.39",
+      "chapter": 1,
+      "verse": 39,
+      "speaker": "अर्जुन",
+      "sanskrit": "कथं न ज्ञेयमस्माभिः पापादस्मान्निवर्तितुम्।\nकुलक्षयकृतं दोषं प्रपश्यद्भिर्जनार्दन\n॥३९॥",
+      "translit": "kathaṁ na jñeyam asmābhiḥ pāpād asmān nivartitum\nkula-kṣhaya-kṛitaṁ doṣhaṁ prapaśhyadbhir janārdana",
+      "words": [
+        {
+          "w": "katham",
+          "m": "why"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "jñeyam",
+          "m": "should be known"
+        },
+        {
+          "w": "asmābhiḥ",
+          "m": "we"
+        },
+        {
+          "w": "pāpāt",
+          "m": "from sin"
+        },
+        {
+          "w": "asmāt",
+          "m": "these"
+        },
+        {
+          "w": "nivartitum",
+          "m": "to turn away"
+        },
+        {
+          "w": "kula-kṣhaya",
+          "m": "killing the kindered"
+        },
+        {
+          "w": "kṛitam",
+          "m": "done"
+        },
+        {
+          "w": "doṣham",
+          "m": "crime"
+        },
+        {
+          "w": "prapaśhyadbhiḥ",
+          "m": "who can see"
+        },
+        {
+          "w": "janārdana",
+          "m": "he who looks after the public, Shree Krishna"
+        }
+      ],
+      "hindi": "।।1.38 -- 1.39।। यद्यपि लोभ के कारण जिनका विवेक-विचार लुप्त हो गया है, ऐसे ये (दुर्योधन आदि) कुल का नाश करने से होनेवाले दोष को और मित्रों के साथ द्वेष करने से होनेवाले पाप को नहीं देखते, (तो भी) हे जनार्दन! कुल का नाश करने से होनेवाले दोष को ठीक-ठीक जाननेवाले हमलोग इस पाप से निवृत्त होनेका विचार क्यों न करें?",
+      "english": "Why should we not, who clearly see the evil in the destruction of families, learn to turn away from this sin, O Janardana (Krishna)?",
+      "context": "अर्जुन कृष्ण से पूछ रहे हैं कि चूंकि हम जानते हैं कि कुल का विनाश पाप है, तो हम इससे क्यों न बचें? आज भी हमें अपनी समझ के अनुसार काम करना है।",
+      "themes": [
+        "wisdom",
+        "sin"
+      ],
+      "emotions": [
+        "moral conflict",
+        "duty"
+      ],
+      "life_situations": [
+        "galat kaam karne ka paap",
+        "sach jaane ke baad bhi galat rahna",
+        "apni aankhon dekhi baat ka samna",
+        "dharma ka dhang se puchna"
+      ],
+      "example_hi": "जब आपको पता है कि कोई काम गलत है लेकिन आप उसे करते हैं क्योंकि सब कर रहे हैं।",
+      "action_step_hi": "आज उस एक काम से परहेज करें जिसे आप गलत जानते हैं।",
+      "example_en": "Knowing something is wrong but doing it anyway because everyone else is.",
+      "action_step_en": "Today, refuse to do one thing you know is wrong, even if others are doing it.",
+      "related": [
+        "1.38",
+        "1.40",
+        "2.11"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.40",
+      "chapter": 1,
+      "verse": 40,
+      "speaker": "अर्जुन",
+      "sanskrit": "कुलक्षये प्रणश्यन्ति कुलधर्माः सनातनाः।\nधर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत\n॥४०॥",
+      "translit": "kula-kṣhaye praṇaśhyanti kula-dharmāḥ sanātanāḥ\ndharme naṣhṭe kulaṁ kṛitsnam adharmo ’bhibhavaty uta",
+      "words": [
+        {
+          "w": "kula-kṣhaye",
+          "m": "in the destruction of a dynasty"
+        },
+        {
+          "w": "praṇaśhyanti",
+          "m": "are vanquished"
+        },
+        {
+          "w": "kula-dharmāḥ",
+          "m": "family traditions"
+        },
+        {
+          "w": "sanātanāḥ",
+          "m": "eternal"
+        },
+        {
+          "w": "dharme",
+          "m": "religion"
+        },
+        {
+          "w": "naṣhṭe",
+          "m": "is destroyed"
+        },
+        {
+          "w": "kulam",
+          "m": "family"
+        },
+        {
+          "w": "kṛitsnam",
+          "m": "the whole"
+        },
+        {
+          "w": "adharmaḥ",
+          "m": "irreligion"
+        },
+        {
+          "w": "abhibhavati",
+          "m": "overcome"
+        },
+        {
+          "w": "uta",
+          "m": "indeed"
+        }
+      ],
+      "hindi": "कुल का क्षय होने पर सदा से चलते आये कुलधर्म नष्ट हो जाते हैं और धर्म का नाश होनेपर (बचे हुए) सम्पूर्ण कुल को अधर्म दबा लेता है।",
+      "english": "In the destruction of a family, the immemorial religious rites of that family perish; on the destruction of spirituality, impiety indeed, overwhelms the whole family.",
+      "context": "अर्जुन कह रहे हैं कि जब एक परिवार खत्म होता है, तो उसके साथ-साथ उसके सदियों पुराने रीति-रिवाज भी खत्म हो जाते हैं। आज भी हमारे परिवार की परंपराएं हमारी पहचान हैं।",
+      "themes": [
+        "tradition",
+        "consequences"
+      ],
+      "emotions": [
+        "foreboding",
+        "loss"
+      ],
+      "life_situations": [
+        "parivar ki izzat kho jana",
+        "rasmein tutna",
+        "old ways lose",
+        "badalte zamane ki saath kho na jana"
+      ],
+      "example_hi": "जब किसी परिवार के बुजुर्गों की मृत्यु हो जाती है तो साथ-साथ उनकी कहानियां और सबक भी खत्म हो जाते हैं।",
+      "action_step_hi": "आज किसी बुजुर्ग से उनके जीवन का एक सबक सुनें।",
+      "example_en": "When elders pass away, their wisdom and family traditions are lost forever.",
+      "action_step_en": "Today, learn one tradition from an elder in your family.",
+      "related": [
+        "1.19",
+        "1.39",
+        "1.41"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.41",
+      "chapter": 1,
+      "verse": 41,
+      "speaker": "अर्जुन",
+      "sanskrit": "अधर्माभिभवात्कृष्ण प्रदुष्यन्ति कुलस्त्रियः।\nस्त्रीषु दुष्टासु वार्ष्णेय जायते वर्णसङ्करः\n॥४१॥",
+      "translit": "adharmābhibhavāt kṛiṣhṇa praduṣhyanti kula-striyaḥ\nstrīṣhu duṣhṭāsu vārṣhṇeya jāyate varṇa-saṅkaraḥ",
+      "words": [
+        {
+          "w": "adharma",
+          "m": "irreligion"
+        },
+        {
+          "w": "abhibhavāt",
+          "m": "preponderance"
+        },
+        {
+          "w": "kṛiṣhṇa",
+          "m": "Shree Krishna"
+        },
+        {
+          "w": "praduṣhyanti",
+          "m": "become immoral"
+        },
+        {
+          "w": "kula-striyaḥ",
+          "m": "women of the family"
+        },
+        {
+          "w": "strīṣhu",
+          "m": "of women"
+        },
+        {
+          "w": "duṣhṭāsu",
+          "m": "become immoral"
+        },
+        {
+          "w": "vārṣhṇeya",
+          "m": "descendant of Vrishni"
+        },
+        {
+          "w": "jāyate",
+          "m": "are born"
+        },
+        {
+          "w": "varṇa-saṅkaraḥ",
+          "m": "unwanted progeny"
+        }
+      ],
+      "hindi": "हे कृष्ण! अधर्म के अधिक बढ़ जाने से कुल की स्त्रियाँ दूषित हो जाती हैं; (और) हे वार्ष्णेय! स्त्रियों के दूषित होने पर वर्णसंकर पैदा हो जाते हैं।",
+      "english": "O Krishna, by the prevalence of impiety, the women of the family become corrupt; and, when women are corrupted, O Varshenya (descendant of Vrishni), intermingling of castes arises.",
+      "context": "अर्जुन कह रहे हैं कि जब अधर्म बढ़ता है, तो परिवार की स्त्रियाँ दूषित हो जाती हैं और इससे वर्णसंकर होता है। आज भी समाज में अव्यवस्था की शुरुआत इसी से होती है।",
+      "themes": [
+        "morality",
+        "social order"
+      ],
+      "emotions": [
+        "disgust",
+        "concern"
+      ],
+      "life_situations": [
+        "parivar ki izzat khilana",
+        "ladkiyon ki izzat",
+        "society ki badhti gandagi",
+        "accha-badha ki khoj"
+      ],
+      "example_hi": "जब लोग अपने परिवार की इज्जत की बात नहीं करते और समाज में अव्यवस्था फैलती है।",
+      "action_step_hi": "आज अपने परिवार की एक बात को सम्मान के साथ रखें।",
+      "example_en": "When family values decline and social boundaries become blurred.",
+      "action_step_en": "Today, uphold one boundary that protects your family's values.",
+      "related": [
+        "1.40",
+        "1.42",
+        "4.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.42",
+      "chapter": 1,
+      "verse": 42,
+      "speaker": "अर्जुन",
+      "sanskrit": "सङ्करो नरकायैव कुलघ्नानां कुलस्य च।\nपतन्ति पितरो ह्येषां लुप्तपिण्डोदकक्रियाः\n॥४२॥",
+      "translit": "saṅkaro narakāyaiva kula-ghnānāṁ kulasya cha\npatanti pitaro hy eṣhāṁ lupta-piṇḍodaka-kriyāḥ",
+      "words": [
+        {
+          "w": "saṅkaraḥ",
+          "m": "unwanted children"
+        },
+        {
+          "w": "narakāya",
+          "m": "hellish"
+        },
+        {
+          "w": "eva",
+          "m": "indeed"
+        },
+        {
+          "w": "kula-ghnānām",
+          "m": "for those who destroy the family"
+        },
+        {
+          "w": "kulasya",
+          "m": "of the family"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "patanti",
+          "m": "fall"
+        },
+        {
+          "w": "pitaraḥ",
+          "m": "ancestors"
+        },
+        {
+          "w": "hi",
+          "m": "verily"
+        },
+        {
+          "w": "eṣhām",
+          "m": "their"
+        },
+        {
+          "w": "lupta",
+          "m": "deprived of"
+        },
+        {
+          "w": "piṇḍodaka-kriyāḥ",
+          "m": "performances of sacrificial offerings"
+        }
+      ],
+      "hindi": "वर्णसंकर कुलघातियों को और कुल को नरक में ले जानेवाला ही होता है। श्राद्ध और तर्पण न मिलने से इन- (कुलघातियों-) के पितर भी अपने स्थान से गिर जाते हैं।",
+      "english": "Confusion of castes leads to hell for the slayers of the family, for their forebears fall, deprived of the offerings of rice-balls and libations of water.",
+      "context": "अर्जुन कह रहे हैं कि वर्णसंकर के कारण कुलघातियों के पूर्वज भी अपने स्थान से गिर जाते हैं। आज भी हमारे कर्म हमारे पूर्वजों को प्रभावित करते हैं।",
+      "themes": [
+        "consequences",
+        "ancestral duty"
+      ],
+      "emotions": [
+        "guilt",
+        "fear"
+      ],
+      "life_situations": [
+        "pitron ki yaad",
+        "aasmanbazi karne ke paap",
+        "parivar ka khoon",
+        "badalte zamane mein kho na jana"
+      ],
+      "example_hi": "जब कोई ऐसा काम करता है जिससे उसके पूर्वजों का सम्मान खत्म हो जाए।",
+      "action_step_hi": "आज अपने एक काम को ऐसे करें जिससे आपके पूर्वज गर्व करें।",
+      "example_en": "When someone acts in ways that dishonor their ancestors and family name.",
+      "action_step_en": "Today, do one thing that would make your ancestors proud.",
+      "related": [
+        "1.36",
+        "1.41",
+        "1.43"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.43",
+      "chapter": 1,
+      "verse": 43,
+      "speaker": "अर्जुन",
+      "sanskrit": "दोषैरेतैः कुलघ्नानां वर्णसङ्करकारकैः।\nउत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः\n॥४३॥",
+      "translit": "doṣhair etaiḥ kula-ghnānāṁ varṇa-saṅkara-kārakaiḥ\nutsādyante jāti-dharmāḥ kula-dharmāśh cha śhāśhvatāḥ",
+      "words": [
+        {
+          "w": "doṣhaiḥ",
+          "m": "through evil deeds"
+        },
+        {
+          "w": "etaiḥ",
+          "m": "these"
+        },
+        {
+          "w": "kula-ghnānām",
+          "m": "of those who destroy the family"
+        },
+        {
+          "w": "varṇa-saṅkara",
+          "m": "unwanted progeny"
+        },
+        {
+          "w": "kārakaiḥ",
+          "m": "causing"
+        },
+        {
+          "w": "utsādyante",
+          "m": "are ruined"
+        },
+        {
+          "w": "jāti-dharmāḥ",
+          "m": "social and family welfare activities"
+        },
+        {
+          "w": "kula-dharmāḥ",
+          "m": "family traditions"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "śhāśhvatāḥ",
+          "m": "eternal"
+        }
+      ],
+      "hindi": "इन वर्णसंकर पैदा करनेवाले दोषोंसे कुलघातियों के सदा से चलते आये कुलधर्म और जातिधर्म नष्ट हो जाते हैं।",
+      "english": "By these evil deeds of the destroyers of the family, which cause confusion of castes, the eternal religious rites of the caste and the family are destroyed.",
+      "context": "अर्जुन कह रहे हैं कि जब कुलघाती वर्णसंकर करते हैं, तो उनके कुल और जाति के सदियों पुराने धर्म नष्ट हो जाते हैं। आज भी हमारी कार्यवाही हमारी पीढ़ियों को प्रभावित करती है।",
+      "themes": [
+        "tradition",
+        "destruction"
+      ],
+      "emotions": [
+        "regret",
+        "warning"
+      ],
+      "life_situations": [
+        "rasmein tutna",
+        "parivar ki khoj",
+        "badalte zamane mein kho na jana",
+        "parivar ki khoj"
+      ],
+      "example_hi": "जब कोई परिवार की परंपराओं को तोड़ता है और सबकुछ खत्म हो जाता है।",
+      "action_step_hi": "आज अपने परिवार की एक परंपरा को बचाने का प्रयास करें।",
+      "example_en": "When someone destroys family traditions, leading to their complete loss.",
+      "action_step_en": "Today, share one family tradition with someone younger to preserve it.",
+      "related": [
+        "1.42",
+        "1.44",
+        "1.40"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.44",
+      "chapter": 1,
+      "verse": 44,
+      "speaker": "अर्जुन",
+      "sanskrit": "उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन।\nनरकेऽनियतं वासो भवतीत्यनुशुश्रुम\n॥४४॥",
+      "translit": "utsanna-kula-dharmāṇāṁ manuṣhyāṇāṁ janārdana\nnarake ‘niyataṁ vāso bhavatītyanuśhuśhruma",
+      "words": [
+        {
+          "w": "utsanna",
+          "m": "destroyed"
+        },
+        {
+          "w": "kula-dharmāṇām",
+          "m": "whose family traditions"
+        },
+        {
+          "w": "manuṣhyāṇām",
+          "m": "of such human beings"
+        },
+        {
+          "w": "janārdana",
+          "m": "he who looks after the public, Shree Krishna"
+        },
+        {
+          "w": "narake",
+          "m": "in hell"
+        },
+        {
+          "w": "aniyatam",
+          "m": "indefinite"
+        },
+        {
+          "w": "vāsaḥ",
+          "m": "dwell"
+        },
+        {
+          "w": "bhavati",
+          "m": "is"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "anuśhuśhruma",
+          "m": "I have heard from the learned"
+        }
+      ],
+      "hindi": "हे जनार्दन! जिनके कुलधर्म नष्ट हो जाते हैं, उन मनुष्यों का बहुत काल तक नरकों में वापस होता है, ऐसा हम सुनते आये हैं।",
+      "english": "We have heard, O Janardana, that those men in whose families the religious practices have been destroyed are inevitably destined to dwell in hell for an unknown period.",
+      "context": "अर्जुन कह रहे हैं कि जिनके कुलधर्म नष्ट हो जाते हैं, वे नरक में रहने के लिए निश्चित हो जाते हैं। आज भी हमारे कर्म हमारे भविष्य को प्रभावित करते हैं।",
+      "themes": [
+        "consequences",
+        "afterlife"
+      ],
+      "emotions": [
+        "fear",
+        "remorse"
+      ],
+      "life_situations": [
+        "paap ki saza",
+        "karma ka phal",
+        "parivar ki khoj",
+        "badalte zamane mein kho na jana"
+      ],
+      "example_hi": "जब कोई ऐसा काम करता है जिसके बाद उसे लगता है कि उसे जीवन भर पछताना पड़ेगा।",
+      "action_step_hi": "आज कोई ऐसा काम न करें जिससे आपको जीवन भर पछतावा हो।",
+      "example_en": "When someone does something wrong and fears eternal consequences for their actions.",
+      "action_step_en": "Today, choose one action that won't cause you future regret.",
+      "related": [
+        "1.42",
+        "1.43",
+        "1.45"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.45",
+      "chapter": 1,
+      "verse": 45,
+      "speaker": "अर्जुन",
+      "sanskrit": "अहो बत महत्पापं कर्तुं व्यवसिता वयम्।\nयद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः\n॥४५॥",
+      "translit": "aho bata mahat pāpaṁ kartuṁ vyavasitā vayam\nyad rājya-sukha-lobhena hantuṁ sva-janam udyatāḥ",
+      "words": [
+        {
+          "w": "aho",
+          "m": "alas"
+        },
+        {
+          "w": "bata",
+          "m": "how"
+        },
+        {
+          "w": "mahat",
+          "m": "great"
+        },
+        {
+          "w": "pāpam",
+          "m": "sins"
+        },
+        {
+          "w": "kartum",
+          "m": "to perform"
+        },
+        {
+          "w": "vyavasitāḥ",
+          "m": "have decided"
+        },
+        {
+          "w": "vayam",
+          "m": "we"
+        },
+        {
+          "w": "yat",
+          "m": "because"
+        },
+        {
+          "w": "rājya-sukha-lobhena",
+          "m": "driven by the desire for kingly pleasure"
+        },
+        {
+          "w": "hantum",
+          "m": "to kill"
+        },
+        {
+          "w": "sva-janam",
+          "m": "kinsmen"
+        },
+        {
+          "w": "udyatāḥ",
+          "m": "intending"
+        }
+      ],
+      "hindi": "यह बड़े आश्चर्य और खेद की बात है कि हमलोग बड़ा भारी पाप करने का निश्चय कर बैठे हैं, जो कि राज्य और सुख के लोभ से अपने स्वजनों को मारने के लिये तैयार हो गये हैं!",
+      "english": "Alas! We are involved in a great sin, for we are prepared to kill our kinsmen, out of greed for the pleasures of a kingdom.",
+      "context": "यह श्लोक कुरुक्षेत्र युद्ध के मैदान में बोला गया है। आज के जीवन में, यह तब होता है जब हम लालच से अपने प्यारे लोगों और मूल्यों को खोने के कगार पर होते हैं।",
+      "themes": [
+        "greed",
+        "conflict",
+        "family"
+      ],
+      "emotions": [
+        "shock",
+        "disbelief"
+      ],
+      "life_situations": [
+        "rajya ki chah se sab kuch chhod diya",
+        "samajhdaar logo se ladna pad raha hai",
+        "paisa aur power ke liye pyaar khona",
+        "apne logon ke saath lad raha hun",
+        "duniya ki raah mein kho gaya hun"
+      ],
+      "example_hi": "किसी बड़े पद पाने के लिए अपने पुराने मित्रों से प्रतिस्पर्धा करना।",
+      "action_step_hi": "आज के लिए, यह सोचें कि सफलता का एकमात्र मापदंड नहीं है।",
+      "example_en": "Competing with old friends for a promotion at work.",
+      "action_step_en": "Today, consider that success isn't the only measure of your worth.",
+      "related": [
+        "1.25",
+        "1.44",
+        "1.46"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.46",
+      "chapter": 1,
+      "verse": 46,
+      "speaker": "अर्जुन",
+      "sanskrit": "यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः।\nधार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत्\n॥४६॥",
+      "translit": "yadi mām apratīkāram aśhastraṁ śhastra-pāṇayaḥ\ndhārtarāṣhṭrā raṇe hanyus tan me kṣhemataraṁ bhavet",
+      "words": [
+        {
+          "w": "yadi",
+          "m": "if"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "apratīkāram",
+          "m": "unresisting"
+        },
+        {
+          "w": "aśhastram",
+          "m": "unarmed"
+        },
+        {
+          "w": "śhastra-pāṇayaḥ",
+          "m": "those with weapons in hand"
+        },
+        {
+          "w": "dhārtarāṣhṭrāḥ",
+          "m": "the sons of Dhritarashtra"
+        },
+        {
+          "w": "raṇe",
+          "m": "on the battlefield"
+        },
+        {
+          "w": "hanyuḥ",
+          "m": "shall kill"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "me",
+          "m": "to me"
+        },
+        {
+          "w": "kṣhema-taram",
+          "m": "better"
+        },
+        {
+          "w": "bhavet",
+          "m": "would be"
+        }
+      ],
+      "hindi": "अगर ये हाथों में शस्त्र-अस्त्र लिये हुए धृतराष्ट्र के पक्षपाती लोग युद्धभूमि में सामना न करनेवाले तथा शस्त्ररहित मुझ को मार भी दें, तो वह मेरे लिये बड़ा ही हितकारक होगा।",
+      "english": "If the sons of Dhritarashtra, with weapons in hand, should slay me in battle, unresisting and unarmed, that would be better for me.",
+      "context": "यह श्लोक अर्जुन की अपने गुरु भीष्म और द्रोण के खिलाफ युद्ध करने से इनकार करने की भावना को दर्शाता है। आज के जीवन में, यह तब होता है जब हम महसूस करते हैं कि हमारे लिए लड़ना बेकार है।",
+      "themes": [
+        "self-respect",
+        "pride",
+        "duty"
+      ],
+      "emotions": [
+        "despair",
+        "resignation"
+      ],
+      "life_situations": [
+        "logon ne mujhse saath nahi chuna",
+        "main akela ho gaya hun",
+        "parivar ne chhoda hai",
+        "meri khoj mein koi nahi hai",
+        "main apni haqiqat kho raha hun"
+      ],
+      "example_hi": "जब परिवार या दोस्त आपके सपनों को नहीं समझते और आपको अकेला महसूस होता है।",
+      "action_step_hi": "आज, अपनी आत्म-सम्मान पर ध्यान दें, चाहे दूसरे समझें या नहीं।",
+      "example_en": "When family doesn't support your dreams, leaving you feeling isolated.",
+      "action_step_en": "Today, hold onto your self-worth, even if others don't understand.",
+      "related": [
+        "1.45",
+        "1.47",
+        "2.9"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "1.47",
+      "chapter": 1,
+      "verse": 47,
+      "speaker": "संजय",
+      "sanskrit": "सञ्जय उवाच\nएवमुक्त्वाऽर्जुनः संख्ये रथोपस्थ उपाविशत्।\nविसृज्य सशरं चापं शोकसंविग्नमानसः\n॥४७॥",
+      "translit": "sañjaya uvācha\nevam uktvārjunaḥ saṅkhye rathopastha upāviśhat\nvisṛijya sa-śharaṁ chāpaṁ śhoka-saṁvigna-mānasaḥ",
+      "words": [
+        {
+          "w": "sañjayaḥ uvācha",
+          "m": "Sanjay said"
+        },
+        {
+          "w": "evam uktvā",
+          "m": "speaking thus"
+        },
+        {
+          "w": "arjunaḥ",
+          "m": "Arjun"
+        },
+        {
+          "w": "saṅkhye",
+          "m": "in the battlefield"
+        },
+        {
+          "w": "ratha upasthe",
+          "m": "on the chariot"
+        },
+        {
+          "w": "upāviśhat",
+          "m": "sat"
+        },
+        {
+          "w": "visṛijya",
+          "m": "casting aside"
+        },
+        {
+          "w": "sa-śharam",
+          "m": "along with arrows"
+        },
+        {
+          "w": "chāpam",
+          "m": "the bow"
+        },
+        {
+          "w": "śhoka",
+          "m": "with grief"
+        },
+        {
+          "w": "saṁvigna",
+          "m": "distressed"
+        },
+        {
+          "w": "mānasaḥ",
+          "m": "mind"
+        }
+      ],
+      "hindi": "संजय बोले - ऐसा कहकर शोकाकुल मनवाले अर्जुन बाणसहित धनुष का त्याग करके युद्धभूमि में रथके मध्यभाग में बैठ गये।",
+      "english": "Sanjaya said, Having thus spoken in the midst of the battlefield, Arjuna cast away his bow and arrow and, his mind overwhelmed with sorrow, sat down on the seat of the chariot.",
+      "context": "यह श्लोक अर्जुन के युद्ध से इनकार करने के बाद उसके शोक की अवस्था का वर्णन करता है। आज के जीवन में, यह तब होता है जब हम गहरी दुख के कारण किसी महत्वपूर्ण कार्य से अपना ध्यान हटा देते हैं।",
+      "themes": [
+        "sorrow",
+        "grief",
+        "inaction"
+      ],
+      "emotions": [
+        "overwhelmed",
+        "paralyzed"
+      ],
+      "life_situations": [
+        "main aise situation mein hun jahan kuchh nahi kar sakta",
+        "duniya mein kho gaya hun",
+        "aankhon se aansoo aa rahe hain",
+        "dimag bilkul nahi chal raha",
+        "sab kuchh bura lag raha hai"
+      ],
+      "example_hi": "जब इतना दुख हो कि आप अपने काम छोड़ दें और बस बैठ जाएँ।",
+      "action_step_hi": "आज, एक छोटा कदम उठाएँ, भले ही उसमें आपका मन न हो।",
+      "example_en": "Feeling so overwhelmed with sadness that you stop doing daily tasks.",
+      "action_step_en": "Today, take one small action, even if you don't feel like it.",
+      "related": [
+        "1.46",
+        "2.22",
+        "6.3"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    }
+  ]
+}

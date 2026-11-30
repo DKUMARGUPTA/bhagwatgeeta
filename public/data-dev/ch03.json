@@ -1,0 +1,4006 @@
+{
+  "chapter": 3,
+  "title_hi": "कर्म योग",
+  "title_en": "Karma Yoga",
+  "total_verses": 43,
+  "summary_hi": "श्रीकृष्ण समझाते हैं कि स्वभाव के अनुकूल निष्काम कर्म ही श्रेष्ठ है; संयम और परस्पर सहयोग से जीवन चलता है।",
+  "verses": [
+    {
+      "id": "3.1",
+      "chapter": 3,
+      "verse": 1,
+      "speaker": "अर्जुन",
+      "sanskrit": "अर्जुन उवाच\nज्यायसी चेत्कर्मणस्ते मता बुद्धिर्जनार्दन।\nतत्किं कर्मणि घोरे मां नियोजयसि केशव\n॥१॥",
+      "translit": "arjuna uvācha\njyāyasī chet karmaṇas te matā buddhir janārdana\ntat kiṁ karmaṇi ghore māṁ niyojayasi keśhava",
+      "words": [
+        {
+          "w": "arjunaḥ uvācha",
+          "m": "Arjun said"
+        },
+        {
+          "w": "jyāyasī",
+          "m": "superior"
+        },
+        {
+          "w": "chet",
+          "m": "if"
+        },
+        {
+          "w": "karmaṇaḥ",
+          "m": "than fruitive action"
+        },
+        {
+          "w": "te",
+          "m": "by you"
+        },
+        {
+          "w": "matā",
+          "m": "is considered"
+        },
+        {
+          "w": "buddhiḥ",
+          "m": "intellect"
+        },
+        {
+          "w": "janārdana",
+          "m": "he who looks after the public, Krishna"
+        },
+        {
+          "w": "tat",
+          "m": "then"
+        },
+        {
+          "w": "kim",
+          "m": "why"
+        },
+        {
+          "w": "karmaṇi",
+          "m": "action"
+        },
+        {
+          "w": "ghore",
+          "m": "terrible"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "niyojayasi",
+          "m": "do you engage"
+        },
+        {
+          "w": "keśhava",
+          "m": "Krishna, the killer of the demon named Keshi"
+        }
+      ],
+      "hindi": "।।3.1 -- 3.2।। अर्जुन बोले -- हे जनार्दन! अगर आप कर्मसे बुद्धि- (ज्ञान-) को श्रेष्ठ मानते हैं, तो फिर हे केशव ! मुझे घोर कर्ममें क्यों लगाते हैं ? आप अपने मिले हुए-से वचनोंसे मेरी बुद्धिको मोहित-सी कर रहे हैं। अतः आप निश्चय करके उस एक बात को कहिये, जिससे मैं कल्याणको प्राप्त हो जाऊँ।",
+      "english": "Arjuna said: If Thou thinkest that knowledge is superior to action, O Krishna, why then, O Kesava, doest Thou ask me to engage in this terrible action?",
+      "context": "अर्जुन श्रीकृष्ण से पूछता है कि अगर ज्ञान कर्म से बेहतर है, तो उन्हें युद्ध क्यों करना चाहिए।",
+      "themes": [
+        "duty",
+        "knowledge vs action"
+      ],
+      "emotions": [
+        "confusion",
+        "doubt"
+      ],
+      "life_situations": [
+        "karma ya gyan ka sahi raasta kya hai",
+        "main kya karun",
+        "jeevan ka lakshya kya hai",
+        "sabse acha option kya hai"
+      ],
+      "example_hi": "जब अर्जुन को युद्ध करने और शांति से रहने में से एक रास्ता चुनना होता है।",
+      "action_step_hi": "आज एक बार अपने कर्तव्य पर विचार करें।",
+      "example_en": "When you must choose between taking action and staying silent.",
+      "action_step_en": "Identify one duty you've been avoiding and face it today.",
+      "related": [
+        "2.31",
+        "3.2",
+        "6.1"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.2",
+      "chapter": 3,
+      "verse": 2,
+      "speaker": "अर्जुन",
+      "sanskrit": "व्यामिश्रेणेव वाक्येन बुद्धिं मोहयसीव मे।\nतदेकं वद निश्िचत्य येन श्रेयोऽहमाप्नुयाम्\n॥२॥",
+      "translit": "vyāmiśhreṇeva vākyena buddhiṁ mohayasīva me\ntad ekaṁ vada niśhchitya yena śhreyo ’ham āpnuyām",
+      "words": [
+        {
+          "w": "vyāmiśhreṇa iva",
+          "m": "by your apparently ambiguous"
+        },
+        {
+          "w": "vākyena",
+          "m": "words"
+        },
+        {
+          "w": "buddhim",
+          "m": "intellect"
+        },
+        {
+          "w": "mohayasi",
+          "m": "I am getting bewildered"
+        },
+        {
+          "w": "iva",
+          "m": "as it were"
+        },
+        {
+          "w": "me",
+          "m": "my"
+        },
+        {
+          "w": "tat",
+          "m": "therefore"
+        },
+        {
+          "w": "ekam",
+          "m": "one"
+        },
+        {
+          "w": "vada",
+          "m": "please tell"
+        },
+        {
+          "w": "niśhchitya",
+          "m": "decisively"
+        },
+        {
+          "w": "yena",
+          "m": "by which"
+        },
+        {
+          "w": "śhreyaḥ",
+          "m": "the highest good"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "āpnuyām",
+          "m": "may attain"
+        }
+      ],
+      "hindi": "।।3.1 -- 3.2।। अर्जुन बोले -- हे जनार्दन! अगर आप कर्मसे बुद्धि- (ज्ञान-) को श्रेष्ठ मानते हैं, तो फिर हे केशव! मुझे घोर कर्ममें क्यों लगाते हैं ? आप अपने मिले हुए-से वचनोंसे मेरी बुद्धिको मोहित-सी कर रहे हैं। अतः आप निश्चय करके एक बात को कहिये, जिससे मैं कल्याणको प्राप्त हो जाऊँ।",
+      "english": "With this seemingly perplexing speech, you seem to be confusing my understanding; therefore, tell me one certain way by which I may attain bliss.",
+      "context": "अर्जुन श्रीकृष्ण से कहता है कि उनके वचन उनकी बुद्धि को उलझा रहे हैं, और वह एक निश्चित रास्ता चाहते हैं।",
+      "themes": [
+        "clarity",
+        "purpose",
+        "decision"
+      ],
+      "emotions": [
+        "confusion",
+        "indecision"
+      ],
+      "life_situations": [
+        "ek raasta chahiye",
+        "sab mushkil lag raha hai",
+        "kya sahi hai",
+        "samajh nahi aa raha"
+      ],
+      "example_hi": "जब आपके पास बहुत सारे विकल्प हों और आपको एक रास्ता चुनना हो।",
+      "action_step_hi": "आज एक बार अपने लक्ष्य को स्पष्ट करें।",
+      "example_en": "When you have many options but need to choose one clear path.",
+      "action_step_en": "Make one small decision today without overthinking.",
+      "related": [
+        "3.1",
+        "2.63",
+        "3.3"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.3",
+      "chapter": 3,
+      "verse": 3,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "श्री भगवानुवाच\nलोकेऽस्मिन्द्विविधा निष्ठा पुरा प्रोक्ता मयानघ।\nज्ञानयोगेन सांख्यानां कर्मयोगेन योगिनाम्\n॥३॥",
+      "translit": "śhrī bhagavān uvācha\nloke’smin dvi-vidhā niṣhṭhā purā proktā mayānagha\njñāna-yogena sāṅkhyānāṁ karma-yogena yoginām",
+      "words": [
+        {
+          "w": "śhrī-bhagavān uvācha",
+          "m": "the Blessed Lord said"
+        },
+        {
+          "w": "loke",
+          "m": "in the world"
+        },
+        {
+          "w": "asmin",
+          "m": "this"
+        },
+        {
+          "w": "dvi-vidhā",
+          "m": "two kinds of"
+        },
+        {
+          "w": "niṣhṭhā",
+          "m": "faith"
+        },
+        {
+          "w": "purā",
+          "m": "previously"
+        },
+        {
+          "w": "proktā",
+          "m": "explained"
+        },
+        {
+          "w": "mayā",
+          "m": "by me (Shree Krishna)"
+        },
+        {
+          "w": "anagha",
+          "m": "sinless"
+        },
+        {
+          "w": "jñāna-yogena",
+          "m": "through the path of knowledge"
+        },
+        {
+          "w": "sānkhyānām",
+          "m": "for those inclined toward contemplation"
+        },
+        {
+          "w": "karma-yogena",
+          "m": "through the path of action"
+        },
+        {
+          "w": "yoginām",
+          "m": "of the yogis"
+        }
+      ],
+      "hindi": "श्रीभगवान् बोले - हे निष्पाप अर्जुन! इस मनुष्यलोकमें दो प्रकारसे होनेवाली निष्ठा मेरे द्वारा पहले कही गयी है। उनमें ज्ञानियोंकी निष्ठा ज्ञानयोगसे और योगियोंकी निष्ठा कर्मयोगसे होती है।",
+      "english": "The Blessed Lord said, \"In this world, there is a twofold path, as I said before, O sinless one: the path of knowledge of the Sankhyas and the path of action of the Yogins.\"",
+      "context": "श्रीकृष्ण अर्जुन को बताते हैं कि इस संसार में दो मार्ग हैं - ज्ञान का मार्ग और कर्म का मार्ग।",
+      "themes": [
+        "path",
+        "knowledge",
+        "action"
+      ],
+      "emotions": [
+        "seeking",
+        "curiosity"
+      ],
+      "life_situations": [
+        "jeevan ka sahi raasta kya hai",
+        "gyan ya karma kaun sa acha hai",
+        "karna ya jane ka faisla",
+        "kya karna hai"
+      ],
+      "example_hi": "जैसे एक शहर में दो रास्ते हों - एक सीधा और एक मोड़दार।",
+      "action_step_hi": "आज एक बार अपने जीवन में दोनों रास्तों पर विचार करें।",
+      "example_en": "Like having two paths to choose from in a journey.",
+      "action_step_en": "Consider both action and knowledge in one decision today.",
+      "related": [
+        "3.4",
+        "4.42",
+        "3.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.4",
+      "chapter": 3,
+      "verse": 4,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुते।\nन च संन्यसनादेव सिद्धिं समधिगच्छति\n॥४॥",
+      "translit": "na karmaṇām anārambhān naiṣhkarmyaṁ puruṣho ’śhnute\nna cha sannyasanād eva siddhiṁ samadhigachchhati",
+      "words": [
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "karmaṇām",
+          "m": "of actions"
+        },
+        {
+          "w": "anārambhāt",
+          "m": "by abstaining from"
+        },
+        {
+          "w": "naiṣhkarmyam",
+          "m": "freedom from karmic reactions"
+        },
+        {
+          "w": "puruṣhaḥ",
+          "m": "a person"
+        },
+        {
+          "w": "aśhnute",
+          "m": "attains"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "sannyasanāt",
+          "m": "by renunciation"
+        },
+        {
+          "w": "eva",
+          "m": "only"
+        },
+        {
+          "w": "siddhim",
+          "m": "perfection"
+        },
+        {
+          "w": "samadhigachchhati",
+          "m": "attains"
+        }
+      ],
+      "hindi": "मनुष्य न तो कर्मोंका आरम्भ किये बिना निष्कर्मताको प्राप्त होता है और न कर्मोंके त्यागमात्रसे सिद्धिको ही प्राप्त होता है।",
+      "english": "Man does not reach actionlessness by not performing actions; nor does he attain perfection by mere renunciation.",
+      "context": "श्रीकृष्ण कहते हैं कि मनुष्य कर्म न करके निष्कर्म्य प्राप्त नहीं कर सकता और केवल त्याग करके पूर्णता भी नहीं पा सकता।",
+      "themes": [
+        "action",
+        "renunciation",
+        "perfection"
+      ],
+      "emotions": [
+        "avoidance",
+        "resistance"
+      ],
+      "life_situations": [
+        "karna nahi chahta hoon",
+        "sab chhod doonga",
+        "pareshani se bachna hai",
+        "karma se darr"
+      ],
+      "example_hi": "जैसे कोई व्यक्ति नौकरी छोड़कर आराम करना चाहता है।",
+      "action_step_hi": "आज एक बार एक छोटा काम बिना टाले करें।",
+      "example_en": "Like someone quitting a job to avoid responsibility.",
+      "action_step_en": "Do one task you've been procrastinating on today.",
+      "related": [
+        "3.3",
+        "5.2",
+        "3.5"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.5",
+      "chapter": 3,
+      "verse": 5,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "न हि कश्िचत्क्षणमपि जातु तिष्ठत्यकर्मकृत्।\nकार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः\n॥५॥",
+      "translit": "na hi kaśhchit kṣhaṇam api jātu tiṣhṭhatyakarma-kṛit\nkāryate hyavaśhaḥ karma sarvaḥ prakṛiti-jair guṇaiḥ",
+      "words": [
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "kaśhchit",
+          "m": "anyone"
+        },
+        {
+          "w": "kṣhaṇam",
+          "m": "a moment"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "jātu",
+          "m": "ever"
+        },
+        {
+          "w": "tiṣhṭhati",
+          "m": "can remain"
+        },
+        {
+          "w": "akarma-kṛit",
+          "m": "without action"
+        },
+        {
+          "w": "kāryate",
+          "m": "are performed"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "avaśhaḥ",
+          "m": "helpless"
+        },
+        {
+          "w": "karma",
+          "m": "work"
+        },
+        {
+          "w": "sarvaḥ",
+          "m": "all"
+        },
+        {
+          "w": "prakṛiti-jaiḥ",
+          "m": "born of material nature"
+        },
+        {
+          "w": "guṇaiḥ",
+          "m": "by the qualities"
+        }
+      ],
+      "hindi": "कोई भी मनुष्य किसी भी अवस्थामें क्षणमात्र भी कर्म किये बिना नहीं रह सकता; क्योंकि (प्रकृतिके) परवश हुए सब प्राणियोंसे प्रकृतिजन्य गुण कर्म कराते हैं।",
+      "english": "Verily, no one can remain for even a moment without performing action; for everyone is made to act helplessly, indeed, by the qualities born of Nature.",
+      "context": "अर्जुन कर्म न करने का बहाना बना रहे थे, जबकि श्रीकृष्ण कहते हैं कि कोई भी क्षण भी बिना कर्म किए नहीं रह सकता।",
+      "themes": [
+        "karma",
+        "duty",
+        "detachment"
+      ],
+      "emotions": [
+        "helplessness",
+        "confusion"
+      ],
+      "life_situations": [
+        "बिना काम किए रहना मुमकिन नहीं",
+        "कर्म करने का दबाव महसूस होता है",
+        "प्रकृति हमें कर्म करने के लिए मजबूर करती है",
+        "जीवन में बिना काम किए रहने की चाह रखना"
+      ],
+      "example_hi": "बिना कुछ किए बैठे रहने की कोशिश करना, लेकिन दिमाग में लगातार विचार आना।",
+      "action_step_hi": "आज एक छोटा काम करें, भले ही उस पर ध्यान न लगे।",
+      "example_en": "Trying to sit idle but your mind keeps racing with thoughts and worries.",
+      "action_step_en": "Do one small task today, even if you don't feel attached to the outcome.",
+      "related": [
+        "3.6",
+        "18.3",
+        "2.47"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.6",
+      "chapter": 3,
+      "verse": 6,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "कर्मेन्द्रियाणि संयम्य य आस्ते मनसा स्मरन्।\nइन्द्रियार्थान्विमूढात्मा मिथ्याचारः स उच्यते\n॥६॥",
+      "translit": "karmendriyāṇi sanyamya ya āste manasā smaran\nindriyārthān vimūḍhātmā mithyāchāraḥ sa uchyate",
+      "words": [
+        {
+          "w": "karma-indriyāṇi",
+          "m": "the organs of action"
+        },
+        {
+          "w": "sanyamya",
+          "m": "restrain"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "āste",
+          "m": "remain"
+        },
+        {
+          "w": "manasā",
+          "m": "in the mind"
+        },
+        {
+          "w": "smaran",
+          "m": "to remember"
+        },
+        {
+          "w": "indriya-arthān",
+          "m": "sense objects"
+        },
+        {
+          "w": "vimūḍha-ātmā",
+          "m": "the deluded"
+        },
+        {
+          "w": "mithyā-āchāraḥ",
+          "m": "hypocrite"
+        },
+        {
+          "w": "saḥ",
+          "m": "they"
+        },
+        {
+          "w": "uchyate",
+          "m": "are called"
+        }
+      ],
+      "hindi": "जो कर्मेन्द्रियों- (सम्पूर्ण इन्द्रियों-) को हठपूर्वक रोककर मनसे इन्द्रियोंके विषयोंका चिन्तन करता रहता है, वह मूढ़ बुद्धिवाला मनुष्य मिथ्याचारी (मिथ्या आचरण करनेवाला) कहा जाता है।",
+      "english": "He who, restraining the organs of action, sits thinking of the sense-objects in his mind, he of deluded understanding is called a hypocrite.",
+      "context": "यह श्लोक उन लोगों की निंदा करता है जो इंद्रियों को रोककर भी मन में इच्छाओं को नहीं मारते। आज के जीवन में यह उन्हें समझाता है जो बिना काम किए बैठे रहने का दिखावा करते हैं।",
+      "themes": [
+        "karma",
+        "detachment"
+      ],
+      "emotions": [
+        "delusion",
+        "hypocrisy"
+      ],
+      "life_situations": [
+        "बिना काम करे बैठे रहना",
+        "बाहरी शांति और भीतरी उत्साह",
+        "ध्यान करते हुए भी इच्छाएं न रोकना"
+      ],
+      "example_hi": "आप ध्यान कर रहे हैं पर मन में ऑफिस की बातें चल रही हैं।",
+      "action_step_hi": "बस बैठने के बजाय इंद्रियों को नियंत्रित करके कुछ निष्क्रिय करें।",
+      "example_en": "You're sitting in meditation but your mind is still at the office.",
+      "action_step_en": "Instead of just sitting, use your senses to do something detached.",
+      "related": [
+        "3.5",
+        "3.7",
+        "2.47"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.7",
+      "chapter": 3,
+      "verse": 7,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन।\nकर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते\n॥७॥",
+      "translit": "yas tvindriyāṇi manasā niyamyārabhate ’rjuna\nkarmendriyaiḥ karma-yogam asaktaḥ sa viśhiṣhyate",
+      "words": [
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "indriyāṇi",
+          "m": "the senses"
+        },
+        {
+          "w": "manasā",
+          "m": "by the mind"
+        },
+        {
+          "w": "niyamya",
+          "m": "control"
+        },
+        {
+          "w": "ārabhate",
+          "m": "begins"
+        },
+        {
+          "w": "arjuna",
+          "m": "Arjun"
+        },
+        {
+          "w": "karma-indriyaiḥ",
+          "m": "by the working senses"
+        },
+        {
+          "w": "karma-yogam",
+          "m": "karm yog"
+        },
+        {
+          "w": "asaktaḥ",
+          "m": "without attachment"
+        },
+        {
+          "w": "saḥ",
+          "m": "they"
+        },
+        {
+          "w": "viśhiṣhyate",
+          "m": "are superior"
+        }
+      ],
+      "hindi": "हे अर्जुन! जो मनुष्य मनसे इन्द्रियोंपर नियन्त्रण करके आसक्तिरहित होकर (निष्काम भावसे) समस्त इन्द्रियोंके द्वारा कर्मयोगका आचरण करता है, वही श्रेष्ठ है।",
+      "english": "But whoever, controlling the senses by the mind, O Arjuna, engages himself in Karma Yoga with the organs of action, without attachment, he excels.",
+      "context": "यह श्लोक अर्जुन को बताता है कि जो मन से इंद्रियों को नियंत्रित करके बिना लालच के काम करे वही श्रेष्ठ है। आज के जीवन में यह हमें एक-एक काम पूरा करने की शिक्षा देता है।",
+      "themes": [
+        "karma",
+        "detachment"
+      ],
+      "emotions": [
+        "clarity",
+        "focus"
+      ],
+      "life_situations": [
+        "काम से आपसी लाभ",
+        "बिना फर्जी रहे काम पूरा करना",
+        "मन को शांत करके काम करना"
+      ],
+      "example_hi": "आप ऑफिस जाते हैं पर मन घर की बातों में लगा रहता है।",
+      "action_step_hi": "आज एक काम पूरा करें जिसमें आप पूरी तरह समर्पित हों।",
+      "example_en": "You're at work but your mind is still worrying about home.",
+      "action_step_en": "Choose one task today and give it your full attention without attachment.",
+      "related": [
+        "3.6",
+        "2.47",
+        "2.50"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.8",
+      "chapter": 3,
+      "verse": 8,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः।\nशरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः\n॥८॥",
+      "translit": "niyataṁ kuru karma tvaṁ karma jyāyo hyakarmaṇaḥ\nśharīra-yātrāpi cha te na prasiddhyed akarmaṇaḥ",
+      "words": [
+        {
+          "w": "niyatam",
+          "m": "constantly"
+        },
+        {
+          "w": "kuru",
+          "m": "perform"
+        },
+        {
+          "w": "karma",
+          "m": "Vedic duties"
+        },
+        {
+          "w": "tvam",
+          "m": "you"
+        },
+        {
+          "w": "karma",
+          "m": "action"
+        },
+        {
+          "w": "jyāyaḥ",
+          "m": "superior"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "akarmaṇaḥ",
+          "m": "than inaction"
+        },
+        {
+          "w": "śharīra",
+          "m": "bodily"
+        },
+        {
+          "w": "yātrā",
+          "m": "maintenance"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "te",
+          "m": "your"
+        },
+        {
+          "w": "na prasiddhyet",
+          "m": "would not be possible"
+        },
+        {
+          "w": "akarmaṇaḥ",
+          "m": "inaction"
+        }
+      ],
+      "hindi": "तू शास्त्रविधिसे नियत किये हुए कर्तव्य-कर्म कर; क्योंकि कर्म न करनेकी अपेक्षा कर्म करना श्रेष्ठ है तथा कर्म न करनेसे तेरा शरीर-निर्वाह भी सिद्ध नहीं होगा।",
+      "english": "Perform your bounden duty, for action is superior to inaction, and even the maintenance of the body would not be possible for you through inaction.",
+      "context": "यह श्लोक अर्जुन को युद्ध करने का आदेश देता है क्योंकि कर्म करना अकर्म करने से बेहतर है। आज के जीवन में यह हमें बिना काम किए बैठने के खिलाफ सचेत करता है।",
+      "themes": [
+        "duty",
+        "action"
+      ],
+      "emotions": [
+        "procrastination",
+        "indecision"
+      ],
+      "life_situations": [
+        "नौकरी नहीं करना चाहते",
+        "घर का काम टालना",
+        "अपना कर्तव्य न समझना"
+      ],
+      "example_hi": "आप नौकरी छोड़ने पर विचार कर रहे हैं क्योंकि थक गए हैं।",
+      "action_step_hi": "आज का एक छोटा काम पूरा करें, चाहे थके हुए हों।",
+      "example_en": "You're thinking of quitting your job because you're tired.",
+      "action_step_en": "Do one small duty today, even if you feel exhausted.",
+      "related": [
+        "3.9",
+        "6.1",
+        "2.9"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.9",
+      "chapter": 3,
+      "verse": 9,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः।\nतदर्थं कर्म कौन्तेय मुक्तसंगः समाचर\n॥९॥",
+      "translit": "yajñārthāt karmaṇo ’nyatra loko ’yaṁ karma-bandhanaḥ\ntad-arthaṁ karma kaunteya mukta-saṅgaḥ samāchara",
+      "words": [
+        {
+          "w": "yajña-arthāt",
+          "m": "for the sake of sacrifice"
+        },
+        {
+          "w": "karmaṇaḥ",
+          "m": "than action"
+        },
+        {
+          "w": "anyatra",
+          "m": "else"
+        },
+        {
+          "w": "lokaḥ",
+          "m": "material world"
+        },
+        {
+          "w": "ayam",
+          "m": "this"
+        },
+        {
+          "w": "karma-bandhanaḥ",
+          "m": "bondage through one’s work"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "artham",
+          "m": "for the sake of"
+        },
+        {
+          "w": "karma",
+          "m": "action"
+        },
+        {
+          "w": "kaunteya",
+          "m": "Arjun, the son of Kunti"
+        },
+        {
+          "w": "mukta-saṅgaḥ",
+          "m": "free from attachment"
+        },
+        {
+          "w": "samāchara",
+          "m": "perform properly"
+        }
+      ],
+      "hindi": "यज्ञ (कर्तव्यपालन) के लिये किये जानेवाले कर्मोंसे अन्यत्र (अपने लिये किये जानेवाले) कर्मोंमें लगा हुआ यह मनुष्य-समुदाय कर्मोंसे बँधता है, इसलिये हे कुन्तीनन्दन ! तू आसक्ति-रहित होकर उस यज्ञके लिये ही कर्तव्य-कर्म कर।",
+      "english": "The world is bound by actions other than those performed for the sake of sacrifice; do thou, therefore, O son of Kunti (Arjuna), perform actions for that sake alone, free from attachment.",
+      "context": "यह श्लोक अर्जुन को बताता है कि केवल यज्ञ (कर्तव्य) के लिए किया गया काम ही मुक्ति देता है। आज के जीवन में यह हमें लालच के बिना काम करने की शिक्षा देता है।",
+      "themes": [
+        "detachment",
+        "duty"
+      ],
+      "emotions": [
+        "attachment",
+        "selfishness"
+      ],
+      "life_situations": [
+        "काम के लिए इनाम चाहना",
+        "बिना फर्जी रहे काम करना",
+        "अपने हित के लिए काम करना"
+      ],
+      "example_hi": "आप ऑफिस में अपने प्रमोशन के लिए काम कर रहे हैं।",
+      "action_step_hi": "आज किसी की मदद करें बिना किसी उम्मीद के।",
+      "example_en": "You're working at the office only for your promotion.",
+      "action_step_en": "Help someone today without expecting anything in return.",
+      "related": [
+        "3.8",
+        "3.10",
+        "3.5"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.10",
+      "chapter": 3,
+      "verse": 10,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः।\nअनेन प्रसविष्यध्वमेष वोऽस्त्विष्टकामधुक्\n॥१०॥",
+      "translit": "saha-yajñāḥ prajāḥ sṛiṣhṭvā purovācha prajāpatiḥ\nanena prasaviṣhyadhvam eṣha vo ’stviṣhṭa-kāma-dhuk",
+      "words": [
+        {
+          "w": "saha",
+          "m": "along with"
+        },
+        {
+          "w": "yajñāḥ",
+          "m": "sacrifices"
+        },
+        {
+          "w": "prajāḥ",
+          "m": "humankind"
+        },
+        {
+          "w": "sṛiṣhṭvā",
+          "m": "created"
+        },
+        {
+          "w": "purā",
+          "m": "in beginning"
+        },
+        {
+          "w": "uvācha",
+          "m": "said"
+        },
+        {
+          "w": "prajā-patiḥ",
+          "m": "Brahma"
+        },
+        {
+          "w": "anena",
+          "m": "by this"
+        },
+        {
+          "w": "prasaviṣhyadhvam",
+          "m": "increase prosperity"
+        },
+        {
+          "w": "eṣhaḥ",
+          "m": "these"
+        },
+        {
+          "w": "vaḥ",
+          "m": "your"
+        },
+        {
+          "w": "astu",
+          "m": "shall be"
+        },
+        {
+          "w": "iṣhṭa-kāma-dhuk",
+          "m": "bestower of all wishes"
+        }
+      ],
+      "hindi": "।।3.10 -- 3.11।। प्रजापति ब्रह्माजीने सृष्टिके आदिकालमें कर्तव्य-कर्मोंके विधानसहित प्रजा-(मनुष्य आदि-) की रचना करके उनसे (प्रधानतया मनुष्योंसे) कहा कि तुमलोग इस कर्तव्यके द्वारा सबकी वृद्धि करो और वह कर्तव्य-कर्म-रूप यज्ञ तुमलोगोंको कर्तव्य-पालनकी आवश्यक सामग्री प्रदान करनेवाला हो। अपने कर्तव्य-कर्मके द्वारा तुमलोग देवताओंको उन्नत करो और वे देवतालोग अपने कर्तव्यके द्वारा तुमलोगोंको उन्नत करें। इस प्रकार एक-दूसरेको उन्नत करते हुए तुमलोग परम कल्याणको प्राप्त हो जाओगे।",
+      "english": "The Creator, having in the beginning created mankind together with sacrifice, said, \"By this shall you propagate; let this be the milch cow of your desires—the cow that yields all the desired objects.\"",
+      "context": "यह श्लोक बताता है कि ब्रह्मा ने मनुष्यों को यज्ञ के लिए बनाया था ताकि वे एक-दूसरे को बढ़ाएं। आज के जीवन में यह हमें साझा करने और देने की शिक्षा देता है।",
+      "themes": [
+        "duty",
+        "sacrifice"
+      ],
+      "emotions": [
+        "generosity",
+        "gratitude"
+      ],
+      "life_situations": [
+        "अपने काम का फल नहीं देना",
+        "बिना देखे मांगना",
+        "दूसरों की सेवा न करना"
+      ],
+      "example_hi": "आप अपनी सफलता को सिर्फ अपनी मेहनत का फल समझते हैं।",
+      "action_step_hi": "आज अपने किसी काम का श्रेय किसी और को दें।",
+      "example_en": "You see your success as only the result of your own hard work.",
+      "action_step_en": "Give credit for your success to someone else today.",
+      "related": [
+        "3.11",
+        "3.9",
+        "3.14"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.11",
+      "chapter": 3,
+      "verse": 11,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "देवान्भावयतानेन ते देवा भावयन्तु वः।\nपरस्परं भावयन्तः श्रेयः परमवाप्स्यथ\n॥११॥",
+      "translit": "devān bhāvayatānena te devā bhāvayantu vaḥ\nparasparaṁ bhāvayantaḥ śhreyaḥ param avāpsyatha",
+      "words": [
+        {
+          "w": "devān",
+          "m": "celestial gods"
+        },
+        {
+          "w": "bhāvayatā",
+          "m": "will be pleased"
+        },
+        {
+          "w": "anena",
+          "m": "by these (sacrifices)"
+        },
+        {
+          "w": "te",
+          "m": "those"
+        },
+        {
+          "w": "devāḥ",
+          "m": "celestial gods"
+        },
+        {
+          "w": "bhāvayantu",
+          "m": "will be pleased"
+        },
+        {
+          "w": "vaḥ",
+          "m": "you"
+        },
+        {
+          "w": "parasparam",
+          "m": "one another"
+        },
+        {
+          "w": "bhāvayantaḥ",
+          "m": "pleasing one another"
+        },
+        {
+          "w": "śhreyaḥ",
+          "m": "prosperity"
+        },
+        {
+          "w": "param",
+          "m": "the supreme"
+        },
+        {
+          "w": "avāpsyatha",
+          "m": "shall achieve"
+        }
+      ],
+      "hindi": "।।3.10 -- 3.11।। प्रजापति ब्रह्माजीने सृष्टिके आदिकालमें कर्तव्य-कर्मोंके विधानसहित प्रजा-(मनुष्य आदि-) की रचना करके (उनसे, प्रधानतया मनुष्योंसे) कहा कि तुमलोग इस कर्तव्यके द्वारा सबकी वृद्धि करो और वह कर्तव्य-कर्म-रूप यज्ञ तुमलोगोंको कर्तव्य-पालनकी आवश्यक सामग्री प्रदान करनेवाला हो। अपने कर्तव्य-कर्मके द्वारा तुमलोग देवताओंको उन्नत करो और वे देवतालोग अपने कर्तव्यके द्वारा तुमलोगोंको उन्नत करें। इस प्रकार एक-दूसरेको उन्नत करते हुए तुमलोग परम कल्याणको प्राप्त हो जाओगे।",
+      "english": "With this, nourish the gods, and may the gods nourish you; thus, nourishing each other, you shall attain the highest good.",
+      "context": "यह श्लोक बताता है कि देवता और मनुष्य एक-दूसरे को बढ़ाते हैं। आज के जीवन में यह हमें दूसरों की मदद करने और उनकी मदद को स्वीकार करने की शिक्षा देता है।",
+      "themes": [
+        "sacrifice",
+        "mutual support"
+      ],
+      "emotions": [
+        "gratitude",
+        "community"
+      ],
+      "life_situations": [
+        "बिना लौटाए लेना",
+        "अकेले जीना",
+        "दूसरों की मदद न करना"
+      ],
+      "example_hi": "आप अपने माता-पिता की सेवा करते हैं पर उनकी बातों का ध्यान नहीं देते।",
+      "action_step_hi": "आज किसी की मदद करें और उनके आभार को स्वीकार करें।",
+      "example_en": "You help your parents but don't really listen to their concerns.",
+      "action_step_en": "Help someone today and genuinely appreciate their gratitude.",
+      "related": [
+        "3.10",
+        "3.12",
+        "3.14"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.12",
+      "chapter": 3,
+      "verse": 12,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "इष्टान्भोगान्हि वो देवा दास्यन्ते यज्ञभाविताः।\nतैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः\n॥१२॥",
+      "translit": "iṣhṭān bhogān hi vo devā dāsyante yajña-bhāvitāḥ\ntair dattān apradāyaibhyo yo bhuṅkte stena eva saḥ",
+      "words": [
+        {
+          "w": "iṣhṭān",
+          "m": "desired"
+        },
+        {
+          "w": "bhogān",
+          "m": "necessities of life"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "vaḥ",
+          "m": "unto you"
+        },
+        {
+          "w": "devāḥ",
+          "m": "the celestial gods"
+        },
+        {
+          "w": "dāsyante",
+          "m": "will grant"
+        },
+        {
+          "w": "yajña-bhāvitāḥ",
+          "m": "satisfied by sacrifice"
+        },
+        {
+          "w": "taiḥ",
+          "m": "by them"
+        },
+        {
+          "w": "dattān",
+          "m": "things granted"
+        },
+        {
+          "w": "apradāya",
+          "m": "without offering"
+        },
+        {
+          "w": "ebhyaḥ",
+          "m": "to them"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "bhuṅkte",
+          "m": "enjoys"
+        },
+        {
+          "w": "stenaḥ",
+          "m": "thieves"
+        },
+        {
+          "w": "eva",
+          "m": "verily"
+        },
+        {
+          "w": "saḥ",
+          "m": "they"
+        }
+      ],
+      "hindi": "यज्ञसे भावित (पुष्ट) हुए देवता भी तुमलोगोंको (बिना माँगे ही) कर्तव्य-पालनकी आवश्यक सामग्री देते रहेंगे। इस प्रकार उन देवताओंसे प्राप्त हुई सामग्रीको दूसरोंकी सेवामें लगाये बिना जो मनुष्य स्वयं ही उसका उपभोग करता है, वह चोर ही है।",
+      "english": "The gods, nourished by the sacrifice, will give you the desired objects. So, he who enjoys the objects given by the gods without offering anything in return is indeed a thief.",
+      "context": "यह श्लोक बताता है कि जो भगवान से प्राप्त सुख का उपभोग बिना दूसरों को दिए करता है वह चोर है। आज के जीवन में यह हमें उपहारों का आभार जताने की शिक्षा देता है।",
+      "themes": [
+        "generosity",
+        "gratitude"
+      ],
+      "emotions": [
+        "greed",
+        "selfishness"
+      ],
+      "life_situations": [
+        "बिना देखे लेना",
+        "दूसरों की मदद करना",
+        "भगवान का कृतज्ञता से धन्यवाद करना"
+      ],
+      "example_hi": "आप अपनी सफलता को अपनी ही क्षमता का फल समझते हैं।",
+      "action_step_hi": "आज किसी की मदद करें और उनके धन्यवाद को स्वीकार करें।",
+      "example_en": "You see your success as only due to your own abilities.",
+      "action_step_en": "Do one selfless act today and accept thanks gracefully.",
+      "related": [
+        "3.11",
+        "3.13",
+        "17.20"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.13",
+      "chapter": 3,
+      "verse": 13,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यज्ञशिष्टाशिनः सन्तो मुच्यन्ते सर्वकिल्बिषैः।\nभुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात्\n॥१३॥",
+      "translit": "yajña-śhiṣhṭāśhinaḥ santo muchyante sarva-kilbiṣhaiḥ\nbhuñjate te tvaghaṁ pāpā ye pachantyātma-kāraṇāt",
+      "words": [
+        {
+          "w": "yajña-śhiṣhṭa",
+          "m": "of remnants of food offered in sacrifice"
+        },
+        {
+          "w": "aśhinaḥ",
+          "m": "eaters"
+        },
+        {
+          "w": "santaḥ",
+          "m": "saintly persons"
+        },
+        {
+          "w": "muchyante",
+          "m": "are released"
+        },
+        {
+          "w": "sarva",
+          "m": "all kinds of"
+        },
+        {
+          "w": "kilbiṣhaiḥ",
+          "m": "from sins"
+        },
+        {
+          "w": "bhuñjate",
+          "m": "enjoy"
+        },
+        {
+          "w": "te",
+          "m": "they"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "agham",
+          "m": "sins"
+        },
+        {
+          "w": "pāpāḥ",
+          "m": "sinners"
+        },
+        {
+          "w": "ye",
+          "m": "who"
+        },
+        {
+          "w": "pachanti",
+          "m": "cook (food)"
+        },
+        {
+          "w": "ātma-kāraṇāt",
+          "m": "for their own sake"
+        }
+      ],
+      "hindi": "यज्ञशेष- (योग-) का अनुभव करनेवाले श्रेष्ठ मनुष्य सम्पूर्ण पापोंसे मुक्त हो जाते हैं। परन्तु जो केवल अपने लिये ही पकाते अर्थात् सब कर्म करते हैं, वे पापीलोग तो पापका ही भक्षण करते हैं।",
+      "english": "The righteous who eat the remnants of the sacrifice are freed from all sins; but those sinful ones who cook food solely for their own sake indeed consume sin.",
+      "context": "श्रीकृष्ण अर्जुन को समझा रहे हैं कि यज्ञ (सेवा) के अंश खाने से पाप दूर होते हैं, जबकि स्वार्थपूर्ण कर्म से पाप बढ़ते हैं।",
+      "themes": [
+        "karma",
+        "detachment",
+        "sacrifice"
+      ],
+      "emotions": [
+        "guilt",
+        "anxiety"
+      ],
+      "life_situations": [
+        "apne liye kaam karne ka mann hai",
+        "paap se chhutna hai",
+        "sacrifice ki zaroorat hai",
+        " selfishness se bachna hai"
+      ],
+      "example_hi": "घर में खाना पकाकर सबके लिए रखने की बजाय खुद के लिए बनाना।",
+      "action_step_hi": "आज एक काम बिना स्वार्थ के करें, बस दूसरों की सेवा के लिए।",
+      "example_en": "Cooking only for yourself instead of sharing with family.",
+      "action_step_en": "Perform one selfless action today without expecting anything in return.",
+      "related": [
+        "3.14",
+        "2.47",
+        "2.50"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.14",
+      "chapter": 3,
+      "verse": 14,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अन्नाद्भवन्ति भूतानि पर्जन्यादन्नसम्भवः।\nयज्ञाद्भवति पर्जन्यो यज्ञः कर्मसमुद्भवः\n॥१४॥",
+      "translit": "annād bhavanti bhūtāni parjanyād anna-sambhavaḥ\nyajñād bhavati parjanyo yajñaḥ karma-samudbhavaḥ",
+      "words": [
+        {
+          "w": "annāt",
+          "m": "from food"
+        },
+        {
+          "w": "bhavanti",
+          "m": "subsist"
+        },
+        {
+          "w": "bhūtāni",
+          "m": "living beings"
+        },
+        {
+          "w": "parjanyāt",
+          "m": "from rains"
+        },
+        {
+          "w": "anna",
+          "m": "of food grains"
+        },
+        {
+          "w": "sambhavaḥ",
+          "m": "production"
+        },
+        {
+          "w": "yajñāt",
+          "m": "from the performance of sacrifice"
+        },
+        {
+          "w": "bhavati",
+          "m": "becomes possible"
+        },
+        {
+          "w": "parjanyaḥ",
+          "m": "rain"
+        },
+        {
+          "w": "yajñaḥ",
+          "m": "performance of sacrifice"
+        },
+        {
+          "w": "karma",
+          "m": "prescribed duties"
+        },
+        {
+          "w": "samudbhavaḥ",
+          "m": "born of"
+        }
+      ],
+      "hindi": "।।3.14 -- 3.15।। सम्पूर्ण प्राणी अन्नसे उत्पन्न होते हैं। अन्न वर्षासे होती है। वर्षा यज्ञसे होती है। यज्ञ कर्मोंसे निष्पन्न होता है। कर्मोंको तू वेदसे उत्पन्न जान और वेदको अक्षरब्रह्मसे प्रकट हुआ जान। इसलिये वह सर्वव्यापी परमात्मा यज्ञ (कर्तव्य-कर्म) में नित्य प्रतिष्ठित है।",
+      "english": "From food come forth beings; from rain, food is produced; from sacrifice arises rain, and sacrifice is born of action.",
+      "context": "श्रीकृष्ण अर्जुन को प्रकृति के चक्र की बात कर रहे हैं जहाँ कर्म से यज्ञ होता है, यज्ञ से वर्षा होती है, वर्षा से अन्न होता है, और अन्न से सब कुछ उत्पन्न होता है।",
+      "themes": [
+        "interconnectedness",
+        "karma",
+        "sacrifice"
+      ],
+      "emotions": [
+        "gratitude",
+        "purpose"
+      ],
+      "life_situations": [
+        "nature se juda banana hai",
+        "karma ka cycle samajhna hai",
+        "gratitude feel karna hai",
+        "life mein direction chahiye"
+      ],
+      "example_hi": "खाना बनाने के लिए पानी, खाद और मेहनत की जरूरत होती है।",
+      "action_step_hi": "आज एक काम करें जिससे कोई फल बाद में मिले, जैसे बीज बोना।",
+      "example_en": "Growing food requires water, seeds, and effort from others.",
+      "action_step_en": "Plant something today that will benefit someone else later.",
+      "related": [
+        "3.13",
+        "3.15",
+        "3.10"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.15",
+      "chapter": 3,
+      "verse": 15,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "कर्म ब्रह्मोद्भवं विद्धि ब्रह्माक्षरसमुद्भवम्।\nतस्मात्सर्वगतं ब्रह्म नित्यं यज्ञे प्रतिष्ठितम्\n॥१५॥",
+      "translit": "karma brahmodbhavaṁ viddhi brahmākṣhara-samudbhavam\ntasmāt sarva-gataṁ brahma nityaṁ yajñe pratiṣhṭhitam",
+      "words": [
+        {
+          "w": "karma",
+          "m": "duties"
+        },
+        {
+          "w": "brahma",
+          "m": "in the Vedas"
+        },
+        {
+          "w": "udbhavam",
+          "m": "manifested"
+        },
+        {
+          "w": "viddhi",
+          "m": "you should know"
+        },
+        {
+          "w": "brahma",
+          "m": "The Vedas"
+        },
+        {
+          "w": "akṣhara",
+          "m": "from the Imperishable (God)"
+        },
+        {
+          "w": "samudbhavam",
+          "m": "directly manifested"
+        },
+        {
+          "w": "tasmāt",
+          "m": "therefore"
+        },
+        {
+          "w": "sarva-gatam",
+          "m": "all-pervading"
+        },
+        {
+          "w": "brahma",
+          "m": "The Lord"
+        },
+        {
+          "w": "nityam",
+          "m": "eternally"
+        },
+        {
+          "w": "yajñe",
+          "m": "in sacrifice"
+        },
+        {
+          "w": "pratiṣhṭhitam",
+          "m": "established"
+        }
+      ],
+      "hindi": "।।3.14 -- 3.15।। सम्पूर्ण प्राणी अन्नसे उत्पन्न होते हैं। अन्न वर्षासे होती है। वर्षा यज्ञसे होती है। यज्ञ कर्मोंसे निष्पन्न होता है। कर्मोंको तू वेदसे उत्पन्न जान और वेदको अक्षरब्रह्मसे प्रकट हुआ जान। इसलिये वह सर्वव्यापी परमात्मा यज्ञ (कर्तव्य-कर्म) में नित्य प्रतिष्ठित है।",
+      "english": "Know that action comes from Brahma, and Brahma comes from the Imperishable. Therefore, the all-pervasive Brahma ever rests in sacrifice.",
+      "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि कर्म (कार्य) ब्रह्म से उत्पन्न होता है, और ब्रह्म अक्षरब्रह्म से, इसलिए परमात्मा ही यज्ञ में नित्य विद्यमान है।",
+      "themes": [
+        "dharma",
+        "eternal truth",
+        "sacrifice"
+      ],
+      "emotions": [
+        "awe",
+        "dedication"
+      ],
+      "life_situations": [
+        "life mein purpose chahiye",
+        "eternal truth dhundhna hai",
+        "dharma follow karna hai",
+        "higher purpose banana hai"
+      ],
+      "example_hi": "जीवन का एक ऐसा उद्देश्य ढूंढना जो सबसे बड़े से बड़े के साथ जुड़े।",
+      "action_step_hi": "आज का कोई एक काम ब्रह्म (विश्व के बड़े से बड़े) की सेवा के लिए करें।",
+      "example_en": "Finding a life purpose connected to something greater than oneself.",
+      "action_step_en": "Do one thing today that serves something greater than yourself.",
+      "related": [
+        "3.14",
+        "4.31",
+        "3.16"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.16",
+      "chapter": 3,
+      "verse": 16,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "एवं प्रवर्तितं चक्रं नानुवर्तयतीह यः।\nअघायुरिन्द्रियारामो मोघं पार्थ स जीवति\n॥१६॥",
+      "translit": "evaṁ pravartitaṁ chakraṁ nānuvartayatīha yaḥ\naghāyur indriyārāmo moghaṁ pārtha sa jīvati",
+      "words": [
+        {
+          "w": "evam",
+          "m": "thus"
+        },
+        {
+          "w": "pravartitam",
+          "m": "set into motion"
+        },
+        {
+          "w": "chakram",
+          "m": "cycle"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "anuvartayati",
+          "m": "follow"
+        },
+        {
+          "w": "iha",
+          "m": "in this life"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "agha-āyuḥ",
+          "m": "sinful living"
+        },
+        {
+          "w": "indriya-ārāmaḥ",
+          "m": "for the delight of their senses"
+        },
+        {
+          "w": "mogham",
+          "m": "vainly"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "saḥ",
+          "m": "they"
+        },
+        {
+          "w": "jīvati",
+          "m": "live"
+        }
+      ],
+      "hindi": "हे पार्थ! जो मनुष्य इस लोकमें इस प्रकार परम्परासे प्रचलित सृष्टिचक्रके अनुसार नहीं चलता, वह इन्द्रियोंके द्वारा भोगोंमें रमण करनेवाला अघायु (पापमय जीवन बितानेवाला) मनुष्य संसारमें व्यर्थ ही जीता है।",
+      "english": "He who does not follow the wheel thus set in motion, who is of sinful life, rejoicing in the senses, lives in vain, O Arjuna.",
+      "context": "श्रीकृष्ण अर्जुन को चेतावनी दे रहे हैं कि जो लोग सृष्टि के प्राकृतिक चक्र का पालन नहीं करते और इंद्रियों के भोग में लिपटे रहते हैं, वे व्यर्थ जीते हैं।",
+      "themes": [
+        "duty",
+        "self-discipline",
+        "righteousness"
+      ],
+      "emotions": [
+        "regret",
+        "remorse"
+      ],
+      "life_situations": [
+        "life mein direction chahiye",
+        "sensory pleasures par control karna hai",
+        "duty follow nahi kar pa rahe hain",
+        "meaningless life feel karna hai"
+      ],
+      "example_hi": "दिन भर सोशल मीडिया पर बिताकर सोचना कि कुछ भी प्राप्त नहीं हुआ।",
+      "action_step_hi": "आज अपने इंद्रियों पर नियंत्रण रखें और किसी उपयोगी काम पर ध्यान दें।",
+      "example_en": "Spending the whole day on social media and feeling empty afterward.",
+      "action_step_en": "Set aside time today for something meaningful instead of indulging in mindless pleasures.",
+      "related": [
+        "2.31",
+        "3.15",
+        "3.17"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.17",
+      "chapter": 3,
+      "verse": 17,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यस्त्वात्मरतिरेव स्यादात्मतृप्तश्च मानवः।\nआत्मन्येव च सन्तुष्टस्तस्य कार्यं न विद्यते\n॥१७॥",
+      "translit": "yas tvātma-ratir eva syād ātma-tṛiptaśh cha mānavaḥ\nātmanyeva cha santuṣhṭas tasya kāryaṁ na vidyate",
+      "words": [
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "ātma-ratiḥ",
+          "m": "rejoice in the self"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "syāt",
+          "m": "is"
+        },
+        {
+          "w": "ātma-tṛiptaḥ",
+          "m": "self-satisfied"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "mānavaḥ",
+          "m": "human being"
+        },
+        {
+          "w": "ātmani",
+          "m": "in the self"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "santuṣhṭaḥ",
+          "m": "satisfied"
+        },
+        {
+          "w": "tasya",
+          "m": "his"
+        },
+        {
+          "w": "kāryam",
+          "m": "duty"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "vidyate",
+          "m": "exist"
+        }
+      ],
+      "hindi": "जो मनुष्य अपने-आपमें ही रमण करनेवाला और अपने-आपमें ही तृप्त तथा अपने-आपमें ही संतुष्ट है, उसके लिये कोई कर्तव्य नहीं है।",
+      "english": "But for that man who rejoices only in the Self, who is satisfied with the Self and is content in the Self alone, indeed there is nothing to do.",
+      "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि जो व्यक्ति अपने आत्म-से ही प्रसन्न और संतुष्ट होता है, उसे कोई बाहरी कर्तव्य नहीं होता क्योंकि वह पूर्ण है।",
+      "themes": [
+        "self-contentment",
+        "inner peace",
+        "detachment"
+      ],
+      "emotions": [
+        "contentment",
+        "fulfillment"
+      ],
+      "life_situations": [
+        "inner peace chahiye",
+        "contentment feel karna hai",
+        "external world par dependency kam karni hai",
+        "self-satisfaction chahiye"
+      ],
+      "example_hi": "बाहरी सफलता के बावजूद भी अपने आपसे असंतुष्ट रहना।",
+      "action_step_hi": "आज कुछ देर बैठकर अपने भीतर की शांति की तलाश करें।",
+      "example_en": "Feeling unfulfilled despite external achievements and possessions.",
+      "action_step_en": "Spend time today in quiet self-reflection to find inner contentment.",
+      "related": [
+        "3.18",
+        "2.45",
+        "3.16"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.18",
+      "chapter": 3,
+      "verse": 18,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "नैव तस्य कृतेनार्थो नाकृतेनेह कश्चन।\nन चास्य सर्वभूतेषु कश्िचदर्थव्यपाश्रयः\n॥१८॥",
+      "translit": "naiva tasya kṛitenārtho nākṛiteneha kaśhchana\nna chāsya sarva-bhūteṣhu kaśhchid artha-vyapāśhrayaḥ",
+      "words": [
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "eva",
+          "m": "indeed"
+        },
+        {
+          "w": "tasya",
+          "m": "his"
+        },
+        {
+          "w": "kṛitena",
+          "m": "by discharge of duty"
+        },
+        {
+          "w": "arthaḥ",
+          "m": "gain"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "akṛitena",
+          "m": "without discharge of duty"
+        },
+        {
+          "w": "iha",
+          "m": "here"
+        },
+        {
+          "w": "kaśhchana",
+          "m": "whatsoever"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "asya",
+          "m": "of that person"
+        },
+        {
+          "w": "sarva-bhūteṣhu",
+          "m": "among all living beings"
+        },
+        {
+          "w": "kaśhchit",
+          "m": "any"
+        },
+        {
+          "w": "artha",
+          "m": "necessity"
+        },
+        {
+          "w": "vyapāśhrayaḥ",
+          "m": "to depend upon"
+        }
+      ],
+      "hindi": "उस (कर्मयोगसे सिद्ध हुए) महापुरुषका इस संसारमें न तो कर्म करनेसे कोई प्रयोजन रहता है, और न कर्म न करनेसे ही कोई प्रयोजन रहता है, तथा सम्पूर्ण प्राणियोंमें (किसी भी प्राणीके साथ) इसका किञ्चिन्मात्र भी स्वार्थका सम्बन्ध नहीं रहता।",
+      "english": "For him, there is no interest whatsoever in what is done or not done; nor does he depend on any being for any purpose.",
+      "context": "श्रीकृष्ण अर्जुन को समझा रहे हैं कि पूर्ण ज्ञानी के लिए कर्म करना या न करना एक जैसा होता है, क्योंकि वह स्वार्थ से मुक्त होता है और किसी पर भी निर्भर नहीं होता।",
+      "themes": [
+        "detachment",
+        "self-realization",
+        "freedom"
+      ],
+      "emotions": [
+        "freedom",
+        "liberation"
+      ],
+      "life_situations": [
+        "attachment se chhutna hai",
+        "self-realization chahiye",
+        "dependence kam karni hai",
+        "inner freedom chahiye"
+      ],
+      "example_hi": "किसी की प्रशंसा या आलोचना से प्रभावित होकर अपने काम को छोड़ना।",
+      "action_step_hi": "आज एक काम ऐसा करें जो आपको सही लगे, चाहे दूसरों क्या सोचें।",
+      "example_en": "Letting others' opinions dictate your actions and decisions.",
+      "action_step_en": "Do something today purely because it aligns with your truth, regardless of external validation.",
+      "related": [
+        "3.17",
+        "3.19",
+        "4.41"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.19",
+      "chapter": 3,
+      "verse": 19,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "तस्मादसक्तः सततं कार्यं कर्म समाचर।\nअसक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः\n॥१९॥",
+      "translit": "tasmād asaktaḥ satataṁ kāryaṁ karma samāchara\nasakto hyācharan karma param āpnoti pūruṣhaḥ",
+      "words": [
+        {
+          "w": "tasmāt",
+          "m": "therefore"
+        },
+        {
+          "w": "asaktaḥ",
+          "m": "without attachment"
+        },
+        {
+          "w": "satatam",
+          "m": "constantly"
+        },
+        {
+          "w": "kāryam",
+          "m": "duty"
+        },
+        {
+          "w": "karma",
+          "m": "action"
+        },
+        {
+          "w": "samāchara",
+          "m": "perform"
+        },
+        {
+          "w": "asaktaḥ",
+          "m": "unattached"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "ācharan",
+          "m": "performing"
+        },
+        {
+          "w": "karma",
+          "m": "work"
+        },
+        {
+          "w": "param",
+          "m": "the Supreme"
+        },
+        {
+          "w": "āpnoti",
+          "m": "attains"
+        },
+        {
+          "w": "pūruṣhaḥ",
+          "m": "a person"
+        }
+      ],
+      "hindi": "इसलिये तू निरन्तर आसक्तिरहित होकर कर्तव्य-कर्मका भलीभाँति आचरण कर; क्योंकि आसक्तिरहित होकर कर्म करता हुआ मनुष्य परमात्माको प्राप्त हो जाता है।",
+      "english": "Therefore, without attachment, always perform the actions that should be done; for by performing actions without attachment, one reaches the Supreme.",
+      "context": "श्रीकृष्ण अर्जुन को निर्देश दे रहे हैं कि वे बिना आसक्ति के अपने कर्तव्य का पालन करें, क्योंकि निष्काम कर्म से ही परमात्मा को प्राप्त किया जा सकता है।",
+      "themes": [
+        "detachment",
+        "selfless action",
+        "spiritual growth"
+      ],
+      "emotions": [
+        "determination",
+        "clarity"
+      ],
+      "life_situations": [
+        "detachment chahiye",
+        "selfless action karna hai",
+        "spiritual growth chahiye",
+        "duty follow karna hai"
+      ],
+      "example_hi": "किसी काम को बड़े पैमाने पर करने के लिए प्रशंसा की उम्मीद करना।",
+      "action_step_hi": "आज कोई भी काम बिना इच्छा के करें, बस इसका उद्देश्य याद रखें।",
+      "example_en": "Working only for recognition and praise rather than the task itself.",
+      "action_step_en": "Perform one task today with complete detachment from the outcome.",
+      "related": [
+        "3.18",
+        "17.25",
+        "18.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.20",
+      "chapter": 3,
+      "verse": 20,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "कर्मणैव हि संसिद्धिमास्थिता जनकादयः।\nलोकसंग्रहमेवापि संपश्यन्कर्तुमर्हसि\n॥२०॥",
+      "translit": "karmaṇaiva hi sansiddhim āsthitā janakādayaḥ\nloka-saṅgraham evāpi sampaśhyan kartum arhasi",
+      "words": [
+        {
+          "w": "karmaṇā",
+          "m": "by the performance of prescribed duties"
+        },
+        {
+          "w": "eva",
+          "m": "only"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "sansiddhim",
+          "m": "perfection"
+        },
+        {
+          "w": "āsthitāḥ",
+          "m": "attained"
+        },
+        {
+          "w": "janaka-ādayaḥ",
+          "m": "King Janak and other kings"
+        },
+        {
+          "w": "loka-saṅgraham",
+          "m": "for the welfare of the masses"
+        },
+        {
+          "w": "eva api",
+          "m": "only"
+        },
+        {
+          "w": "sampaśhyan",
+          "m": "considering"
+        },
+        {
+          "w": "kartum",
+          "m": "to perform"
+        },
+        {
+          "w": "arhasi",
+          "m": "you should"
+        }
+      ],
+      "hindi": "राजा जनक-जैसे अनेक महापुरुष भी कर्मके द्वारा ही परमसिद्धिको प्राप्त हुए हैं। इसलिये लोकसंग्रहको देखते हुए भी तू (निष्कामभावसे) कर्म करनेके योग्य है।",
+      "english": "Janaka and others attained perfection indeed through action alone; even with the intention of protecting the masses, you should perform action.",
+      "context": "श्रीकृष्ण अर्जुन को जनक जैसे महापुरुषों के उदाहरण देकर समझा रहे हैं कि वे कर्म के द्वारा ही परम सिद्धि प्राप्त करते थे और समाज की सेवा के लिए कर्म करने का आह्वान कर रहे हैं।",
+      "themes": [
+        "selfless service",
+        "leadership",
+        "duty"
+      ],
+      "emotions": [
+        "responsibility",
+        "inspiration"
+      ],
+      "life_situations": [
+        "society ki seva karni hai",
+        "leadership ka responsibility hai",
+        "others ke liye karna hai",
+        "inspiration chahiye"
+      ],
+      "example_hi": "अपनी सफलता का उपयोग दूसरों की मदद के लिए करना।",
+      "action_step_hi": "आज अपने किसी कार्य का लाभ समाज के किसी व्यक्ति को दें।",
+      "example_en": "Using personal success to help uplift others in the community.",
+      "action_step_en": "Share your expertise or resources with someone who can benefit today.",
+      "related": [
+        "3.21",
+        "1.7",
+        "10.24"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.21",
+      "chapter": 3,
+      "verse": 21,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः।\nस यत्प्रमाणं कुरुते लोकस्तदनुवर्तते\n॥२१॥",
+      "translit": "yad yad ācharati śhreṣhṭhas tat tad evetaro janaḥ\nsa yat pramāṇaṁ kurute lokas tad anuvartate",
+      "words": [
+        {
+          "w": "yat yat",
+          "m": "whatever"
+        },
+        {
+          "w": "ācharati",
+          "m": "does"
+        },
+        {
+          "w": "śhreṣhṭhaḥ",
+          "m": "the best"
+        },
+        {
+          "w": "tat tat",
+          "m": "that (alone)"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "itaraḥ",
+          "m": "common"
+        },
+        {
+          "w": "janaḥ",
+          "m": "people"
+        },
+        {
+          "w": "saḥ",
+          "m": "they"
+        },
+        {
+          "w": "yat",
+          "m": "whichever"
+        },
+        {
+          "w": "pramāṇam",
+          "m": "standard"
+        },
+        {
+          "w": "kurute",
+          "m": "perform"
+        },
+        {
+          "w": "lokaḥ",
+          "m": "world"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "anuvartate",
+          "m": "pursues"
+        }
+      ],
+      "hindi": "श्रेष्ठ मनुष्य जो-जो आचरण करता है, दूसरे मनुष्य वैसा-वैसा ही आचरण करते हैं। वह जो कुछ प्रमाण देता है, दूसरे मनुष्य उसीके अनुसार आचरण करते हैं।",
+      "english": "Whatever a great man does, others also do; whatever he establishes as the standard, the world follows.",
+      "context": "यह श्लोक अर्जुन से बोला गया है जब श्रीकृष्ण उन्हें बता रहे थे कि उनका क्या करना चाहिए। आज के जीवन में, यह बताता है कि हमारा व्यवहार समाज को प्रभावित करता है।",
+      "themes": [
+        "leadership",
+        "example",
+        "karma"
+      ],
+      "emotions": [
+        "confusion",
+        "uncertainty"
+      ],
+      "life_situations": [
+        "role model ki zaroorat hai",
+        "society mein kya sahi hai yeh nahi pata",
+        "logon ki aankhon dekhte hain",
+        "leader kis tarah behave karta hai"
+      ],
+      "example_hi": "एक सीनियर ऑफिस जो लेट आता है, तो नए इंटर्न भी लेट आने लगते हैं।",
+      "action_step_hi": "आज अपने आचरण से दूसरों को सकारात्मक उदाहरण दें।",
+      "example_en": "When a parent uses their phone constantly during meals, their children do the same.",
+      "action_step_en": "Be the example you want others to follow in one small action today.",
+      "related": [
+        "3.20",
+        "1.7",
+        "2.47"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.22",
+      "chapter": 3,
+      "verse": 22,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किञ्चन।\nनानवाप्तमवाप्तव्यं वर्त एव च कर्मणि\n॥२२॥",
+      "translit": "na me pārthāsti kartavyaṁ triṣhu lokeṣhu kiñchana\nnānavāptam avāptavyaṁ varta eva cha karmaṇi",
+      "words": [
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "me",
+          "m": "mine"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun"
+        },
+        {
+          "w": "asti",
+          "m": "is"
+        },
+        {
+          "w": "kartavyam",
+          "m": "duty"
+        },
+        {
+          "w": "triṣhu",
+          "m": "in the three"
+        },
+        {
+          "w": "lokeṣhu",
+          "m": "worlds"
+        },
+        {
+          "w": "kiñchana",
+          "m": "any"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "anavāptam",
+          "m": "to be attained"
+        },
+        {
+          "w": "avāptavyam",
+          "m": "to be gained"
+        },
+        {
+          "w": "varte",
+          "m": "I am engaged"
+        },
+        {
+          "w": "eva",
+          "m": "yet"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "karmaṇi",
+          "m": "in prescribed duties"
+        }
+      ],
+      "hindi": "हे पार्थ! मुझे तीनों लोकोंमें न तो कुछ कर्तव्य है और न कोई प्राप्त करनेयोग्य वस्तु अप्राप्त है, फिर भी मैं कर्तव्यकर्ममें ही लगा रहता हूँ।",
+      "english": "There is nothing in the three worlds, O Arjuna, that needs to be done by Me, nor is there anything unattained that needs to be attained; yet I engage Myself in action.",
+      "context": "श्रीकृष्न अर्जुन को बता रहे हैं कि उनका कर्तव्य क्या है। आज के जीवन में, यह बताता है कि हमें बिना लाभ के अपने कर्तव्यों को निभाना चाहिए।",
+      "themes": [
+        "duty",
+        "selflessness",
+        "purpose"
+      ],
+      "emotions": [
+        "overwhelm",
+        "doubt"
+      ],
+      "life_situations": [
+        "kaam bahut hai par kaam karne ka mann nahi hai",
+        "kya main yeh kar sakta hoon",
+        "kaam karne ka matlab kya hai",
+        "kuch nahi mila to kya karna hai"
+      ],
+      "example_hi": "एक माता-पिता को थका हुआ महसूस होता है फिर भी बच्चों की देखभाल करता है।",
+      "action_step_hi": "आज अपने कर्तव्य को बिना इच्छा के निभाएं।",
+      "example_en": "A CEO who has achieved all their goals still works daily to guide their company.",
+      "action_step_en": "Perform one duty today without expecting anything in return.",
+      "related": [
+        "18.9",
+        "2.18",
+        "2.21"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.23",
+      "chapter": 3,
+      "verse": 23,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यदि ह्यहं न वर्तेयं जातु कर्मण्यतन्द्रितः।\nमम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः\n॥२३॥",
+      "translit": "yadi hyahaṁ na varteyaṁ jātu karmaṇyatandritaḥ\nmama vartmānuvartante manuṣhyāḥ pārtha sarvaśhaḥ",
+      "words": [
+        {
+          "w": "yadi",
+          "m": "if"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "varteyam",
+          "m": "thus engage"
+        },
+        {
+          "w": "jātu",
+          "m": "ever"
+        },
+        {
+          "w": "karmaṇi",
+          "m": "in the performance of prescribed duties"
+        },
+        {
+          "w": "atandritaḥ",
+          "m": "carefully"
+        },
+        {
+          "w": "mama",
+          "m": "my"
+        },
+        {
+          "w": "vartma",
+          "m": "path"
+        },
+        {
+          "w": "anuvartante",
+          "m": "follow"
+        },
+        {
+          "w": "manuṣhyāḥ",
+          "m": "all men"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "sarvaśhaḥ",
+          "m": "in all respects"
+        }
+      ],
+      "hindi": "।।3.23 -- 3.24।। हे पार्थ! अगर मैं किसी समय सावधान होकर कर्तव्यकर्म न करूँ तो बड़ी हानि हो जाय; क्योंकि मनुष्य सब प्रकारसे मेरे ही मार्गका अनुसरण करते हैं। यदि मैं कर्म न करूँ, तो ये सब मनुष्य नष्ट-भ्रष्ट हो जायँ और मैं वर्णसंकरताको करनेवाला होऊँ तथा इस समस्त प्रजाको नष्ट करनेवाला बनूँ।",
+      "english": "For, should I not ever engage myself in action, unwearied, people would in every way follow my path, O Arjuna.",
+      "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि उनका कर्म समाज पर प्रभाव डालता है। आज के जीवन में, यह बताता है कि हमारे नेता और प्रेरक लोगों की ज़िम्मेदारी कितनी बड़ी होती है।",
+      "themes": [
+        "responsibility",
+        "leadership",
+        "consequence"
+      ],
+      "emotions": [
+        "guilt",
+        "pressure"
+      ],
+      "life_situations": [
+        "agar main nahi karu to kya hoga",
+        "sab mujhe dekhte hain",
+        "logon ki umeed meri par hai",
+        "main karta hoon to log follow karte hain"
+      ],
+      "example_hi": "एक शिक्षक जो बीमार होने के बावजूद वर्ग नहीं छोड़ता क्योंकि उसके छात्र उसके बिना नहीं पढ़ सकते।",
+      "action_step_hi": "आज अपनी ज़िम्मेदारी निभाएं भले ही आपको थका महसूस हो।",
+      "example_en": "A doctor continues working during a crisis because others depend on their example.",
+      "action_step_en": "Take responsibility for one action today that others depend on.",
+      "related": [
+        "3.24",
+        "3.22",
+        "1.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.24",
+      "chapter": 3,
+      "verse": 24,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "उत्सीदेयुरिमे लोका न कुर्यां कर्म चेदहम्।\nसङ्करस्य च कर्ता स्यामुपहन्यामिमाः प्रजाः\n॥२४॥",
+      "translit": "utsīdeyur ime lokā na kuryāṁ karma ched aham\nsankarasya cha kartā syām upahanyām imāḥ prajāḥ",
+      "words": [
+        {
+          "w": "utsīdeyuḥ",
+          "m": "would perish"
+        },
+        {
+          "w": "ime",
+          "m": "all these"
+        },
+        {
+          "w": "lokāḥ",
+          "m": "worlds"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "kuryām",
+          "m": "I perform"
+        },
+        {
+          "w": "karma",
+          "m": "prescribed duties"
+        },
+        {
+          "w": "chet",
+          "m": "if"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "sankarasya",
+          "m": "of uncultured population"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "kartā",
+          "m": "responsible"
+        },
+        {
+          "w": "syām",
+          "m": "would be"
+        },
+        {
+          "w": "upahanyām",
+          "m": "would destroy"
+        },
+        {
+          "w": "imāḥ",
+          "m": "all these"
+        },
+        {
+          "w": "prajāḥ",
+          "m": "living entities"
+        }
+      ],
+      "hindi": "।।3.23 -- 3.24।। हे पार्थ ! अगर मैं किसी समय सावधान होकर कर्तव्य-कर्म न करूँ (तो बड़ी हानि हो जाय; क्योंकि) मनुष्य सब प्रकारसे मेरे ही मार्गका अनुसरण करते हैं। यदि मैं कर्म न करूँ, तो ये सब मनुष्य नष्ट-भ्रष्ट हो जायँ और मैं वर्णसंकरताको करनेवाला तथा इस समस्त प्रजाको नष्ट करनेवाला बनूँ।",
+      "english": "These worlds would perish if I did not perform action; I would be the author of confusion of castes and destruction of these beings.",
+      "context": "श्रीकृष्ण अर्जुन को चेतावनी दे रहे हैं कि यदि वह कर्म न करेंगे तो समाज बिगड़ जाएगा। आज के जीवन में, यह बताता है कि कुछ भूमिकाएँ इतनी महत्वपूर्ण हैं कि उन्हें निभाना ही है।",
+      "themes": [
+        "consequence",
+        "order",
+        "responsibility"
+      ],
+      "emotions": [
+        "fear",
+        "anxiety"
+      ],
+      "life_situations": [
+        "agar main na karo to system崩溃 हो जाएगा",
+        "sab kuch kharab ho jaayega",
+        "main karta hoon to system chalta hai",
+        "sab mujhe dekhte hain"
+      ],
+      "example_hi": "एक ट्रेन ड्राइवर जो बीमार होने के बावजूद काम करता है क्योंकि उसके बिना सैकड़ों यात्री प्रभावित होंगे।",
+      "action_step_hi": "आज एक काम करें जिससे आपके आसपास का सिस्टम ठीक रहे।",
+      "example_en": "A power plant operator works through illness to prevent a blackout affecting thousands.",
+      "action_step_en": "Perform one essential task today to maintain order in your community.",
+      "related": [
+        "3.23",
+        "3.25",
+        "1.26"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.25",
+      "chapter": 3,
+      "verse": 25,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सक्ताः कर्मण्यविद्वांसो यथा कुर्वन्ति भारत।\nकुर्याद्विद्वांस्तथासक्तश्िचकीर्षुर्लोकसंग्रहम्\n॥२५॥",
+      "translit": "saktāḥ karmaṇyavidvānso yathā kurvanti bhārata\nkuryād vidvāns tathāsaktaśh chikīrṣhur loka-saṅgraham",
+      "words": [
+        {
+          "w": "saktāḥ",
+          "m": "attached"
+        },
+        {
+          "w": "karmaṇi",
+          "m": "duties"
+        },
+        {
+          "w": "avidvānsaḥ",
+          "m": "the ignorant"
+        },
+        {
+          "w": "yathā",
+          "m": "as much as"
+        },
+        {
+          "w": "kurvanti",
+          "m": "act"
+        },
+        {
+          "w": "bhārata",
+          "m": "scion of Bharat (Arjun)"
+        },
+        {
+          "w": "kuryāt",
+          "m": "should do"
+        },
+        {
+          "w": "vidvān",
+          "m": "the wise"
+        },
+        {
+          "w": "tathā",
+          "m": "thus"
+        },
+        {
+          "w": "asaktaḥ",
+          "m": "unattached"
+        },
+        {
+          "w": "chikīrṣhuḥ",
+          "m": "wishing"
+        },
+        {
+          "w": "loka-saṅgraham",
+          "m": "welfare of the world"
+        }
+      ],
+      "hindi": "।।3.25 -- 3.26।। हे भरतवंशोद्भव अर्जुन! कर्ममें आसक्त हुए अज्ञानीजन जिस प्रकार कर्म करते हैं, आसक्तिरहित विद्वान भी लोकसंग्रह करना चाहता हुआ उसी प्रकार कर्म करे। तत्त्वज्ञ महापुरुष कर्मोंमें आसक्तिवाले अज्ञानी मनुष्योंकी बुद्धिमें भ्रम उत्पन्न न करे, प्रत्युत स्वयं समस्त कर्मोंको अच्छी तरहसे करता हुआ उनसे भी वैसे ही करवाये।",
+      "english": "As the ignorant act out of attachment to action, O Bharata, so should the wise act without attachment, wishing for the welfare of the world.",
+      "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि विद्वान कैसे कर्म करते हैं। आज के जीवन में, यह बताता है कि हमें अपने काम से जुड़े हुए रहे लेकिन उसके परिणामों से अलग रहना चाहिए।",
+      "themes": [
+        "detachment",
+        "selflessness",
+        "wisdom"
+      ],
+      "emotions": [
+        "attachment",
+        "desire"
+      ],
+      "life_situations": [
+        "karne ke liye bahut mann hai par phir bhi kyun nahi karna",
+        "duniya ki fikar hai",
+        "logon ki madad karna hai",
+        "karma karne ka matlab kya hai"
+      ],
+      "example_hi": "एक डॉक्टर जो रोगियों की मदद करता है ताकि दूसरों को फायदा हो, न कि पैसे कमाने के लिए।",
+      "action_step_hi": "आज एक काम करें और उसके परिणाम पर ध्यान न दें।",
+      "example_en": "A teacher helps students without focusing on personal recognition or rewards.",
+      "action_step_en": "Do one thing today purely for others' benefit, not for yourself.",
+      "related": [
+        "2.46",
+        "3.26",
+        "2.49"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.26",
+      "chapter": 3,
+      "verse": 26,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "न बुद्धिभेदं जनयेदज्ञानां कर्मसङ्गिनाम्।\nजोषयेत्सर्वकर्माणि विद्वान् युक्तः समाचरन्\n॥२६॥",
+      "translit": "na buddhi-bhedaṁ janayed ajñānāṁ karma-saṅginām\njoṣhayet sarva-karmāṇi vidvān yuktaḥ samācharan",
+      "words": [
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "buddhi-bhedam",
+          "m": "discord in the intellects"
+        },
+        {
+          "w": "janayet",
+          "m": "should create"
+        },
+        {
+          "w": "ajñānām",
+          "m": "of the ignorant"
+        },
+        {
+          "w": "karma-saṅginām",
+          "m": "who are attached to fruitive actions"
+        },
+        {
+          "w": "joṣhayet",
+          "m": "should inspire (them) to perform"
+        },
+        {
+          "w": "sarva",
+          "m": "all"
+        },
+        {
+          "w": "karmāṇi",
+          "m": "prescribed"
+        },
+        {
+          "w": "vidvān",
+          "m": "the wise"
+        },
+        {
+          "w": "yuktaḥ",
+          "m": "enlightened"
+        },
+        {
+          "w": "samācharan",
+          "m": "performing properly"
+        }
+      ],
+      "hindi": "।।3.25 -- 3.26।। हे भरतवंशोद्भव अर्जुन! कर्ममें आसक्त हुए अज्ञानीजन जिस प्रकार कर्म करते हैं आसक्तिरहित विद्वान भी लोकसंग्रह करना चाहता हुआ उसी प्रकार कर्म करे। सावधान तत्त्वज्ञ महापुरुष कर्मोंमें आसक्तिवाले अज्ञानी मनुष्योंकी बुद्धिमें भ्रम उत्पन्न न करे, प्रत्युत स्वयं समस्त कर्मोंको अच्छी तरहसे करता हुआ उनसे भी वैसे ही करवाये।",
+      "english": "Let no wise man unsettle the minds of ignorant people who are attached to action; he should engage them in all actions, himself fulfilling them with devotion.",
+      "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि विद्वान अज्ञानियों को भ्रमित नहीं करते। आज के जीवन में, यह बताता है कि हमें दूसरों को उनकी सीमाओं के साथ सहानुभूति से समझना चाहिए।",
+      "themes": [
+        "guidance",
+        "wisdom",
+        "compassion"
+      ],
+      "emotions": [
+        "judgment",
+        "frustration"
+      ],
+      "life_situations": [
+        "log galat kar rahe hain par kya karein",
+        "unhe samjhana mushkil hai",
+        "bade log karte hain to chote bhi karte hain",
+        "sabko sahi rahne do"
+      ],
+      "example_hi": "एक वरिष्ठ जो नौकरी में नौसिखियों को गलतियों से सीखने देता है।",
+      "action_step_hi": "आज किसी की गलती की आलोचना न करें, बल्कि उसे सही दिशा दें।",
+      "example_en": "A manager who trains new employees without criticizing their initial mistakes.",
+      "action_step_en": "Guide someone today without making them feel wrong for their mistakes.",
+      "related": [
+        "3.25",
+        "2.10",
+        "1.38"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.27",
+      "chapter": 3,
+      "verse": 27,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः।\nअहङ्कारविमूढात्मा कर्ताऽहमिति मन्यते\n॥२७॥",
+      "translit": "prakṛiteḥ kriyamāṇāni guṇaiḥ karmāṇi sarvaśhaḥ\nahankāra-vimūḍhātmā kartāham iti manyate",
+      "words": [
+        {
+          "w": "prakṛiteḥ",
+          "m": "of material nature"
+        },
+        {
+          "w": "kriyamāṇāni",
+          "m": "carried out"
+        },
+        {
+          "w": "guṇaiḥ",
+          "m": "by the three modes"
+        },
+        {
+          "w": "karmāṇi",
+          "m": "activities"
+        },
+        {
+          "w": "sarvaśhaḥ",
+          "m": "all kinds of"
+        },
+        {
+          "w": "ahankāra-vimūḍha-ātmā",
+          "m": "those who are bewildered by the ego and misidentify themselves with the body"
+        },
+        {
+          "w": "kartā",
+          "m": "the doer"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "manyate",
+          "m": "thinks"
+        }
+      ],
+      "hindi": "सम्पूर्ण कर्म सब प्रकारसे प्रकृतिके गुणोंद्वारा किये जाते हैं; परन्तु अहंकारसे मोहित अन्तःकरणवाला अज्ञानी मनुष्य 'मैं कर्ता हूँ' -- ऐसा मानता है।",
+      "english": "All actions are wrought in all cases by the qualities of Nature alone. He whose mind is deluded by egoism thinks, \"I am the doer.\"",
+      "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि अहंकार हमें भ्रमित करता है। आज के जीवन में, यह बताता है कि हमारी सफलता केवल हमारी नहीं होती, बल्कि कई बाहरी कारकों का परिणाम होती है।",
+      "themes": [
+        "ego",
+        "self",
+        "illusion"
+      ],
+      "emotions": [
+        "arrogance",
+        "pride"
+      ],
+      "life_situations": [
+        "maine kiya to main hi karne wala hoon",
+        "bina main kya hoga",
+        "meri zaroorat hai",
+        "main sab kuch kar sakta hoon"
+      ],
+      "example_hi": "एक व्यवसायी जो अपनी सफलता को सिर्फ अपने प्रयास के कारण मानता है, टीम के योगदान को अनदेखा करता है।",
+      "action_step_hi": "आज एक काम करें और उसमें अपनी भूमिका को 'मैं' से न जोड़ें।",
+      "example_en": "An artist who believes they create alone, ignoring all the tools and teachers who helped them.",
+      "action_step_en": "Acknowledge the help you received in completing one task today.",
+      "related": [
+        "16.10",
+        "16.14",
+        "16.17"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.28",
+      "chapter": 3,
+      "verse": 28,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "तत्त्ववित्तु महाबाहो गुणकर्मविभागयोः।\nगुणा गुणेषु वर्तन्त इति मत्वा न सज्जते\n॥२८॥",
+      "translit": "tattva-vit tu mahā-bāho guṇa-karma-vibhāgayoḥ\nguṇā guṇeṣhu vartanta iti matvā na sajjate",
+      "words": [
+        {
+          "w": "tattva-vit",
+          "m": "the knower of the Truth"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "mahā-bāho",
+          "m": "mighty-armed one"
+        },
+        {
+          "w": "guṇa-karma",
+          "m": "from guṇas and karma"
+        },
+        {
+          "w": "vibhāgayoḥ",
+          "m": "distinguish"
+        },
+        {
+          "w": "guṇāḥ",
+          "m": "modes of material nature in the shape of the senses, mind, etc"
+        },
+        {
+          "w": "guṇeṣhu",
+          "m": "modes of material nature in the shape of objects of perception"
+        },
+        {
+          "w": "vartante",
+          "m": "are engaged"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "matvā",
+          "m": "knowing"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "sajjate",
+          "m": "becomes attached"
+        }
+      ],
+      "hindi": "हे महाबाहो! गुण-विभाग और कर्म-विभागको तत्त्वसे जाननेवाला महापुरुष 'सम्पूर्ण गुण ही गुणोंमें बरत रहे हैं' -- ऐसा मानकर उनमें आसक्त नहीं होता।",
+      "english": "But he who knows the Truth, O mighty-armed Arjuna, about the divisions of the qualities and their functions, knowing that the Gunas, as senses, move amidst the Gunas, as the sense-objects, is not attached.",
+      "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि प्रकृति के गुणों को समझने से जुड़ाव दूर हो जाता है। आज के जीवन में, यह बताता है कि जब हम जीवन की गहरी सच्चाई समझ लेते हैं, तो हम इससे जुड़े नहीं रहते।",
+      "themes": [
+        "understanding",
+        "detachment",
+        "nature"
+      ],
+      "emotions": [
+        "confusion",
+        "clarity"
+      ],
+      "life_situations": [
+        "kya sach mein main kar raha hoon",
+        "ye sab ka matlab kya hai",
+        "duniya kaise chalti hai",
+        "mere karmon ka kya asar hai"
+      ],
+      "example_hi": "एक वैज्ञानिक जो प्रकृति के नियमों को समझकर उनका उपयोग करता है उनसे जुड़े नहीं होता।",
+      "action_step_hi": "आज एक काम करें और उसे प्रकृति के खेल के रूप में देखें।",
+      "example_en": "A musician who plays notes without attachment to the outcome, understanding music as natural flow.",
+      "action_step_en": "Observe how nature works around you without judgment today.",
+      "related": [
+        "3.29",
+        "2.26",
+        "2.41"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.29",
+      "chapter": 3,
+      "verse": 29,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "प्रकृतेर्गुणसम्मूढाः सज्जन्ते गुणकर्मसु।\nतानकृत्स्नविदो मन्दान्कृत्स्नविन्न विचालयेत्\n॥२९॥",
+      "translit": "prakṛiter guṇa-sammūḍhāḥ sajjante guṇa-karmasu\ntān akṛitsna-vido mandān kṛitsna-vin na vichālayet",
+      "words": [
+        {
+          "w": "prakṛiteḥ",
+          "m": "of material nature"
+        },
+        {
+          "w": "guṇa",
+          "m": "by the modes of material nature"
+        },
+        {
+          "w": "sammūḍhāḥ",
+          "m": "deluded"
+        },
+        {
+          "w": "sajjante",
+          "m": "become attached"
+        },
+        {
+          "w": "guṇa-karmasu",
+          "m": "to results of actions"
+        },
+        {
+          "w": "tān",
+          "m": "those"
+        },
+        {
+          "w": "akṛitsna-vidaḥ",
+          "m": "persons without knowledge"
+        },
+        {
+          "w": "mandān",
+          "m": "the ignorant"
+        },
+        {
+          "w": "kṛitsna-vit",
+          "m": "persons with knowledge"
+        },
+        {
+          "w": "na vichālayet",
+          "m": "should not unsettle"
+        }
+      ],
+      "hindi": "प्रकृतिजन्य गुणोंसे अत्यन्त मोहित हुए अज्ञानी मनुष्य गुणों और कर्मोंमें आसक्त रहते हैं। उन पूर्णतया न समझनेवाले मन्दबुद्धि अज्ञानियोंको पूर्णतया जाननेवाला ज्ञानी मनुष्य विचलित न करे।",
+      "english": "Those deluded by the qualities of Nature are attached to the functions of the qualities. The man of perfect knowledge should not unsettle the foolish one who is of imperfect knowledge.",
+      "context": "अर्जुन युद्ध से डर गए हैं और श्रीकृष्ण उन्हें बता रहे हैं कि अज्ञानी लोग गुणों में उलझे रहते हैं, लेकिन ज्ञानी को उन्हें विचलित नहीं करना चाहिए।",
+      "themes": [
+        "karma",
+        "ignorance",
+        "detachment"
+      ],
+      "emotions": [
+        "confusion"
+      ],
+      "life_situations": [
+        "log galat samajhte hain",
+        "padh likh kar bhi galtiyan hoti hain",
+        "kisi cheez mein moh laga hua ho",
+        "duniya ki chunautiyon se dar lagta hai"
+      ],
+      "example_hi": "किसी कॉलेज स्टूडेंट को नौकरी न मिलने पर अपनी क्षमता पर सवाल उठाना।",
+      "action_step_hi": "ज्ञानी की तरह अपनी गलतियों को समझें और दूसरों को बदलने की कोशिश न करें।",
+      "example_en": "A student doubting their abilities after failing to get a job despite good qualifications.",
+      "action_step_en": "Understand your mistakes without trying to change others.",
+      "related": [
+        "3.28",
+        "2.47",
+        "3.5"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.30",
+      "chapter": 3,
+      "verse": 30,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा।\nनिराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः\n॥३०॥",
+      "translit": "mayi sarvāṇi karmāṇi sannyasyādhyātma-chetasā\nnirāśhīr nirmamo bhūtvā yudhyasva vigata-jvaraḥ",
+      "words": [
+        {
+          "w": "mayi",
+          "m": "unto me"
+        },
+        {
+          "w": "sarvāṇi",
+          "m": "all"
+        },
+        {
+          "w": "karmāṇi",
+          "m": "works"
+        },
+        {
+          "w": "sannyasya",
+          "m": "renouncing completely"
+        },
+        {
+          "w": "adhyātma-chetasā",
+          "m": "with the thoughts resting on God"
+        },
+        {
+          "w": "nirāśhīḥ",
+          "m": "free from hankering for the results of the actions"
+        },
+        {
+          "w": "nirmamaḥ",
+          "m": "without ownership"
+        },
+        {
+          "w": "bhūtvā",
+          "m": "so being"
+        },
+        {
+          "w": "yudhyasva",
+          "m": "fight"
+        },
+        {
+          "w": "vigata-jvaraḥ",
+          "m": "without mental fever"
+        }
+      ],
+      "hindi": "तू विवेकवती बुद्धिके द्वारा सम्पूर्ण कर्तव्य-कर्मोंको मेरे अर्पण करके कामना, ममता और संताप-रहित होकर युद्धरूप कर्तव्य-कर्मको कर।",
+      "english": "Renouncing all actions in Me, with the mind centered on the Self, free from hope and egoism, and from mental fever, fight thou.",
+      "context": "अर्जुन को युद्ध करने से डर लग रहा है, श्रीकृष्ण उन्हें बता रहे हैं कि वे अपने कर्मों को ईश्वर को समर्पित करके बिना चिंता के युद्ध करें।",
+      "themes": [
+        "surrender",
+        "duty",
+        "detachment"
+      ],
+      "emotions": [
+        "anxiety"
+      ],
+      "life_situations": [
+        "kaam ka pressure hai",
+        "result ka tension hai",
+        "mehnat ka fal nahi mila",
+        "life mein confusion hai"
+      ],
+      "example_hi": "एक डॉक्टर जो रोगी को बचाने के लिए हार्टबीट देखता है और डरता है कि उसे बचाया न जा सके।",
+      "action_step_hi": "अपने कर्तव्य को ईश्वर को समर्पित करके बिना चिंता के करें।",
+      "example_en": "A surgeon watching a patient's heartbeat during critical surgery, anxious about the outcome.",
+      "action_step_en": "Perform your duty with full focus, surrendering the outcome to a higher power.",
+      "related": [
+        "3.29",
+        "12.11",
+        "17.15"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.31",
+      "chapter": 3,
+      "verse": 31,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "ये मे मतमिदं नित्यमनुतिष्ठन्ति मानवाः।\nश्रद्धावन्तोऽनसूयन्तो मुच्यन्ते तेऽपि कर्मभिः\n॥३१॥",
+      "translit": "ye me matam idaṁ nityam anutiṣhṭhanti mānavāḥ\nśhraddhāvanto ’nasūyanto muchyante te ’pi karmabhiḥ",
+      "words": [
+        {
+          "w": "ye",
+          "m": "who"
+        },
+        {
+          "w": "me",
+          "m": "my"
+        },
+        {
+          "w": "matam",
+          "m": "teachings"
+        },
+        {
+          "w": "idam",
+          "m": "these"
+        },
+        {
+          "w": "nityam",
+          "m": "constantly"
+        },
+        {
+          "w": "anutiṣhṭhanti",
+          "m": "abide by"
+        },
+        {
+          "w": "mānavāḥ",
+          "m": "human beings"
+        },
+        {
+          "w": "śhraddhā-vantaḥ",
+          "m": "with profound faith"
+        },
+        {
+          "w": "anasūyantaḥ",
+          "m": "free from cavilling"
+        },
+        {
+          "w": "muchyante",
+          "m": "become free"
+        },
+        {
+          "w": "te",
+          "m": "those"
+        },
+        {
+          "w": "api",
+          "m": "also"
+        },
+        {
+          "w": "karmabhiḥ",
+          "m": "from the bondage of karma"
+        }
+      ],
+      "hindi": "जो मनुष्य दोष-दृष्टिसे रहित होकर श्रद्धापूर्वक मेरे इस (पूर्वश्लोकमें वर्णित) मतका सदा अनुसरण करते हैं, वे भी कर्मोंके बन्धनसे मुक्त हो जाते हैं।",
+      "english": "Those who constantly practice this teaching of Mine with faith and without caviling, they too are freed from actions.",
+      "context": "श्रीकृष्ण कहते हैं कि वे जो उनके उपदेश को विश्वास के साथ अपनाते हैं, वे कर्म के बंधन से मुक्त हो जाते हैं।",
+      "themes": [
+        "faith",
+        "discipline"
+      ],
+      "emotions": [
+        "doubt"
+      ],
+      "life_situations": [
+        "log aisa nahi samjhte",
+        "saare tarike se koshish karne ke baad bhi fail ho jaate hain",
+        "isse kya faayda hai",
+        "kya sach mein yeh sahi hai"
+      ],
+      "example_hi": "एक व्यक्ति जो नियमित व्यायाम करने के बावजूड़ भी वजन नहीं कमा पा रहा है।",
+      "action_step_hi": "विश्वास के साथ अपनी योजना पर अडिग रहें, चाहे शुरुआत में कोई फर्क न दिखे।",
+      "example_en": "Someone who diligently exercises but doesn't see immediate results, questioning if it's worth continuing.",
+      "action_step_en": "Continue your practice with faith, trusting that results will come in time.",
+      "related": [
+        "3.32",
+        "17.17",
+        "17.21"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.32",
+      "chapter": 3,
+      "verse": 32,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "ये त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति मे मतम्।\nसर्वज्ञानविमूढांस्तान्विद्धि नष्टानचेतसः\n॥३२॥",
+      "translit": "ye tvetad abhyasūyanto nānutiṣhṭhanti me matam\nsarva-jñāna-vimūḍhāns tān viddhi naṣhṭān achetasaḥ",
+      "words": [
+        {
+          "w": "ye",
+          "m": "those"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "etat",
+          "m": "this"
+        },
+        {
+          "w": "abhyasūyantaḥ",
+          "m": "cavilling"
+        },
+        {
+          "w": "na",
+          "m": "not"
+        },
+        {
+          "w": "anutiṣhṭhanti",
+          "m": "follow"
+        },
+        {
+          "w": "me",
+          "m": "my"
+        },
+        {
+          "w": "matam",
+          "m": "teachings"
+        },
+        {
+          "w": "sarva-jñāna",
+          "m": "in all types of knowledge"
+        },
+        {
+          "w": "vimūḍhān",
+          "m": "deluded"
+        },
+        {
+          "w": "tān",
+          "m": "they are"
+        },
+        {
+          "w": "viddhi",
+          "m": "know"
+        },
+        {
+          "w": "naṣhṭān",
+          "m": "ruined"
+        },
+        {
+          "w": "achetasaḥ",
+          "m": "devoid of discrimination"
+        }
+      ],
+      "hindi": "परन्तु जो मनुष्य मेरे इस मतमें दोष-दृष्टि करते हुए इसका अनुष्ठान नहीं करते, उन सम्पूर्ण ज्ञानोंमें मोहित और अविवेकी मनुष्योंको नष्ट हुए ही समझो।",
+      "english": "But those who criticize My teaching and do not practice it, deprived of all knowledge and lacking discernment, know them to be doomed to destruction.",
+      "context": "श्रीकृष्ण कहते हैं कि जो उनके उपदेश की आलोचना करते हैं और नहीं मानते, वे अंततः नष्ट हो जाते हैं।",
+      "themes": [
+        "faith",
+        "discernment"
+      ],
+      "emotions": [
+        "skepticism"
+      ],
+      "life_situations": [
+        "log aisa nahi samjhte",
+        "isse kya faayda hai",
+        "kya sach mein yeh sahi hai",
+        "log yeh toh purana hai"
+      ],
+      "example_hi": "जो लोग नए स्वास्थ्य उपचार को बिना आज़माए ही असंभव मानते हैं।",
+      "action_step_hi": "अपनी अनिश्चितता के बारे में सवाल पूछने के बजाय इसे आज़माएं।",
+      "example_en": "People who dismiss new health treatments without trying them, calling them impossible or outdated.",
+      "action_step_en": "Try something new before dismissing it, rather than relying on preconceived notions.",
+      "related": [
+        "3.31",
+        "3.33",
+        "9.3"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.33",
+      "chapter": 3,
+      "verse": 33,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सदृशं चेष्टते स्वस्याः प्रकृतेर्ज्ञानवानपि।\nप्रकृतिं यान्ति भूतानि निग्रहः किं करिष्यति\n॥३३॥",
+      "translit": "sadṛiśhaṁ cheṣhṭate svasyāḥ prakṛiter jñānavān api\nprakṛitiṁ yānti bhūtāni nigrahaḥ kiṁ kariṣhyati",
+      "words": [
+        {
+          "w": "sadṛiśham",
+          "m": "accordingly"
+        },
+        {
+          "w": "cheṣhṭate",
+          "m": "act"
+        },
+        {
+          "w": "svasyāḥ",
+          "m": "by their own"
+        },
+        {
+          "w": "prakṛiteḥ",
+          "m": "modes of nature"
+        },
+        {
+          "w": "jñāna-vān",
+          "m": "the wise"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "prakṛitim",
+          "m": "nature"
+        },
+        {
+          "w": "yānti",
+          "m": "follow"
+        },
+        {
+          "w": "bhūtāni",
+          "m": "all living beings"
+        },
+        {
+          "w": "nigrahaḥ",
+          "m": "repression"
+        },
+        {
+          "w": "kim",
+          "m": "what"
+        },
+        {
+          "w": "kariṣhyati",
+          "m": "will do"
+        }
+      ],
+      "hindi": "सम्पूर्ण प्राणी प्रकृतिको प्राप्त होते हैं। ज्ञानी महापुरुष भी अपनी प्रकृतिके अनुसार चेष्टा करता है। फिर इसमें किसीका हठ क्या करेगा?",
+      "english": "Even a wise man acts in accordance with his own nature; beings will follow their nature; what can restraint do?",
+      "context": "श्रीकृष्ण कहते हैं कि भले ही ज्ञानी हों, सभी अपनी प्रकृति के अनुसार काम करते हैं, इसलिए इस प्रवृत्ति को दबाने की बजाय समझना बेहतर है।",
+      "themes": [
+        "nature",
+        "self-awareness"
+      ],
+      "emotions": [
+        "frustration"
+      ],
+      "life_situations": [
+        "log kabhi badal nahi paate",
+        "hum kabhi apni aadatein nahi chhod paate",
+        "main aisa hi hoon",
+        "log kabhi sudhar nahi paate"
+      ],
+      "example_hi": "एक शराबी जो जानता है कि शराब उसके लिए बुरी है लेकिन उसे छोड़ नहीं पा रहा है।",
+      "action_step_hi": "अपनी प्रवृत्ति को स्वीकार करें और उसके साथ जीने का एक नया तरीका खोजें।",
+      "example_en": "An alcoholic who knows drinking is harmful but cannot break the habit despite repeated efforts.",
+      "action_step_en": "Accept your nature and work with it rather than fighting against it endlessly.",
+      "related": [
+        "3.32",
+        "3.34",
+        "3.28"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.34",
+      "chapter": 3,
+      "verse": 34,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ।\nतयोर्न वशमागच्छेत्तौ ह्यस्य परिपन्थिनौ\n॥३४॥",
+      "translit": "indriyasyendriyasyārthe rāga-dveṣhau vyavasthitau\ntayor na vaśham āgachchhet tau hyasya paripanthinau",
+      "words": [
+        {
+          "w": "indriyasya",
+          "m": "of the senses"
+        },
+        {
+          "w": "indriyasya arthe",
+          "m": "in the sense objects"
+        },
+        {
+          "w": "rāga",
+          "m": "attachment"
+        },
+        {
+          "w": "dveṣhau",
+          "m": "aversion"
+        },
+        {
+          "w": "vyavasthitau",
+          "m": "situated"
+        },
+        {
+          "w": "tayoḥ",
+          "m": "of them"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "vaśham",
+          "m": "be controlled"
+        },
+        {
+          "w": "āgachchhet",
+          "m": "should become"
+        },
+        {
+          "w": "tau",
+          "m": "those"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "asya",
+          "m": "for him"
+        },
+        {
+          "w": "paripanthinau",
+          "m": "foes"
+        }
+      ],
+      "hindi": "इन्द्रिय-इन्द्रियके अर्थमें (प्रत्येक इन्द्रियके प्रत्येक विषयमें) मनुष्यके राग और द्वेष व्यवस्थासे (अनुकूलता और प्रतिकूलताको लेकर) स्थित हैं। मनुष्यको उन दोनोंके वशमें नहीं होना चाहिये; क्योंकि वे दोनों ही इसके (पारमार्थिक मार्गमें विघ्न डालनेवाले) शत्रु हैं।",
+      "english": "Attachment and aversion for the objects of the senses abide in the senses; let no one come under their sway; for, they are his enemies.",
+      "context": "श्रीकृष्ण कहते हैं कि इंद्रियों के प्रति आकर्षण और घृणा हमारे शत्रु हैं, इनसे बचने के लिए हमें अपने मन पर नियंत्रण रखना चाहिए।",
+      "themes": [
+        "desire",
+        "detachment"
+      ],
+      "emotions": [
+        "craving"
+      ],
+      "life_situations": [
+        "log bahut chahate hain",
+        "log bahut darte hain",
+        "iska mujhe zaroorat hai",
+        "iska mujhe nahi chahiye"
+      ],
+      "example_hi": "एक व्यक्ति जो नए स्मार्टफोन की तरफ आकर्षित होता है और उसे खरीदने के लिए बेतरतीब खर्च करता है।",
+      "action_step_hi": "अपनी इच्छाओं को देखें और उन पर नियंत्रण रखें, उनके गुलाम न बनें।",
+      "example_en": "A person who feels compelled to buy the latest smartphone despite already having a working one.",
+      "action_step_en": "Recognize your desires without acting on them impulsively.",
+      "related": [
+        "2.62",
+        "2.70",
+        "3.33"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.35",
+      "chapter": 3,
+      "verse": 35,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्।\nस्वधर्मे निधनं श्रेयः परधर्मो भयावहः\n॥३५॥",
+      "translit": "śhreyān swa-dharmo viguṇaḥ para-dharmāt sv-anuṣhṭhitāt\nswa-dharme nidhanaṁ śhreyaḥ para-dharmo bhayāvahaḥ",
+      "words": [
+        {
+          "w": "श्रेयान्",
+          "m": "श्रेष्ठ"
+        },
+        {
+          "w": "स्वधर्मः",
+          "m": "अपना धर्म"
+        },
+        {
+          "w": "विगुणः",
+          "m": "दोषपूर्ण"
+        },
+        {
+          "w": "परधर्मात्",
+          "m": "दूसरे के धर्म से"
+        },
+        {
+          "w": "स्वनुष्ठितात्",
+          "m": "भली-भाँति पालित"
+        },
+        {
+          "w": "स्वधर्मे",
+          "m": "अपने धर्म में"
+        },
+        {
+          "w": "निधनम्",
+          "m": "मृत्यु"
+        },
+        {
+          "w": "श्रेयः",
+          "m": "श्रेष्ठ"
+        },
+        {
+          "w": "परधर्मः",
+          "m": "दूसरे का धर्म"
+        },
+        {
+          "w": "भयावहः",
+          "m": "भयावहा"
+        }
+      ],
+      "hindi": "अच्छी तरह आचरणमें लाये हुए दूसरेके धर्मसे गुणोंकी कमीवाला अपना धर्म श्रेष्ठ है। अपने धर्ममें तो मरना भी कल्याणकारक है और दूसरेका धर्म भयको देनेवाला है।",
+      "english": "Better is one's own duty, though devoid of merit, than the duty of another well discharged. Better is death in one's own duty; the duty of another is fraught with fear.",
+      "context": {
+        "setting": "रथ पर — अर्जुन युद्ध करने में अपने क्षत्रिय धर्म पर पुनर्विचार कर रहे हैं",
+        "arjun_state": "अर्जुन सोच रहे हैं कि क्या युद्ध न करके भिक्षु जैसा जीवन अधिक श्रेयस्कर होगा।",
+        "situation_hi": "अर्जुन किसी और के आदर्श को अपना रहे हैं। कृष्ण समझाते हैं — अपने स्वभाव और कर्तव्य के अनुसार किया गया काम ही सच्चा और स्थायी है।"
+      },
+      "themes": [
+        "duty",
+        "authenticity",
+        "comparison",
+        "career",
+        "self-worth"
+      ],
+      "emotions": [
+        "confusion",
+        "comparison",
+        "self-doubt",
+        "jealousy"
+      ],
+      "life_situations": [
+        "sab mere jaise successful kyun hain",
+        "dusro se compare ho raha hai",
+        "apna path chhod du kya",
+        "main kis line me jaun",
+        "apni job pasand nahi",
+        "parent ki job karne ko bol rahe",
+        "identity crisis",
+        "kya mera role sahi hai",
+        "main galat career me hoon",
+        "apne dil ki sunu ya sabki",
+        "samajh nahi aa raha kya karu",
+        "kya karu samajh nahi aa raha",
+        "do raste me fas gaya hoon",
+        "uske marks zyada aaye",
+        "competitor aage nikal gaya",
+        "insta pe sab khush hain",
+        "social media pe sab khush dikhte hain",
+        "main sirf gharwali hoon",
+        "apni pehchan nahi hai",
+        "bada decision nahi le pa raha",
+        "sab aage nikal gaye main pichhe",
+        "decision lene me dara hoon",
+        "faisla nahi le pa raha",
+        "bada faisla lena hai",
+        "dilemma me hoon"
+      ],
+      "example_hi": "एक विद्यार्थी इंजीनियरिंग की तैयारी इसलिए कर रहा है क्योंकि सब कर रहे हैं, जबकि उसका झुकाव लेखन में है। दूसरों की पटरी पर चलकर बनाई गई सफलता भीतर खोखली लगती है; अपने स्वभाव के अनुसार किया गया काम धीरे पर टिकाऊ होता है।",
+      "action_step_hi": "आज 5 मिनट लिखें — वह काम क्या है जो करते समय समय का पता नहीं चलता? कल उसमें 15 मिनट लगाएँ।",
+      "example_en": "A student prepares for engineering because everyone else does, while his real inclination is writing. Success built on someone else’s track feels hollow; work done in line with your own nature lasts longer.",
+      "action_step_en": "Write for five minutes today: which work makes you lose track of time? Give it fifteen minutes tomorrow.",
+      "related": [
+        "2.47",
+        "18.66"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "curated",
+      "meta_source": "hand-authored",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.36",
+      "chapter": 3,
+      "verse": 36,
+      "speaker": "अर्जुन",
+      "sanskrit": "अर्जुन उवाच\nअथ केन प्रयुक्तोऽयं पापं चरति पूरुषः।\nअनिच्छन्नपि वार्ष्णेय बलादिव नियोजितः\n॥३६॥",
+      "translit": "arjuna uvācha\natha kena prayukto ’yaṁ pāpaṁ charati pūruṣhaḥ\nanichchhann api vārṣhṇeya balād iva niyojitaḥ",
+      "words": [
+        {
+          "w": "arjunaḥ uvācha",
+          "m": "Arjun said"
+        },
+        {
+          "w": "atha",
+          "m": "then"
+        },
+        {
+          "w": "kena",
+          "m": "by what"
+        },
+        {
+          "w": "prayuktaḥ",
+          "m": "impelled"
+        },
+        {
+          "w": "ayam",
+          "m": "one"
+        },
+        {
+          "w": "pāpam",
+          "m": "sins"
+        },
+        {
+          "w": "charati",
+          "m": "commit"
+        },
+        {
+          "w": "pūruṣhaḥ",
+          "m": "a person"
+        },
+        {
+          "w": "anichchhan",
+          "m": "unwillingly"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "vārṣhṇeya",
+          "m": "he who belongs to the Vrishni clan, Shree Krishna"
+        },
+        {
+          "w": "balāt",
+          "m": "by force"
+        },
+        {
+          "w": "iva",
+          "m": "as if"
+        },
+        {
+          "w": "niyojitaḥ",
+          "m": "engaged"
+        }
+      ],
+      "hindi": "अर्जुन बोले - हे वार्ष्णेय ! फिर यह मनुष्य न चाहता हुआ भी जबर्दस्ती लगाये हुएकी तरह किससे प्रेरित होकर पापका आचरण करता है?",
+      "english": "Arjuna said, \"But what compels man to commit sin, even against his wishes, O Varshneya (Krishna), as if constrained by force?\"",
+      "context": "अर्जुन पूछते हैं कि मनुष्य क्यों बिना चाहे पाप का आचरण करता है, जैसे कोई बाह्य शक्ति द्वारा उसे मजबूर किया गया हो।",
+      "themes": [
+        "impulse",
+        "self-control"
+      ],
+      "emotions": [
+        "helplessness"
+      ],
+      "life_situations": [
+        "log karte hain aur पछताते हैं",
+        "log नहीं करना चाहते पर कर देते हैं",
+        "log कर्म क्यों करते हैं",
+        "कुछ लोग बिना सोचे करते हैं"
+      ],
+      "example_hi": "एक व्यक्ति जो नाराजगी में बिना सोचे कोई बात कह देता है और बाद में पछताता है।",
+      "action_step_hi": "अपने क्रोध को पहचानें और उससे पहले गहरी सांस लें।",
+      "example_en": "Someone who blurts out hurtful words in anger and later regrets it.",
+      "action_step_en": "Pause before reacting to anger, giving yourself time to choose wisely.",
+      "related": [
+        "3.37",
+        "3.35",
+        "2.60"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.37",
+      "chapter": 3,
+      "verse": 37,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "श्री भगवानुवाच\nकाम एष क्रोध एष रजोगुणसमुद्भवः।\nमहाशनो महापाप्मा विद्ध्येनमिह वैरिणम्\n॥३७॥",
+      "translit": "śhrī bhagavān uvācha\nkāma eṣha krodha eṣha rajo-guṇa-samudbhavaḥ\nmahāśhano mahā-pāpmā viddhyenam iha vairiṇam",
+      "words": [
+        {
+          "w": "śhri-bhagavān uvācha",
+          "m": "the Supreme Lord said"
+        },
+        {
+          "w": "kāmaḥ",
+          "m": "desire"
+        },
+        {
+          "w": "eṣhaḥ",
+          "m": "this"
+        },
+        {
+          "w": "krodhaḥ",
+          "m": "wrath"
+        },
+        {
+          "w": "eṣhaḥ",
+          "m": "this"
+        },
+        {
+          "w": "rajaḥ-guṇa",
+          "m": "the mode of passion"
+        },
+        {
+          "w": "samudbhavaḥ",
+          "m": "born of"
+        },
+        {
+          "w": "mahā-aśhanaḥ",
+          "m": "all-devouring"
+        },
+        {
+          "w": "mahā-pāpmā",
+          "m": "greatly sinful"
+        },
+        {
+          "w": "viddhi",
+          "m": "know"
+        },
+        {
+          "w": "enam",
+          "m": "this"
+        },
+        {
+          "w": "iha",
+          "m": "in the material world"
+        },
+        {
+          "w": "vairiṇam",
+          "m": "the enemy"
+        }
+      ],
+      "hindi": "श्रीभगवान् बोले - रजोगुणसे उत्पन्न हुआ यह काम ही क्रोध है। यह बहुत खानेवाला और महापापी है। इस विषयमें तू इसको ही वैरी जान।",
+      "english": "The Blessed Lord said, \"It is desire and it is anger, both of the quality of Rajas, all-devouring and all-sinful; know this as the foe here in this world.\"",
+      "context": "श्रीकृष्ण कहते हैं कि कामना और क्रोध रजोगुण से उत्पन्न होते हैं और ये ही हमारे सबसे बड़े शत्रु हैं जिन्हें हमें जानना चाहिए।",
+      "themes": [
+        "desire",
+        "anger",
+        "self-control"
+      ],
+      "emotions": [
+        "rage"
+      ],
+      "life_situations": [
+        "log bahut गुस्से में आते हैं",
+        "log अपनी इच्छाओं को पूरा नहीं कर पाते हैं",
+        "log नाराजगी में बुरा कर देते हैं",
+        "log अपने आप को नहीं रोक पाते हैं"
+      ],
+      "example_hi": "एक व्यक्ति जो ट्रैफिक में फंसने पर गुस्से में आकर दूसरों से झगड़ता है।",
+      "action_step_hi": "अपनी इच्छाओं और गुस्से को देखें और उन्हें अपना सबसे बड़ा दुश्मन समझें।",
+      "example_en": "A person who gets enraged in traffic, honking aggressively and yelling at other drivers.",
+      "action_step_en": "Recognize desire and anger as your greatest enemies and learn to manage them.",
+      "related": [
+        "3.36",
+        "2.62",
+        "5.23"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.38",
+      "chapter": 3,
+      "verse": 38,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "धूमेनाव्रियते वह्निर्यथाऽऽदर्शो मलेन च।\nयथोल्बेनावृतो गर्भस्तथा तेनेदमावृतम्\n॥३८॥",
+      "translit": "dhūmenāvriyate vahnir yathādarśho malena cha\nyatholbenāvṛito garbhas tathā tenedam āvṛitam",
+      "words": [
+        {
+          "w": "dhūmena",
+          "m": "by smoke"
+        },
+        {
+          "w": "āvriyate",
+          "m": "is covered"
+        },
+        {
+          "w": "vahniḥ",
+          "m": "fire"
+        },
+        {
+          "w": "yathā",
+          "m": "just as"
+        },
+        {
+          "w": "ādarśhaḥ",
+          "m": "mirror"
+        },
+        {
+          "w": "malena",
+          "m": "by dust"
+        },
+        {
+          "w": "cha",
+          "m": "also"
+        },
+        {
+          "w": "yathā",
+          "m": "just as"
+        },
+        {
+          "w": "ulbena",
+          "m": "by the womb"
+        },
+        {
+          "w": "āvṛitaḥ",
+          "m": "is covered"
+        },
+        {
+          "w": "garbhaḥ",
+          "m": "embryo"
+        },
+        {
+          "w": "tathā",
+          "m": "similarly"
+        },
+        {
+          "w": "tena",
+          "m": "by that (desire)"
+        },
+        {
+          "w": "idam",
+          "m": "this"
+        },
+        {
+          "w": "āvṛitam",
+          "m": "is covered"
+        }
+      ],
+      "hindi": "जैसे धुएँसे अग्नि और मैलसे दर्पण ढक जाता है तथा जैसे जेरसे गर्भ ढका रहता है, ऐसे ही उस कामके द्वारा यह ज्ञान ( विवेक) ढका हुआ है।",
+      "english": "As fire is enveloped by smoke, as a mirror is covered by dust, and as an embryo is surrounded by the amniotic sac, so is this enveloped by that.",
+      "context": "यह श्लोक श्रीकृष्ण अर्जुन को कर्म योग के बारे में समझा रहे हैं। आज के जीवन में, हमारे ज्ञान को विकार और इच्छाएँ ढक देते हैं, जैसे धुआँ अग्नि को।",
+      "themes": [
+        "attachment",
+        "ignorance",
+        "karma yoga"
+      ],
+      "emotions": [
+        "confusion",
+        "delusion"
+      ],
+      "life_situations": [
+        "kya karun?",
+        "dimag mein raasta nahi mil raha",
+        "sab kuch bura lag raha hai",
+        "kya sahi hai galat pata nahi"
+      ],
+      "example_hi": "जैसे धुआँ आग को छुपा देता है, वैसे हमारे गुस्से ने हमारी शांति छीन ली।",
+      "action_step_hi": "आज किसी भी नकारात्मक विचार आने पर उसे ध्यान से देखें और उसे बिना जुदा किए जाने दें।",
+      "example_en": "Like smoke obscuring a fire, my anger has been clouding my judgment in arguments.",
+      "action_step_en": "Today, when anger arises, simply observe it without reacting immediately.",
+      "related": [
+        "3.39",
+        "9.12",
+        "1.33"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.39",
+      "chapter": 3,
+      "verse": 39,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "आवृतं ज्ञानमेतेन ज्ञानिनो नित्यवैरिणा।\nकामरूपेण कौन्तेय दुष्पूरेणानलेन च\n॥३९॥",
+      "translit": "āvṛitaṁ jñānam etena jñānino nitya-vairiṇā\nkāma-rūpeṇa kaunteya duṣhpūreṇānalena cha",
+      "words": [
+        {
+          "w": "āvṛitam",
+          "m": "covered"
+        },
+        {
+          "w": "jñānam",
+          "m": "knowledge"
+        },
+        {
+          "w": "etena",
+          "m": "by this"
+        },
+        {
+          "w": "jñāninaḥ",
+          "m": "of the wise"
+        },
+        {
+          "w": "nitya-vairiṇā",
+          "m": "by the perpetual enemy"
+        },
+        {
+          "w": "kāma-rūpeṇa",
+          "m": "in the form of desires"
+        },
+        {
+          "w": "kaunteya",
+          "m": "Arjun the son of Kunti"
+        },
+        {
+          "w": "duṣhpūreṇa",
+          "m": "insatiable"
+        },
+        {
+          "w": "analena",
+          "m": "like fire"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        }
+      ],
+      "hindi": "और हे कुन्तीनन्दन ! इस अग्निके समान कभी तृप्त न होनेवाले और विवेकियोंके नित्य वैरी इस कामके द्वारा मनुष्यका विवेक ढका हुआ है।",
+      "english": "O Arjuna, wisdom is enveloped by this constant enemy of the wise, in the form of desire, which is insatiable like fire.",
+      "context": "श्रीकृष्ण बता रहे हैं कि इच्छा ज्ञान का सबसे बड़ा दुश्मन है। आज के जीवन में, हमारी अनगिनत इच्छाएँ हमें अपने लक्ष्यों से विचलित करती हैं।",
+      "themes": [
+        "desire",
+        "attachment",
+        "wisdom"
+      ],
+      "emotions": [
+        "frustration",
+        "longing"
+      ],
+      "life_situations": [
+        "paise chahiye",
+        "accha career chahiye",
+        "shaadi karwani hai",
+        "ghar banana hai",
+        "car kharidni hai"
+      ],
+      "example_hi": "जैसे आग को भरपूर ईंधन मिलता रहे तो भी वह कभी बुझती नहीं, वैसे हमारी इच्छाएँ भी कभी पूरी नहीं होतीं।",
+      "action_step_hi": "आज एक इच्छा को अपने आप पर न लादें और उसे पूरी होने का इंतज़ार करें।",
+      "example_en": "No matter how much I achieve, my desire for more keeps growing, like a fire that never burns out.",
+      "action_step_en": "Practice contentment with what you have today, instead of chasing more.",
+      "related": [
+        "3.38",
+        "1.32",
+        "2.43"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.40",
+      "chapter": 3,
+      "verse": 40,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "इन्द्रियाणि मनो बुद्धिरस्याधिष्ठानमुच्यते।\nएतैर्विमोहयत्येष ज्ञानमावृत्य देहिनम्\n॥४०॥",
+      "translit": "indriyāṇi mano buddhir asyādhiṣhṭhānam uchyate\netair vimohayatyeṣha jñānam āvṛitya dehinam",
+      "words": [
+        {
+          "w": "indriyāṇi",
+          "m": "the senses"
+        },
+        {
+          "w": "manaḥ",
+          "m": "the mind"
+        },
+        {
+          "w": "buddhiḥ",
+          "m": "the intellect"
+        },
+        {
+          "w": "asya",
+          "m": "of this"
+        },
+        {
+          "w": "adhiṣhṭhānam",
+          "m": "dwelling place"
+        },
+        {
+          "w": "uchyate",
+          "m": "are said to be"
+        },
+        {
+          "w": "etaiḥ",
+          "m": "by these"
+        },
+        {
+          "w": "vimohayati",
+          "m": "deludes"
+        },
+        {
+          "w": "eṣhaḥ",
+          "m": "this"
+        },
+        {
+          "w": "jñānam",
+          "m": "knowledge"
+        },
+        {
+          "w": "āvṛitya",
+          "m": "clouds"
+        },
+        {
+          "w": "dehinam",
+          "m": "the embodied soul"
+        }
+      ],
+      "hindi": "इन्द्रियाँ, मन और बुद्धि इस कामके वास-स्थान कहे गये हैं। यह काम इन- (इन्द्रियाँ, मन और बुद्धि-) के द्वारा ज्ञानको ढककर देहाभिमानी मनुष्यको मोहित करता है।",
+      "english": "The senses, the mind, and the intellect are said to be its seat; through these, it deludes the embodied one, veiling their wisdom.",
+      "context": "यह श्लोक समझाता है कि कैसे हमारी इंद्रियाँ, मन और बुद्धि हमारे ज्ञान को ढक देती हैं। आज के जीवन में, हमारी लगातार डिस्ट्रैक्शन हमें अपने आंतरिक शांति से विचलित करती है।",
+      "themes": [
+        "senses",
+        "mind",
+        "intellect",
+        "delusion"
+      ],
+      "emotions": [
+        "distraction",
+        "overwhelm"
+      ],
+      "life_situations": [
+        "phone se dikkat hai",
+        "social media addiction",
+        "food addiction",
+        "shopping addiction",
+        "disturb in sleep"
+      ],
+      "example_hi": "जैसे इंद्रियाँ और मन हमें किसी तरह की लत की तरह मोहित करते हैं, वैसे आज के जीवन में सोशल मीडिया हमारी ध्यान खींचता है।",
+      "action_step_hi": "आज कम से कम 30 मिनट के लिए फोन को दूर रखें और शांत से बैठें।",
+      "example_en": "My phone notifications constantly pull my attention, like senses clouding the mind.",
+      "action_step_en": "Set aside 30 minutes today without any digital distractions to reconnect with yourself.",
+      "related": [
+        "2.67",
+        "13.6",
+        "15.7"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.41",
+      "chapter": 3,
+      "verse": 41,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "तस्मात्त्वमिन्द्रियाण्यादौ नियम्य भरतर्षभ।\nपाप्मानं प्रजहि ह्येनं ज्ञानविज्ञाननाशनम्\n॥४१॥",
+      "translit": "tasmāt tvam indriyāṇyādau niyamya bharatarṣhabha\npāpmānaṁ prajahi hyenaṁ jñāna-vijñāna-nāśhanam",
+      "words": [
+        {
+          "w": "tasmāt",
+          "m": "therefore"
+        },
+        {
+          "w": "tvam",
+          "m": "you"
+        },
+        {
+          "w": "indriyāṇi",
+          "m": "senses"
+        },
+        {
+          "w": "ādau",
+          "m": "in the very beginning"
+        },
+        {
+          "w": "niyamya",
+          "m": "having controlled"
+        },
+        {
+          "w": "bharata-ṛiṣhabha",
+          "m": "Arjun, the best of the Bharatas"
+        },
+        {
+          "w": "pāpmānam",
+          "m": "the sinful"
+        },
+        {
+          "w": "prajahi",
+          "m": "slay"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "enam",
+          "m": "this"
+        },
+        {
+          "w": "jñāna",
+          "m": "knowledge"
+        },
+        {
+          "w": "vijñāna",
+          "m": "realization"
+        },
+        {
+          "w": "nāśhanam",
+          "m": "the destroyer"
+        }
+      ],
+      "hindi": "इसलिये हे भरतवंशियोंमें श्रेष्ठ अर्जुन ! तू सबसे पहले इन्द्रियोंको वशमें करके इस ज्ञान और विज्ञानका नाश करनेवाले महान् पापी कामको अवश्य ही बलपूर्वक मार डाल।",
+      "english": "Therefore, O best of the Bharatas, control your senses first and then kill this sinful thing, which destroys knowledge and realization.",
+      "context": "श्रीकृष्ण अर्जुन को समझा रहे हैं कि पहले इंद्रियों पर काबू पाना है, फिर इच्छा को मारना है। आज के जीवन में, हमें अपनी नकारात्मक आदतों पर काबू पाने की जरूरत है।",
+      "themes": [
+        "self-control",
+        "discipline",
+        "conquering desire"
+      ],
+      "emotions": [
+        "determination",
+        "willpower"
+      ],
+      "life_situations": [
+        "bad habits ko chhodna hai",
+        "control emotions",
+        "focus on studies",
+        "stop procrastination",
+        "early morning waking"
+      ],
+      "example_hi": "जैसे आग पर काबू पाने के लिए पहले वायु को नियंत्रित करना पड़ता है, वैसे इच्छाओं पर काबू पाने के लिए पहले इंद्रियों पर काबू पाना जरूरी है।",
+      "action_step_hi": "आज किसी एक बुरी आदत को छोड़ने के लिए एक छोटा कदम उठाएं।",
+      "example_en": "To quit smoking, you must first control the urge to reach for a cigarette, then break the habit completely.",
+      "action_step_en": "Identify one unhealthy habit today and take one small step to overcome it.",
+      "related": [
+        "4.26",
+        "4.27",
+        "2.61"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.42",
+      "chapter": 3,
+      "verse": 42,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "इन्द्रियाणि पराण्याहुरिन्द्रियेभ्यः परं मनः।\nमनसस्तु परा बुद्धिर्यो बुद्धेः परतस्तु सः\n॥४२॥",
+      "translit": "indriyāṇi parāṇyāhur indriyebhyaḥ paraṁ manaḥ\nmanasas tu parā buddhir yo buddheḥ paratas tu saḥ",
+      "words": [
+        {
+          "w": "indriyāṇi",
+          "m": "senses"
+        },
+        {
+          "w": "parāṇi",
+          "m": "superior"
+        },
+        {
+          "w": "āhuḥ",
+          "m": "are said"
+        },
+        {
+          "w": "indriyebhyaḥ",
+          "m": "than the senses"
+        },
+        {
+          "w": "param",
+          "m": "superior"
+        },
+        {
+          "w": "manaḥ",
+          "m": "the mind"
+        },
+        {
+          "w": "manasaḥ",
+          "m": "than the mind"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "parā",
+          "m": "superior"
+        },
+        {
+          "w": "buddhiḥ",
+          "m": "intellect"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "buddheḥ",
+          "m": "than the intellect"
+        },
+        {
+          "w": "parataḥ",
+          "m": "more superior"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "saḥ",
+          "m": "that (soul)"
+        }
+      ],
+      "hindi": "।।3.42 -- 3.43।। इन्द्रियोंको (स्थूलशरीरसे) पर (श्रेष्ठ, सबल, प्रकाशक, व्यापक तथा सूक्ष्म) कहते हैं। इन्द्रियोंसे पर मन है, मनसे भी पर बुद्धि है औऱ जो बुद्धिसे भी पर है, वह (काम) है। इस तरह बुद्धिसे पर - (काम-) को जानकर अपने द्वारा अपने-आपको वशमें करके हे महाबाहो ! तू इस कामरूप दुर्जय शत्रुको मार डाल।",
+      "english": "They say that the senses are superior to the body; the mind is superior to the senses; the intellect is superior to the mind; and He (the Self) is superior even to the intellect.",
+      "context": "यह श्लोक बताता है कि हमारी चेतना कितनी सूक्ष्म स्तर पर जाती है। आज के जीवन में, हमें अपनी आंतरिक शक्तियों को समझने और उन पर काबू पाने की जरूरत है।",
+      "themes": [
+        "hierarchy of consciousness",
+        "self-mastery",
+        "inner conquest"
+      ],
+      "emotions": [
+        "introspection",
+        "self-awareness"
+      ],
+      "life_situations": [
+        "self improvement",
+        "inner peace",
+        "spiritual growth",
+        "mind control",
+        "emotional balance"
+      ],
+      "example_hi": "जैसे शरीर को इंद्रियों से नियंत्रित करना होता है, वैसे इंद्रियों को मन से, मन को बुद्धि से और बुद्धि को आत्मा से नियंत्रित करना होता है।",
+      "action_step_hi": "आज किसी भी नकारात्मक विचार आने पर ध्यान दें और उसे बिना निकाले जाने दें।",
+      "example_en": "Just as the body controls the senses, the mind must control the body, and the spirit must control the mind.",
+      "action_step_en": "Practice observing your thoughts without judgment today, recognizing they are not your true self.",
+      "related": [
+        "3.41",
+        "3.43",
+        "5.25"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "3.43",
+      "chapter": 3,
+      "verse": 43,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "एवं बुद्धेः परं बुद्ध्वा संस्तभ्यात्मानमात्मना।\nजहि शत्रुं महाबाहो कामरूपं दुरासदम्\n॥४३॥",
+      "translit": "evaṁ buddheḥ paraṁ buddhvā sanstabhyātmānam ātmanā\njahi śhatruṁ mahā-bāho kāma-rūpaṁ durāsadam",
+      "words": [
+        {
+          "w": "evam",
+          "m": "thus"
+        },
+        {
+          "w": "buddheḥ",
+          "m": "than the intellect"
+        },
+        {
+          "w": "param",
+          "m": "superior"
+        },
+        {
+          "w": "buddhvā",
+          "m": "knowing"
+        },
+        {
+          "w": "sanstabhya",
+          "m": "subdue"
+        },
+        {
+          "w": "ātmānam",
+          "m": "the lower self (senses, mind, and intellect)"
+        },
+        {
+          "w": "ātmanā",
+          "m": "by higher self (soul)"
+        },
+        {
+          "w": "jahi",
+          "m": "kill"
+        },
+        {
+          "w": "śhatrum",
+          "m": "the enemy"
+        },
+        {
+          "w": "mahā-bāho",
+          "m": "mighty-armed one"
+        },
+        {
+          "w": "kāma-rūpam",
+          "m": "in the form of desire"
+        },
+        {
+          "w": "durāsadam",
+          "m": "formidable"
+        }
+      ],
+      "hindi": "।।3.42 -- 3.43।। इन्द्रियोंको (स्थूलशरीरसे) पर (श्रेष्ठ, सबल, प्रकाशक, व्यापक तथा सूक्ष्म) कहते हैं। इन्द्रियोंसे पर मन है, मनसे भी पर बुद्धि है औऱ जो बुद्धिसे भी पर है वह (काम) है। इस तरह बुद्धिसे पर - (काम-) को जानकर अपने द्वारा अपने-आपको वशमें करके हे महाबाहो ! तू इस कामरूप दुर्जय शत्रुको मार डाल।",
+      "english": "Thus, knowing Him who is superior to the intellect and restraining the self by the Self, slay thou, O mighty-armed Arjuna, the enemy in the form of desire, hard to conquer.",
+      "context": "श्रीकृष्ण अर्जुन को समझा रहे हैं कि अपने आत्मा से जुड़कर ही वे इच्छा जैसे�त्रु को मार सकते हैं। आज के जीवन में, हमें अपनी आंतरिक शक्ति से जुड़ना है।",
+      "themes": [
+        "self-realization",
+        "conquering desire",
+        "inner strength"
+      ],
+      "emotions": [
+        "empowerment",
+        "clarity"
+      ],
+      "life_situations": [
+        "addiction ko chodna",
+        "bad habits ko control karna",
+        "emotional control",
+        "self discipline",
+        "spiritual awakening"
+      ],
+      "example_hi": "जैसे हमें अपनी बुद्धि को जानना होता है, वैसे हमें अपने आत्मा को जानना भी होता है, तभी हम इच्छा को मार सकते हैं।",
+      "action_step_hi": "आज किसी भी तरह की लत से पीछे हटने के लिए ध्यान लगाएं और अपने आंतरिक शक्ति को महसूस करें।",
+      "example_en": "To overcome addiction, you must understand it with your intellect, then conquer it with your spirit.",
+      "action_step_en": "Take one step today to break free from a limiting pattern by connecting with your deeper self.",
+      "related": [
+        "3.42",
+        "4.41",
+        "5.16"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    }
+  ]
+}

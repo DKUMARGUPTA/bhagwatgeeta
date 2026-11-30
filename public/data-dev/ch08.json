@@ -1,0 +1,2682 @@
+{
+  "chapter": 8,
+  "title_hi": "अक्षर ब्रह्म योग",
+  "title_en": "Akshara Brahma Yoga",
+  "total_verses": 28,
+  "summary_hi": "अंतिम क्षण के स्मरण, अक्षर ब्रह्म और भक्ति की दशा का विवरण इस अध्याय में है।",
+  "verses": [
+    {
+      "id": "8.1",
+      "chapter": 8,
+      "verse": 1,
+      "speaker": "अर्जुन",
+      "sanskrit": "अर्जुन उवाच\nकिं तद्ब्रह्म किमध्यात्मं किं कर्म पुरुषोत्तम।\nअधिभूतं च किं प्रोक्तमधिदैवं किमुच्यते\n॥१॥",
+      "translit": "arjuna uvācha\nkiṁ tad brahma kim adhyātmaṁ kiṁ karma puruṣhottama\nadhibhūtaṁ cha kiṁ proktam adhidaivaṁ kim uchyate",
+      "words": [
+        {
+          "w": "arjunaḥ uvācha",
+          "m": "Arjun said"
+        },
+        {
+          "w": "kim",
+          "m": "what"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "brahma",
+          "m": "Brahman"
+        },
+        {
+          "w": "kim",
+          "m": "what"
+        },
+        {
+          "w": "adhyātmam",
+          "m": "the individual soul"
+        },
+        {
+          "w": "kim",
+          "m": "what"
+        },
+        {
+          "w": "karma",
+          "m": "the principle of karma"
+        },
+        {
+          "w": "puruṣha-uttama",
+          "m": "Shree Krishna, the Supreme Divine Personality"
+        },
+        {
+          "w": "adhibhūtam",
+          "m": "the material manifestation"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "kim",
+          "m": "what"
+        },
+        {
+          "w": "proktam",
+          "m": "is called"
+        },
+        {
+          "w": "adhidaivam",
+          "m": "the Lord of the celestial gods"
+        },
+        {
+          "w": "kim",
+          "m": "what"
+        },
+        {
+          "w": "uchyate",
+          "m": "is called"
+        }
+      ],
+      "hindi": "।।8.1 -- 8.2।। अर्जुन बोले -- हे पुरुषोत्तम ! वह ब्रह्म क्या है? अध्यात्म क्या है? कर्म क्या है? अधिभूत किसको कहा गया है? और अधिदैव किसको कहा जाता है? यहाँ अधियज्ञ कौन है और वह इस देहमें कैसे है? हे मधूसूदन ! नियतात्मा (वशीभूत अंतःकरण वाले) मनुष्यके द्वारा अन्तकालमें आप कैसे जाननेमें आते हैं?",
+      "english": "Arjuna said, \"What is Brahman? What is Adhyatma? What is action, O best among men? What is Adhibhuta declared to be? And, what is Adhidaiva said to be?\"",
+      "context": "अर्जुन कृष्ण से पूछ रहे हैं कि ब्रह्म, अध्यात्म, कर्म, अधिभूत, अधिदैव और अधियज्ञ क्या हैं, और नियतात्मा मनुष्य अंतकाल में भगवान को कैसे पहचानता है।",
+      "themes": [
+        "divine concepts",
+        "inquiry"
+      ],
+      "emotions": [
+        "curiosity",
+        "seeking",
+        "confusion"
+      ],
+      "life_situations": [
+        "जीवन के मूल प्रश्नों की तलाश",
+        "�ध्यात्मिक अवधारणाओं को समझने की कोशिश",
+        "ज्ञान की इच्छा"
+      ],
+      "example_hi": "जब कोई व्यक्ति अपने जीवन के उद्देश्य और आत्मा के बारे में पूछने लगता है।",
+      "action_step_hi": "आज अपने जीवन के महत्वपूर्ण प्रश्नों के बारे में सोचें और उनके उत्तर ढूंढने की कोशिश करें।",
+      "example_en": "Questioning the purpose of life and the nature of the self.",
+      "action_step_en": "Contemplate life's big questions and seek their answers today.",
+      "related": [
+        "8.2",
+        "1.21",
+        "1.22"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.2",
+      "chapter": 8,
+      "verse": 2,
+      "speaker": "अर्जुन",
+      "sanskrit": "अधियज्ञः कथं कोऽत्र देहेऽस्मिन्मधुसूदन।\nप्रयाणकाले च कथं ज्ञेयोऽसि नियतात्मभिः\n॥२॥",
+      "translit": "adhiyajñaḥ kathaṁ ko ’tra dehe ’smin madhusūdana\nprayāṇa-kāle cha kathaṁ jñeyo ’si niyatātmabhiḥ",
+      "words": [
+        {
+          "w": "adhiyajñaḥ",
+          "m": "the Lord all sacrificial performances"
+        },
+        {
+          "w": "katham",
+          "m": "how"
+        },
+        {
+          "w": "kaḥ",
+          "m": "who"
+        },
+        {
+          "w": "atra",
+          "m": "here"
+        },
+        {
+          "w": "dehe",
+          "m": "in body"
+        },
+        {
+          "w": "asmin",
+          "m": "this"
+        },
+        {
+          "w": "madhusūdana",
+          "m": "Shree Krishna, the killer of the demon named Madhu"
+        },
+        {
+          "w": "prayāṇa-kāle",
+          "m": "at the time of death"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "katham",
+          "m": "how"
+        },
+        {
+          "w": "jñeyaḥ",
+          "m": "to be known"
+        },
+        {
+          "w": "asi",
+          "m": "are (you)"
+        },
+        {
+          "w": "niyata-ātmabhiḥ",
+          "m": "by those of steadfast mind"
+        }
+      ],
+      "hindi": "।।8.1 -- 8.2।। अर्जुन बोले -- हे पुरुषोत्तम ! वह ब्रह्म क्या है? अध्यात्म क्या है? कर्म क्या है? अधिभूत किसको कहा गया है? और अधिदैव किसको कहा जाता है? यहाँ अधियज्ञ कौन है और वह इस देहमें कैसे है? हे मधूसूदन ! नियतात्मा (वशीभूत अन्तःकरणवाले) मनुष्यके द्वारा अन्तकालमें आप कैसे जाननेमें आते हैं?",
+      "english": "Who and how is Adhiyajna here in this body, O destroyer of Madhu? And how, at the time of death, are You to be known by the self-controlled?",
+      "context": "अर्जुन मृत्यु के समय कैसे परमात्मा को पहचानेंगे, यह पूछ रहे हैं। यह जीवन में अंतिम समय की तैयारी के बारे में है।",
+      "themes": [
+        "death",
+        "spiritual knowledge",
+        "self-realization"
+      ],
+      "emotions": [
+        "fear",
+        "confusion"
+      ],
+      "life_situations": [
+        "marna ka dar hai",
+        "kya hoga mera ant?",
+        "kaise jaanu marna wakt",
+        "death anxiety"
+      ],
+      "example_hi": "किसी बीमारी के दौरान या उम्र बढ़ने पर जीवन के अंत के बारे में चिंता।",
+      "action_step_hi": "आज भगवान का ध्यान करें और उनकी याद रखें।",
+      "example_en": "Anxiety about death during illness or old age.",
+      "action_step_en": "Remember God today and focus on divine thoughts.",
+      "related": [
+        "8.1",
+        "8.6",
+        "2.22"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.3",
+      "chapter": 8,
+      "verse": 3,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "श्री भगवानुवाच\nअक्षरं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते।\nभूतभावोद्भवकरो विसर्गः कर्मसंज्ञितः\n॥३॥",
+      "translit": "śhrī bhagavān uvācha\nakṣharaṁ brahma paramaṁ svabhāvo ’dhyātmam uchyate\nbhūta-bhāvodbhava-karo visargaḥ karma-sanjñitaḥ",
+      "words": [
+        {
+          "w": "śhrī-bhagavān uvācha",
+          "m": "the Blessed Lord said"
+        },
+        {
+          "w": "akṣharam",
+          "m": "indestructible"
+        },
+        {
+          "w": "brahma",
+          "m": "Brahman"
+        },
+        {
+          "w": "paramam",
+          "m": "the Supreme"
+        },
+        {
+          "w": "svabhāvaḥ",
+          "m": "nature"
+        },
+        {
+          "w": "adhyātmam",
+          "m": "one’s own self"
+        },
+        {
+          "w": "uchyate",
+          "m": "is called"
+        },
+        {
+          "w": "bhūta-bhāva-udbhava-karaḥ",
+          "m": "Actions pertaining to the material personality of living beings, and its development"
+        },
+        {
+          "w": "visargaḥ",
+          "m": "creation"
+        },
+        {
+          "w": "karma",
+          "m": "fruitive activities"
+        },
+        {
+          "w": "sanjñitaḥ",
+          "m": "are called"
+        }
+      ],
+      "hindi": "श्रीभगवान् बोले -- परम अक्षर ब्रह्म है और जीवका अपना जो होनापन है, उसको अध्यात्म कहते हैं। प्राणियों का उद्भव (सत्ता को प्रकट) करनेवाला जो त्याग है उसको कर्म कहा जाता है।",
+      "english": "The Blessed Lord said, \"Brahman is the Imperishable, the Supreme; its essential nature is called Self-knowledge; the offering (to the gods) that causes the existence and manifestation of beings and sustains them is called action.\"",
+      "context": "यह श्लोक ब्रह्म और आत्मा के बारे में है। आज के जीवन में, जब हम अपने कर्मों में एक गहरा अर्थ देते हैं तो हमें वास्तविक संतोष मिलता है।",
+      "themes": [
+        "brahman",
+        "self-knowledge",
+        "creation"
+      ],
+      "emotions": [
+        "wonder",
+        "curiosity"
+      ],
+      "life_situations": [
+        "life ka matlab kya hai",
+        "kaise paida hua",
+        "atma kya hai"
+      ],
+      "example_hi": "जीवन का रहस्य समझने की कोशिश कर रहे हैं।",
+      "action_step_hi": "आज किसी एक छोटे काम को पूरी निष्ठा से करें।",
+      "example_en": "Wondering about the purpose and origin of life.",
+      "action_step_en": "Do one small task today with complete focus and devotion.",
+      "related": [
+        "2.29",
+        "8.2",
+        "8.4"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.4",
+      "chapter": 8,
+      "verse": 4,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अधिभूतं क्षरो भावः पुरुषश्चाधिदैवतम्।\nअधियज्ञोऽहमेवात्र देहे देहभृतां वर\n॥४॥",
+      "translit": "adhibhūtaṁ kṣharo bhāvaḥ puruṣhaśh chādhidaivatam\nadhiyajño ’ham evātra dehe deha-bhṛitāṁ vara",
+      "words": [
+        {
+          "w": "adhibhūtam",
+          "m": "the ever changing physical manifestation"
+        },
+        {
+          "w": "kṣharaḥ",
+          "m": "perishable"
+        },
+        {
+          "w": "bhāvaḥ",
+          "m": "nature"
+        },
+        {
+          "w": "puruṣhaḥ",
+          "m": "the cosmic personality of God, encompassing the material creation"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "adhidaivatam",
+          "m": "the Lord of the celestial gods"
+        },
+        {
+          "w": "adhiyajñaḥ",
+          "m": "the Lord of all sacrifices"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "atra",
+          "m": "here"
+        },
+        {
+          "w": "dehe",
+          "m": "in the body"
+        },
+        {
+          "w": "deha-bhṛitām",
+          "m": "of the embodied"
+        },
+        {
+          "w": "vara",
+          "m": "O best"
+        }
+      ],
+      "hindi": "हे देहधारियोंमें श्रेष्ठ अर्जुन ! क्षरभाव अर्थात् नाशवान् पदार्थको अधिभूत कहते हैं, पुरुष अर्थात् हिरण्यगर्भ ब्रह्माजी अधिदैव हैं और इस देहमें अन्तर्यामीरूपसे मैं ही अधियज्ञ हूँ।",
+      "english": "Adhibhuta—knowledge of the elements—pertains to My perishable nature, and the Purusha, or the Soul, is the Adhidaiva; I alone am the Adhiyajna here in this body, O best among the embodied.",
+      "context": "अर्जुन को शरीर और आत्मा में अंतर समझाने के लिए श्रीकृष्ण ने यह श्लोक कहा। आज भी हम अपने कर्मों के फल के लिए चिंतित रहते हैं।",
+      "themes": [
+        "impermanence",
+        "divinity",
+        "soul",
+        "sacrifice"
+      ],
+      "emotions": [
+        "confusion",
+        "doubt"
+      ],
+      "life_situations": [
+        "kya meri atma hai ya shareer?",
+        "maya vs brahma ka tension hai",
+        "kya main apni mehnat ka phal dekh paunga?"
+      ],
+      "example_hi": "किसी नौकरी के लिए जब दिन-रात मेहनत करते हैं और सफलता नहीं मिलती, तब आत्मा या शरीर पर विचार आता है।",
+      "action_step_hi": "आज से अपने काम को ईश्वर के नाम से करने की कोशिश करें।",
+      "example_en": "When working hard for a promotion but not seeing results, questioning whether your efforts are in your body or soul.",
+      "action_step_en": "Today, offer your work to a higher purpose.",
+      "related": [
+        "13.28",
+        "4.24",
+        "1.33"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.5",
+      "chapter": 8,
+      "verse": 5,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम्।\nयः प्रयाति स मद्भावं याति नास्त्यत्र संशयः\n॥५॥",
+      "translit": "anta-kāle cha mām eva smaran muktvā kalevaram\nyaḥ prayāti sa mad-bhāvaṁ yāti nāstyatra sanśhayaḥ",
+      "words": [
+        {
+          "w": "anta-kāle",
+          "m": "at the time of death"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "eva",
+          "m": "alone"
+        },
+        {
+          "w": "smaran",
+          "m": "remembering"
+        },
+        {
+          "w": "muktvā",
+          "m": "relinquish"
+        },
+        {
+          "w": "kalevaram",
+          "m": "the body"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "prayāti",
+          "m": "goes"
+        },
+        {
+          "w": "saḥ",
+          "m": "he"
+        },
+        {
+          "w": "mat-bhāvam",
+          "m": "Godlike nature"
+        },
+        {
+          "w": "yāti",
+          "m": "achieves"
+        },
+        {
+          "w": "na",
+          "m": "no"
+        },
+        {
+          "w": "asti",
+          "m": "there is"
+        },
+        {
+          "w": "atra",
+          "m": "here"
+        },
+        {
+          "w": "sanśhayaḥ",
+          "m": "doubt"
+        }
+      ],
+      "hindi": "जो मनुष्य अन्तकालमें भी मेरा स्मरण करते हुए शरीर छोड़कर जाता है, वह मेरे स्वरुप को ही प्राप्त होता है, इसमें सन्देह नहीं है।",
+      "english": "And whoever, leaving their body, goes forth remembering Me alone at the time of death, they will attain My Being; there is no doubt about this.",
+      "context": "कृष्ण कह रहे हैं कि मृत्यु के समय उनका स्मरण करने वाला उन्हीं को प्राप्त हो जाएगा।",
+      "themes": [
+        "death",
+        "devotion",
+        "spiritual liberation"
+      ],
+      "emotions": [
+        "faith",
+        "devotion"
+      ],
+      "life_situations": [
+        "marna wakt kya karna chahiye",
+        "last moment thoughts",
+        "bhagwan ki yaad",
+        "death preparation"
+      ],
+      "example_hi": "मृत्यु के समय भगवान का ध्यान करने की तैयारी।",
+      "action_step_hi": "आज भगवान की याद रखें और उनके प्रति अपनी भक्ति मजबूत करें।",
+      "example_en": "Preparing to remember God at the time of death.",
+      "action_step_en": "Strengthen your devotion to God and remember Him today.",
+      "related": [
+        "8.6",
+        "7.21",
+        "8.10"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.6",
+      "chapter": 8,
+      "verse": 6,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम्।\nतं तमेवैति कौन्तेय सदा तद्भावभावितः\n॥६॥",
+      "translit": "yaṁ yaṁ vāpi smaran bhāvaṁ tyajatyante kalevaram\ntaṁ tam evaiti kaunteya sadā tad-bhāva-bhāvitaḥ",
+      "words": [
+        {
+          "w": "yam yam",
+          "m": "whatever"
+        },
+        {
+          "w": "vā",
+          "m": "or"
+        },
+        {
+          "w": "api",
+          "m": "even"
+        },
+        {
+          "w": "smaran",
+          "m": "remembering"
+        },
+        {
+          "w": "bhāvam",
+          "m": "remembrance"
+        },
+        {
+          "w": "tyajati",
+          "m": "gives up"
+        },
+        {
+          "w": "ante",
+          "m": "in the end"
+        },
+        {
+          "w": "kalevaram",
+          "m": "the body"
+        },
+        {
+          "w": "tam",
+          "m": "to that"
+        },
+        {
+          "w": "tam",
+          "m": "to that"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "eti",
+          "m": "gets"
+        },
+        {
+          "w": "kaunteya",
+          "m": "Arjun, the son of Kunti"
+        },
+        {
+          "w": "sadā",
+          "m": "always"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "bhāva-bhāvitaḥ",
+          "m": "absorbed in contemplation"
+        }
+      ],
+      "hindi": "हे कुन्तीपुत्र अर्जुन ! मनुष्य अन्तकाल में जिस-जिस भी भावका स्मरण करते हुए शरीर छोड़ता है वह उस (अन्तकालके) भावसे सदा भावित होता हुआ उस-उसको ही प्राप्त होता है अर्थात् उस-उस योनिमें ही चला जाता है।",
+      "english": "Whoever at the end leaves the body, thinking of any being, to that being only does he go, O son of Kunti (Arjuna), due to his constant thought of that being.",
+      "context": "कृष्ण बता रहे हैं कि मृत्यु के समय जिस चीज़ का स्मरण किया जाता है, उसी को प्राप्त होता है।",
+      "themes": [
+        "death",
+        "mind power",
+        "karma"
+      ],
+      "emotions": [
+        "fear",
+        "confusion"
+      ],
+      "life_situations": [
+        "last thoughts matter",
+        "marna wakt kya sochna chahiye",
+        "where will i go after death",
+        "rebirth anxiety"
+      ],
+      "example_hi": "मृत्यु के समय किस चीज़ के बारे में सोचना है।",
+      "action_step_hi": "आज किसी भी चीज़ पर अपना मन न लगाएं, सिर्फ भगवान पर ध्यान करें।",
+      "example_en": "Wondering what to think about at the time of death.",
+      "action_step_en": "Focus your mind only on God today, not on other things.",
+      "related": [
+        "8.5",
+        "8.2",
+        "8.26"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.7",
+      "chapter": 8,
+      "verse": 7,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "तस्मात्सर्वेषु कालेषु मामनुस्मर युध्य च।\nमय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयम्\n॥७॥",
+      "translit": "tasmāt sarveṣhu kāleṣhu mām anusmara yudhya cha\nmayyarpita-mano-buddhir mām evaiṣhyasyasanśhayam",
+      "words": [
+        {
+          "w": "tasmāt",
+          "m": "therefore"
+        },
+        {
+          "w": "sarveṣhu",
+          "m": "in all"
+        },
+        {
+          "w": "kāleṣhu",
+          "m": "times"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "anusmara",
+          "m": "remember"
+        },
+        {
+          "w": "yudhya",
+          "m": "fight"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "mayi",
+          "m": "to me"
+        },
+        {
+          "w": "arpita",
+          "m": "surrender"
+        },
+        {
+          "w": "manaḥ",
+          "m": "mind"
+        },
+        {
+          "w": "buddhiḥ",
+          "m": "intellect"
+        },
+        {
+          "w": "mām",
+          "m": "to me"
+        },
+        {
+          "w": "eva",
+          "m": "surely"
+        },
+        {
+          "w": "eṣhyasi",
+          "m": "you shall attain"
+        },
+        {
+          "w": "asanśhayaḥ",
+          "m": "without a doubt"
+        }
+      ],
+      "hindi": "इसलिये तू सब समयमें मेरा स्मरण कर और युद्ध भी कर। मेरेमें मन और बुद्धि अर्पित करनेवाला तू निःसन्देह मेरेको ही प्राप्त होगा।",
+      "english": "Therefore, at all times, remember Me only and fight. With your mind and intellect fixed on Me, you will undoubtedly come to Me alone.",
+      "context": "कृष्ण अर्जुन को सदा उनका स्मरण करने और उन्हीं पर अपना मन लगाने के लिए कह रहे हैं।",
+      "themes": [
+        "devotion",
+        "duty",
+        "spiritual practice"
+      ],
+      "emotions": [
+        "determination",
+        "faith"
+      ],
+      "life_situations": [
+        "always remember god",
+        "duty vs desire",
+        "how to remember god",
+        "spiritual struggle"
+      ],
+      "example_hi": "रोज़मर्रा की चुनौतियों में भगवान को याद रखना मुश्किल है।",
+      "action_step_hi": "आज सभी कार्यों को भगवान के लिए करें और उनका ध्यान रखें।",
+      "example_en": "Struggling to remember God amidst daily challenges.",
+      "action_step_en": "Do all your actions for God and keep Him in your mind today.",
+      "related": [
+        "2.61",
+        "6.43",
+        "7.21"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.8",
+      "chapter": 8,
+      "verse": 8,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अभ्यासयोगयुक्तेन चेतसा नान्यगामिना।\nपरमं पुरुषं दिव्यं याति पार्थानुचिन्तयन्\n॥८॥",
+      "translit": "abhyāsa-yoga-yuktena chetasā nānya-gāminā\nparamaṁ puruṣhaṁ divyaṁ yāti pārthānuchintayan",
+      "words": [
+        {
+          "w": "abhyāsa-yoga",
+          "m": "by practice of yog"
+        },
+        {
+          "w": "yuktena",
+          "m": "being constantly engaged in remembrance"
+        },
+        {
+          "w": "chetasā",
+          "m": "by the mind"
+        },
+        {
+          "w": "na anya-gāminā",
+          "m": "without deviating"
+        },
+        {
+          "w": "paramam puruṣham",
+          "m": "the Supreme Divine Personality"
+        },
+        {
+          "w": "divyam",
+          "m": "divine"
+        },
+        {
+          "w": "yāti",
+          "m": "one attains"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "anuchintayan",
+          "m": "constant remembrance"
+        }
+      ],
+      "hindi": "हे पृथानन्दन ! अभ्यासयोगसे युक्त और अन्यका चिन्तन न करनेवाले चित्तसे परम दिव्य पुरुषका चिन्तन करता हुआ (शरीर छोड़नेवाला मनुष्य) उसीको प्राप्त हो जाता है।",
+      "english": "With the mind not moving towards any other thing, made steadfast through the practice of habitual meditation, and constantly meditating, one goes to the Supreme Person, the Resplendent, O Arjuna.",
+      "context": "श्रीकृष्ण ने मोक्ष पाने के लिए ध्यान के महत्व को समझाया। आज के भटकने वाले जीवन में यह बहुत उपयोगी है।",
+      "themes": [
+        "meditation",
+        "focus",
+        "supreme soul"
+      ],
+      "emotions": [
+        "distraction",
+        "restlessness"
+      ],
+      "life_situations": [
+        "mind keeps wandering",
+        "can't focus on one thing",
+        "social media addiction hai",
+        "kaam mein dikkat aa rahi hai"
+      ],
+      "example_hi": "जब भी ध्यान करने की कोशिश करते हैं, तो मन बार-बार फेसबुक या अन्य चीजों पर चला जाता है।",
+      "action_step_hi": "आज 5 मिनट के लिए एक ही बात पर ध्यान केंद्रित करें।",
+      "example_en": "Trying to study but getting distracted by notifications and social media.",
+      "action_step_en": "Today, practice 5 minutes of single-pointed meditation.",
+      "related": [
+        "6.13",
+        "6.35",
+        "8.9"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.9",
+      "chapter": 8,
+      "verse": 9,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "कविं पुराणमनुशासितार\nमणोरणीयांसमनुस्मरेद्यः।\nसर्वस्य धातारमचिन्त्यरूप\nमादित्यवर्णं तमसः परस्तात्\n॥९॥",
+      "translit": "kaviṁ purāṇam anuśhāsitāram\naṇor aṇīyānsam anusmared yaḥ\nsarvasya dhātāram achintya-rūpam\nāditya-varṇaṁ tamasaḥ parastāt",
+      "words": [
+        {
+          "w": "kavim",
+          "m": "poet"
+        },
+        {
+          "w": "purāṇam",
+          "m": "ancient"
+        },
+        {
+          "w": "anuśhāsitāram",
+          "m": "the controller"
+        },
+        {
+          "w": "aṇoḥ",
+          "m": "than the atom"
+        },
+        {
+          "w": "aṇīyānsam",
+          "m": "smaller"
+        },
+        {
+          "w": "anusmaret",
+          "m": "always remembers"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "sarvasya",
+          "m": "of everything"
+        },
+        {
+          "w": "dhātāram",
+          "m": "the support"
+        },
+        {
+          "w": "achintya",
+          "m": "inconceivable"
+        },
+        {
+          "w": "rūpam",
+          "m": "divine form"
+        },
+        {
+          "w": "āditya-varṇam",
+          "m": "effulgent like the sun"
+        },
+        {
+          "w": "tamasaḥ",
+          "m": "to the darkness of ignorance"
+        },
+        {
+          "w": "parastāt",
+          "m": "beyond"
+        }
+      ],
+      "hindi": "जो सर्वज्ञ, पुराण, शासन करनेवाला, सूक्ष्म-से-सूक्ष्म, सबका धारण-पोषण करनेवाला, अज्ञानसे अत्यन्त परे, सूर्यकी तरह प्रकाशस्वरूप -- ऐसे अचिन्त्य स्वरूपका चिन्तन करता है।",
+      "english": "Whosoever meditates on the Omniscient, the Ancient, the Ruler of the whole world, minuter than an atom, the supporter of all, of inconceivable form, effulgent like the sun and beyond the darkness of ignorance.",
+      "context": "कृष्ण बता रहे हैं कि कैसे परमात्मा का ध्यान करना है और उनके कौन से गुण ध्यान में लाए जाएं।",
+      "themes": [
+        "meditation",
+        "divine qualities",
+        "spiritual realization"
+      ],
+      "emotions": [
+        "devotion",
+        "wonder"
+      ],
+      "life_situations": [
+        "how to visualize god",
+        "divine meditation",
+        "spiritual visualization",
+        "understanding god's nature"
+      ],
+      "example_hi": "भगवान के अनन्त और अद्वितीय रूप को समझने की कोशिश।",
+      "action_step_hi": "आज भगवान के सर्वज्ञ, प्रकाशमय और अचिन्त्य स्वरूप पर ध्यान करें।",
+      "example_en": "Trying to understand and visualize the infinite nature of God.",
+      "action_step_en": "Meditate today on God as the Omniscient and Effulgent Being.",
+      "related": [
+        "8.8",
+        "8.10",
+        "2.66"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.10",
+      "chapter": 8,
+      "verse": 10,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "प्रयाणकाले मनसाऽचलेन\nभक्त्या युक्तो योगबलेन चैव।\nभ्रुवोर्मध्ये प्राणमावेश्य सम्यक्\nस तं परं पुरुषमुपैति दिव्यम्\n॥१०॥",
+      "translit": "prayāṇa-kāle manasāchalena\nbhaktyā yukto yoga-balena chaiva\nbhruvor madhye prāṇam āveśhya samyak\nsa taṁ paraṁ puruṣham upaiti divyam",
+      "words": [
+        {
+          "w": "prayāṇa-kāle",
+          "m": "at the time of death"
+        },
+        {
+          "w": "manasā",
+          "m": "mind"
+        },
+        {
+          "w": "achalena",
+          "m": "steadily"
+        },
+        {
+          "w": "bhaktyā",
+          "m": "remembering with great devotion"
+        },
+        {
+          "w": "yuktaḥ",
+          "m": "united"
+        },
+        {
+          "w": "yoga-balena",
+          "m": "through the power of yog"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "bhruvoḥ",
+          "m": "the two eyebrows"
+        },
+        {
+          "w": "madhye",
+          "m": "between"
+        },
+        {
+          "w": "prāṇam",
+          "m": "life airs"
+        },
+        {
+          "w": "āveśhya",
+          "m": "fixing"
+        },
+        {
+          "w": "samyak",
+          "m": "completely"
+        },
+        {
+          "w": "saḥ",
+          "m": "he"
+        },
+        {
+          "w": "tam",
+          "m": "him"
+        },
+        {
+          "w": "param puruṣham",
+          "m": "the Supreme Divine Lord"
+        },
+        {
+          "w": "upaiti",
+          "m": "attains"
+        },
+        {
+          "w": "divyam",
+          "m": "divine"
+        }
+      ],
+      "hindi": "वह भक्तियुक्त मनुष्य अन्तसमयमें अचल मनसे और योगबलके द्वारा भृकुटीके मध्यमें प्राणोंको अच्छी तरहसे प्रविष्ट करके (शरीर छोड़नेपर) उस परम दिव्य पुरुषको ही प्राप्त होता है।",
+      "english": "At the time of death, with an unwavering mind, endowed with devotion, by the power of Yoga, fixing the whole life-breath in the middle of the two eyebrows, he reaches that resplendent Supreme Person.",
+      "context": "यह श्लोक मृत्यु के समय शरीर छोड़ने की विधि का वर्णन करता है, जो आज के जीवन में चिंता कम करने का उपाय है।",
+      "themes": [
+        "death",
+        "yoga",
+        "devotion"
+      ],
+      "emotions": [
+        "fear",
+        "anxiety"
+      ],
+      "life_situations": [
+        "marna ka dar hai",
+        "death anxiety hai",
+        "kya hoga death ke baad"
+      ],
+      "example_hi": "जब बीमारी या उम्र बढ़ने का डर हो, तब चिंता बढ़ जाती है।",
+      "action_step_hi": "आज मन को एकाग्र करके 5 मिनट ध्यान करें।",
+      "example_en": "When facing illness or aging, the fear of death increases.",
+      "action_step_en": "Today, practice 5 minutes of meditation with a focused mind.",
+      "related": [
+        "6.14",
+        "6.47",
+        "8.5"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.11",
+      "chapter": 8,
+      "verse": 11,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यदक्षरं वेदविदो वदन्ति\nविशन्ति यद्यतयो वीतरागाः।\nयदिच्छन्तो ब्रह्मचर्यं चरन्ति\nतत्ते पदं संग्रहेण प्रवक्ष्ये\n॥११॥",
+      "translit": "yad akṣharaṁ veda-vido vadanti\nviśhanti yad yatayo vīta-rāgāḥ\nyad ichchhanto brahmacharyaṁ charanti\ntat te padaṁ saṅgraheṇa pravakṣhye",
+      "words": [
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "akṣharam",
+          "m": "Imperishable"
+        },
+        {
+          "w": "veda-vidaḥ",
+          "m": "scholars of the Vedas"
+        },
+        {
+          "w": "vadanti",
+          "m": "describe"
+        },
+        {
+          "w": "viśhanti",
+          "m": "enter"
+        },
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "yatayaḥ",
+          "m": "great ascetics"
+        },
+        {
+          "w": "vīta-rāgāḥ",
+          "m": "free from attachment"
+        },
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "ichchhantaḥ",
+          "m": "desiring"
+        },
+        {
+          "w": "brahmacharyam",
+          "m": "celibacy"
+        },
+        {
+          "w": "charanti",
+          "m": "practice"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "te",
+          "m": "to you"
+        },
+        {
+          "w": "padam",
+          "m": "goal"
+        },
+        {
+          "w": "saṅgraheṇa",
+          "m": "briefly"
+        },
+        {
+          "w": "pravakṣhye",
+          "m": "I shall explain"
+        }
+      ],
+      "hindi": "वेदवेत्ता लोग जिसको अक्षर कहते हैं, वीतराग यति जिसको प्राप्त करते हैं और साधक जिसकी प्राप्तिकी इच्छा करते हुए ब्रह्मचर्यका पालन करते हैं, वह पद मैं तेरे लिये संक्षेपसे कहूँगा।",
+      "english": "That which is declared to be Imperishable by those who know the Vedas, that which the self-controlled (ascetics or Sannyasins) and passion-free enter, that goal, desiring which celibacy is practised, I will declare to thee in brief.",
+      "context": "श्रीकृष्ण अक्षर ब्रह्म (अविनाशी ब्रह्म) के बारे में बता रहे हैं, जो आज के जीवन में आध्यात्मिक खोज का विषय है।",
+      "themes": [
+        "imperishable",
+        "brahmacharya",
+        "vedas"
+      ],
+      "emotions": [
+        "curiosity",
+        "longing"
+      ],
+      "life_situations": [
+        "life ka meaning kya hai",
+        "parmeshwar kya hai",
+        "ultimate truth kya hai"
+      ],
+      "example_hi": "जब जीवन का वास्तविक उद्देश्य जानने की इच्छा होती है।",
+      "action_step_hi": "आज एक घंटे तक शांति से बैठकर आत्मा पर चिंतन करें।",
+      "example_en": "When you wonder about the true purpose of life.",
+      "action_step_en": "Today, spend one hour in quiet contemplation about the self.",
+      "related": [
+        "8.10",
+        "8.12",
+        "8.20"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.12",
+      "chapter": 8,
+      "verse": 12,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च।\nमूर्ध्न्याधायात्मनः प्राणमास्थितो योगधारणाम्\n॥१२॥",
+      "translit": "sarva-dvārāṇi sanyamya mano hṛidi nirudhya cha\nmūrdhnyādhāyātmanaḥ prāṇam āsthito yoga-dhāraṇām",
+      "words": [
+        {
+          "w": "sarva-dvārāṇi",
+          "m": "all gates"
+        },
+        {
+          "w": "sanyamya",
+          "m": "restraining"
+        },
+        {
+          "w": "manaḥ",
+          "m": "the mind"
+        },
+        {
+          "w": "hṛidi",
+          "m": "in the heart region"
+        },
+        {
+          "w": "nirudhya",
+          "m": "confining"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "mūrdhni",
+          "m": "in the head"
+        },
+        {
+          "w": "ādhāya",
+          "m": "establish"
+        },
+        {
+          "w": "ātmanaḥ",
+          "m": "of the self"
+        },
+        {
+          "w": "prāṇam",
+          "m": "the life breath"
+        },
+        {
+          "w": "āsthitaḥ",
+          "m": "situated (in)"
+        },
+        {
+          "w": "yoga-dhāraṇām",
+          "m": "the yogic concentration"
+        }
+      ],
+      "hindi": "।।8.12 -- 8.13।। (इन्द्रियोंके) सम्पूर्ण द्वारोंको रोककर मनका हृदयमें निरोध करके और अपने प्राणोंको मस्तकमें स्थापित करके योगधारणामें सम्यक् प्रकारसे स्थित हुआ जो 'ऊँ' इस एक अक्षर ब्रह्मका उच्चारण और मेरा स्मरण करता हुआ शरीरको छोड़कर जाता है, वह परमगतिको प्राप्त होता है।",
+      "english": "Having closed all the gates, confined the mind in the heart, and fixed the life-breath in the head, engage in the practice of concentration.",
+      "context": "यह श्लोक योग के माध्यम से मन और प्राण को नियंत्रित करने की विधि बताता है, जो आज के जीवन में तनाव दूर करने में मदद करता है।",
+      "themes": [
+        "yoga",
+        "breath control",
+        "concentration"
+      ],
+      "emotions": [
+        "distraction",
+        "restlessness"
+      ],
+      "life_situations": [
+        "mind restless hai",
+        "focus nahi ho raha",
+        "anxiety hai"
+      ],
+      "example_hi": "जब मन चंपत रहता है और कोई काम पूरा नहीं हो पा रहा है।",
+      "action_step_hi": "आखें बंद करके नाक से साँस लें और ध्यान केंद्रित करें।",
+      "example_en": "When your mind is scattered and you can't focus on tasks.",
+      "action_step_en": "Today, close your eyes, breathe through your nose, and concentrate on your breath.",
+      "related": [
+        "4.29",
+        "8.13",
+        "5.27"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.13",
+      "chapter": 8,
+      "verse": 13,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "ओमित्येकाक्षरं ब्रह्म व्याहरन्मामनुस्मरन्।\nयः प्रयाति त्यजन्देहं स याति परमां गतिम्\n॥१३॥",
+      "translit": "oṁ ityekākṣharaṁ brahma vyāharan mām anusmaran\nyaḥ prayāti tyajan dehaṁ sa yāti paramāṁ gatim",
+      "words": [
+        {
+          "w": "om",
+          "m": "sacred syllable representing the formless aspect of God"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "eka-akṣharam",
+          "m": "one syllabled"
+        },
+        {
+          "w": "brahma",
+          "m": "the Absolute Truth"
+        },
+        {
+          "w": "vyāharan",
+          "m": "chanting"
+        },
+        {
+          "w": "mām",
+          "m": "me (Shree Krishna)"
+        },
+        {
+          "w": "anusmaran",
+          "m": "remembering"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "prayāti",
+          "m": "departs"
+        },
+        {
+          "w": "tyajan",
+          "m": "quitting"
+        },
+        {
+          "w": "deham",
+          "m": "the body"
+        },
+        {
+          "w": "saḥ",
+          "m": "he"
+        },
+        {
+          "w": "yāti",
+          "m": "attains"
+        },
+        {
+          "w": "paramām",
+          "m": "the supreme"
+        },
+        {
+          "w": "gatim",
+          "m": "goal"
+        }
+      ],
+      "hindi": "।।8.12 -- 8.13।। (इन्द्रियोंके) सम्पूर्ण द्वारोंको रोककर मनका हृदयमें निरोध करके और अपने प्राणोंको मस्तकमें स्थापित करके योगधारणामें सम्यक् प्रकारसे स्थित हुआ जो साधक 'ऊँ' इस एक अक्षर ब्रह्मका उच्चारण और मेरा स्मरण करता हुआ शरीरको छोड़कर जाता है, वह परमगतिको प्राप्त होता है।",
+      "english": "Uttering the one-syllabled Om, the Brahman, and remembering Me, he who departs, leaving the body, attains the Supreme Goal.",
+      "context": "यह श्लोक 'ॐ' ब्रह्म का उच्चारण करके मृत्यु को शांति से स्वीकार करने की विधि बताता है, जो आज के जीवन में आध्यात्मिक अभ्यास है।",
+      "themes": [
+        "om",
+        "yoga",
+        "death"
+      ],
+      "emotions": [
+        "peace",
+        "preparation"
+      ],
+      "life_situations": [
+        "death preparation",
+        "spiritual practice",
+        "meditation"
+      ],
+      "example_hi": "जब मृत्यु की तैयारी करनी हो या गहरी ध्यान में जाना हो।",
+      "action_step_hi": "आज 'ॐ' का जप करते हुए भगवान का स्मरण करें।",
+      "example_en": "When preparing for death or engaging in deep meditation.",
+      "action_step_en": "Today, chant 'Om' while remembering the divine.",
+      "related": [
+        "8.12",
+        "8.10",
+        "6.32"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.14",
+      "chapter": 8,
+      "verse": 14,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अनन्यचेताः सततं यो मां स्मरति नित्यशः।\nतस्याहं सुलभः पार्थ नित्ययुक्तस्य योगिनः\n॥१४॥",
+      "translit": "ananya-chetāḥ satataṁ yo māṁ smarati nityaśhaḥ\ntasyāhaṁ sulabhaḥ pārtha nitya-yuktasya yoginaḥ",
+      "words": [
+        {
+          "w": "ananya-chetāḥ",
+          "m": "without deviation of the mind"
+        },
+        {
+          "w": "satatam",
+          "m": "always"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "smarati",
+          "m": "remembers"
+        },
+        {
+          "w": "nityaśhaḥ",
+          "m": "regularly"
+        },
+        {
+          "w": "tasya",
+          "m": "to him"
+        },
+        {
+          "w": "aham",
+          "m": "I"
+        },
+        {
+          "w": "su-labhaḥ",
+          "m": "easily attainable"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "nitya",
+          "m": "constantly"
+        },
+        {
+          "w": "yuktasya",
+          "m": "engaged"
+        },
+        {
+          "w": "yoginaḥ",
+          "m": "of the yogis"
+        }
+      ],
+      "hindi": "हे पृथानन्दन ! अनन्यचित्तवाला जो मनुष्य मेरा नित्य-निरन्तर स्मरण करता है, उस नित्ययुक्त योगीके लिये मैं सुलभ हूँ अर्थात् उसको सुलभतासे प्राप्त हो जाता हूँ।",
+      "english": "I am easily attainable by that ever-steadfast yogi who constantly and daily remembers me for a long time, not thinking of anything else with a single-minded or one-pointed focus, O Partha.",
+      "context": "श्रीकृष्ण बता रहे हैं कि जो लगातार उनका स्मरण करता है, वह उन्हें आसानी से प्राप्त कर सकता है, जो आज के जीवन में भक्ति का मार्ग है।",
+      "themes": [
+        "devotion",
+        "focus",
+        "remembrance"
+      ],
+      "emotions": [
+        "devotion",
+        "longing"
+      ],
+      "life_situations": [
+        "bhakti karna hai",
+        "isht dev ka dhyan",
+        "spiritual journey"
+      ],
+      "example_hi": "जब भगवान की भक्ति करने और उनका ध्यान रखने की इच्छा होती है।",
+      "action_step_hi": "आज भगवान का नाम लेते हुए एक बार पूरी निश्चितता से ध्यान करें।",
+      "example_en": "When you want to cultivate devotion and focus on the divine.",
+      "action_step_en": "Today, focus completely on the divine's name for one sitting.",
+      "related": [
+        "2.61",
+        "6.47",
+        "9.34"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.15",
+      "chapter": 8,
+      "verse": 15,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम्।\nनाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः\n॥१५॥",
+      "translit": "mām upetya punar janma duḥkhālayam aśhāśhvatam\nnāpnuvanti mahātmānaḥ sansiddhiṁ paramāṁ gatāḥ",
+      "words": [
+        {
+          "w": "mām",
+          "m": "me"
+        },
+        {
+          "w": "upetya",
+          "m": "having attained"
+        },
+        {
+          "w": "punaḥ",
+          "m": "again"
+        },
+        {
+          "w": "janma",
+          "m": "birth"
+        },
+        {
+          "w": "duḥkha-ālayam",
+          "m": "place full of miseries"
+        },
+        {
+          "w": "aśhāśhvatam",
+          "m": "temporary"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "āpnuvanti",
+          "m": "attain"
+        },
+        {
+          "w": "mahā-ātmānaḥ",
+          "m": "the great souls"
+        },
+        {
+          "w": "sansiddhim",
+          "m": "perfection"
+        },
+        {
+          "w": "paramām",
+          "m": "highest"
+        },
+        {
+          "w": "gatāḥ",
+          "m": "having achieved"
+        }
+      ],
+      "hindi": "महात्मालोग मुझे प्राप्त करके दुःखालय और अशाश्वत पुनर्जन्मको प्राप्त नहीं होते; क्योंकि वे परमसिद्धिको प्राप्त हो गये हैं अर्थात् उनको परम प्रेमकी प्राप्ति हो गयी है।",
+      "english": "Having attained Me, these great souls do not take birth again here—a place of pain and impermanence—but have reached the highest perfection of liberation.",
+      "context": "यह श्लोक बताता है कि जो भगवान को प्राप्त कर लेता है, वह पुनर्जन्म से मुक्त हो जाता है, जो आज के जीवन में आध्यात्मिक लक्ष्य है।",
+      "themes": [
+        "liberation",
+        "moksha",
+        "attainment"
+      ],
+      "emotions": [
+        "hope",
+        "freedom"
+      ],
+      "life_situations": [
+        "moksha ki khoj",
+        "freedom from birth death cycle",
+        "spiritual liberation"
+      ],
+      "example_hi": "जब जन्म-मरण के चक्र से मुक्ति की इच्छा होती है।",
+      "action_step_hi": "आज भगवान को प्राप्त होने की इच्छा के साथ एक अच्छा काम करें।",
+      "example_en": "When you seek freedom from the cycle of birth and death.",
+      "action_step_en": "Today, do one good deed with the intention of attaining the divine.",
+      "related": [
+        "8.16",
+        "4.9",
+        "4.36"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.16",
+      "chapter": 8,
+      "verse": 16,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन।\nमामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते\n॥१६॥",
+      "translit": "ā-brahma-bhuvanāl lokāḥ punar āvartino ’rjuna\nmām upetya tu kaunteya punar janma na vidyate",
+      "words": [
+        {
+          "w": "ā-brahma-bhuvanāt",
+          "m": "up to the abode of Brahma"
+        },
+        {
+          "w": "lokāḥ",
+          "m": "worlds"
+        },
+        {
+          "w": "punaḥ āvartinaḥ",
+          "m": "subject to rebirth"
+        },
+        {
+          "w": "arjuna",
+          "m": "Arjun"
+        },
+        {
+          "w": "mām",
+          "m": "mine"
+        },
+        {
+          "w": "upetya",
+          "m": "having attained"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "kaunteya",
+          "m": "Arjun, the son of Kunti"
+        },
+        {
+          "w": "punaḥ janma",
+          "m": "rebirth"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "vidyate",
+          "m": "is"
+        }
+      ],
+      "hindi": "हे अर्जुन ! ब्रह्मलोकतक सभी लोक पुनरावर्ती है; परन्तु हे कौन्तेय ! मुझे प्राप्त होनेपर पुनर्जन्म नहीं होता।",
+      "english": "All the worlds, including the world of Brahma, are subject to return again, O Arjuna; but he who reaches Me, O son of Kunti, has no rebirth.",
+      "context": "श्रीकृष्ण कहते हैं कि जो उन्हें प्राप्त कर लेता है, उसे पुनर्जन्म नहीं होता, जो आज के जीवन में आध्यात्मिक मुक्ति का संदेश है।",
+      "themes": [
+        "rebirth",
+        "attainment",
+        "liberation"
+      ],
+      "emotions": [
+        "longing",
+        "freedom"
+      ],
+      "life_situations": [
+        "rebirth se dar hai",
+        "cycle of birth death",
+        "moksha ki khoj"
+      ],
+      "example_hi": "जब जन्म-मरण के अनंत चक्र से छुटकारा पाने की इच्छा होती है।",
+      "action_step_hi": "आज भगवान के प्रति अपनी इच्छा को मजबूत करें।",
+      "example_en": "When you want to escape the endless cycle of birth and death.",
+      "action_step_en": "Today, strengthen your desire to attain the divine.",
+      "related": [
+        "8.15",
+        "4.9",
+        "7.28"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.17",
+      "chapter": 8,
+      "verse": 17,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो विदुः।\nरात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाः\n॥१७॥",
+      "translit": "sahasra-yuga-paryantam ahar yad brahmaṇo viduḥ\nrātriṁ yuga-sahasrāntāṁ te ’ho-rātra-vido janāḥ",
+      "words": [
+        {
+          "w": "sahasra",
+          "m": "one thousand"
+        },
+        {
+          "w": "yuga",
+          "m": "age"
+        },
+        {
+          "w": "paryantam",
+          "m": "until"
+        },
+        {
+          "w": "ahaḥ",
+          "m": "one day"
+        },
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "brahmaṇaḥ",
+          "m": "of Brahma"
+        },
+        {
+          "w": "viduḥ",
+          "m": "know"
+        },
+        {
+          "w": "rātrim",
+          "m": "night"
+        },
+        {
+          "w": "yuga-sahasra-antām",
+          "m": "lasts one thousand yugas"
+        },
+        {
+          "w": "te",
+          "m": "they"
+        },
+        {
+          "w": "ahaḥ-rātra-vidaḥ",
+          "m": "those who know his day and night"
+        },
+        {
+          "w": "janāḥ",
+          "m": "people"
+        }
+      ],
+      "hindi": "जो मनुष्य ब्रह्माके एक हज़ार चतुर्युगीवाले एक दिनको और सहस्त्र चतुर्युगीपर्यन्त एक रातको जानते हैं, वे मनुष्य ब्रह्माके दिन और रातको जाननेवाले हैं।",
+      "english": "Those who know the day of Brahma, which lasts a thousand Yugas, and the night, which also lasts a thousand Yugas, know day and night.",
+      "context": "यह श्लोक ब्रह्म के दिन और रात के बारे में बताता है, जो आज के जीवन में समय की बड़ी धारणा देने में मदद करता है।",
+      "themes": [
+        "time",
+        "cosmic cycles",
+        "brahma"
+      ],
+      "emotions": [
+        "wonder",
+        "perspective"
+      ],
+      "life_situations": [
+        "time ka perception",
+        "cosmic perspective",
+        "life ka bigger picture"
+      ],
+      "example_hi": "जब जीवन की छोटी-मोटी समस्याओं से बाहर निकलकर बड़ी तस्वीर देखनी हो।",
+      "action_step_hi": "आज कुछ समय ब्रह्मांड की बड़ी-बड़ी चीजों के बारे में सोचें।",
+      "example_en": "When you want to see beyond life's small problems.",
+      "action_step_en": "Today, contemplate the vastness of the universe for a few minutes.",
+      "related": [
+        "8.18",
+        "8.16",
+        "4.2"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.18",
+      "chapter": 8,
+      "verse": 18,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अव्यक्ताद्व्यक्तयः सर्वाः प्रभवन्त्यहरागमे।\nरात्र्यागमे प्रलीयन्ते तत्रैवाव्यक्तसंज्ञके\n॥१८॥",
+      "translit": "avyaktād vyaktayaḥ sarvāḥ prabhavantyahar-āgame\nrātryāgame pralīyante tatraivāvyakta-sanjñake",
+      "words": [
+        {
+          "w": "avyaktāt",
+          "m": "from the unmanifested"
+        },
+        {
+          "w": "vyaktayaḥ",
+          "m": "the manifested"
+        },
+        {
+          "w": "sarvāḥ",
+          "m": "all"
+        },
+        {
+          "w": "prabhavanti",
+          "m": "emanate"
+        },
+        {
+          "w": "ahaḥ-āgame",
+          "m": "at the advent of Brahma’s day"
+        },
+        {
+          "w": "rātri-āgame",
+          "m": "at the fall of Brahma’s night"
+        },
+        {
+          "w": "pralīyante",
+          "m": "they dissolve"
+        },
+        {
+          "w": "tatra",
+          "m": "into that"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "avyakta-sanjñake",
+          "m": "in that which is called the unmanifest"
+        }
+      ],
+      "hindi": "ब्रह्माजीके दिनके आरम्भकालमें अव्यक्त- (ब्रह्माजीके सूक्ष्म-शरीर-) से सम्पूर्ण प्राणी पैदा होते हैं और ब्रह्माजीकी रातके आरम्भकालमें उसी अव्यक्तमें सम्पूर्ण प्राणी लीन हो जाते हैं।",
+      "english": "From the Unmanifested, all the manifested worlds proceed upon the arrival of the 'day'; upon the arrival of the 'night', they dissolve indeed into that which is known as the Unmanifested.",
+      "context": "यह श्लोक ब्रह्मांड के दिन-रात चक्र के बारे में बताता है। आज के जीवन में, हम अपने जीवन को जन्म-मरण के चक्र के रूप में देख सकते हैं।",
+      "themes": [
+        "impermanence",
+        "cycles",
+        "creation",
+        "dissolution"
+      ],
+      "emotions": [
+        "contemplation",
+        "wonder"
+      ],
+      "life_situations": [
+        "life feels cyclical",
+        "beginning and endings",
+        "birth and death",
+        "cosmic rhythm"
+      ],
+      "example_hi": "जैसे सूरज निकलता है और डूबता है, हर दिन नया शुरू होता है।",
+      "action_step_hi": "आज की जीवन को एक दिवसीय चक्र के रूप में समझें।",
+      "example_en": "Like the sun rising and setting, each day brings a new beginning.",
+      "action_step_en": "View today's life as a single day in the cosmic cycle.",
+      "related": [
+        "9.7",
+        "8.19",
+        "8.17"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.19",
+      "chapter": 8,
+      "verse": 19,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते।\nरात्र्यागमेऽवशः पार्थ प्रभवत्यहरागमे\n॥१९॥",
+      "translit": "bhūta-grāmaḥ sa evāyaṁ bhūtvā bhūtvā pralīyate\nrātryāgame ’vaśhaḥ pārtha prabhavatyahar-āgame",
+      "words": [
+        {
+          "w": "bhūta-grāmaḥ",
+          "m": "the multitude of beings"
+        },
+        {
+          "w": "saḥ",
+          "m": "these"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "ayam",
+          "m": "this"
+        },
+        {
+          "w": "bhūtvā bhūtvā",
+          "m": "repeatedly taking birth"
+        },
+        {
+          "w": "pralīyate",
+          "m": "dissolves"
+        },
+        {
+          "w": "rātri-āgame",
+          "m": "with the advent of night"
+        },
+        {
+          "w": "avaśhaḥ",
+          "m": "helpless"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "prabhavati",
+          "m": "become manifest"
+        },
+        {
+          "w": "ahaḥ-āgame",
+          "m": "with the advent of day"
+        }
+      ],
+      "hindi": "हे पार्थ ! वही यह प्राणिसमुदाय उत्पन्न हो-होकर प्रकृतिके परवश हुआ ब्रह्माके दिनके समय उत्पन्न होता है और ब्रह्माकी रात्रिके समय लीन होता है।",
+      "english": "This same multitude of beings, being born again and again, helplessly dissolves, O Arjuna, into the Unmanifested at the coming of the night and comes forth at the coming of the day.",
+      "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि प्राणियों का जन्म-मरण का चक्र लगातार चलता रहता है। आज के जीवन में, हम अपनी दैनिक दोहड़ों को इस चक्र का हिस्सा समझ सकते हैं।",
+      "themes": [
+        "cycles",
+        "helplessness",
+        "rebirth"
+      ],
+      "emotions": [
+        "resignation",
+        "acceptance"
+      ],
+      "life_situations": [
+        "born again and again",
+        "feeling stuck in routine",
+        "repeating mistakes",
+        "helplessness in life"
+      ],
+      "example_hi": "हर सुबह उठकर वही काम करते हैं, जैसे कोई चक्र में फंसा हो।",
+      "action_step_hi": "आज अपने कार्यों के पीछे के उद्देश्य को समझें।",
+      "example_en": "Waking up each day to do the same things, feeling trapped in a cycle.",
+      "action_step_en": "Understand the purpose behind your actions today.",
+      "related": [
+        "8.18",
+        "8.20",
+        "8.25"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.20",
+      "chapter": 8,
+      "verse": 20,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "परस्तस्मात्तु भावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः।\nयः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति\n॥२०॥",
+      "translit": "paras tasmāt tu bhāvo ’nyo ’vyakto ’vyaktāt sanātanaḥ\nyaḥ sa sarveṣhu bhūteṣhu naśhyatsu na vinaśhyati",
+      "words": [
+        {
+          "w": "paraḥ",
+          "m": "transcendental"
+        },
+        {
+          "w": "tasmāt",
+          "m": "than that"
+        },
+        {
+          "w": "tu",
+          "m": "but"
+        },
+        {
+          "w": "bhāvaḥ",
+          "m": "creation"
+        },
+        {
+          "w": "anyaḥ",
+          "m": "another"
+        },
+        {
+          "w": "avyaktaḥ",
+          "m": "unmanifest"
+        },
+        {
+          "w": "avyaktāt",
+          "m": "to the unmanifest"
+        },
+        {
+          "w": "sanātanaḥ",
+          "m": "eternal"
+        },
+        {
+          "w": "yaḥ",
+          "m": "who"
+        },
+        {
+          "w": "saḥ",
+          "m": "that"
+        },
+        {
+          "w": "sarveṣhu",
+          "m": "all"
+        },
+        {
+          "w": "bhūteṣhu",
+          "m": "in beings"
+        },
+        {
+          "w": "naśhyatsu",
+          "m": "cease to exist"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "vinaśhyati",
+          "m": "is annihilated"
+        }
+      ],
+      "hindi": "परन्तु उस अव्यक्त- (ब्रह्माजीके सूक्ष्म-शरीर-) से अन्य अनादि सर्वश्रेष्ठ भावरूप जो अव्यक्त है, उसका सम्पूर्ण प्राणियोंके नष्ट होनेपर भी नाश नहीं होता।",
+      "english": "But verily, there exists higher than this Unmanifested, another Unmanifested Eternal, which is not destroyed even when all beings are destroyed.",
+      "context": "भगवान अव्यक्त (सूक्ष्म शरीर) से भी ऊपर अनादि अव्यक्त के बारे में बता रहे हैं। आज के जीवन में, हम स्थायी की तलाश करते हैं जो बदलाव के बीच स्थिर रहे।",
+      "themes": [
+        "eternity",
+        "imperishable",
+        "ultimate reality"
+      ],
+      "emotions": [
+        "awe",
+        "longing"
+      ],
+      "life_situations": [
+        "everything changes",
+        "seeking permanence",
+        "fear of loss",
+        "search for meaning"
+      ],
+      "example_hi": "जैसे सागर के लहरे आते-जाते रहते हैं, पर सागर स्थिर रहता है।",
+      "action_step_hi": "आज अपरिवर्तनीय के बारे में सोचें।",
+      "example_en": "Waves come and go in the ocean, but the ocean remains.",
+      "action_step_en": "Contemplate something permanent in today's changing world.",
+      "related": [
+        "8.21",
+        "8.11",
+        "8.19"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.21",
+      "chapter": 8,
+      "verse": 21,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अव्यक्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम्।\nयं प्राप्य न निवर्तन्ते तद्धाम परमं मम\n॥२१॥",
+      "translit": "avyakto ’kṣhara ityuktas tam āhuḥ paramāṁ gatim\nyaṁ prāpya na nivartante tad dhāma paramaṁ mama",
+      "words": [
+        {
+          "w": "avyaktaḥ",
+          "m": "unmanifest"
+        },
+        {
+          "w": "akṣharaḥ",
+          "m": "imperishable"
+        },
+        {
+          "w": "iti",
+          "m": "thus"
+        },
+        {
+          "w": "uktaḥ",
+          "m": "is said"
+        },
+        {
+          "w": "tam",
+          "m": "that"
+        },
+        {
+          "w": "āhuḥ",
+          "m": "is called"
+        },
+        {
+          "w": "paramām",
+          "m": "the supreme"
+        },
+        {
+          "w": "gatim",
+          "m": "destination"
+        },
+        {
+          "w": "yam",
+          "m": "which"
+        },
+        {
+          "w": "prāpya",
+          "m": "having reached"
+        },
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "nivartante",
+          "m": "come back"
+        },
+        {
+          "w": "tat",
+          "m": "that"
+        },
+        {
+          "w": "dhāma",
+          "m": "abode"
+        },
+        {
+          "w": "paramam",
+          "m": "the supreme"
+        },
+        {
+          "w": "mama",
+          "m": "my"
+        }
+      ],
+      "hindi": "उसीको अव्यक्त और अक्षर कहा गया है और उसीको परमगति कहा गया है तथा जिसको प्राप्त होनेपर जीव फिर लौटकर नहीं आते, वह मेरा परमधाम है।",
+      "english": "What is known as the Unmanifested and the Imperishable, That is said to be the highest goal. Those who reach It do not return (to this Samsara). That is My supreme abode (place or state).",
+      "context": "श्रीकृष्ण बता रहे हैं कि अव्यक्त और अक्षर (अविनाशी) को परमगति कहा जाता है। आज के जीवन में, हम अपने जीवन के लक्ष्य को समझने की कोशिश करते हैं।",
+      "themes": [
+        "liberation",
+        "ultimate goal",
+        "imperishable"
+      ],
+      "emotions": [
+        "determination",
+        "longing"
+      ],
+      "life_situations": [
+        "want to break free",
+        "seeking peace",
+        "tired of rebirth",
+        "search for home"
+      ],
+      "example_hi": "जैसे कोई घर से निकलकर घूमता है, लेकिन अंत में घर लौटता है।",
+      "action_step_hi": "आज अपने लक्ष्य को स्पष्ट करें।",
+      "example_en": "Like someone wandering who finally returns home.",
+      "action_step_en": "Clarify your ultimate goal for today.",
+      "related": [
+        "8.20",
+        "15.4",
+        "6.45"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.22",
+      "chapter": 8,
+      "verse": 22,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "पुरुषः स परः पार्थ भक्त्या लभ्यस्त्वनन्यया।\nयस्यान्तःस्थानि भूतानि येन सर्वमिदं ततम्\n॥२२॥",
+      "translit": "puruṣhaḥ sa paraḥ pārtha bhaktyā labhyas tvananyayā\nyasyāntaḥ-sthāni bhūtāni yena sarvam idaṁ tatam",
+      "words": [
+        {
+          "w": "puruṣhaḥ",
+          "m": "the Supreme Divine Personality"
+        },
+        {
+          "w": "saḥ",
+          "m": "he"
+        },
+        {
+          "w": "paraḥ",
+          "m": "greatest"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "bhaktyā",
+          "m": "through devotion"
+        },
+        {
+          "w": "labhyaḥ",
+          "m": "is attainable"
+        },
+        {
+          "w": "tu",
+          "m": "indeed"
+        },
+        {
+          "w": "ananyayā",
+          "m": "without another"
+        },
+        {
+          "w": "yasya",
+          "m": "of whom"
+        },
+        {
+          "w": "antaḥ-sthāni",
+          "m": "situated within"
+        },
+        {
+          "w": "bhūtāni",
+          "m": "beings"
+        },
+        {
+          "w": "yena",
+          "m": "by whom"
+        },
+        {
+          "w": "sarvam",
+          "m": "all"
+        },
+        {
+          "w": "idam",
+          "m": "this"
+        },
+        {
+          "w": "tatam",
+          "m": "is pervaded"
+        }
+      ],
+      "hindi": "हे पृथानन्दन अर्जुन ! सम्पूर्ण प्राणी जिसके अन्तर्गत हैं और जिससे यह सम्पूर्ण संसार व्याप्त है, वह परम पुरुष परमात्मा तो अनन्यभक्तिसे प्राप्त होनेयोग्य है।",
+      "english": "That highest Purusha, O Arjuna, is attainable by unswerving devotion to Him alone, within Whom all beings dwell and by Whom all this is pervaded.",
+      "context": "भगवान अर्जुन को बता रहे हैं कि परम पुरुष केवल अनन्य भक्ति से प्राप्त होता है। आज के जीवन में, हम अपनी आस्था को एक निश्चित लक्ष्य पर केंद्रित कर सकते हैं।",
+      "themes": [
+        "devotion",
+        "ultimate reality",
+        "pervading"
+      ],
+      "emotions": [
+        "devotion",
+        "surrender"
+      ],
+      "life_situations": [
+        "feeling lost",
+        "seeking connection",
+        "wanting purpose",
+        "looking for guidance"
+      ],
+      "example_hi": "जैसे बच्चा अपने मां-बाप पर भरोसा करता है, बिना सवाल किए।",
+      "action_step_hi": "आज एक बात पर विश्वास करें, बिना सवाल किए।",
+      "example_en": "Like a child trusts their parents without question.",
+      "action_step_en": "Trust in one guiding force today without questioning.",
+      "related": [
+        "9.25",
+        "12.6",
+        "6.31"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.23",
+      "chapter": 8,
+      "verse": 23,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः।\nप्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ\n॥२३॥",
+      "translit": "yatra kāle tvanāvṛittim āvṛittiṁ chaiva yoginaḥ\nprayātā yānti taṁ kālaṁ vakṣhyāmi bharatarṣhabha",
+      "words": [
+        {
+          "w": "yatra",
+          "m": "where"
+        },
+        {
+          "w": "kāle",
+          "m": "time"
+        },
+        {
+          "w": "tu",
+          "m": "certainly"
+        },
+        {
+          "w": "anāvṛittim",
+          "m": "no return"
+        },
+        {
+          "w": "āvṛittim",
+          "m": "return"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "yoginaḥ",
+          "m": "a yogi"
+        },
+        {
+          "w": "prayātāḥ",
+          "m": "having departed"
+        },
+        {
+          "w": "yānti",
+          "m": "attain"
+        },
+        {
+          "w": "tam",
+          "m": "that"
+        },
+        {
+          "w": "kālam",
+          "m": "time"
+        },
+        {
+          "w": "vakṣhyāmi",
+          "m": "I shall describe"
+        },
+        {
+          "w": "bharata-ṛiṣhabha",
+          "m": "Arjun, the best of the Bharatas"
+        }
+      ],
+      "hindi": "हे भरतवंशियोंमें श्रेष्ठ अर्जुन ! जिस काल अर्थात् मार्गमें शरीर छोड़कर गये हुए योगी अनावृत्तिको प्राप्त होते हैं अर्थात् पीछे लौटकर नहीं आते और (जिस मार्गमें गये हुए) आवृत्तिको प्राप्त होते हैं अर्थात् पीछे लौटकर आते हैं, उस कालको अर्थात् दोनों मार्गोंको मैं कहूँगा।",
+      "english": "Now I will tell you, O chief of the Bharatas, the times of departure at which the Yogis will return or not return.",
+      "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि योगियों के शरीर छोड़ने का सही समय क्या है। आज के जीवन में, हम अपने काम के सही समय को समझने की कोशिश करते हैं।",
+      "themes": [
+        "timing",
+        "death",
+        "liberation",
+        "cycles"
+      ],
+      "emotions": [
+        "curiosity",
+        "preparation"
+      ],
+      "life_situations": [
+        "when to act",
+        "fear of death",
+        "timing of decisions",
+        "life choices"
+      ],
+      "example_hi": "जैसे कोई रेलगाड़ी का समय देखकर स्टेशन पर पहुंचता है।",
+      "action_step_hi": "आज अपने काम का सही समय चुनें।",
+      "example_en": "Like someone arriving at the station at the right time for the train.",
+      "action_step_en": "Choose the right timing for your important actions today.",
+      "related": [
+        "8.24",
+        "4.16",
+        "8.13"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.24",
+      "chapter": 8,
+      "verse": 24,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "अग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम्।\nतत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः\n॥२४॥",
+      "translit": "agnir jyotir ahaḥ śhuklaḥ ṣhaṇ-māsā uttarāyaṇam\ntatra prayātā gachchhanti brahma brahma-vido janāḥ",
+      "words": [
+        {
+          "w": "agniḥ",
+          "m": "fire"
+        },
+        {
+          "w": "jyotiḥ",
+          "m": "light"
+        },
+        {
+          "w": "ahaḥ",
+          "m": "day"
+        },
+        {
+          "w": "śhuklaḥ",
+          "m": "the bright fortnight of the moon"
+        },
+        {
+          "w": "ṣhaṭ-māsāḥ",
+          "m": "six months"
+        },
+        {
+          "w": "uttara-ayanam",
+          "m": "the sun’s northern course"
+        },
+        {
+          "w": "tatra",
+          "m": "there"
+        },
+        {
+          "w": "prayātāḥ",
+          "m": "departed"
+        },
+        {
+          "w": "gachchhanti",
+          "m": "go"
+        },
+        {
+          "w": "brahma",
+          "m": "Brahman"
+        },
+        {
+          "w": "brahma-vidaḥ",
+          "m": "those who know the Brahman"
+        },
+        {
+          "w": "janāḥ",
+          "m": "persons"
+        }
+      ],
+      "hindi": "जिस मार्गमें प्रकाशस्वरूप अग्निका अधिपति देवता, दिनका अधिपति देवता, शुक्लपक्षका अधिपति देवता, और छः महीनोंवाले उत्तरायणका अधिपति देवता है, शरीर छोड़कर उस मार्गसे गये हुए ब्रह्मवेत्ता पुरुष (पहले ब्रह्मलोकको प्राप्त होकर पीछे ब्रह्माजीके साथ) ब्रह्मको प्राप्त हो जाते हैं।",
+      "english": "Fire, light, daytime, the bright fortnight, the six months of the northern path of the sun (the northern solstice) departing, then men who know Brahman go to Brahman.",
+      "context": "भगवान अर्जुन को बता रहे हैं कि उत्तरायण के समय मरने वाले ब्रह्मलोक को प्राप्त करते हैं। आज के जीवन में, हम अपने लक्ष्य को स्पष्ट रखकर चलने की कोशिश करते हैं।",
+      "themes": [
+        "liberation",
+        "timing",
+        "spiritual path"
+      ],
+      "emotions": [
+        "determination",
+        "focus"
+      ],
+      "life_situations": [
+        "wanting freedom",
+        "spiritual journey",
+        "right path",
+        "seeking moksha"
+      ],
+      "example_hi": "जैसे कोई सफर करते समय रास्ते का ध्यान रखता है।",
+      "action_step_hi": "आज अपने लक्ष्य को स्पष्ट रखें।",
+      "example_en": "Like someone paying attention to the path during a journey.",
+      "action_step_en": "Keep your goal clear and focused today.",
+      "related": [
+        "8.23",
+        "8.25",
+        "6.45"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.25",
+      "chapter": 8,
+      "verse": 25,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम्।\nतत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते\n॥२५॥",
+      "translit": "dhūmo rātris tathā kṛiṣhṇaḥ ṣhaṇ-māsā dakṣhiṇāyanam\ntatra chāndramasaṁ jyotir yogī prāpya nivartate",
+      "words": [
+        {
+          "w": "dhūmaḥ",
+          "m": "smoke"
+        },
+        {
+          "w": "rātriḥ",
+          "m": "night"
+        },
+        {
+          "w": "tathā",
+          "m": "and"
+        },
+        {
+          "w": "kṛiṣhṇaḥ",
+          "m": "the dark fortnight of the moon"
+        },
+        {
+          "w": "ṣhaṭ-māsāḥ",
+          "m": "six months"
+        },
+        {
+          "w": "dakṣhiṇa-ayanam",
+          "m": "the sun’s southern course"
+        },
+        {
+          "w": "tatra",
+          "m": "there"
+        },
+        {
+          "w": "chāndra-masam",
+          "m": "lunar"
+        },
+        {
+          "w": "jyotiḥ",
+          "m": "light"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "prāpya",
+          "m": "attain"
+        },
+        {
+          "w": "nivartate",
+          "m": "comes back"
+        }
+      ],
+      "hindi": "जिस मार्गमें धूमका अधिपति देवता, रात्रिका अधिपति देवता, कृष्णपक्षका अधिपति देवता और छः महीनोंवाले दक्षिणायनका अधिपति देवता है, शरीर छोड़कर उस मार्गसे गया हुआ योगी (सकाम मनुष्य) चन्द्रमाकी ज्योतिको प्राप्त होकर लौट आता है अर्थात् जन्म-मरणको प्राप्त होता है।",
+      "english": "Attaining the lunar light through smoke, night time, the dark fortnight, and the six months of the southern path of the sun (the southern solstice), the yogi returns.",
+      "context": "यह श्लोक आध्यात्मिक मार्गों और चंद्रमा के माध्यम से पुनर्जन्म के बारे में है। आज के जीवन में, जब हम प्रकृति के चक्र को समझते हैं तो हमें वास्तविक शांति मिलती है।",
+      "themes": [
+        "spiritual path",
+        "cycles of nature",
+        "rebirth"
+      ],
+      "emotions": [
+        "contemplation",
+        "acceptance"
+      ],
+      "life_situations": [
+        "death kaise hogi",
+        "janam maran ka chakra",
+        "spiritual journey kya hai"
+      ],
+      "example_hi": "जीवन के चक्र को समझने की कोशिश कर रहे हैं।",
+      "action_step_hi": "आज प्रकृति के किसी एक पहलू का ध्यान करें।",
+      "example_en": "Contemplating the cycles of life, death, and rebirth.",
+      "action_step_en": "Observe one aspect of nature today with awareness.",
+      "related": [
+        "8.24",
+        "8.19",
+        "8.26"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.26",
+      "chapter": 8,
+      "verse": 26,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते।\nएकया यात्यनावृत्तिमन्ययाऽऽवर्तते पुनः\n॥२६॥",
+      "translit": "śhukla-kṛiṣhṇe gatī hyete jagataḥ śhāśhvate mate\nekayā yātyanāvṛittim anyayāvartate punaḥ",
+      "words": [
+        {
+          "w": "śhukla",
+          "m": "bright"
+        },
+        {
+          "w": "kṛiṣhṇe",
+          "m": "dark"
+        },
+        {
+          "w": "gatī",
+          "m": "paths"
+        },
+        {
+          "w": "hi",
+          "m": "certainly"
+        },
+        {
+          "w": "ete",
+          "m": "these"
+        },
+        {
+          "w": "jagataḥ",
+          "m": "of the material world"
+        },
+        {
+          "w": "śhāśhvate",
+          "m": "eternal"
+        },
+        {
+          "w": "mate",
+          "m": "opinion"
+        },
+        {
+          "w": "ekayā",
+          "m": "by one"
+        },
+        {
+          "w": "yāti",
+          "m": "goes"
+        },
+        {
+          "w": "anāvṛittim",
+          "m": "to non return"
+        },
+        {
+          "w": "anyayā",
+          "m": "by the other"
+        },
+        {
+          "w": "āvartate",
+          "m": "comes back"
+        },
+        {
+          "w": "punaḥ",
+          "m": "again"
+        }
+      ],
+      "hindi": "क्योंकि शुक्ल और कृष्ण -- ये दोनों गतियाँ अनादिकालसे जगत्-(प्राणिमात्र-) के साथ सम्बन्ध रखनेवाली मानी गई हैं। इनमेंसे एक गतिमें जानेवालेको लौटना नहीं पड़ता और दूसरी गतिमें जानेवालेको लौटना पड़ता है।",
+      "english": "The bright and dark paths of the world are thought to be eternal; one leads to no return, and the other leads to return.",
+      "context": "कृष्ण अर्जुन को जीवन के दो मार्गों—शुक्ल (जो मुक्ति देता है) और कृष्ण (जो नया जन्म देता है)—के बारे में बता रहे हैं।",
+      "themes": [
+        "impermanence",
+        "karma",
+        "detachment"
+      ],
+      "emotions": [
+        "confusion",
+        "fear"
+      ],
+      "life_situations": [
+        "अपने कर्मों के फल का डर है",
+        "जीवन यात्रा कहाँ जा रही है",
+        "कौन सा मार्ग सही है",
+        "नया जन्म लेने से बचना है"
+      ],
+      "example_hi": "कामयाबी या असफलता के बाद आगे क्या करें, यह सोचना।",
+      "action_step_hi": "आज अपने कर्मों पर ध्यान दें, फल पर नहीं।",
+      "example_en": "Wondering whether to pursue a career path that might lead to rebirth or one that leads to liberation.",
+      "action_step_en": "Focus on your actions today, not their outcomes.",
+      "related": [
+        "2.26",
+        "2.47",
+        "3.5"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.27",
+      "chapter": 8,
+      "verse": 27,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "नैते सृती पार्थ जानन्योगी मुह्यति कश्चन।\nतस्मात्सर्वेषु कालेषु योगयुक्तो भवार्जुन\n॥२७॥",
+      "translit": "naite sṛitī pārtha jānan yogī muhyati kaśhchana\ntasmāt sarveṣhu kāleṣhu yoga-yukto bhavārjuna",
+      "words": [
+        {
+          "w": "na",
+          "m": "never"
+        },
+        {
+          "w": "ete",
+          "m": "these two"
+        },
+        {
+          "w": "sṛitī",
+          "m": "paths"
+        },
+        {
+          "w": "pārtha",
+          "m": "Arjun, the son of Pritha"
+        },
+        {
+          "w": "jānan",
+          "m": "knowing"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "muhyati",
+          "m": "bewildered"
+        },
+        {
+          "w": "kaśhchana",
+          "m": "any"
+        },
+        {
+          "w": "tasmāt",
+          "m": "therefore"
+        },
+        {
+          "w": "sarveṣhu kāleṣhu",
+          "m": "always"
+        },
+        {
+          "w": "yoga-yuktaḥ",
+          "m": "situated in Yog"
+        },
+        {
+          "w": "bhava",
+          "m": "be"
+        },
+        {
+          "w": "arjuna",
+          "m": "Arjun"
+        }
+      ],
+      "hindi": "हे पृथानन्दन ! इन दोनों मार्गोंको जाननेवाला कोई भी योगी मोहित नहीं होता। अतः हे अर्जुन ! तू सब समयमें योगयुक्त हो जा।",
+      "english": "Knowing these paths, O Arjuna, no yogi is deluded; therefore, at all times, be steadfast in yoga.",
+      "context": "अर्जुन को बताया जा रहा है कि जो योगी इन दोनों मार्गों को समझ लेता है, वह कभी भ्रम में नहीं पड़ता।",
+      "themes": [
+        "wisdom",
+        "detachment",
+        "yoga"
+      ],
+      "emotions": [
+        "delusion",
+        "clarity"
+      ],
+      "life_situations": [
+        "जीवन के रास्तों में उलझन",
+        "धर्म और अधर्म का भ्रम",
+        "अपने कर्मों के प्रभाव से डरना"
+      ],
+      "example_hi": "धर्म और अधर्म के बीच फंसकर निर्णय नहीं ले पाना।",
+      "action_step_hi": "आज योग में लगे रहें, मन को एकाग्र करें।",
+      "example_en": "Feeling confused about right and wrong paths in life and career.",
+      "action_step_en": "Stay steadfast in your practice of yoga today.",
+      "related": [
+        "4.18",
+        "4.41",
+        "8.26"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    },
+    {
+      "id": "8.28",
+      "chapter": 8,
+      "verse": 28,
+      "speaker": "श्रीकृष्ण",
+      "sanskrit": "वेदेषु यज्ञेषु तपःसु चैव\nदानेषु यत्पुण्यफलं प्रदिष्टम्।\nअत्येति तत्सर्वमिदं विदित्वा\nयोगी परं स्थानमुपैति चाद्यम्\n॥२८॥",
+      "translit": "vedeṣhu yajñeṣhu tapaḥsu chaiva\ndāneṣhu yat puṇya-phalaṁ pradiṣhṭam\natyeti tat sarvam idaṁ viditvā\nyogī paraṁ sthānam upaiti chādyam",
+      "words": [
+        {
+          "w": "vedeṣhu",
+          "m": "in the study of the Vedas"
+        },
+        {
+          "w": "yajñeṣhu",
+          "m": "in performance of sacrifices"
+        },
+        {
+          "w": "tapaḥsu",
+          "m": "in austerities"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "eva",
+          "m": "certainly"
+        },
+        {
+          "w": "dāneṣhu",
+          "m": "in giving charities"
+        },
+        {
+          "w": "yat",
+          "m": "which"
+        },
+        {
+          "w": "puṇya-phalam",
+          "m": "fruit of merit"
+        },
+        {
+          "w": "pradiṣhṭam",
+          "m": "is gained"
+        },
+        {
+          "w": "atyeti",
+          "m": "surpasses"
+        },
+        {
+          "w": "tat sarvam",
+          "m": "all"
+        },
+        {
+          "w": "idam",
+          "m": "this"
+        },
+        {
+          "w": "viditvā",
+          "m": "having known"
+        },
+        {
+          "w": "yogī",
+          "m": "a yogi"
+        },
+        {
+          "w": "param",
+          "m": "Supreme"
+        },
+        {
+          "w": "sthānam",
+          "m": "Abode"
+        },
+        {
+          "w": "upaiti",
+          "m": "achieves"
+        },
+        {
+          "w": "cha",
+          "m": "and"
+        },
+        {
+          "w": "ādyam",
+          "m": "original"
+        }
+      ],
+      "hindi": "योगी इसको (शुक्ल और कृष्णमार्गके रहस्यको) जानकर वेदोंमें, यज्ञोंमें, तपोंमें तथा दानमें जो-जो पुण्यफल कहे गये हैं, उन सभी पुण्यफलोंका अतिक्रमण कर जाता है और आदिस्थान परमात्माको प्राप्त हो जाता है।",
+      "english": "Whatever fruit of merit is declared (in the scriptures) to accrue from (the study of) the Vedas, (the performance of) sacrifices, (the practice of) austerities, and gifts, beyond all this goes the Yogi, having known this; and he attains to the Supreme, Primeval (first or ancient) Abode.",
+      "context": "यह श्लोक योगी के द्वारा सभी पुण्यफलों को पार करने के बारे में है। आज के जीवन में, जब हम निष्कर्मता को समझते हैं तो हमें वास्तविक मुक्ति मिलती है।",
+      "themes": [
+        "transcendence",
+        "merit",
+        "spiritual wisdom"
+      ],
+      "emotions": [
+        "inspiration",
+        "aspiration"
+      ],
+      "life_situations": [
+        "pu phal kya hai",
+        "sanskaron ki kimat",
+        "ultimate goal kya hai"
+      ],
+      "example_hi": "धार्मिक कर्मों के फल के बारे में सोच रहे हैं।",
+      "action_step_hi": "आज एक काम करें जिसका कोई फल न हो।",
+      "example_en": "Questioning the results of religious and spiritual practices.",
+      "action_step_en": "Do one selfless action today with no expectation of reward.",
+      "related": [
+        "8.27",
+        "7.12",
+        "9.4"
+      ],
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
+    }
+  ]
+}

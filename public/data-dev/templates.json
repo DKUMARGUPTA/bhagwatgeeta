@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "note": "Chat text templates. All verse text comes from the chapter JSON — these templates only frame it.",
+  "empathy": {
+    "anger": {
+      "hi": [
+        "गुस्सा आना इंसानी है — इसमें शर्म की बात नहीं। पर गुस्सा ज़्यादा देर रुके, तो वह हमें भीतर से थका देता है।",
+        "आपकी बात से लग रहा है कि भीतर कुछ भरा हुआ है। इसे रोकने की बजाय समझने की कोशिश करते हैं।"
+      ],
+      "en": [
+        "Feeling angry is human — there is no shame in it. But when anger stays too long, it exhausts us from the inside.",
+        "Something in your words feels heavy. Let us try to understand it instead of suppressing it."
+      ]
+    },
+    "fear": {
+      "hi": [
+        "डर हमेशा कमज़ोरी नहीं होता — कई बार वह बताता है कि हमें किस चीज़ की कीमत है।",
+        "जो आप महसूस कर रहे हैं, वह सच है। डर को हराने से पहले उसे समझना ज़रूरी है।"
+      ],
+      "en": [
+        "Fear is not always weakness — sometimes it shows us what we truly value.",
+        "What you feel is real. Before defeating fear, it helps to understand it."
+      ]
+    },
+    "grief": {
+      "hi": [
+        "जो आप झेल रहे हैं, वह कोई छोटी बात नहीं। दुःख को जल्दी खत्म करने की ज़रूरत नहीं।",
+        "हाथ रखकर कह रहा हूँ — आपका दर्द आपको कमज़ोर नहीं बनाता।"
+      ],
+      "en": [
+        "What you are carrying is not small. Grief does not need to be finished quickly.",
+        "Your pain does not make you weak. It shows that something mattered."
+      ]
+    },
+    "anxiety": {
+      "hi": [
+        "चिंता का मतलब यह नहीं कि आप कमज़ोर हैं — इसका मतलब है कि आप अपने जीवन को लेकर गंभीर हैं।",
+        "मन बार-बार उसी बात पर लौट रहा है। इसे दोष नहीं, एक संकेत समझते हैं।"
+      ],
+      "en": [
+        "Anxiety does not mean you are weak — it means you take your life seriously.",
+        "The mind keeps returning to the same thing. Let us treat it as a signal, not a fault."
+      ]
+    },
+    "loneliness": {
+      "hi": [
+        "अकेलापन कितना भी भीड़ में हो, वह अपनी जगह चुपचाप रहता है। आपको यह महसूस करना स्वाभाविक है।",
+        "कभी-कभी सबसे ज़्यादा ज़रूरी होता है यह मानना कि अकेलापन वास्तविक है।"
+      ],
+      "en": [
+        "Loneliness can persist even in a crowd. Feeling it is natural, not a failure.",
+        "Sometimes the most important step is simply admitting that loneliness is real."
+      ]
+    },
+    "jealousy": {
+      "hi": [
+        "तुलना आज के ज़माने की सबसे आम बीमारी है — और इसे महसूस करना कोई अपराध नहीं।",
+        "दूसरों की चमक देखकर अपना मन भारी होना इंसानी है। इसे इसी तरह स्वीकार करते हैं।"
+      ],
+      "en": [
+        "Comparison is one of the most common pains of our time, and feeling it is not a crime.",
+        "It is human to feel heavy when someone else shines. Let us accept that first."
+      ]
+    },
+    "guilt": {
+      "hi": [
+        "अपराधबोध बताता है कि आपके भीतर कोई मूल्य है जो आपको आँखें दिखाता है।",
+        "जो हो गया, वह आपकी पहचान नहीं है। एक गलती इंसान को पूरा नहीं बदल देती।"
+      ],
+      "en": [
+        "Guilt shows that something inside you still holds a value and refuses to look away.",
+        "What happened is not your whole identity. One mistake does not rewrite a person."
+      ]
+    },
+    "shame": {
+      "hi": [
+        "जो आपने महसूस किया, वह आपकी परिभाषा नहीं है।",
+        "शर्म की सबसे बड़ी विशेषता यह है कि वह हमें अकेला रखती है — बात करने से यह हल्की होती है।"
+      ],
+      "en": [
+        "What you felt is not your definition.",
+        "Shame thrives on silence. Naming it often makes it lighter."
+      ]
+    },
+    "self-doubt": {
+      "hi": [
+        "जब मन कहता है “तुमसे नहीं होगा”, तो वह तथ्य नहीं, एक आदत है।",
+        "आत्म-संदेह अक्सर उन्हीं लोगों को होता है जो गहराई से सोचते हैं।"
+      ],
+      "en": [
+        "When the mind says “you cannot”, that is a habit, not a fact.",
+        "Self-doubt often visits those who think deeply."
+      ]
+    },
+    "overwhelm": {
+      "hi": [
+        "सब कुछ एक साथ आ गया — यह आपकी क्षमता की कमी नहीं, हालात का बोझ है।",
+        "एक साँस लें। हम सब कुछ एक साथ नहीं, एक-एक करके सँभालेंगे।"
+      ],
+      "en": [
+        "Everything arrived at once. That is not a lack of capacity — it is the weight of circumstances.",
+        "Take a breath. We will not handle everything at once; we will take one thing at a time."
+      ]
+    },
+    "restlessness": {
+      "hi": [
+        "बेचैन मन कोई दोष नहीं, एक संकेत है कि कुछ भीतर अनसुना है।",
+        "मन भाग रहा है — इसे रोकने से पहले उसे थोड़ा देखें।"
+      ],
+      "en": [
+        "A restless mind is not a fault; it is a sign that something inside has not been heard.",
+        "The mind is running. Before stopping it, let us watch it for a moment."
+      ]
+    },
+    "hopelessness": {
+      "hi": [
+        "जब कुछ नहीं दिखता, तो भी रास्ता खत्म नहीं होता — बस धुंध घना होता है।",
+        "इस समय आपकी थकान वास्तविक है। आपको अकेले नहीं झेलना चाहिए।"
+      ],
+      "en": [
+        "When nothing is visible, the road has not ended — only the fog has thickened.",
+        "Your exhaustion right now is real. You should not have to carry it alone."
+      ]
+    },
+    "motivation": {
+      "hi": [
+        "जोश का अभाव आलस्य नहीं होता — कई बार वह थकान या अनदेखी सपनों का संकेत होता है।",
+        "हिम्मत का अर्थ डर का अभाव नहीं, डर के बावजूद एक कदम उठाना है।"
+      ],
+      "en": [
+        "Lack of drive is not laziness — often it is a sign of exhaustion or an ignored dream.",
+        "Courage is not the absence of fear; it is one step taken despite it."
+      ]
+    },
+    "confusion": {
+      "hi": [
+        "उलझन का मतलब यह नहीं कि आप अनिर्णयशील हैं — इसका मतलब है कि आप सच में दो रास्तों के बीच हैं।",
+        "जब दोनों रास्ते सही लगें, तो निर्णय और कठिन हो जाता है। यह स्वाभाविक है।"
+      ],
+      "en": [
+        "Confusion does not mean you are indecisive — it means you are genuinely between two paths.",
+        "When both roads look right, deciding becomes harder. That is natural."
+      ]
+    },
+    "love": {
+      "hi": [
+        "रिश्तों में जो भी चल रहा है, वह छोटा नहीं है — इसे महसूस करना ही पहला कदम है।",
+        "प्रेम और दर्द अक्सर एक ही सिक्के के दो पहलू होते हैं।"
+      ],
+      "en": [
+        "Whatever is happening in your relationships is not small — feeling it is the first step.",
+        "Love and pain are often two faces of the same coin."
+      ]
+    },
+    "joy": {
+      "hi": [
+        "खुशी का क्षण भी थोड़ा रुककर महसूस करने लायक होता है।",
+        "अच्छा लग रहा है कि आप कुछ अच्छा साझा करना चाहते हैं।"
+      ],
+      "en": [
+        "A moment of joy is also worth pausing for.",
+        "It is good that you want to share something positive."
+      ]
+    },
+    "default": {
+      "hi": [
+        "आपने जो बात कही, वह महत्वपूर्ण है। इसे थोड़ा और पास से देखते हैं।",
+        "धन्यवाद कि आपने यह साझा किया। इसे समझने की कोशिश करते हैं।"
+      ],
+      "en": [
+        "What you said matters. Let us look at it a little more closely.",
+        "Thank you for sharing. Let us try to understand it."
+      ]
+    }
+  },
+  "parallel_intro": {
+    "hi": "यह स्थिति कुरुक्षेत्र में अर्जुन की स्थिति से ज़बरदस्त मेल खाती है।",
+    "en": "This mirrors Arjuna's situation at Kurukshetra with striking closeness."
+  },
+  "arjun_parallel": {
+    "hi": "अर्जुन की स्थिति",
+    "en": "Arjuna's situation"
+  },
+  "clarify": {
+    "hi": {
+      "text": "आपकी बात समझने के लिए एक बात और जानना चाहूँगा — यह चुनें, तो मैं सही श्लोक तक ले जा सकूँ:",
+      "chips": [
+        "मन बहुत उदास है",
+        "गुस्सा या चिढ़",
+        "डर या चिंता",
+        "अकेलापन",
+        "करियर/नौकरी",
+        "रिश्ते",
+        "परीक्षा/पढ़ाई",
+        "पैसा",
+        "स्वास्थ्य",
+        "जीवन का उद्देश्य"
+      ]
+    },
+    "en": {
+      "text": "To understand you better, pick one — then I can take you to the right verse:",
+      "chips": [
+        "Feeling low",
+        "Anger / irritation",
+        "Fear / anxiety",
+        "Loneliness",
+        "Career / job",
+        "Relationships",
+        "Exams / study",
+        "Money",
+        "Health",
+        "Life purpose"
+      ]
+    }
+  },
+  "no_match": {
+    "hi": "मुझे आपकी बात के लिए कोई सटीक श्लोक नहीं मिल रहा — और मैं कोई श्लोक गढ़कर नहीं दिखाऊँगा। नीचे आपकी बात से सबसे नज़दीक के श्लोक हैं:",
+    "en": "I could not find an exact verse for what you said — and I will not invent one. These are the closest verses to your words:"
+  },
+  "low_confidence": {
+    "hi": "आपकी बात थोड़ी और स्पष्ट हो तो मैं बेहतर मार्गदर्शन कर पाऊँगा।",
+    "en": "If you can make it a little clearer, I can guide you better."
+  },
+  "followups": {
+    "example": {
+      "hi": "यह श्लोक आज की ज़िंदगी में ऐसे उतरता है:",
+      "en": "This verse lands in everyday life like this:"
+    },
+    "meaning": {
+      "hi": "श्लोक का अर्थ और शब्द-दर्थ:",
+      "en": "Meaning and word-by-word sense:"
+    },
+    "more": {
+      "hi": "इसी भाव से जुड़ा एक और श्लोक:",
+      "en": "Another verse connected to this feeling:"
+    },
+    "story": {
+      "hi": "इससे जुड़ी कथा-पृष्ठभूमि:",
+      "en": "The story context behind this:"
+    },
+    "saved": {
+      "hi": "सहेज लिया — “सहेजा” टैब में मिलेगा।",
+      "en": "Saved — you will find it in the Saved tab."
+    },
+    "unsaved": {
+      "hi": "सहेजे से हटा दिया।",
+      "en": "Removed from saved."
+    },
+    "animation": {
+      "hi": "“श्लोक से दृश्य” एनिमेशन अगले चरण में आ रहा है — यह पूरी तरह डिवाइस पर बनेगा, किसी AI पर निर्भर नहीं।",
+      "en": "The “Shloka to Scene” animation arrives in the next phase — fully on-device, never AI-dependent."
+    }
+  },
+  "chips": {
+    "hi": {
+      "story": "पूरी कहानी",
+      "animate": "एनिमेशन",
+      "listen": "सुनाओ",
+      "more": "और श्लोक",
+      "save": "सहेजें",
+      "saved": "सहेजा",
+      "example": "उदाहरण दो",
+      "meaning": "मतलब?",
+      "related": "संबंधित कहानी"
+    },
+    "en": {
+      "story": "Full story",
+      "animate": "Animate",
+      "listen": "Listen",
+      "more": "More verses",
+      "save": "Save",
+      "saved": "Saved",
+      "example": "Give an example",
+      "meaning": "Meaning?",
+      "related": "Related story"
+    }
+  },
+  "chapter_ref": {
+    "hi": "अध्याय संदर्भ",
+    "en": "Chapter context"
+  }
+}
