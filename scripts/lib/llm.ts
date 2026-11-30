@@ -1,10 +1,15 @@
 /**
- * Provider-agnostic LLM adapter (FIX PASS 2, Task 2). Script-side only.
+ * Provider-agnostic LLM adapter (FIX PASS 2, Task 2 + FIX PASS 2.5, Task 2).
+ * Script-side only.
  *
- * Two adapters, selected automatically:
- *  1. OpenAI-compatible HTTP adapter when LLM_BASE_URL + LLM_API_KEY are set
- *     (model via LLM_MODEL, default "gpt-4o-mini").
- *  2. z-ai SDK adapter (the sandbox default) otherwise.
+ * Three adapters:
+ *  1. Generator: OpenAI-compatible HTTP when LLM_BASE_URL + LLM_API_KEY are set
+ *     (model via LLM_MODEL), else the z-ai SDK (sandbox default).
+ *  2. JUDGE (FIX PASS 2.5): MUST be a different model family than the
+ *     generator — configured via JUDGE_BASE_URL + JUDGE_API_KEY (+ JUDGE_MODEL).
+ *     When unset, getJudgeLLM() returns null and NO record may pass fidelity
+ *     (status needs_review, reason judge_unavailable) — enforced by the
+ *     pipeline, not by convention.
  *
  * No API keys are ever printed. Errors surface only their message and status.
  */
@@ -57,6 +62,36 @@ export async function getLLM(): Promise<LLMClient> {
         thinking: { type: "disabled" },
       });
       return completion.choices[0]?.message?.content ?? "";
+    },
+  };
+}
+
+/** Judge client — a DIFFERENT model family than the generator. Returns null
+ *  when JUDGE_* env vars are unset; the pipeline then refuses to pass any
+ *  record through the fidelity gate (needs_review / judge_unavailable). */
+export async function getJudgeLLM(): Promise<LLMClient | null> {
+  const baseUrl = process.env.JUDGE_BASE_URL;
+  const apiKey = process.env.JUDGE_API_KEY;
+  if (!baseUrl || !apiKey) return null;
+  const model = process.env.JUDGE_MODEL ?? "gpt-4o-mini";
+  return {
+    name: `judge:${model}`,
+    async chat(messages, temperature) {
+      const res = await fetch(`${baseUrl.replace(/\/$/, "")}/chat/completions`, {
+        method: "POST",
+        headers: {
+          "content-type": "application/json",
+          authorization: `Bearer ${apiKey}`,
+        },
+        body: JSON.stringify({ model, messages, temperature }),
+      });
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status}${res.status === 429 ? " rate-limited" : ""}`);
+      }
+      const data = (await res.json()) as {
+        choices?: { message?: { content?: string } }[];
+      };
+      return data.choices?.[0]?.message?.content ?? "";
     },
   };
 }
