@@ -577,7 +577,8 @@ async function main() {
     return;
   }
 
-  const worklist = buildWorklist(loadPdReference());
+  const pdMap = loadPdReference();
+  const worklist = buildWorklist(pdMap);
   console.log(`worklist: ${worklist.length} verses (priority filter: ${PRIORITY || "none"}, ids: ${ID_LIST || "all"})`);
   if (worklist.length === 0) {
     console.log("nothing to do");
@@ -617,7 +618,7 @@ async function main() {
   console.log("\n=== GATE SUMMARY ===");
   console.log(JSON.stringify(counts, null, 2));
   writeCsv(state);
-  writeReviewJson(state);
+  writeReviewJson(state, pdMap);
   console.log(`csv written: ${CSV_PATH}`);
   console.log(`review json written: ${reviewJsonPath}`);
   console.log(`\nreport tables (Task 0c rule — always script-computed): bun scripts/report-meanings.ts --state=${STATE_PATH.replace(root + "/", "")}`);
@@ -668,8 +669,9 @@ function writeCsv(state: { verses: Record<string, MeaningRecord> }) {
 }
 
 /** Review JSON for tools/meaning-review.html (schema-driven: the field list is
- *  taken from the first record's keys). */
-function writeReviewJson(state: { verses: Record<string, MeaningRecord> }) {
+ *  taken from the first record's keys). Carries the PD reference and the
+ *  deterministic IAST so the offline reviewer sees every input in one place. */
+function writeReviewJson(state: { verses: Record<string, MeaningRecord> }, pd?: Map<string, string>) {
   const records = Object.values(state.verses).sort((a, b) => a.id.localeCompare(b.id, "en", { numeric: true }));
   const schema = records.length > 0 ? Object.keys(records[0]) : [];
   const out = {
@@ -677,7 +679,11 @@ function writeReviewJson(state: { verses: Record<string, MeaningRecord> }) {
     state_file: STATE_PATH.replace(root + "/", ""),
     pd_source: "Telang 1882, SBE vol. 8 (public domain, generator input only)",
     generated_at: new Date().toISOString(),
-    verses: records,
+    verses: records.map((r) => ({
+      ...r,
+      pd_reference: pd?.get(r.id) ?? "",
+      translit_iast: toIAST(r.sanskrit),
+    })),
   };
   writeFileSync(reviewJsonPath, `${JSON.stringify(out, null, 2)}\n`, "utf8");
 }

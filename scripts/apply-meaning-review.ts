@@ -15,6 +15,11 @@
  * meanings but lacks the field.
  *
  * Usage: node scripts/apply-meaning-review.ts --reviewer="Name" [--csv=path]
+ *        [--data=path-to-public-data-dir] [--state=path-to-state.json]
+ *        (--data default public/data; --state default
+ *        content-review/meanings/state.json. Override BOTH only for
+ *        round-trip tests on copies — never point them at anything you do
+ *        not intend to mark verified)
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -23,7 +28,6 @@ import { toIAST } from "./transliterate";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = join(root, "public", "data");
-const statePath = join(root, "content-review", "meanings", "state.json");
 
 const args = process.argv.slice(2);
 const argValue = (name: string, fallback = "") => {
@@ -33,6 +37,8 @@ const argValue = (name: string, fallback = "") => {
 };
 const REVIEWER = argValue("reviewer", "human-review");
 const CSV_PATH = argValue("csv", join(root, "content-review", "meanings-review.csv"));
+const DATA_DIR = argValue("data", dataDir);
+const STATE_PATH = argValue("state", join(root, "content-review", "meanings", "state.json"));
 
 if (!existsSync(CSV_PATH)) {
   console.error(`review csv not found: ${CSV_PATH}`);
@@ -114,7 +120,7 @@ for (let r = 1; r < rows.length; r++) {
 
 for (let c = 1; c <= 18; c++) {
   const name = `ch${String(c).padStart(2, "0")}.json`;
-  const p = join(dataDir, name);
+  const p = join(DATA_DIR, name);
   if (!existsSync(p)) continue;
   const ch = JSON.parse(readFileSync(p, "utf8"));
   let touched = false;
@@ -158,8 +164,8 @@ for (let c = 1; c <= 18; c++) {
 // verified (status + reviewer + date) so report-meanings.ts and
 // build-release-data.mjs stay consistent with the shipped data.
 let stateSynced = 0;
-if (existsSync(statePath)) {
-  const state = JSON.parse(readFileSync(statePath, "utf8")) as {
+if (existsSync(STATE_PATH)) {
+  const state = JSON.parse(readFileSync(STATE_PATH, "utf8")) as {
     verses: Record<string, Record<string, unknown>>;
   };
   const today = new Date().toISOString().slice(0, 10);
@@ -170,7 +176,7 @@ if (existsSync(statePath)) {
     rec.reviewed_at = today;
     stateSynced += 1;
   }
-  writeFileSync(statePath, `${JSON.stringify(state, null, 2)}\n`, "utf8");
+  writeFileSync(STATE_PATH, `${JSON.stringify(state, null, 2)}\n`, "utf8");
 }
 
 console.log(
