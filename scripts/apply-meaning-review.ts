@@ -97,14 +97,23 @@ const cTerms = col("key_terms");
 const cHiFinal = col("hindi_final");
 const cEnFinal = col("english_final");
 const cNotes = col("notes");
+const cMisaligned = col("ref_misaligned");
 
 if (cId < 0 || cDecision < 0) {
   console.error("csv missing id/decision columns");
   process.exit(1);
 }
 
+/** ref_misaligned cell: the offline review tool writes "true" when the
+ *  reviewer marked "reference looks wrong" (FIX PASS 2.6 Task 4). */
+function misaligned(row: string[]): boolean {
+  if (cMisaligned < 0) return false;
+  return ["true", "yes", "1"].includes((row[cMisaligned] ?? "").trim().toLowerCase());
+}
+
 let applied = 0;
 let skipped = 0;
+let blockedMisaligned = 0;
 const appliedIds = new Set<string>();
 
 for (let r = 1; r < rows.length; r++) {
@@ -113,6 +122,14 @@ for (let r = 1; r < rows.length; r++) {
   const decision = (row[cDecision] ?? "").trim().toLowerCase();
   if (!id || (decision !== "accept" && decision !== "edit")) {
     skipped += 1;
+    continue;
+  }
+  // FIX PASS 2.6 Task 4 rule: a verse flagged ref_misaligned can only be
+  // accepted AFTER an edit — a plain accept of a misaligned reference would
+  // verify a meaning grounded on the wrong English text.
+  if (decision === "accept" && misaligned(row)) {
+    blockedMisaligned += 1;
+    console.log(`  BLOCKED ${id}: ref_misaligned=true with decision=accept — edit the meaning first, then re-export`);
     continue;
   }
   appliedIds.add(id);
@@ -180,5 +197,5 @@ if (existsSync(STATE_PATH)) {
 }
 
 console.log(
-  `applied ${applied} reviewed rows (status=verified, reviewer=${REVIEWER}); skipped ${skipped} non-accept rows; state.json synced ${stateSynced}`
+  `applied ${applied} reviewed rows (status=verified, reviewer=${REVIEWER}); skipped ${skipped} non-accept rows; blocked ${blockedMisaligned} accept row(s) with ref_misaligned (edit required); state.json synced ${stateSynced}`
 );

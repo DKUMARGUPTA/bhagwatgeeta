@@ -5,12 +5,14 @@
  * import -> edit -> export -> apply:
  *   1. extracts the pure logic block from tools/meaning-review.html and runs it
  *      in this process (no DOM, no browser),
- *   2. builds a 3-verse review JSON fixture, decides accept / edit / reject,
+ *   2. builds a 4-verse review JSON fixture, decides accept / edit / reject /
+ *      accept+ref_misaligned (blocked),
  *   3. exports the CSV exactly as the tool's Export button does,
  *   4. runs scripts/apply-meaning-review.ts against a COPY of public/data
  *      (--data=/tmp/...) — never the real data,
- *   5. asserts the applied verses are verified with the right texts and the
- *      rejected verse is untouched.
+ *   5. asserts the applied verses are verified with the right texts, the
+ *      rejected verse is untouched, and the ref_misaligned accept is BLOCKED
+ *      while a ref_misaligned EDIT still applies (FIX PASS 2.6 Task 4).
  */
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -68,21 +70,45 @@ const fixture = {
       key_terms: [],
       flags: [],
     },
+    {
+      id: "2.56", priority: "hero", status: "needs_review",
+      sanskrit: "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः।",
+      meaning_hi: "दुःख में उद्विग्न नहीं होता, सुख में आसक्ति रहित।",
+      meaning_en: "Unperturbed in sorrow, free from craving in joy.",
+      key_terms: [],
+      flags: [],
+      ref_alignment: { flags: ["len_ratio(1.20vs0.90)"], verdict: "suspect" },
+    },
   ],
 };
 const parsed = Logic.parseReviewJson(JSON.stringify(fixture));
-check("import parses verses", parsed.verses.length === 3);
+check("import parses verses", parsed.verses.length === 4);
 check("schema-driven field list", parsed.schema.includes("meaning_hi") && parsed.schema.includes("flags"));
 
-// 3. decisions: accept 2.47, edit 2.22 (with finals), reject 2.13
-const decisions = { "2.47": "accept", "2.22": "edit", "2.13": "reject" };
+// headless logic: accept guard + "next flagged" navigation (Task 4)
+const fixV256 = parsed.verses.find((v) => v.id === "2.56");
+check("canAccept blocks ref_misaligned verse", Logic.canAccept(fixV256, { "2.56": true }) === false && Logic.canAccept(fixV256, {}) === true);
+check("alignment-audit suspect counts as flagged", Logic.hasAnyFlag(fixV256, {}) === true);
+const ordered = parsed.verses; // fixture order: 2.47, 2.22, 2.13, 2.56
+check(
+  "nextFlaggedIndex jumps to flagged verses (pipeline flag, suspect, wrap-around)",
+  Logic.nextFlaggedIndex(ordered, 0, {}) === 1 && // 2.47 has pipeline flags
+    Logic.nextFlaggedIndex(ordered, 1, {}) === 3 && // 2.56 is alignment-suspect
+    Logic.nextFlaggedIndex(ordered, 3, {}) === 0 // wraps around to 2.47
+);
+
+// 3. decisions: accept 2.47, edit 2.22 (with finals), reject 2.13, and
+//    accept 2.56 WITH ref_misaligned — apply must BLOCK that one
+const decisions = { "2.47": "accept", "2.22": "edit", "2.13": "reject", "2.56": "accept" };
 const edits = { "2.22": { hi: "जैसे मनुष्य पुराने वस्त्र छोड़कर नए वस्त्र ग्रहण करता है।", en: "As a person gives up worn-out garments and takes new ones." } };
-const csv = Logic.buildCsv(parsed.verses, decisions, "headless-test", edits, {});
-check("export builds CSV with exact header", csv.startsWith("id,priority,sanskrit,meaning_hi,meaning_en,key_terms,flags,reviewer,decision,hindi_final,english_final,notes\n"));
+const misaligned = { "2.22": true, "2.56": true };
+const csv = Logic.buildCsv(parsed.verses, decisions, "headless-test", edits, {}, misaligned);
+check("export builds CSV with exact header", csv.startsWith("id,priority,sanskrit,meaning_hi,meaning_en,key_terms,flags,reviewer,decision,hindi_final,english_final,notes,ref_misaligned\n"));
 const row = (id: string) => csv.split("\n").find((l) => l.startsWith(id + ","));
 check("export marks accept on 2.47 (no finals)", Boolean(row("2.47")?.includes(",accept,,,")));
 check("export marks edit on 2.22 WITH finals", Boolean(row("2.22")?.includes(",edit,")) && Boolean(row("2.22")?.includes("नए वस्त्र ग्रहण करता है।")));
 check("export marks reject on 2.13", Boolean(row("2.13")?.includes(",reject,")));
+check("export writes ref_misaligned=true on 2.56", Boolean(row("2.56")?.trim().endsWith(",true")) && Boolean(row("2.47")?.trim().endsWith(",")));
 check("export carries reviewer name", csv.includes("headless-test"));
 
 // 4. apply against a COPY of public/data + a COPY of the review state
@@ -109,10 +135,13 @@ const ch2 = JSON.parse(readFileSync(join(dataCopy, "ch02.json"), "utf8")) as { v
 const v247 = ch2.verses.find((v) => v.id === "2.47") as Record<string, unknown>;
 const v222 = ch2.verses.find((v) => v.id === "2.22") as Record<string, unknown>;
 const v213 = ch2.verses.find((v) => v.id === "2.13") as Record<string, unknown>;
+const v256 = ch2.verses.find((v) => v.id === "2.56") as Record<string, unknown>;
 check("accept -> verified with generated text", v247["meaning_status"] === "verified" && v247["meaning_hi"] === "कर्म करो, फल की चिंता मत करो।");
-check("edit -> verified with FINAL text", v222["meaning_status"] === "verified" && v222["meaning_hi"] === "जैसे मनुष्य पुराने वस्त्र छोड़कर नए वस्त्र ग्रहण करता है।");
+check("edit -> verified with FINAL text (ref_misaligned edit ALLOWED)", v222["meaning_status"] === "verified" && v222["meaning_hi"] === "जैसे मनुष्य पुराने वस्त्र छोड़कर नए वस्त्र ग्रहण करता है।");
 check("edit -> reviewed_by recorded", v222["meaning_reviewed_by"] === "headless-test");
 check("reject -> untouched", v213["meaning_status"] === undefined && v213["meaning_hi"] === undefined);
+check("ref_misaligned accept BLOCKED -> untouched", v256["meaning_status"] === undefined && v256["meaning_hi"] === undefined);
+check("apply output reports the blocked row", applyOut.includes("blocked 1 accept row(s) with ref_misaligned") && applyOut.includes("BLOCKED 2.56"));
 check("accept got IAST (deterministic)", typeof v247["translit_iast"] === "string" && String(v247["translit_iast"]).includes("karma"));
 const tmpState = JSON.parse(readFileSync(stateCopy, "utf8")) as { verses: Record<string, { status?: string; reviewed_by?: string }> };
 check("state copy synced (2.47 verified)", tmpState.verses["2.47"]?.status === "verified" && tmpState.verses["2.47"]?.reviewed_by === "headless-test");

@@ -15,6 +15,8 @@
   Keyboard shortcuts (ignored while typing in a textarea):
     a = Accept   e = Edit   r = Reject   j/k = next/prev verse
     f = toggle flagged filter   u = toggle undecided filter   s = export CSV
+    n = next flagged verse (pipeline flags, ref_alignment suspect, or your own
+        ref_misaligned toggle)
 -->
 <style>
   :root{
@@ -70,6 +72,10 @@
   .decisions button.on-edit{background:var(--accent); color:#fff; border-color:var(--accent)}
   .decisions button.on-reject{background:var(--bad); color:#fff; border-color:var(--bad)}
   .help{font-size:12px; color:var(--muted)}
+  .alignment{background:#f8fafc; border:1px solid var(--line); border-radius:8px; padding:6px 10px; font-size:12px; color:var(--muted); margin:8px 0}
+  .alignment.bad{background:#fef2f2; border-color:#fecaca; color:var(--bad)}
+  .misaligned{display:flex; gap:6px; align-items:center; font-size:13px; color:#374151; margin-top:8px; cursor:pointer}
+  .misaligned input{accent-color:var(--bad)}
   details{margin-top:6px}
   details pre{background:#f8f8f8; padding:8px; border-radius:8px; overflow:auto; font-size:11px}
   .toast{
@@ -95,7 +101,7 @@
     <button class="primary" id="export">Export CSV</button>
     <span class="progress" id="progress">—</span>
   </div>
-  <div class="help">शॉर्टकट: <b>a</b> accept · <b>e</b> edit · <b>r</b> reject · <b>j/k</b> अगला/पिछला · <b>f</b> flagged · <b>u</b> undecided · <b>s</b> export — सब स्थानीय रूप से सेव होता है (localStorage)</div>
+  <div class="help">शॉर्टकट: <b>a</b> accept · <b>e</b> edit · <b>r</b> reject · <b>j/k</b> अगला/पिछला · <b>n</b> अगला flagged · <b>f</b> flagged · <b>u</b> undecided · <b>s</b> export — सब स्थानीय रूप से सेव होता है (localStorage)</div>
 </header>
 <main id="cards"></main>
 <div class="toast" id="toast"></div>
@@ -108,9 +114,10 @@
  * apply (scripts/apply-meaning-review.ts).
  */
 const ReviewToolLogic = {
-  CSV_HEADER: "id,priority,sanskrit,meaning_hi,meaning_en,key_terms,flags,reviewer,decision,hindi_final,english_final,notes",
+  CSV_HEADER: "id,priority,sanskrit,meaning_hi,meaning_en,key_terms,flags,reviewer,decision,hindi_final,english_final,notes,ref_misaligned",
 
-  /** Parse a review JSON (as written by gen-meanings.ts writeReviewJson). */
+  /** Parse a review JSON (as written by gen-meanings.ts writeReviewJson, with
+   *  the optional ref_alignment field patched in by pd-alignment-audit.ts). */
   parseReviewJson(text) {
     const data = JSON.parse(text);
     if (!data || !Array.isArray(data.verses)) throw new Error("no verses array in review JSON");
@@ -132,8 +139,10 @@ const ReviewToolLogic = {
    *  - accept: apply uses the generated meaning_hi / meaning_en columns
    *  - edit:   apply uses hindi_final / english_final (edited texts)
    *  - reject: row carries decision=reject (apply skips it)
+   * misaligned[id] === true marks "reference looks wrong" (ref_misaligned) —
+   * apply-meaning-review.ts then only accepts the verse AFTER an edit.
    */
-  buildCsv(verses, decisions, reviewer, edits, notes) {
+  buildCsv(verses, decisions, reviewer, edits, notes, misaligned) {
     const rows = [ReviewToolLogic.CSV_HEADER];
     const sorted = [...verses].sort((a, b) => String(a.id).localeCompare(String(b.id), "en", { numeric: true }));
     for (const v of sorted) {
@@ -156,9 +165,42 @@ const ReviewToolLogic = {
         decision === "edit" ? ReviewToolLogic.csvEscape((edits && edits[v.id] && edits[v.id].hi) || "") : "",
         decision === "edit" ? ReviewToolLogic.csvEscape((edits && edits[v.id] && edits[v.id].en) || "") : "",
         noteParts.length ? ReviewToolLogic.csvEscape(noteParts.join(" · ")) : "",
+        misaligned && misaligned[v.id] ? "true" : "",
       ].join(","));
     }
     return rows.join("\n") + "\n";
+  },
+
+  /** The alignment-audit flag patched into the review JSON by
+   *  pd-alignment-audit.ts (Task 3). Null when the audit has not run. */
+  refAlignment(v) {
+    return (v && v.ref_alignment) || null;
+  },
+
+  /** Does this verse need eyes? pipeline flags, alignment-audit suspect, or
+   *  the reviewer's own ref_misaligned toggle. Used by the flagged filter and
+   *  the "next flagged" shortcut (n). */
+  hasAnyFlag(v, misaligned) {
+    if (Array.isArray(v.flags) && v.flags.filter(Boolean).length > 0) return true;
+    const ra = ReviewToolLogic.refAlignment(v);
+    if (ra && ra.verdict === "suspect") return true;
+    if (misaligned && misaligned[v.id]) return true;
+    return false;
+  },
+
+  /** Accept guard: a verse flagged ref_misaligned can only be accepted after
+   *  an EDIT (enforced here in the UI and again in apply-meaning-review.ts). */
+  canAccept(v, misaligned) {
+    return !(misaligned && misaligned[v.id]);
+  },
+
+  /** Index of the next flagged verse after fromIdx (wraps around), or -1. */
+  nextFlaggedIndex(verses, fromIdx, misaligned) {
+    for (let step = 1; step <= verses.length; step++) {
+      const i = (fromIdx + step) % verses.length;
+      if (ReviewToolLogic.hasAnyFlag(verses[i], misaligned)) return i;
+    }
+    return -1;
   },
 
   /** Progress: how many verses have an explicit decision. */
@@ -183,7 +225,7 @@ if (typeof document !== "undefined") (function () {
   const $ = (id) => document.getElementById(id);
   const state = {
     schema: [], verses: [], meta: { state_file: "", generated_at: "", pd_source: "" },
-    decisions: {}, edits: {}, notes: {},
+    decisions: {}, edits: {}, notes: {}, misaligned: {},
     filters: { flagged: false, hero: false, undecided: false, chapter: "" },
     focusIdx: 0, loaded: false,
   };
@@ -204,7 +246,7 @@ if (typeof document !== "undefined") (function () {
 
   function saveLocal() {
     try {
-      localStorage.setItem(storageKey(), JSON.stringify({ decisions: state.decisions, edits: state.edits, notes: state.notes }));
+      localStorage.setItem(storageKey(), JSON.stringify({ decisions: state.decisions, edits: state.edits, notes: state.notes, misaligned: state.misaligned }));
     } catch (e) { /* storage may be unavailable on file:// in some browsers */ }
   }
 
@@ -216,6 +258,7 @@ if (typeof document !== "undefined") (function () {
       state.decisions = saved.decisions || {};
       state.edits = saved.edits || {};
       state.notes = saved.notes || {};
+      state.misaligned = saved.misaligned || {};
       return true;
     } catch (e) { return false; }
   }
@@ -263,6 +306,18 @@ if (typeof document !== "undefined") (function () {
         fl.className = "flags";
         fl.innerHTML = v.flags.filter(Boolean).map((f) => "<span>" + String(f).replace(/</g, "&lt;") + "</span>").join("");
         card.appendChild(fl);
+      }
+
+      // alignment-audit flag (patched into the JSON by pd-alignment-audit.ts)
+      const ra = ReviewToolLogic.refAlignment(v);
+      if (ra) {
+        const al = document.createElement("div");
+        al.className = "alignment" + (ra.verdict === "suspect" ? " bad" : "");
+        const bits = ["संदर्भ-ऑडिट: " + (ra.verdict === "suspect" ? "संदिग्ध (suspect)" : "ok")];
+        if (Array.isArray(ra.flags) && ra.flags.length) bits.push(ra.flags.join("; "));
+        if (ra.judge_pick) bits.push("judge picked " + ra.judge_pick);
+        al.textContent = bits.join(" — ");
+        card.appendChild(al);
       }
 
       const sa = document.createElement("div");
@@ -361,12 +416,44 @@ if (typeof document !== "undefined") (function () {
       dec.appendChild(mkBtn("Reject ✕", "reject"));
       card.appendChild(dec);
 
+      // "reference looks wrong" toggle — ref_misaligned in the exported CSV
+      const mis = document.createElement("label");
+      mis.className = "misaligned";
+      const cb = document.createElement("input");
+      cb.type = "checkbox";
+      cb.checked = Boolean(state.misaligned[v.id]);
+      cb.dataset.vid = v.id;
+      cb.addEventListener("change", () => {
+        if (cb.checked) {
+          state.misaligned[v.id] = true;
+          if (state.decisions[v.id] === "accept") {
+            delete state.decisions[v.id];
+            toast(v.id + " संदर्भ गलत चिह्नित — accept के लिए edit ज़रूरी है");
+          } else {
+            toast(v.id + " → ref_misaligned (संदर्भ गलत लग रहा है)");
+          }
+        } else {
+          delete state.misaligned[v.id];
+          toast(v.id + " → ref_misaligned हटाया");
+        }
+        saveLocal();
+        render();
+      });
+      mis.appendChild(cb);
+      mis.appendChild(document.createTextNode(" संदर्भ गलत लग रहा है (reference looks wrong)"));
+      card.appendChild(mis);
+
       root.appendChild(card);
     }
     refreshProgress();
   }
 
   function decide(id, kind, idx) {
+    const verse = state.verses[idx];
+    if (kind === "accept" && !ReviewToolLogic.canAccept(verse, state.misaligned)) {
+      toast(id + " संदर्भ गलत चिह्नित — पहले edit करें, accept सिर्फ़ edit के बाद");
+      return;
+    }
     if (kind === "edit") {
       // keep current textarea values as the edited finals
       state.edits[id] = state.edits[id] || {};
@@ -376,9 +463,8 @@ if (typeof document !== "undefined") (function () {
           state.edits[id][ta.dataset.field] = ta.value;
         }
       }
-      const v = state.verses[idx];
-      if (v && !state.edits[id].meaning_hi) state.edits[id].meaning_hi = v.meaning_hi || "";
-      if (v && !state.edits[id].meaning_en) state.edits[id].meaning_en = v.meaning_en || "";
+      if (verse && !state.edits[id].meaning_hi) state.edits[id].meaning_hi = verse.meaning_hi || "";
+      if (verse && !state.edits[id].meaning_en) state.edits[id].meaning_en = verse.meaning_en || "";
     }
     state.decisions[id] = kind;
     saveLocal();
@@ -386,9 +472,29 @@ if (typeof document !== "undefined") (function () {
     toast(id + " → " + kind);
   }
 
+  /** "next flagged" shortcut (n): jump to the next verse that carries
+   *  pipeline flags, an alignment-audit suspect verdict, or the reviewer's own
+   *  ref_misaligned toggle. Clears filters when the target is filtered out. */
+  function goToFlagged() {
+    const next = ReviewToolLogic.nextFlaggedIndex(state.verses, state.focusIdx, state.misaligned);
+    if (next < 0) { toast("कोई flagged श्लोक नहीं"); return; }
+    const hidden = !ReviewToolLogic.matchesFilters(state.verses[next], { ...state.filters, _decisions: state.decisions });
+    if (hidden) {
+      state.filters = { flagged: false, hero: false, undecided: false, chapter: "" };
+      for (const b of ["f-flag", "f-hero", "f-undecided"]) { const el = $(b); if (el) el.style.fontWeight = "400"; }
+      const sel = $("f-chapter");
+      if (sel) sel.value = "";
+    }
+    state.focusIdx = next;
+    render();
+    const card = document.querySelector('[data-vid="' + state.verses[next].id + '"]');
+    if (card) card.scrollIntoView({ block: "center" });
+    toast("→ flagged: " + state.verses[next].id);
+  }
+
   function exportCsv() {
     if (!state.loaded) { toast("पहले JSON खोलें"); return; }
-    const csv = ReviewToolLogic.buildCsv(state.verses, state.decisions, $("reviewer").value, state.edits, state.notes);
+    const csv = ReviewToolLogic.buildCsv(state.verses, state.decisions, $("reviewer").value, state.edits, state.notes, state.misaligned);
     const blob = new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
@@ -407,7 +513,7 @@ if (typeof document !== "undefined") (function () {
         state.schema = parsed.schema;
         state.verses = parsed.verses;
         state.meta = parsed.meta;
-        state.decisions = {}; state.edits = {}; state.notes = {};
+        state.decisions = {}; state.edits = {}; state.notes = {}; state.misaligned = {};
         state.focusIdx = 0;
         const restored = loadLocal();
         state.loaded = true;
@@ -451,6 +557,7 @@ if (typeof document !== "undefined") (function () {
     const k = e.key.toLowerCase();
     if (k === "j" && pos >= 0 && pos < visible.length - 1) { state.focusIdx = visible[pos + 1].i; render(); }
     else if (k === "k" && pos > 0) { state.focusIdx = visible[pos - 1].i; render(); }
+    else if (k === "n") { goToFlagged(); }
     else if (pos >= 0) {
       const id = visible[pos].v.id;
       if (k === "a") decide(id, "accept", visible[pos].i);
