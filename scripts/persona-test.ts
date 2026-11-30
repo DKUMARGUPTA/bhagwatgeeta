@@ -114,7 +114,8 @@ const CASES: TestCase[] = [
   { persona: "greeting", q: "jai shri krishna", expect: { intent: "greeting" } },
   { persona: "greeting", q: "shukriya bhai", expect: { intent: "thanks" } },
   { persona: "greeting", q: "नमस्ते जी", expect: { intent: "greeting" } },
-  { persona: "greeting", q: "aap kaise ho", expect: { clarify: true, noMatch: true } },
+  // ADDENDUM v2 §1a: pure greeting/politeness messages are greetings.
+  { persona: "greeting", q: "aap kaise ho", expect: { intent: "greeting" } },
   { persona: "greeting", q: "good morning", expect: { intent: "greeting" } },
 
   // ---------- follow-ups (session: 2.47) ----------

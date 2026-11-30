@@ -147,13 +147,38 @@ const INTENT_RULES: Array<{ intent: Intent; pattern: RegExp }> = [
   { intent: "more", pattern: /\b(aur batao|aura batao|aur shlok|aura sloka|aur verse|more verse|next verse|agli baat|aur bataiye|aur btayo|one more)\b/ },
   { intent: "save", pattern: /\b(save|savez|bookmark|saved karo|save karo)\b/ },
   { intent: "thanks", pattern: /\b(thanks|thank you|dhanyavad|dhanyavshukriya|shukriya|thaku|thanku)\b/ },
-  { intent: "greeting", pattern: /\b(namaste|namaskar|pranam|pranaam|hello|hey|ram ram|radhe|jai shree krishna|jai shri krishna|jai siya ram|good morning|good evening|good night|namaste ji|hi)\b/ },
 ];
+
+/**
+ * Greeting/politeness vocabulary for the STRICT greeting rule (ADDENDUM v2 §1a):
+ * a message is a greeting only when it has at most 4 tokens and EVERY token is
+ * a greeting/politeness word. "hi" as an emphatic particle ("me hi din",
+ * "tum hi") is never a greeting, because the surrounding tokens are not in the
+ * vocabulary.
+ */
+const GREETING_VOCAB = new Set([
+  "namaste", "namasteji", "namaskar", "pranam", "pranaam",
+  "hello", "helo", "hlo", "hey", "heyy", "heya", "hi", "hii", "hiii", "hy",
+  "ram", "ramram", "radhe", "radheradhe", "jai", "shree", "shri", "krishna",
+  "krishn", "siya", "sita", "sitaram", "sairam", "hariom", "om",
+  "good", "morning", "evening", "night", "day",
+  "ji", "aap", "ap", "kaise", "kaisa", "kaisi", "kya", "hal", "ho", "hai", "ha",
+  "salam", "adab", "sat", "sriakal",
+]);
+
+/** True when the whole utterance is greeting/politeness words (<= 4 tokens). */
+export function isPureGreeting(normalized: string): boolean {
+  const tokens = tokenize(normalized);
+  if (tokens.length === 0 || tokens.length > 4) return false;
+  return tokens.every((t) => GREETING_VOCAB.has(t));
+}
 
 function detectIntent(normalized: string): Intent {
   for (const rule of INTENT_RULES) {
     if (rule.pattern.test(normalized)) return rule.intent;
   }
+  // Strict greeting: only pure greeting/politeness messages (see §1a).
+  if (isPureGreeting(normalized)) return "greeting";
   return "question";
 }
 

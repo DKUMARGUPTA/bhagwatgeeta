@@ -100,6 +100,7 @@ export const UI = {
     onDevice: { hi: "डिवाइस पर · कोई AI नहीं", en: "On device · No AI" },
     closest: { hi: "आपकी बात से सबसे नज़दीक", en: "Closest to what you said" },
     safetyTitle: { hi: "आपकी सुरक्षा सबसे ज़रूरी है", en: "Your safety comes first" },
+    checkinTitle: { hi: "मैं यहीं हूँ", en: "I am here" },
     helpline: { hi: "हेल्पलाइन", en: "Helpline" },
     callNow: { hi: "अभी कॉल करें", en: "Call now" },
     verifyNote: { hi: "जारी करने से पहले सत्यापित करें", en: "verify before release" },

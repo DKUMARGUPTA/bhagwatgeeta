@@ -21,6 +21,7 @@ import { LotusMark } from "./motifs";
 import { useContent } from "./ContentProvider";
 import {
   composeMessage,
+  crisisCareMessage,
   type ChatBlock,
   type ChatSession,
   type Chip,
@@ -69,7 +70,7 @@ export function ChatView({
   const [input, setInput] = useState("");
   const [thinking, setThinking] = useState(false);
   const [speakingId, setSpeakingId] = useState<string | null>(null);
-  const sessionRef = useRef<ChatSession>({ verseId: null, emotion: null, domain: null, lastQuery: "" });
+  const sessionRef = useRef<ChatSession>({ verseId: null, emotion: null, domain: null, lastQuery: "", crisisTier: null });
   const listRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
 
@@ -114,11 +115,14 @@ export function ChatView({
           emotion: composed.meta.emotion,
           domain: composed.meta.domain,
           lastQuery: text,
+          crisisTier: composed.meta.stickySafety ? "A" : sessionRef.current.crisisTier ?? null,
         };
 
+        // Safety and check-in messages are never sent through AI polish.
+        const safetyMessage = composed.blocks[0]?.kind === "safety" || composed.blocks[0]?.kind === "checkin";
         let finalMessage = composed;
         let aiPolished = false;
-        if (aiPolishRef.current && aiKeyRef.current) {
+        if (!safetyMessage && aiPolishRef.current && aiKeyRef.current) {
           const outcome = await polishAnswer(composed.blocks, {
             key: aiKeyRef.current,
             lang: langRef.current,
@@ -195,6 +199,34 @@ export function ChatView({
       case "ask":
         void send(action.query);
         break;
+      case "crisis_care": {
+        // User chose to talk — show the care block (Tier A from now on).
+        sessionRef.current = { ...sessionRef.current, crisisTier: "A" };
+        setEntries((prev) => [...prev, { id: entryId(), role: "assistant", message: crisisCareMessage(lang, true) }]);
+        break;
+      }
+      case "crisis_continue": {
+        // User chose to continue with the Gita — clear the sticky flag.
+        sessionRef.current = { ...sessionRef.current, crisisTier: null };
+        const ack: ComposedMessage = {
+          id: entryId(),
+          blocks: [
+            {
+              kind: "text",
+              text: lang === "hi"
+                ? "ठीक है। जब तैयार हों, अपने मन की बात लिखिए — मैं यहीं हूँ।"
+                : "Okay. Whenever you are ready, write what is on your mind — I am here.",
+            },
+          ],
+          chips: [],
+          meta: { intent: "question", emotion: null, domain: null, confidence: 0, verseId: null, suggested: [] },
+        };
+        setEntries((prev) => [...prev, { id: ack.id, role: "assistant", message: ack }]);
+        break;
+      }
+      case "helpline":
+        window.location.href = `tel:${action.number}`;
+        break;
       case "story":
         void send(lang === "hi" ? "इससे जुड़ी कहानी सुनाइए" : "tell me the story behind this");
         break;
@@ -265,7 +297,7 @@ export function ChatView({
               className="h-8 w-8 rounded-full"
               onClick={() => {
                 setEntries([]);
-                sessionRef.current = { verseId: null, emotion: null, domain: null, lastQuery: "" };
+                sessionRef.current = { verseId: null, emotion: null, domain: null, lastQuery: "", crisisTier: null };
               }}
               aria-label={t(UI.chat.newChat)}
               title={t(UI.chat.newChat)}
@@ -635,7 +667,7 @@ function BlockRenderer({
                     {lang === "hi" ? line.label_hi : line.label_en}
                   </span>
                   <span className="block text-[10px] text-muted-foreground">
-                    {t(UI.chat.verifyNote)}
+                    {line.url ? line.url : t(UI.chat.verifyNote)}
                   </span>
                 </span>
                 <span className="shrink-0 rounded-full bg-destructive px-3 py-1 text-[12px] font-semibold text-white">
@@ -644,6 +676,17 @@ function BlockRenderer({
               </a>
             ))}
           </div>
+        </div>
+      );
+
+    case "checkin":
+      return (
+        <div className="rounded-2xl border border-saffron/40 bg-saffron/[0.07] p-4">
+          <div className="flex items-center gap-2">
+            <HeartHandshake className="h-4 w-4 text-saffron" />
+            <p className="text-sm font-semibold">{block.text ? t(UI.chat.checkinTitle) : ""}</p>
+          </div>
+          <p className="mt-2 text-[13px] leading-6 text-foreground/90">{block.text}</p>
         </div>
       );
 

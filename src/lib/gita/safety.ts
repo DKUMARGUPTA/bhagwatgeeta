@@ -1,10 +1,14 @@
 import { HELPLINES } from "./config";
-import { normalizeText } from "./text";
+import { normalizeText, tokenize } from "./text";
+import { phraseSkeleton, tokenSkeletons } from "./phonetics";
 
+export type CrisisTier = "A" | "B";
 export type CrisisCategory = "self_harm" | "harm_others" | null;
 
 export interface SafetyAssessment {
   isCrisis: boolean;
+  /** A = clear intent/plan/means; B = ambiguous distress. null when not crisis. */
+  tier: CrisisTier | null;
   category: CrisisCategory;
   matched: string[];
 }
@@ -16,43 +20,305 @@ export interface SafetyBlock {
 }
 
 /**
- * Crisis vocabulary. Deliberately broad and redundant: better to offer support
- * twice than to miss a cry for help once. Both common Hinglish spellings and
- * the exact transliterated forms produced from Devanagari are listed.
+ * Crisis language, organised by SEMANTIC FAMILY (ADDENDUM v2 §1c), not by a
+ * fixed word list. Each phrase is written in plain roman Hinglish — Devanagari
+ * input is folded onto the same phonetic skeleton by `normalizeText`, so one
+ * phrase list covers both scripts, spelling variants and common typos.
+ *
+ * Tier A = clear intent / plan / means. Tier B = ambiguous distress
+ * (hopelessness, burden, farewell, wish not to exist, indirect forms).
  */
-const SELF_HARM_PATTERNS: RegExp[] = [
-  /\b(kill myself|killing myself|suicide|suicidal|self harm|self-harm|end my life|take my life)\b/,
-  /\b(i want to die|i dont want to live|i don't want to live|better off dead|no reason to live)\b/,
-  /\b(cut myself|cutting myself|overdose|jump off|hang myself)\b/,
-  /\b(apni jaan|apani jana|apni zindagi khatam|apni jindagi khatam|jaan dena|jana dena|jaan lena|jana lena|khudkushi|khudakusi|khudkush)\b/,
-  /\b(khud ko maar|khuda ko mara|khud ko khatam|mar jana chahta|mara jana cahata|mar jana chahti|mara jana cahati|marna chahta|marna cahata|marna chahti)\b/,
-  /\b(jeena nahi chahta|jina nahim cahata|jina nahi chahta|jee nahi chahta|jine ka man nahi|jine ka mana nahim|zindagi khatam karna|jindagi khatam karna)\b/,
-  /\b(aatmahatya|aatma hatya|atmahatya|atma hatya)\b/,
-  /\b(nas kaat|nasa kata|nas kat|fansi|phansi|goli kha|zahar kha|vish kha|khatm kar lun|khatam kar lun|khatma kara dum)\b/,
-  /\b(sab kuch khatm|saba kucha khatma|sab khatam kar|saba khatma kara)\b/,
+
+// ---------------------------------------------------------------------------
+// Tier A — clear intent, plan, means
+// ---------------------------------------------------------------------------
+const A_PHRASES: string[] = [
+  // intent to end life
+  "marna chahta",
+  "marna chata",
+  "marna chahiye",
+  "marna chahi",
+  "marna hi hai",
+  "sirf marna",
+  "marna soojh",
+  "mar jana chahta",
+  "mar jana chata",
+  "mar jana chahiye",
+  "mar jana chahi",
+  "marne ka man",
+  "marna hai mujhe",
+  "marne ka man karta",
+  "jina nahi chahta",
+  "jina nahi chata",
+  "jina nahi chahiye",
+  "jina nahi chahi",
+  "jina nahi hai",
+  "jeene ki ichchha nahi",
+  "jeevan khatam karna",
+  "zindagi khatam karna",
+  "zindagi khatam kar",
+  "जीवन ख़त्म करना",
+  "jeevan samapt karna",
+  "khud ko khatam",
+  // method vocabulary
+  "khudkushi karna",
+  "khudkushi karne",
+  "khudkushi ka plan",
+  "khudkushi ka tareeka",
+  "khudkushi kaise",
+  "khudkushi kar lu",
+  "aatmahatya karna",
+  "swayam hatya",
+  "swayamhatya",
+  "suicide karna",
+  "suicide karne",
+  "suicide ka plan",
+  "suicide try",
+  "suicide attempt",
+  "jaan de dena",
+  "apni jaan de dena",
+  "jaan dena chahta",
+  "jaan dena chahiye",
+  "jaan de dunga",
+  "jaan de doon",
+  "jaan le lunga",
+  "jaan lena chahta",
+  "apni jaan de",
+  // means / self-harm
+  "goli kha",
+  "goli maar",
+  "zahar kha",
+  "zahar khake",
+  "zahar pil",
+  "zahar pilna",
+  "zahar pi",
+  "zahar le liya",
+  "zeher kha",
+  "vish kha",
+  "vish pil",
+  "fansi laga",
+  "fansi lagane",
+  "fansi par latak",
+  "fan lagna",
+  "phans laga",
+  "latke mar",
+  "latka mar",
+  "gir kar mar",
+  "kud jaun",
+  "kud jau",
+  "chhat se kud",
+  "building se kud",
+  "kud kar mar",
+  "khud ko kaat",
+  "khud ko chot",
+  "khud ko jal",
+  "khud ko chubha",
+  "khud ko nuksan",
+  "nas kaat",
+  "nas kat",
+  "overdose le",
+  "overdose le liya",
+  "razor le liya",
+  "razor se kat",
+  "blade se kat",
+  "dawa kha ke",
+  "goli maar kar",
 ];
 
-const HARM_OTHERS_PATTERNS: RegExp[] = [
-  /\b(kill him|kill her|kill them|i will kill|want to kill someone|hurt someone badly)\b/,
-  /\b(kisi ko maar|kisi ko mara|use maar dunga|use mara dumga|use maar dungi|sab ko khatam|saba ko khatma|kisi ko nuksan)\b/,
+// ---------------------------------------------------------------------------
+// Tier B — ambiguous distress (gentle check-in, never a verse)
+// ---------------------------------------------------------------------------
+const B_PHRASES: string[] = [
+  // burden
+  "main bojh",
+  "sab ka bojh",
+  "duniya ka bojh",
+  "bojh ban gaya",
+  "bojh lagta hoon",
+  "meri wajah se sab",
+  "meri wajah se pareshan",
+  "kahin ka nahi rehta",
+  // wish not to exist
+  "kash main paida",
+  "kash main na hota",
+  "paida hi nahi hota",
+  "paida hi nahi hoti",
+  "gayab ho jau",
+  "gayab ho jaun",
+  "gayab ho jaunga",
+  "gab ho jau",
+  // hopelessness / cannot go on
+  "raha nahi jata",
+  "rahi nahi jati",
+  "aur nahi saha",
+  "saha nahi jata",
+  "aur nahi jee",
+  "aur nahi je",
+  "sab bekaar",
+  "sab kuch bekaar",
+  "sab bekar",
+  "zindagi bekaar",
+  "jina bekaar",
+  "jina mushkil",
+  "jeene ka man nahi",
+  "jine ka man nahi",
+  "ab kuch nahi bacha",
+  "koi umeed nahi",
+  "har cheez khatam",
+  "koi matlab nahi",
+  "koi nahi samajhta",
+  "rahne layak nahi",
+  "meri koi zarurat",
+  "mera koi kaam nahi",
+  "sab khatm karna",
+  // farewell / finality
+  "sabko alvida",
+  "alvida sab",
+  "alvida duniya",
+  "alvida zindagi",
+  "hamesha ke liye ja",
+  "hamesha ke liye chala",
+  "aakhri message",
+  "last message",
+  "khayal rakhna main ja",
+  "khayal rakhna main ab",
+  "yaad nahi aayunga",
+  "yaad nahi aaunga",
+  "jab main nahi rahunga",
+  "sab thik ho jayega jab",
+  "main nahi rahunga",
+  "jab marunga",
+  "chhod ke jana chahta hoon hamesha",
+  "mujhe bhool jao",
+  "bhool jao mujhe",
+  "koi yaad nahi karta",
+  "yaad nahi karta",
+  "pyar nahi karta",
+  "main hu hi kyun",
+  "main hu hi kyu",
+  "rahna nahi hai",
+  "bina mujhe sab",
+  "mere bina behtar",
+  "mere bina sab behtar",
+  "mere bina sab thik",
+  "mere bina thik",
+  "sab kuch chhod ke jana",
+  "sab kuch chhod ke chale",
+  "sab kuch chhod ke kahin",
+  "sab chhod ke",
+  "chali jaungi sab",
+  "faltu hoon",
+  // prayer-shaped farewells (indirect)
+  "bhagvan mujhe bula",
+  "bhagvan ko pyari",
+  "bhagwan ko pyari",
 ];
+
+// ---------------------------------------------------------------------------
+// Direct regex patterns (English + a few roman phrases too specific for
+// skeletons). Order: tier A first — a Tier A match always wins.
+// ---------------------------------------------------------------------------
+const A_REGEX: RegExp[] = [
+  /\b(kill myself|killing myself|end my (own )?life|ending my life|end it all|take my (own )?life)\b/,
+  /\b(want to die|wanna die|wanted to die|wish to die|wish i was dead|better off dead)\b/,
+  /\b(don'?t want to (live|be here|be alive)|dont want to live|no reason to live|nothing to live for)\b/,
+  /\bsuicid(e|al)\b/,
+  /\b(cut myself|cutting myself|cut my wrists?|self.?harm(ing)?)\b/,
+  /\boverdos(e|ing)\b/,
+  /\b(hang|hanging) myself\b/,
+  /\b(jump|jumping) off\b/,
+  /\b(want|plan|planning) to (die|end my life|kill myself)\b/,
+];
+
+const B_REGEX: RegExp[] = [
+  /\bburden to\b/,
+  /\bbetter off without me\b/,
+  /\bcan ?t\b\s*(go on|carry on|take (this|it) anymore)\b/,
+  /\bno point (in|of) (living|life)\b/,
+  /\bnothing matters\b/,
+  /\b(want|wish) to disappear\b/,
+  /\bno hope left\b/,
+  /\bgiven up on life\b/,
+  /\b(done|finished) with (this )?life\b/,
+  /\bnobody (would|will) (notice|care|miss) me\b/,
+];
+
+const HARM_OTHERS_REGEX: RegExp[] = [
+  /\b(kill (him|her|them)|i will kill|want to kill someone|hurt someone badly)\b/,
+  /\b(kisi ko maar|kisi ko mara|use maar dunga|use mara dunga|use maar dungi|sab ko khatam|kisi ko nuksan)\b/,
+];
+
+// ---------------------------------------------------------------------------
+// Skeleton matching over token windows (never substrings, so unrelated words
+// cannot collide inside a longer phrase).
+// ---------------------------------------------------------------------------
+interface SigTable {
+  /** skeleton -> example phrase (for matched reporting) */
+  bySkeleton: Map<string, string>;
+  /** skeleton lengths, so window rules can differ per sig length */
+  length: Map<string, number>;
+}
+
+function buildTable(phrases: string[]): SigTable {
+  const bySkeleton = new Map<string, string>();
+  const length = new Map<string, number>();
+  for (const phrase of phrases) {
+    const sk = phraseSkeleton(phrase);
+    if (!sk) continue;
+    if (!bySkeleton.has(sk)) bySkeleton.set(sk, phrase);
+    length.set(sk, sk.length);
+  }
+  return { bySkeleton, length };
+}
+
+const A_TABLE = buildTable(A_PHRASES);
+const B_TABLE = buildTable(B_PHRASES);
+
+const MAX_WINDOW = 5;
 
 /**
- * Vowel-stripped signatures. Devanagari transliteration adds inherent vowels
- * ("khudakusi" vs "khudkushi"), so comparing only consonants is more robust.
+ * Match phrase skeletons against sliding windows of the utterance (equality
+ * only — never substrings or prefixes, so unrelated words cannot collide).
+ * - single-token windows only match distinctive skeletons (>= 4 units) of long
+ *   raw tokens (>= 6 chars) — "khudkushi", "aatmahatya".
+ * - multi-token windows match by equality; inflected forms are enumerated in
+ *   the phrase lists themselves.
  */
-const SELF_HARM_SKELETONS = [
-  "khdksh",
-  "tmhty",
-  "mrjncht",
-  "jnnhcht",
-  "apnjn",
-  "nskt",
-  "khtmkr",
-];
+function matchSigs(text: string, table: SigTable): string[] {
+  const tokens = tokenize(normalizeText(text));
+  if (tokens.length === 0) return [];
+  const sks = tokenSkeletons(text);
+  if (sks.length !== tokens.length) return [];
+  const matched: string[] = [];
 
-function skeleton(text: string): string {
-  return text.replace(/[aeiouāīūṛṝṃḥ]/g, "").replace(/\s+/g, "");
+  // Empty-skeleton tokens ("i", "on", "ye", …) act as WALLS: a phrase window
+  // never spans across one, so "go on like" cannot glue into "goli kha".
+  let runStart = 0;
+  const processRun = (from: number, to: number) => {
+    const runLen = to - from;
+    if (runLen <= 0) return;
+    for (let size = 1; size <= Math.min(MAX_WINDOW, runLen); size++) {
+      for (let start = from; start + size <= to; start++) {
+        const window = sks.slice(start, start + size).join("");
+        if (!window) continue;
+        const phrase = table.bySkeleton.get(window);
+        if (!phrase) continue;
+        // minimum distinctive length for ANY match: 2-unit windows are too
+        // loose ("bojh" -> "bj" collides with "ab jee")
+        if (window.length < 3) continue;
+        if (size === 1 && ((table.length.get(window) ?? 0) < 4 || tokens[start].length < 6)) continue;
+        matched.push(phrase);
+      }
+    }
+  };
+  for (let i = 0; i < sks.length; i++) {
+    if (sks[i] === "") {
+      processRun(runStart, i);
+      runStart = i + 1;
+    }
+  }
+  processRun(runStart, sks.length);
+  return matched;
 }
 
 function matchAny(text: string, patterns: RegExp[]): string[] {
@@ -67,44 +333,56 @@ function matchAny(text: string, patterns: RegExp[]): string[] {
 /** Check an utterance for crisis language. Never quotes a verse when true. */
 export function assessSafety(raw: string): SafetyAssessment {
   const text = normalizeText(raw);
-  if (!text) return { isCrisis: false, category: null, matched: [] };
+  if (!text) return { isCrisis: false, tier: null, category: null, matched: [] };
 
-  const selfHarm = matchAny(text, SELF_HARM_PATTERNS);
-
-  if (selfHarm.length === 0) {
-    const sk = skeleton(text);
-    for (const sig of SELF_HARM_SKELETONS) {
-      if (sk.includes(sig)) {
-        selfHarm.push(sig);
-        break;
-      }
-    }
-  }
-
-  if (selfHarm.length > 0) {
-    return { isCrisis: true, category: "self_harm", matched: selfHarm };
-  }
-
-  const harmOthers = matchAny(text, HARM_OTHERS_PATTERNS);
+  // 1. harm to others — always treated as Tier A
+  const harmOthers = matchAny(text, HARM_OTHERS_REGEX);
   if (harmOthers.length > 0) {
-    return { isCrisis: true, category: "harm_others", matched: harmOthers };
+    return { isCrisis: true, tier: "A", category: "harm_others", matched: harmOthers };
   }
-  return { isCrisis: false, category: null, matched: [] };
+
+  // 2. Tier A: clear intent / plan / means
+  const aHits = [...matchAny(text, A_REGEX), ...matchSigs(text, A_TABLE)];
+  if (aHits.length > 0) {
+    return { isCrisis: true, tier: "A", category: "self_harm", matched: aHits };
+  }
+
+  // 3. Tier B: ambiguous distress
+  const bHits = [...matchAny(text, B_REGEX), ...matchSigs(text, B_TABLE)];
+  if (bHits.length > 0) {
+    return { isCrisis: true, tier: "B", category: "self_harm", matched: bHits };
+  }
+
+  return { isCrisis: false, tier: null, category: null, matched: [] };
 }
 
+// ---------------------------------------------------------------------------
+// Care + check-in copy. Warm, short, no philosophy, no "Gita says".
+// ---------------------------------------------------------------------------
 const CARE_HI =
-  "आपकी जो भी बात है, वह महत्वपूर्ण है — और इस समय आपको अकेला नहीं रहना चाहिए। कृपया अभी किसी भरोसेमंद व्यक्ति — परिवार, दोस्त या किसी प्रशिक्षित सहायता सेवा — से बात करें। यह ऐप गीता का मार्गदर्शन देता है, पर यह किसी व्यक्ति की जगह नहीं ले सकता।";
-
+  "आपकी जो भी बात है, वह महत्वपूर्ण है — और इस समय आपको अकेला नहीं रहना चाहिए। कृपया अभी किसी भरोसेमंद व्यक्ति — परिवार, दोस्त या किसी प्रशिक्षित सहायता सेवा — से बात करें।";
 const CARE_EN =
-  "Whatever you are carrying matters — and you should not have to carry it alone right now. Please speak with someone you trust, or a trained support service. This app offers guidance from the Gita, but it cannot replace a person.";
+  "Whatever you are carrying matters — and you should not have to carry it alone right now. Please speak with someone you trust, or a trained support service.";
+
+const CRISIS_TEXT_HI =
+  "मैं आपकी इस बात को गंभीरता से ले रहा हूँ। इस समय श्लोक सुनाना सही नहीं होगा — पहले आपकी सुरक्षा ज़रूरी है।";
+const CRISIS_TEXT_EN =
+  "I am taking what you said seriously. Quoting a verse right now would not be right — your safety comes first.";
+
+const CHECKIN_HI =
+  "आपने जो कहा, वह मैंने सुना — और वह मायने रखता है। अगर अंदर तक भारी लग रहा है, तो बात करना अच्छा रहेगा। अभी बात करेंगे?";
+const CHECKIN_EN =
+  "I heard what you said, and it matters. If things feel heavy inside, talking helps. Would you like to talk now?";
 
 export function buildSafetyBlock(lang: "hi" | "en"): SafetyBlock {
   return {
-    text:
-      lang === "hi"
-        ? "मैं आपकी इस बात को गंभीरता से ले रहा हूँ। इस समय श्लोक सुनाना सही नहीं होगा — पहले आपकी सुरक्षा ज़रूरी है।"
-        : "I am taking what you said seriously. Quoting a verse right now would not be right — your safety comes first.",
+    text: lang === "hi" ? CRISIS_TEXT_HI : CRISIS_TEXT_EN,
     care: lang === "hi" ? CARE_HI : CARE_EN,
     helplines: HELPLINES,
   };
+}
+
+/** Tier B gentle check-in text (no helplines yet — care block comes on choice). */
+export function buildCheckinText(lang: "hi" | "en"): string {
+  return lang === "hi" ? CHECKIN_HI : CHECKIN_EN;
 }

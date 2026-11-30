@@ -3,9 +3,10 @@
  *
  * Used by the crisis detector so that every way of typing a word collapses to
  * the same consonant skeleton:
- *   - inherent 'a' and matras disappear with the vowels,
+ *   - inherent 'a' and matras disappear with the vowels, and the y-glide folds
+ *     with them (roman "liye" == Devanagari "लिए" → "lie"),
  *   - vowel length folds (ā→a, ī→i, …),
- *   - chandrabindu/anusvara and nukta fold,
+ *   - chandrabindu/anusvara folds to "n" (handled by normalizeText), nukta folds,
  *   - aspirates fold (kh→k, gh→g, ch→c, …),
  *   - doubled letters collapse,
  *   - trailing nasals trim (marna / marana / marnaa all end as "mr").
@@ -41,10 +42,18 @@ function rawSkeleton(word: string): string {
   if (!s) return "";
   for (const [pattern, to] of NUKTA_FOLDS) s = s.replace(pattern, to);
   for (const [pattern, to] of ASPIRATE_FOLDS) s = s.replace(pattern, to);
-  s = s.replace(/[aeiou]/g, "");
+  // Word-final "m" is the anusvara/chandrabindu artifact ("hum", "nahim") —
+  // drop it. "oon"/"un" endings fold so "hoon"/"hun"/"hum" all become "h".
+  // Meaningful word-final "n" ("man", "rakhna") is KEPT — it only disappears
+  // when followed by a vowel in the roman spelling anyway.
+  s = s.replace(/m$/, "");
+  s = s.replace(/([ou])n$/, "$1");
+  s = s.replace(/[aeiouy]/g, "");
+  // Medial m/n unify so Devanagari anusvara ("phāṃsī" -> "phamsi") and roman
+  // "fansi" collapse alike. Folding happens ONLY here — the global normalizer
+  // used by BM25 and NLU keeps its original behaviour.
   s = s.replace(/[mn]/g, "n");
   s = s.replace(/(.)\1+/g, "$1");
-  s = s.replace(/n$/, "");
   return s;
 }
 
@@ -66,9 +75,10 @@ export function phoneticSkeleton(text: string): string {
   return phraseSkeleton(text);
 }
 
-/** Skeletons for each token of an utterance (empty skeletons skipped). */
+/**
+ * Skeletons for each token of an utterance, ALIGNED with tokenize() output
+ * (tokens whose skeleton is empty keep an empty slot so windows stay aligned).
+ */
 export function tokenSkeletons(text: string): string[] {
-  return tokenize(normalizeText(text))
-    .map(rawSkeleton)
-    .filter((s) => s.length > 0);
+  return tokenize(normalizeText(text)).map(rawSkeleton);
 }

@@ -28,6 +28,15 @@ export const HELPLINES = [
     label_hi: "टेली-मानस (भारत सरकार, 24x7)",
     label_en: "Tele-MANAS (Government of India, 24x7)",
     number: "14416",
+    url: "telemanas.mohfw.gov.in",
+    note: "verify before release",
+  },
+  {
+    id: "tele-manas-tollfree",
+    label_hi: "टेली-मानस टोल-फ्री",
+    label_en: "Tele-MANAS toll-free",
+    number: "1-800-891-4416",
+    url: "telemanas.mohfw.gov.in",
     note: "verify before release",
   },
   {
@@ -35,6 +44,7 @@ export const HELPLINES = [
     label_hi: "आपातकालीन नंबर",
     label_en: "Emergency number",
     number: "112",
+    url: "",
     note: "verify before release",
   },
 ] as const;
