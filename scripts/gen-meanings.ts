@@ -215,12 +215,14 @@ interface MeaningRecord {
   gates: {
     similarity: "pass" | "pass_after_regen" | "flagged";
     similarity_detail: string[];
-    fidelity_hi: "ok" | "fail" | "error";
-    fidelity_en: "ok" | "fail" | "error";
-    oracle_hi: "same" | "different" | "error";
-    oracle_en: "same" | "different" | "error";
+    fidelity_hi: "ok" | "fail" | "error" | "judge_unavailable";
+    fidelity_en: "ok" | "fail" | "error" | "judge_unavailable";
+    oracle_hi: "same" | "different" | "error" | "judge_unavailable";
+    oracle_en: "same" | "different" | "error" | "judge_unavailable";
   };
-  status: "draft" | "needs_review";
+  status: "draft" | "needs_review" | "verified";
+  reviewed_by?: string | null;
+  reviewed_at?: string | null;
   error?: string;
 }
 
@@ -556,8 +558,15 @@ function writeCsv(state: { verses: Record<string, MeaningRecord> }) {
   writeFileSync(csvPath, `${rows.join("\n")}\n`, "utf8");
 }
 
-/** --apply-draft: write draft meaning fields + translit_iast into public/data. */
+/**
+ * --apply-draft: write VERIFIED meaning fields + translit_iast into public/data
+ * (FIX PASS 2.5 Task 0a). Draft / needs_review records NEVER touch release
+ * data — they stay in state.json + meanings-review.csv and enter the dev
+ * dataset through scripts/build-release-data.mjs. Use --allow-draft only to
+ * mirror records into a LOCAL dev data directory for manual inspection.
+ */
 async function applyDrafts() {
+  const allowDraft = flag("allow-draft");
   if (!existsSync(statePath)) {
     console.error("no state.json — run the generator first");
     process.exitCode = 1;
@@ -565,6 +574,7 @@ async function applyDrafts() {
   }
   const state = loadState();
   let applied = 0;
+  let heldBack = 0;
   for (let c = 1; c <= 18; c++) {
     const name = `ch${String(c).padStart(2, "0")}.json`;
     const p = join(dataDir, name);
@@ -573,15 +583,19 @@ async function applyDrafts() {
     let touched = false;
     for (const v of ch.verses) {
       const rec = state.verses[v.id];
-      // ship only similarity-clean records: flagged ones stay pending review
-      // and must not enter release data (release-check enforces the same rule)
-      if (!rec || !rec.meaning_hi || rec.gates.similarity === "flagged") continue;
+      if (!rec || !rec.meaning_hi) continue;
+      // FIX PASS 2.5 Task 0a: release data ships VERIFIED meanings only.
+      const ship = rec.status === "verified";
+      if (!ship && !allowDraft) {
+        heldBack += 1;
+        continue;
+      }
       v.meaning_hi = rec.meaning_hi;
       v.meaning_en = rec.meaning_en;
       v.key_terms = rec.key_terms;
-      v.meaning_status = rec.status === "draft" ? "draft" : "needs_review"; // fidelity/oracle flags keep the honest draft-review status
-      v.meaning_reviewed_by = null;
-      v.meaning_reviewed_at = null;
+      v.meaning_status = ship ? "verified" : rec.status;
+      v.meaning_reviewed_by = ship ? rec.reviewed_by ?? null : null;
+      v.meaning_reviewed_at = ship ? rec.reviewed_at ?? null : null;
       if (v.translit_iast === undefined) {
         v.translit_iast = toIAST(String(v.sanskrit ?? ""));
       }
@@ -590,7 +604,9 @@ async function applyDrafts() {
     }
     if (touched) writeFileSync(p, `${JSON.stringify(ch, null, 2)}\n`, "utf8");
   }
-  console.log(`applied ${applied} draft meaning records to public/data (translit_iast generated where missing)`);
+  console.log(
+    `applied ${applied} meaning records to public/data (verified only${allowDraft ? ", --allow-draft: also drafts" : ""}); ${heldBack} draft/needs_review record(s) held back — they live in state.json + review CSV and enter dev data via build-release-data.mjs`
+  );
 }
 
 main().catch((err) => {

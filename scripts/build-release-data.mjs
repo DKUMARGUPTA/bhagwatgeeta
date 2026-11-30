@@ -1,19 +1,23 @@
 #!/usr/bin/env node
 /**
- * Release-gate data builder (ADDENDUM v2 §4d).
+ * Release-gate data builder (ADDENDUM v2 §4d + FIX PASS 2.5 Task 0a).
  *
  * public/data/      = RELEASE-SAFE data (committed). Fields whose provenance
  *                     license_status is restricted/unverified (hindi/english)
- *                     are stripped.
+ *                     are stripped. Meaning fields (meaning_hi / meaning_en /
+ *                     key_terms) ship ONLY when meaning_status = "verified"
+ *                     — draft / needs_review stay in dev data + review files.
  * public/data-dev/  = FULL dev data (git-ignored), loaded only when
  *                     NEXT_PUBLIC_CONTENT_MODE=dev.
  *
- * The dev dataset is rebuilt from the CURRENT release verses enriched with the
- * restricted translations (hindi/english) taken from content-source/base/
- * (matched by verse id) — so dev mode always tests the exact shipped records
- * plus the stripped fields, never a stale copy. A mode-specific index.json is
- * written with recomputed sha256 stamps so the app's IDB cache keys stay
- * correct in dev mode.
+ * The dev dataset is rebuilt from the CURRENT release verses enriched with
+ * (a) the restricted translations (hindi/english) from content-source/base/
+ *     (matched by verse id) and (b) the review-pipeline meanings from
+ *     content-review/meanings/state.json (any status: draft / needs_review /
+ *     verified) — so dev mode always tests the exact shipped records plus the
+ *     stripped fields, never a stale copy. A mode-specific index.json is
+ *     written with recomputed sha256 stamps so the app's IDB cache keys stay
+ *     correct in dev mode.
  *
  * Run: node scripts/build-release-data.mjs
  */
@@ -35,6 +39,43 @@ const UNVERIFIED_CLASSES = new Set(
     .filter(([, cls]) => cls.license_status === "restricted" || cls.license_status === "unverified")
     .map(([name]) => name)
 );
+
+// FIX PASS 2.5 Task 0a: review-pipeline state (draft / needs_review / verified
+// meanings). Release data keeps VERIFIED meanings only; the dev build restores
+// every record from here so nothing is lost.
+const statePath = join(root, "content-review", "meanings", "state.json");
+const meaningState = existsSync(statePath)
+  ? JSON.parse(readFileSync(statePath, "utf8"))
+  : { verses: {} };
+const MEANING_FIELDS = [
+  "meaning_hi",
+  "meaning_en",
+  "key_terms",
+  "meaning_status",
+  "meaning_reviewed_by",
+  "meaning_reviewed_at",
+];
+
+/** Release verses keep meaning fields only when meaning_status = "verified". */
+function stripUnverifiedMeanings(rel) {
+  if (rel.meaning_status !== "verified") {
+    for (const f of MEANING_FIELDS) delete rel[f];
+  }
+  return rel;
+}
+
+/** Dev verses get the review-pipeline record (any status) when the release
+ *  verse does not already carry verified meanings. */
+function enrichDevMeanings(dev) {
+  if (dev.meaning_status === "verified") return dev;
+  const rec = meaningState.verses[dev.id];
+  if (!rec || !rec.meaning_hi) return dev;
+  dev.meaning_hi = rec.meaning_hi;
+  if (rec.meaning_en) dev.meaning_en = rec.meaning_en;
+  if (rec.key_terms?.length) dev.key_terms = rec.key_terms;
+  dev.meaning_status = rec.status; // "draft" | "needs_review" — honest for dev
+  return dev;
+}
 const STRIP_FIELDS = Object.entries(provenance.verse_fields)
   .filter(([field, cls]) => UNVERIFIED_CLASSES.has(cls))
   .map(([field]) => field);
@@ -92,10 +133,10 @@ for (let c = 1; c <= 18; c++) {
   const devVerses = [];
   const releaseVerses = [];
   for (const v of ch.verses) {
-    devVerses.push(enrichDevVerse(v, baseById));
+    devVerses.push(enrichDevMeanings(enrichDevVerse(v, baseById)));
     const rel = { ...v };
     for (const f of STRIP_FIELDS) delete rel[f];
-    releaseVerses.push(rel);
+    releaseVerses.push(stripUnverifiedMeanings(rel));
   }
 
   const releaseBuf = `${JSON.stringify({ ...ch, verses: releaseVerses }, null, 2)}\n`;
@@ -137,5 +178,5 @@ if (existsSync(indexPath)) {
   console.log("dev index.json written (recomputed hashes)");
 }
 
-console.log(`release data written to public/data (hindi/english stripped)`);
-console.log(`dev data written to public/data-dev (full, git-ignored)`);
+console.log(`release data written to public/data (hindi/english stripped; meanings only when verified)`);
+console.log(`dev data written to public/data-dev (full, git-ignored; meanings from review state)`);

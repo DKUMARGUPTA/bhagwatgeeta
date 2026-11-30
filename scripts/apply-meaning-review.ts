@@ -23,6 +23,7 @@ import { toIAST } from "./transliterate";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = join(root, "public", "data");
+const statePath = join(root, "content-review", "meanings", "state.json");
 
 const args = process.argv.slice(2);
 const argValue = (name: string, fallback = "") => {
@@ -153,4 +154,25 @@ for (let c = 1; c <= 18; c++) {
   if (touched) writeFileSync(p, `${JSON.stringify(ch, null, 2)}\n`, "utf8");
 }
 
-console.log(`applied ${applied} reviewed rows (status=verified, reviewer=${REVIEWER}); skipped ${skipped} non-accept rows`);
+// Sync the review-pipeline state file: accepted/edited records become
+// verified (status + reviewer + date) so report-meanings.ts and
+// build-release-data.mjs stay consistent with the shipped data.
+let stateSynced = 0;
+if (existsSync(statePath)) {
+  const state = JSON.parse(readFileSync(statePath, "utf8")) as {
+    verses: Record<string, Record<string, unknown>>;
+  };
+  const today = new Date().toISOString().slice(0, 10);
+  for (const [id, rec] of Object.entries(state.verses)) {
+    if (!appliedIds.has(id)) continue;
+    rec.status = "verified";
+    rec.reviewed_by = REVIEWER;
+    rec.reviewed_at = today;
+    stateSynced += 1;
+  }
+  writeFileSync(statePath, `${JSON.stringify(state, null, 2)}\n`, "utf8");
+}
+
+console.log(
+  `applied ${applied} reviewed rows (status=verified, reviewer=${REVIEWER}); skipped ${skipped} non-accept rows; state.json synced ${stateSynced}`
+);

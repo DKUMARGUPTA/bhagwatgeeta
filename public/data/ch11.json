@@ -3317,28 +3317,6 @@
       "meta_status": "curated",
       "meta_source": "hand-authored",
       "meta_reviewed_at": null,
-      "meaning_hi": "मैं काल हूँ जो लोकों का विनाश करने वाला हूँ और यहाँ उन्हें नष्ट करने के लिए आया हूँ। तुम्हारे विरोधियों में जो योद्धा खड़े हैं, वे सभी रक्षा नहीं पाएंगे।",
-      "meaning_en": "I am Time, the destroyer of worlds, here to annihilate all. None of your opposing warriors will survive.",
-      "key_terms": [
-        {
-          "sa": "लोकक्षयकृत्",
-          "hi": "लोकों का विनाश करने वाला",
-          "en": "world-destroyer"
-        },
-        {
-          "sa": "प्रवृत्तः",
-          "hi": "प्रवृत्त",
-          "en": "engaged"
-        },
-        {
-          "sa": "प्रत्यनीकेषु",
-          "hi": "विरोधियों में",
-          "en": "in the enemies"
-        }
-      ],
-      "meaning_status": "draft",
-      "meaning_reviewed_by": null,
-      "meaning_reviewed_at": null,
       "translit_iast": "śrī bhagavānuvāca\nkālo'smi lokakṣayakṛtpravṛddho\nlokānsamāhartumiha pravṛttaḥ|\nṛte'pi tvāṃ na bhaviṣyanti sarve\nye'vasthitāḥ pratyanīkeṣu yodhāḥ\n||32||"
     },
     {
@@ -4231,23 +4209,6 @@
       "meta_status": "draft",
       "meta_source": "llm-draft",
       "meta_reviewed_at": null,
-      "meaning_hi": "नमस्कार तुम्हारे सामने, पीछे और सभी दिशाओं में। तुम अनंत शक्ति, अविचल शक्ति और सब कुछ जानने वाले हो।",
-      "meaning_en": "Salutations before you, behind you, and in all directions. You have infinite power, immeasurable might, and you are all-knowing.",
-      "key_terms": [
-        {
-          "sa": "नमः",
-          "hi": "नमस्कार",
-          "en": "salutations"
-        },
-        {
-          "sa": "सर्वः",
-          "hi": "सब कुछ",
-          "en": "all-knowing"
-        }
-      ],
-      "meaning_status": "needs_review",
-      "meaning_reviewed_by": null,
-      "meaning_reviewed_at": null,
       "translit_iast": "namaḥ purastādatha pṛṣṭhataste\nnamo'stu te sarvata eva sarva|\nanantavīryāmitavikramastvaṃ\nsarvaṃ samāpnoṣi tato'si sarvaḥ\n||40||"
     },
     {

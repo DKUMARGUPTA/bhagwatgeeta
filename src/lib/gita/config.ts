@@ -27,7 +27,9 @@ export const STORAGE_KEYS = {
 
 /**
  * Crisis helplines. Defaults target India.
- * "verify before release" — confirm numbers and operating hours with the provider.
+ * verifiedOn: numbers re-checked against PIB / MoHFW announcements on that
+ * date (Tele-MANAS 14416 + 1-800-891-4416, telemanas.mohfw.gov.in); 112 is
+ * the national emergency number (ERSS).
  */
 export const HELPLINES = [
   {
@@ -36,7 +38,7 @@ export const HELPLINES = [
     label_en: "Tele-MANAS (Government of India, 24x7)",
     number: "14416",
     url: "telemanas.mohfw.gov.in",
-    note: "verify before release",
+    verifiedOn: "2026-11-30",
   },
   {
     id: "tele-manas-tollfree",
@@ -44,7 +46,7 @@ export const HELPLINES = [
     label_en: "Tele-MANAS toll-free",
     number: "1-800-891-4416",
     url: "telemanas.mohfw.gov.in",
-    note: "verify before release",
+    verifiedOn: "2026-11-30",
   },
   {
     id: "emergency",
@@ -52,7 +54,7 @@ export const HELPLINES = [
     label_en: "Emergency number",
     number: "112",
     url: "",
-    note: "verify before release",
+    verifiedOn: "2026-11-30",
   },
 ] as const;
 

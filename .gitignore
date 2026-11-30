@@ -54,3 +54,8 @@ server.log
 /skills/
 # release-gate dev data (generated locally, never committed)
 /public/data-dev
+# sandbox/tool artifacts — never in the repo (FIX PASS 2.5 push policy)
+/tool-results/
+/.zscripts/
+*.db
+*.sqlite

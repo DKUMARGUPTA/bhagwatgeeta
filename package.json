@@ -15,6 +15,7 @@
     "test:translit": "bun scripts/translit-test.ts",
     "test:cleanroom": "bun scripts/cleanroom-test.ts",
     "test:release": "bun scripts/release-check.ts",
+    "report:meanings": "bun scripts/report-meanings.ts",
     "build:release-data": "node scripts/build-release-data.mjs && node scripts/build-content-index.mjs --release"
   },
   "dependencies": {

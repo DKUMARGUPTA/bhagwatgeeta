@@ -1354,18 +1354,6 @@
       "meta_status": "draft",
       "meta_source": "llm-draft",
       "meta_reviewed_at": null,
-      "meaning_hi": "वह वाणी जो विचार न करे, सत्य हो और प्रिय हित करे, और अध्ययन-अभ्यास भी हो, वही तप माना जाता है।",
-      "meaning_en": "Speech that causes no confusion, is true and beneficial, along with self-study, is considered austerity of speech.",
-      "key_terms": [
-        {
-          "sa": "अनुद्वेगकरं",
-          "hi": "विचार न करने वाला",
-          "en": "non-confusing"
-        }
-      ],
-      "meaning_status": "draft",
-      "meaning_reviewed_by": null,
-      "meaning_reviewed_at": null,
       "translit_iast": "anudvegakaraṃ vākyaṃ satyaṃ priyahitaṃ ca yat|svādhyāyābhyasanaṃ caiva vāṅmayaṃ tapa ucyate\n||15||"
     },
     {

@@ -92,38 +92,6 @@
       "meta_status": "draft",
       "meta_source": "llm-draft",
       "meta_reviewed_at": null,
-      "meaning_hi": "धृतराष्ट्र ने संजय से कहा, कुरुक्षेत्र धर्म के क्षेत्र में मेरे पुत्र और पाण्डव युद्ध के लिए इकट्ठे हैं, तो वे क्या कर रहे हैं?",
-      "meaning_en": "Dhritarashtra asked Sanjaya, on the field of dharma, Kurukshetra, my sons and the Pandavas have assembled for battle, what are they doing?",
-      "key_terms": [
-        {
-          "sa": "धृतराष्ट्र",
-          "hi": "कौरवों के पिता",
-          "en": "Dhritarashtra, father of Kauravas"
-        },
-        {
-          "sa": "धर्मक्षेत्रे",
-          "hi": "धर्म के क्षेत्र में",
-          "en": "on the field of dharma"
-        },
-        {
-          "sa": "कुरुक्षेत्रे",
-          "hi": "कुरु वंश का क्षेत्र",
-          "en": "in Kurukshetra, the field of Kurus"
-        },
-        {
-          "sa": "मामकाः",
-          "hi": "मेरे पुत्र",
-          "en": "my sons"
-        },
-        {
-          "sa": "पाण्डवाश्च",
-          "hi": "पाण्डव भाइयों ने",
-          "en": "and the Pandava brothers"
-        }
-      ],
-      "meaning_status": "draft",
-      "meaning_reviewed_by": null,
-      "meaning_reviewed_at": null,
       "translit_iast": "dhṛtarāṣṭra uvāca\ndharmakṣetre kurukṣetre samavetā yuyutsavaḥ|\nmāmakāḥ pāṇḍavāścaiva kimakurvata sañjaya\n||1||"
     },
     {

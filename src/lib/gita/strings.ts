@@ -103,7 +103,7 @@ export const UI = {
     checkinTitle: { hi: "मैं यहीं हूँ", en: "I am here" },
     helpline: { hi: "हेल्पलाइन", en: "Helpline" },
     callNow: { hi: "अभी कॉल करें", en: "Call now" },
-    verifyNote: { hi: "जारी करने से पहले सत्यापित करें", en: "verify before release" },
+    verifiedLabel: { hi: "सत्यापित", en: "Verified" },
     suggested: { hi: "यह भी देखें", en: "You may also look at" },
     newChat: { hi: "नई बातचीत", en: "New chat" },
     disclaimer: {

@@ -5599,33 +5599,6 @@
       "meta_status": "fallback",
       "meta_source": "template-fallback",
       "meta_reviewed_at": null,
-      "meaning_hi": "भारत, उसे ही शरण जा सब भावों से। उसकी कृपा से तुम सदा की शांति प्राप्त करोगे।",
-      "meaning_en": "O Arjuna, take refuge in Him alone with all your being. By His grace, you will attain eternal peace.",
-      "key_terms": [
-        {
-          "sa": "शरणं",
-          "hi": "शरण",
-          "en": "refuge"
-        },
-        {
-          "sa": "सर्वभावेन",
-          "hi": "सब भावों से",
-          "en": "with all your being"
-        },
-        {
-          "sa": "प्रसादात्",
-          "hi": "कृपा से",
-          "en": "by grace"
-        },
-        {
-          "sa": "शाश्वतम्",
-          "hi": "सदा की",
-          "en": "eternal"
-        }
-      ],
-      "meaning_status": "draft",
-      "meaning_reviewed_by": null,
-      "meaning_reviewed_at": null,
       "translit_iast": "tameva śaraṇaṃ gaccha sarvabhāvena bhārata|tatprasādātparāṃ śāntiṃ sthānaṃ prāpsyasi śāśvatam\n||62||"
     },
     {
@@ -6701,23 +6674,6 @@
       "meta_status": "fallback",
       "meta_source": "template-fallback",
       "meta_reviewed_at": null,
-      "meaning_hi": "अर्जुन बोला, मोह नष्ट हो गया, स्मरण प्राप्त हुआ, तुम्हारे कृपा से। मैं अब संदेह रहित हूँ, तुम्हारा वचन करूँगा।",
-      "meaning_en": "Arjuna said, delusion is destroyed, memory has returned by your grace. I am now doubt-free and will do as you say.",
-      "key_terms": [
-        {
-          "sa": "अर्जुन",
-          "hi": "पात्र",
-          "en": "Arjuna"
-        },
-        {
-          "sa": "सन्देहः",
-          "hi": "संदेह",
-          "en": "doubt"
-        }
-      ],
-      "meaning_status": "draft",
-      "meaning_reviewed_by": null,
-      "meaning_reviewed_at": null,
       "translit_iast": "arjuna uvācanaṣṭo mohaḥ smṛtirlabdhā tvatprasādānmayācyuta|sthito'smi gatasandehaḥ kariṣye vacanaṃ tava\n||73||"
     },
     {
@@ -7158,33 +7114,6 @@
       "meta_status": "fallback",
       "meta_source": "template-fallback",
       "meta_reviewed_at": null,
-      "meaning_hi": "जहाँ योगेश्वर कृष्ण और पार्थ धनुर्धर हैं, वहाँ श्री, विजय, भूति, ध्रुव नीति और मेरी मति है।",
-      "meaning_en": "Wherever Yogeshvara Krishna and Partha the wielder of the bow are, there are prosperity, victory, welfare, constancy, and my wisdom.",
-      "key_terms": [
-        {
-          "sa": "योगेश्वरः",
-          "hi": "योग के ईश्वर",
-          "en": "Lord of Yoga"
-        },
-        {
-          "sa": "कृष्णो",
-          "hi": "कृष्ण",
-          "en": "Krishna"
-        },
-        {
-          "sa": "पार्थो",
-          "hi": "अर्जुन",
-          "en": "Partha/Arjuna"
-        },
-        {
-          "sa": "धनुर्धरः",
-          "hi": "धनुष धारी",
-          "en": "wielder of the bow"
-        }
-      ],
-      "meaning_status": "draft",
-      "meaning_reviewed_by": null,
-      "meaning_reviewed_at": null,
       "translit_iast": "yatra yogeśvaraḥ kṛṣṇo yatra pārtho dhanurdharaḥ|\ntatra śrīrvijayo bhūtirdhruvā nītirmatirmama||18.78|\n||78||"
     }
   ]

@@ -1178,33 +1178,6 @@
       "meta_status": "draft",
       "meta_source": "llm-draft",
       "meta_reviewed_at": null,
-      "meaning_hi": "जीवों में द्वेष न रखने वाला, सभी प्राणियों का मित्र और करुणा रखने वाला, अहंकार रहित, सुख-दुख में समान भाव रखने वाला और क्षमाशील होता है।",
-      "meaning_en": "One who is free from enmity toward all beings, friendly and compassionate, without ego, equal in happiness and sorrow, and forgiving.",
-      "key_terms": [
-        {
-          "sa": "अद्वेष्टा",
-          "hi": "द्वेष रहित",
-          "en": "free from enmity"
-        },
-        {
-          "sa": "मैत्रः",
-          "hi": "मित्रता",
-          "en": "friendly"
-        },
-        {
-          "sa": "करुण",
-          "hi": "करुणा",
-          "en": "compassionate"
-        },
-        {
-          "sa": "समदुःखसुखः",
-          "hi": "सुख-दुख में समान",
-          "en": "equal in happiness and sorrow"
-        }
-      ],
-      "meaning_status": "needs_review",
-      "meaning_reviewed_by": null,
-      "meaning_reviewed_at": null,
       "translit_iast": "adveṣṭā sarvabhūtānāṃ maitraḥ karuṇa eva ca|nirmamo nirahaṅkāraḥ samaduḥkhasukhaḥ kṣamī\n||13||"
     },
     {

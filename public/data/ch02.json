@@ -1316,18 +1316,6 @@
       "meta_status": "draft",
       "meta_source": "llm-draft",
       "meta_reviewed_at": null,
-      "meaning_hi": "इस शरीर में बचपन, युवावस्था और वृद्धावस्था की तरह देह का परिवर्तन होता रहता है। ज्ञानी व्यक्ति इस परिवर्तन से भ्रमित नहीं होता।",
-      "meaning_en": "In this body, childhood, youth, and old age pass away as the body changes. The wise person is not deluded by this change of bodies.",
-      "key_terms": [
-        {
-          "sa": "मुह्यति",
-          "hi": "भ्रमित होता है",
-          "en": "is deluded"
-        }
-      ],
-      "meaning_status": "draft",
-      "meaning_reviewed_by": null,
-      "meaning_reviewed_at": null,
       "translit_iast": "dehino'sminyathā dehe kaumāraṃ yauvanaṃ jarā|\ntathā dehāntaraprāptirdhīrastatra na muhyati\n||13||"
     },
     {
@@ -1422,23 +1410,6 @@
       "meta_status": "curated",
       "meta_source": "hand-authored",
       "meta_reviewed_at": null,
-      "meaning_hi": "कुन्तेय, ये संवेदनाएँ अस्थायी हैं - ठंड-गर्मी, सुख-दुःख, उनको अस्वीकार करो। भारत, इन आगमन-विलय वाली चीजों को सहन करो।",
-      "meaning_en": "Kunteya, those sensations are temporary—cold-heat, pleasure-pain. Reject them, Bharata. Endure these things that come and go.",
-      "key_terms": [
-        {
-          "sa": "शीतोष्णसुखदुःखदाः",
-          "hi": "ठंड-गर्मी, सुख-दुःख देने वाले",
-          "en": "giving cold-heat, pleasure-pain"
-        },
-        {
-          "sa": "तितिक्षस्व",
-          "hi": "सहन करो",
-          "en": "endure"
-        }
-      ],
-      "meaning_status": "draft",
-      "meaning_reviewed_by": null,
-      "meaning_reviewed_at": null,
       "translit_iast": "mātrāsparśāstu kaunteya śītoṣṇasukhaduḥkhadāḥ|\nāgamāpāyino'nityāstāṃstitikṣasva bhārata\n||14||"
     },
     {
@@ -2333,38 +2304,6 @@
       "meta_status": "curated",
       "meta_source": "hand-authored",
       "meta_reviewed_at": null,
-      "meaning_hi": "जैसे मनुष्य पुराने घरों को छोड़कर नए घर बनाता है, वैसे ही शरीर को छोड़कर आत्मा नए शरीर धारण करता है।",
-      "meaning_en": "As a person discards old garments and takes new ones, the soul discards worn-out bodies and enters new ones.",
-      "key_terms": [
-        {
-          "sa": "वासांसि",
-          "hi": "पुराने घर",
-          "en": "old dwellings/houses"
-        },
-        {
-          "sa": "जीर्णानि",
-          "hi": "पुराने/उपयोग हुए",
-          "en": "worn-out/old"
-        },
-        {
-          "sa": "देही",
-          "hi": "आत्मा",
-          "en": "soul"
-        },
-        {
-          "sa": "नवानि",
-          "hi": "नए",
-          "en": "new"
-        },
-        {
-          "sa": "संयाति",
-          "hi": "जाता है",
-          "en": "goes/enters"
-        }
-      ],
-      "meaning_status": "draft",
-      "meaning_reviewed_by": null,
-      "meaning_reviewed_at": null,
       "translit_iast": "vāsāṃsi jīrṇāni yathā vihāya\nnavāni gṛhṇāti naro'parāṇi|\ntathā śarīrāṇi vihāya jīrṇā\nnyanyāni saṃyāti navāni dehī\n||22||"
     },
     {
@@ -4786,23 +4725,6 @@
       "meta_status": "curated",
       "meta_source": "hand-authored",
       "meta_reviewed_at": null,
-      "meaning_hi": "तुम्हारा केवल कर्म करने का अधिकार है, फलों का नहीं। फलों के लिए कर्म न करो और कर्म से बंधन मत बनाओ।",
-      "meaning_en": "You have a right only to your actions, never to their results. Don't work for rewards, and don't get attached to inaction.",
-      "key_terms": [
-        {
-          "sa": "कर्मण्येवाधिकारस्ते",
-          "hi": "कर्म में ही तुम्हारा अधिकार",
-          "en": "right only to action"
-        },
-        {
-          "sa": "मा फलेषु कदाचन",
-          "hi": "फलों से न रहो",
-          "en": "never to results"
-        }
-      ],
-      "meaning_status": "draft",
-      "meaning_reviewed_by": null,
-      "meaning_reviewed_at": null,
       "translit_iast": "karmaṇyevādhikāraste mā phaleṣu kadācana|\nmā karmaphalaheturbhūrmā te saṅgo'stvakarmaṇi\n||47||"
     },
     {
@@ -7344,33 +7266,6 @@
       "meta_status": "draft",
       "meta_source": "llm-draft",
       "meta_reviewed_at": null,
-      "meaning_hi": "पार्थ, यह ब्रह्मी स्थिति है जिसे पाकर व्यक्ति भ्रम में नहीं पड़ता। इस स्थिति में रहकर भी वह मृत्यु के समय ब्रह्म-निर्वाण को प्राप्त करता है।",
-      "meaning_en": "Partha, this Brahmi state is one where one doesn't get confused. Remaining in it, one attains Brahman-nirvana even at death.",
-      "key_terms": [
-        {
-          "sa": "ब्राह्मी",
-          "hi": "ब्रह्म की ओर ले जाने वाली",
-          "en": "leading to Brahman"
-        },
-        {
-          "sa": "स्थितिः",
-          "hi": "स्थिति",
-          "en": "state"
-        },
-        {
-          "sa": "प्राप्य",
-          "hi": "प्राप्त करके",
-          "en": "having attained"
-        },
-        {
-          "sa": "विमुह्यति",
-          "hi": "भ्रमित होता है",
-          "en": "gets confused"
-        }
-      ],
-      "meaning_status": "draft",
-      "meaning_reviewed_by": null,
-      "meaning_reviewed_at": null,
       "translit_iast": "eṣā brāhmī sthitiḥ pārtha naināṃ prāpya vimuhyati|\nsthitvā'syāmantakāle'pi brahmanirvāṇamṛcchati\n||72||"
     }
   ]

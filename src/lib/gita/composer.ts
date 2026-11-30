@@ -45,7 +45,7 @@ export type ChatBlock =
   | { kind: "meaning"; title: string; verse: GitaVerse }
   | { kind: "story"; title: string; story: GitaStory }
   | { kind: "text"; text: string }
-  | { kind: "safety"; text: string; care: string; helplines: readonly { id: string; label_hi: string; label_en: string; number: string; url: string; note: string }[] }
+  | { kind: "safety"; text: string; care: string; helplines: readonly { id: string; label_hi: string; label_en: string; number: string; url: string; verifiedOn: string }[] }
   | { kind: "checkin"; text: string }
   | { kind: "clarify"; text: string }
   | { kind: "no_match"; text: string; verses: GitaVerse[] };

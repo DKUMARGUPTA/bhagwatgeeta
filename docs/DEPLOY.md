@@ -8,8 +8,8 @@ composer, TTS, animations) runs in the browser after first load.
 
 | Mode | Data folder | Committed | Usage |
 | --- | --- | --- | --- |
-| release (default) | `public/data` | yes | hindi/english translations stripped (license unverified); Sanskrit, transliteration, word meanings, app-original metadata shipped |
-| dev | `public/data-dev` | **no** (git-ignored) | full dataset incl. translations; generated locally |
+| release (default) | `public/data` | yes | hindi/english translations stripped (license unverified); **meaning fields ship ONLY when `meaning_status` = `"verified"`** (FIX PASS 2.5 Task 0a); Sanskrit, transliteration, word meanings, app-original metadata shipped |
+| dev | `public/data-dev` | **no** (git-ignored) | full dataset incl. translations AND all review-pipeline meanings (draft / needs_review / verified); generated locally |
 
 ```bash
 # regenerate release + dev data from content-source/ and re-run the release gate
@@ -19,9 +19,21 @@ NEXT_PUBLIC_CONTENT_MODE=dev bun run dev   # run the app against the full dev da
 
 The release gate (`scripts/release-check.ts`) fails the build if release data
 ever contains a field whose provenance `license_status` is `unverified` or
-`restricted`, if `verified` is `true` without editorial review, if
+`restricted`, if a shipped meaning is not `meaning_status: "verified"`
+(draft / needs_review must stay in dev data + review files — FIX PASS 2.5
+Task 0a), if `verified` is `true` without editorial review, if
 `meta_status_counts` drifts, or if any shipped string is empty / contains the
-literal "undefined".
+literal "undefined". Staging builds ONLY may pass `--allow-draft` to downgrade
+the meaning rule to a warning:
+
+```bash
+bun scripts/release-check.ts --allow-draft   # STAGING ONLY — never production
+```
+
+Report counts (gate tables, flag rates) must come from the script, never from
+prose: `bun run report:meanings` reads
+`content-review/meanings/state.json` and prints Tables 1–3 (FIX PASS 2.5
+Task 0c).
 
 ## 2. Local build
 
@@ -82,7 +94,8 @@ server). The service worker requires https or localhost.
 - `next build` must be run where Node >= 20 is available; the build cannot be
   verified inside this sandbox (dev server owns port 3000 and `bun run build`
   is disabled here). Verify on a normal machine before shipping.
-- Crisis helplines (14416 / 1-800-891-4416 / 112) are marked
-  "verify before release" in `src/lib/gita/config.ts` — confirm with the
-  provider and remove the note once confirmed.
+- Crisis helplines (14416 / 1-800-891-4416 / 112) carry `verifiedOn:
+  "2026-11-30"` in `src/lib/gita/config.ts` (numbers checked against PIB / MoHFW
+  announcements; 112 is the national ERSS emergency number). Re-verify on that
+  cadence and bump the date.
 - PWA installability needs the manifest + icons served over https.

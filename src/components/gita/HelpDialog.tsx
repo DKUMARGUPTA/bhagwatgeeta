@@ -64,7 +64,7 @@ export function HelpControl() {
                     {lang === "hi" ? line.label_hi : line.label_en}
                   </span>
                   <span className="block text-[10px] text-muted-foreground">
-                    {line.url ? line.url : t(UI.chat.verifyNote)}
+                    {line.url ? line.url : `${t(UI.chat.verifiedLabel)} ${line.verifiedOn}`}
                   </span>
                 </span>
                 <span className="flex shrink-0 items-center gap-1.5 rounded-full bg-destructive px-3 py-1.5 text-[12px] font-semibold text-white">

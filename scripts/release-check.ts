@@ -1,12 +1,16 @@
 /**
- * Release gate checks (ADDENDUM v2 §4d). Run: bun scripts/release-check.ts
+ * Release gate checks (ADDENDUM v2 §4d + FIX PASS 2.5 Task 0a). Run: bun scripts/release-check.ts
  * (npm: test:release). Also wired into `build-content-index.mjs --release`.
  *
  * Release data (public/data) must contain NO field whose provenance
- * license_status is restricted or unverified; index.json must carry honest
- * verification state, meta_status_counts, and no "public domain" claims.
- * The UI must render cleanly when translation/word meanings/transliteration
- * are absent — simulated here against the engine (no React needed).
+ * license_status is restricted or unverified; meaning fields ship ONLY when
+ * meaning_status = "verified" — draft / needs_review must stay in dev data +
+ * review files (FIX PASS 2.5 Task 0a). Staging builds may pass --allow-draft
+ * to downgrade that rule to a warning; production must never use it.
+ * index.json must carry honest verification state, meta_status_counts, and no
+ * "public domain" claims. The UI must render cleanly when translation/word
+ * meanings/transliteration are absent — simulated here against the engine (no
+ * React needed).
  */
 import { existsSync, readFileSync } from "node:fs";
 import { VerseSearchIndex } from "../src/lib/gita/search";
@@ -23,6 +27,10 @@ import stories from "../public/data/stories.json";
 
 const errors: string[] = [];
 const notes: string[] = [];
+
+// FIX PASS 2.5 Task 0a: --allow-draft is for STAGING builds only. Default
+// (no flag) is strict: any shipped non-verified meaning fails the gate.
+const ALLOW_DRAFT = process.argv.includes("--allow-draft");
 
 function check(ok: boolean, message: string) {
   if (!ok) errors.push(message);
@@ -72,6 +80,13 @@ for (let c = 1; c <= 18; c++) {
     const hasMeaning = typeof raw.meaning_hi === "string" && raw.meaning_hi.length > 0;
     if (hasMeaning && raw.meaning_status === undefined) {
       errors.push(`verse ${v.id}: meaning_hi present but meaning_status missing`);
+    }
+    // FIX PASS 2.5 Task 0a: release ships ONLY verified meanings. Draft /
+    // needs_review must stay in dev data + review files.
+    if (hasMeaning && raw.meaning_status !== "verified") {
+      const msg = `verse ${v.id}: release data carries a "${raw.meaning_status}" meaning — verified only (Task 0a)`;
+      if (ALLOW_DRAFT) notes.push(`staging (--allow-draft): ${msg}`);
+      else errors.push(msg);
     }
     if (!hasMeaning && typeof raw.meaning_en === "string" && raw.meaning_en.length > 0) {
       errors.push(`verse ${v.id}: meaning_en without meaning_hi`);
@@ -212,6 +227,7 @@ if (index.meaning_status_counts) {
 
 // ---------- report ----------
 console.log("=== RELEASE GATE ===");
+console.log(`  mode: ${ALLOW_DRAFT ? "staging (--allow-draft)" : "production (verified meanings only)"}`);
 for (const n of notes) console.log("  note: " + n);
 if (errors.length === 0) {
   console.log(
