@@ -1,12 +1,13 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "standalone",
+  // Static export (ADDENDUM v2 §5c): the app is fully client-side, has no API
+  // routes and uses no next/image, so `next build` emits a deployable `out/`.
+  // See docs/DEPLOY.md for the manual build + offline checklist.
+  output: "export",
+  images: { unoptimized: true },
   devIndicators: false,
-  typescript: {
-    ignoreBuildErrors: true,
-  },
-  reactStrictMode: false,
+  reactStrictMode: true,
 };
 
 export default nextConfig;

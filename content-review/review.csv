@@ -431,7 +431,7 @@ verse_id,status,themes,issues
 11.16,drafted,"infinite | cosmic form",
 11.17,drafted,"radiance | divine weapons",
 11.18,drafted,"eternal | ultimate reality",
-11.19,drafted,"cosmic power | universal form",
+11.19,drafted,"cosmic power | universal form",word-meanings field swap fixed in build-full-content.mjs (dataset quirk 10.33/11.19)
 11.20,drafted,"cosmic presence | fear",
 11.21,drafted,"divine worship | reverence",
 11.22,drafted,"divine beings | cosmic assembly",

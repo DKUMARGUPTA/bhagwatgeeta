@@ -145,8 +145,8 @@ export const UI = {
   read: {
     title: { hi: "गीता पढ़ें", en: "Read the Gita" },
     subtitle: {
-      hi: "18 अध्यायों में से चुनें — इस चरण में 7 अध्याय उपलब्ध हैं।",
-      en: "Choose from 18 chapters — 7 are available in this phase.",
+      hi: "18 अध्याय · 701 श्लोक — सभी अध्याय आपकी डिवाइस पर उपलब्ध हैं।",
+      en: "18 chapters · 701 verses — every chapter is available on your device.",
     },
     available: { hi: "उपलब्ध", en: "Available" },
     comingSoon: { hi: "जल्द", en: "Soon" },
