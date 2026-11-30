@@ -243,12 +243,15 @@ function saveState(state: { verses: Record<string, MeaningRecord> }) {
 // ---------- per-verse pipeline ----------
 let cooldownUntil = 0;
 function noteRateLimited() {
-  // adaptive: any 429 pushes every worker into a 15s cooldown
-  cooldownUntil = Math.max(cooldownUntil, Date.now() + 15000);
+  // adaptive: any 429 pushes every worker into a 45s cooldown
+  cooldownUntil = Math.max(cooldownUntil, Date.now() + 45000);
 }
+let lastCallAt = 0;
 async function pace() {
-  const wait = cooldownUntil - Date.now();
-  if (wait > 0) await new Promise((r) => setTimeout(r, wait));
+  const now = Date.now();
+  const gap = Math.max(cooldownUntil - now, lastCallAt + 1500 - now);
+  lastCallAt = now + Math.max(0, gap);
+  if (gap > 0) await new Promise((r) => setTimeout(r, gap));
 }
 
 async function judgeFidelity(
@@ -387,6 +390,7 @@ async function processVerse(
   let similarity: MeaningRecord["gates"]["similarity"] = "pass";
   if (simHi.flagged || simEn.flagged) {
     regenerations = 1;
+    try {
     await pace();
     const raw = await chatWithBackoff(
       llm,
@@ -417,6 +421,11 @@ async function processVerse(
         similarity = "flagged";
       }
     } else {
+      similarity = "flagged";
+    }
+    } catch {
+      // regen could not complete (e.g. persistent 429) — keep the first
+      // candidate and flag it for review rather than crashing the worker
       similarity = "flagged";
     }
   }
@@ -564,11 +573,13 @@ async function applyDrafts() {
     let touched = false;
     for (const v of ch.verses) {
       const rec = state.verses[v.id];
-      if (!rec || !rec.meaning_hi) continue;
+      // ship only similarity-clean records: flagged ones stay pending review
+      // and must not enter release data (release-check enforces the same rule)
+      if (!rec || !rec.meaning_hi || rec.gates.similarity === "flagged") continue;
       v.meaning_hi = rec.meaning_hi;
       v.meaning_en = rec.meaning_en;
       v.key_terms = rec.key_terms;
-      v.meaning_status = rec.status === "draft" ? "draft" : "needs_review";
+      v.meaning_status = rec.status === "draft" ? "draft" : "needs_review"; // fidelity/oracle flags keep the honest draft-review status
       v.meaning_reviewed_by = null;
       v.meaning_reviewed_at = null;
       if (v.translit_iast === undefined) {

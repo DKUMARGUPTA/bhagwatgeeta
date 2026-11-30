@@ -821,7 +821,25 @@
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
       "meta_status": "draft",
       "meta_source": "llm-draft",
-      "meta_reviewed_at": null
+      "meta_reviewed_at": null,
+      "meaning_hi": "यज्न के लिए किया गया कर्म अन्य कर्मों से बंधन नहीं बनाता। इसी लिए कर्म करो कौन्तेय, मुक्त होकर।",
+      "meaning_en": "Work done for sacrifice does not bind one to other actions. Therefore, perform actions without attachment, O Kaunteya.",
+      "key_terms": [
+        {
+          "sa": "यज्ञार्थात्",
+          "hi": "यज्न के लिए",
+          "en": "for the sake of sacrifice"
+        },
+        {
+          "sa": "कर्मबन्धनः",
+          "hi": "कर्म का बंधन",
+          "en": "bondage of action"
+        }
+      ],
+      "meaning_status": "needs_review",
+      "meaning_reviewed_by": null,
+      "meaning_reviewed_at": null,
+      "translit_iast": "yajñārthātkarmaṇo'nyatra loko'yaṃ karmabandhanaḥ|\ntadarthaṃ karma kaunteya muktasaṃgaḥ samācara\n||9||"
     },
     {
       "id": "3.10",
@@ -3183,7 +3201,25 @@
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
       "meta_status": "curated",
       "meta_source": "hand-authored",
-      "meta_reviewed_at": null
+      "meta_reviewed_at": null,
+      "meaning_hi": "अपना धर्म बेहतर है, भले ही वह दोषपूर्ण हो। दूसरे के धर्म का पालन करना भयानक है।",
+      "meaning_en": "One's own duty, though flawed, is better than another's duty well performed. Another's duty is fraught with fear.",
+      "key_terms": [
+        {
+          "sa": "विगुणः",
+          "hi": "दोषपूर्ण",
+          "en": "flawed/imperfect"
+        },
+        {
+          "sa": "भयावहः",
+          "hi": "भयानक",
+          "en": "frightening/fraught with fear"
+        }
+      ],
+      "meaning_status": "draft",
+      "meaning_reviewed_by": null,
+      "meaning_reviewed_at": null,
+      "translit_iast": "śreyānsvadharmo viguṇaḥ paradharmātsvanuṣṭhitāt|\nsvadharme nidhanaṃ śreyaḥ paradharmo bhayāvahaḥ\n||35||"
     },
     {
       "id": "3.36",

@@ -80,7 +80,9 @@ export async function chatWithBackoff(
       const rateLimited = /429|too many requests/i.test(lastErr);
       if (rateLimited) opts.onRateLimit?.();
       if (attempt === maxAttempts) break;
-      const backoff = rateLimited ? Math.min(60000, 8000 * 2 ** (attempt - 1)) : 2000 * attempt;
+      const backoff = rateLimited
+        ? Math.min(180000, 45000 * 2 ** (attempt - 1))
+        : 3000 * attempt;
       await new Promise((r) => setTimeout(r, backoff));
     }
   }

@@ -41,6 +41,17 @@
       "evidence": "dataset repository publishes the Unlicense",
       "shipped": true
     },
+    "translit_iast": {
+      "label_hi": "IAST लिप्यंतरण (ऐप-निर्मित)",
+      "label_en": "IAST transliteration (app-generated)",
+      "source": "this app — scripts/transliterate.ts, deterministic Devanagari→IAST table written for this project",
+      "author": "app pipeline (deterministic algorithm, no dataset text copied)",
+      "edition": "701 verses",
+      "license_status": "original",
+      "status": "draft",
+      "evidence": "generated locally by scripts/transliterate.ts; round-trip property tested in scripts/translit-test.ts (695/701 exact-canonical, exclusions documented)",
+      "shipped": true
+    },
     "speaker": {
       "label_hi": "वक्ता पंक्ति (उवाच)",
       "label_en": "Speaker line",
@@ -104,6 +115,17 @@
       "status": "fallback",
       "shipped": true
     },
+    "meaning_original": {
+      "label_hi": "सरल अर्थ (ऐप-निर्मित, क्लीन-रूम)",
+      "label_en": "Simple meanings (app-generated, clean-room)",
+      "source": "this app — scripts/gen-meanings.ts; input strictly Devanagari verse text + chapter.verse + speaker; isolation tested by scripts/cleanroom-test.ts; similarity-gated against all restricted translations",
+      "author": "app clean-room pipeline (LLM-assisted, human-reviewable)",
+      "edition": "pilot 30 verses (pass 2); full run pending review",
+      "license_status": "original",
+      "status": "draft",
+      "evidence": "isolation + similarity + fidelity gates; review loop in content-review/meanings-review.csv",
+      "shipped": true
+    },
     "source_note": {
       "label_hi": "स्रोत पंक्ति",
       "label_en": "Source note",
@@ -128,10 +150,15 @@
   "verse_fields": {
     "sanskrit": "sanskrit",
     "translit": "translit",
+    "translit_iast": "translit_iast",
     "words": "words",
     "speaker": "speaker",
     "hindi": "translation_hindi",
     "english": "translation_english",
+    "meaning_hi": "meaning_original",
+    "meaning_en": "meaning_original",
+    "key_terms": "meaning_original",
+    "meaning_status": "meaning_original",
     "themes": "meta_status",
     "emotions": "meta_status",
     "life_situations": "meta_status",

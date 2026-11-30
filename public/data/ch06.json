@@ -1569,7 +1569,14 @@
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
       "meta_status": "draft",
       "meta_source": "llm-draft",
-      "meta_reviewed_at": null
+      "meta_reviewed_at": null,
+      "meaning_hi": "योगी न बहुत खाता है और न ही बिल्कुल नहीं खाता है। न तो ज्यादा सोने वाले को जागते हुए और न अर्जुन को।",
+      "meaning_en": "The yogi does not eat too much, nor does he eat nothing. Neither one who sleeps excessively nor Arjuna when awake.",
+      "key_terms": [],
+      "meaning_status": "needs_review",
+      "meaning_reviewed_by": null,
+      "meaning_reviewed_at": null,
+      "translit_iast": "nātyaśnatastu yogo'sti na caikāntamanaśnataḥ|\nna cātisvapnaśīlasya jāgrato naiva cārjuna\n||16||"
     },
     {
       "id": "6.17",

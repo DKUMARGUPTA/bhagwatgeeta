@@ -777,7 +777,20 @@
       },
       "meta_status": "curated",
       "meta_source": "hand-authored",
-      "meta_reviewed_at": null
+      "meta_reviewed_at": null,
+      "meaning_hi": "जब भी धर्म का गिरावट होती है, भारत, और अधर्म का उदय होता है, तब मैं अपना आत्मा उत्पन्न करता हूँ।",
+      "meaning_en": "Whenever righteousness declines and unrighteousness rises, I manifest myself, O Bharata, to restore the good.",
+      "key_terms": [
+        {
+          "sa": "धर्मस्य",
+          "hi": "धर्म का",
+          "en": "of righteousness"
+        }
+      ],
+      "meaning_status": "draft",
+      "meaning_reviewed_by": null,
+      "meaning_reviewed_at": null,
+      "translit_iast": "yadā yadā hi dharmasya glānirbhavati bhārata|\nabhyutthānamadharmasya tadā''tmānaṃ sṛjāmyaham\n||7||"
     },
     {
       "id": "4.8",
@@ -850,7 +863,40 @@
       "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
       "meta_status": "draft",
       "meta_source": "llm-draft",
-      "meta_reviewed_at": null
+      "meta_reviewed_at": null,
+      "meaning_hi": "धार्मिक लोगों की रक्षा और बुरे लोगों का विनाश के लिए, तथा धर्म की स्थापना के लिए मैं युग-युग में अवतरित होता हूँ।",
+      "meaning_en": "To protect the righteous and destroy the wicked, and to establish dharma, I appear in every age.",
+      "key_terms": [
+        {
+          "sa": "परित्राणाय",
+          "hi": "रक्षा के लिए",
+          "en": "for protection"
+        },
+        {
+          "sa": "साधूनां",
+          "hi": "धार्मिक लोगों के लिए",
+          "en": "of the righteous"
+        },
+        {
+          "sa": "विनाशाय",
+          "hi": "विनाश के लिए",
+          "en": "for destruction"
+        },
+        {
+          "sa": "धर्मसंस्थापनार्थाय",
+          "hi": "धर्म स्थापना के लिए",
+          "en": "for establishing dharma"
+        },
+        {
+          "sa": "युगे युगे",
+          "hi": "युग-युग में",
+          "en": "in age after age"
+        }
+      ],
+      "meaning_status": "draft",
+      "meaning_reviewed_by": null,
+      "meaning_reviewed_at": null,
+      "translit_iast": "paritrāṇāya sādhūnāṃ vināśāya ca duṣkṛtām|\ndharmasaṃsthāpanārthāya saṃbhavāmi yuge yuge\n||8||"
     },
     {
       "id": "4.9",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "content_version": "1.1.0",
+  "content_version": "1.2.0",
   "updated_at": "2026-11-30",
   "verified": false,
   "verification_note": "अंतिम संपादकीय समीक्षा बाकी है: (1) संस्कृत पाठ/पदार्थ/उच्चारण gita/gita खुले डेटासेट से हैं — स्रोत-रिपो Unlicense दस्तावेज़ित; (2) हिन्दी अनुवाद (स्वामी रामसुखदास) और अंग्रेज़ी अनुवाद (स्वामी शिवानन्द) की लाइसेंस स्थिति असत्यापित है, इसलिए ये रिलीज़ डेटा में नहीं हैं; (3) LLM-प्रारूप मेटाडेटा समीक्षा-योग्य है। स्रोत: public/data/provenance.json और content-source/SOURCE.md।",
@@ -198,28 +198,28 @@
   },
   "files": {
     "ch01.json": {
-      "sha256": "d81623f7500c474a70d990378a7de9e899b40356b34e68707cd574cfea9b2bfc",
-      "bytes": 176264
+      "sha256": "2f82a08912e7b773ba85152ace88b7f052005e7e9dd0d07b8ce377a0243ff6ad",
+      "bytes": 177958
     },
     "ch02.json": {
-      "sha256": "7692d862a9f48ce2e07f04b3a37a307aae15e276fd1661e79190cd383e0cfdc9",
-      "bytes": 267761
+      "sha256": "64aeb9d721904904c41ff11f82bec69702b93a49779956ce8db5fb3192ff7ed2",
+      "bytes": 273732
     },
     "ch03.json": {
-      "sha256": "6768d12cea9d1ad9ffe994d333a562fdefc13a0973c7100463612bda7a5a559c",
-      "bytes": 151069
+      "sha256": "a183e1086805a2d8dd944ca69fc8fdd841f47ab5e0f1aefa2404637e7094a679",
+      "bytes": 153021
     },
     "ch04.json": {
-      "sha256": "9e1879ef820a9a4d6c70e42734ff3b97f2a3cb1b32b93b8085eaf4435c350937",
-      "bytes": 149112
+      "sha256": "10d3b3bb675e2d52e4aa31ec64077fe95b6e5876b6ee7c84fbf738e1066d4dee",
+      "bytes": 151465
     },
     "ch05.json": {
       "sha256": "448241f5b264c443a5f22426481baa9b88c6f91fc59b823fd9aadae349b83efe",
       "bytes": 101995
     },
     "ch06.json": {
-      "sha256": "a40cf1d5edf6ae971ba34125abc8bebec477fdaaaf5c285520df459596e6cb7d",
-      "bytes": 167950
+      "sha256": "a94f6ea3a2fd9ed87582ca958abf35af0a0763e8624e6325d4c8ecee87790f4a",
+      "bytes": 168634
     },
     "ch07.json": {
       "sha256": "0d920440c7a32f4fd83f057aa1a1be78af5ae649bd7d90896370c585ab705e0f",
@@ -230,20 +230,20 @@
       "bytes": 93761
     },
     "ch09.json": {
-      "sha256": "f33b587be4fdf67e952b45af700c527fe1b4c77d46d132e6a6bcbd2f49bcbc46",
-      "bytes": 120251
+      "sha256": "c14668ea0b8c038ec7ad03cfe31785cb286480e9e20bdd83279910b143e67d87",
+      "bytes": 121860
     },
     "ch10.json": {
       "sha256": "bd1b81dd6034588b46a1c8bcde014de01710ce86f440588a2885106cc6b9ea73",
       "bytes": 146986
     },
     "ch11.json": {
-      "sha256": "2d1b0d2f808b63cf2fc5a08b6ee95f8147507b4ac4dd6de927830f91d276ca2d",
-      "bytes": 212210
+      "sha256": "e60b6ec211a6b84fc75145d8193b84d326838c1d774b1d669130a954e82f15e3",
+      "bytes": 214601
     },
     "ch12.json": {
-      "sha256": "a5d05b86076062a9519425e8a5c95f56613d67a87c1166a7a642e326a563d3bd",
-      "bytes": 67461
+      "sha256": "d8715c302d429fb18a05c9d6505258bb323bc03478d1344b2802f6825b842d92",
+      "bytes": 68858
     },
     "ch13.json": {
       "sha256": "444d36aa03667d4fdc06431d5e6d48411e318500d6e2f149697ef13021836b1c",
@@ -262,20 +262,20 @@
       "bytes": 83307
     },
     "ch17.json": {
-      "sha256": "5345c3f18cae38ca93a149637de8b0bee487ed08ed6b6d960587663efb207371",
-      "bytes": 97022
+      "sha256": "0ff058c611d0d9c7ff2aaa5a607aea1a021edc23539120b29c57cf72537515fa",
+      "bytes": 97866
     },
     "ch18.json": {
-      "sha256": "c2281f5fa1e7b014a650b671c3b3f1644cd0ec124e550e445adb0378be73b8f7",
-      "bytes": 293526
+      "sha256": "0f3dd073fce991755840248a34a9db09b9bcd9a771cd2d3111d04cbfb6e23da6",
+      "bytes": 296899
     },
     "motifs.json": {
       "sha256": "bab99cead02d7ab10c2fd96950a2c8ed4b02e63a04326f0e52fd20d21d42d747",
       "bytes": 4426
     },
     "provenance.json": {
-      "sha256": "5e42ea1a1296ec977753391bda275f8156134a015669a04ec9c0fbc891fdb4e2",
-      "bytes": 8428
+      "sha256": "b390fa660c41480800a41576b6cd86d8d639cef238441d785885dee7e039c880",
+      "bytes": 10045
     },
     "stories.json": {
       "sha256": "ba5786affd336454f26b166cb823ff4363f0b4b49594010dd1e44603cf789535",
@@ -304,5 +304,11 @@
     "name_hi": "गीता प्रेस परम्परा — 701 श्लोक",
     "name_en": "Gita Press tradition — 701 verses",
     "total_verses": 701
+  },
+  "meaning_status_counts": {
+    "draft": 15,
+    "verified": 0,
+    "needs_review": 4,
+    "none": 682
   }
 }
