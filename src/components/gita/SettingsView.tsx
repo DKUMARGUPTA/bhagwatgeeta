@@ -35,7 +35,7 @@ import {
 import { useContent } from "./ContentProvider";
 import { UI, useT } from "@/lib/gita/strings";
 import { useGitaStore, type FontScale, type Lang, type ThemeMode } from "@/lib/gita/store";
-import { APP_VERSION, CONTENT_VERSION } from "@/lib/gita/config";
+import { APP_VERSION } from "@/lib/gita/config";
 import { cn } from "@/lib/utils";
 
 function Section({
@@ -298,7 +298,7 @@ export function SettingsView() {
             </div>
             <div className="flex justify-between gap-4">
               <dt className="text-muted-foreground">{t(UI.settings.contentVersion)}</dt>
-              <dd className="font-medium">{index?.content_version ?? CONTENT_VERSION}</dd>
+              <dd className="font-medium">{index?.content_version ?? "—"}</dd>
             </div>
             <div className="flex justify-between gap-4">
               <dt className="text-muted-foreground">{t(UI.settings.verify)}</dt>

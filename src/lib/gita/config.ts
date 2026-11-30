@@ -10,8 +10,8 @@ export const APP_TAGLINE_EN = "Answers to your questions — with verse, story a
 export const APP_VERSION = "0.1.0";
 export const DATA_BASE = "/data";
 
-/** Content version for cache-busting; must match public/data/index.json */
-export const CONTENT_VERSION = "0.1.2";
+// NOTE: the content version lives ONLY in public/data/index.json
+// (index.content_version) — single source of truth, ADDENDUM v2 §3.6.
 
 export const STORAGE_KEYS = {
   app: "gita-sarathi",

@@ -8,7 +8,7 @@
  * so the dev server's changing asset hashes never poison the cache.
  */
 
-const CACHE = "gita-sarathi-v1";
+const CACHE = "gita-sarathi-v2";
 const PRECACHE = ["/", "/data/index.json", "/manifest.webmanifest", "/logo.svg"];
 
 self.addEventListener("install", (event) => {

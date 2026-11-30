@@ -145,7 +145,17 @@ export function ShlokaCard({
             <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-saffron">
               {verse.speaker}
             </p>
-            <p className="mt-0.5 text-sm font-semibold text-foreground">{verseRef(verse, lang)}</p>
+            <p className="mt-0.5 flex items-center gap-2 text-sm font-semibold text-foreground">
+              {verseRef(verse, lang)}
+              {verse.meta_status && verse.meta_status !== "curated" && (
+                <span
+                  className="shrink-0 rounded-full border border-border bg-muted/60 px-2 py-0.5 text-[10px] font-medium text-muted-foreground"
+                  title={lang === "hi" ? "सहायक मेटाडेटा समीक्षा-योग्य है" : "Metadata pending editorial review"}
+                >
+                  {lang === "hi" ? "संशोधन-योग्य (draft)" : "Needs review (draft)"}
+                </span>
+              )}
+            </p>
           </div>
           <span className="shrink-0 rounded-full border border-border bg-muted/60 px-2.5 py-1 text-[11px] font-medium text-muted-foreground">
             {lang === "hi"

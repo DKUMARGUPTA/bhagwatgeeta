@@ -29,6 +29,22 @@ for (const name of readdirSync(dataDir)) {
 index.files = Object.fromEntries(Object.entries(files).sort(([a], [b]) => a.localeCompare(b)));
 index.updated_at = new Date().toISOString().slice(0, 10);
 
+// meta_status_counts (ADDENDUM v2 §3.3) — computed from the chapter files so
+// index.json stays the single source of truth for content status.
+{
+  const counts = { curated: 0, draft: 0, fallback: 0 };
+  for (const name of Object.keys(files)) {
+    const m = /^ch(\d+)\.json$/.exec(name);
+    if (!m) continue;
+    const ch = JSON.parse(readFileSync(join(dataDir, name), "utf8"));
+    for (const v of ch.verses) {
+      const status = v.meta_status ?? "draft";
+      counts[status] = (counts[status] ?? 0) + 1;
+    }
+  }
+  index.meta_status_counts = counts;
+}
+
 writeFileSync(indexPath, `${JSON.stringify(index, null, 2)}\n`, "utf8");
 
 let total = 0;

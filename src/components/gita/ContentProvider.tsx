@@ -47,6 +47,9 @@ export function ContentProvider({ children }: { children: React.ReactNode }) {
       try {
         const [index, verses, aux] = await Promise.all([getIndex(), getAllVerses(), getAux()]);
         if (cancelled) return;
+        // Chat index excludes fallback verses (ADDENDUM v2 §3.2): Read, Sheets
+        // and Saved keep the full list via `verses`.
+        const chatVerses = verses.filter((v) => v.meta_status !== "fallback");
         setState({
           ready: true,
           error: null,
@@ -54,7 +57,7 @@ export function ContentProvider({ children }: { children: React.ReactNode }) {
           verses,
           stories: aux.stories.stories,
           aux,
-          search: getSearchIndex(verses),
+          search: getSearchIndex(chatVerses),
         });
       } catch (err) {
         if (cancelled) return;
