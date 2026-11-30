@@ -41,6 +41,17 @@
       "evidence": "dataset repository publishes the Unlicense",
       "shipped": true
     },
+    "translit_iast": {
+      "label_hi": "IAST लिप्यंतरण (ऐप-निर्मित)",
+      "label_en": "IAST transliteration (app-generated)",
+      "source": "this app — scripts/transliterate.ts, deterministic Devanagari→IAST table written for this project",
+      "author": "app pipeline (deterministic algorithm, no dataset text copied)",
+      "edition": "701 verses",
+      "license_status": "original",
+      "status": "draft",
+      "evidence": "generated locally by scripts/transliterate.ts; round-trip property tested in scripts/translit-test.ts (695/701 exact-canonical, exclusions documented)",
+      "shipped": true
+    },
     "speaker": {
       "label_hi": "वक्ता पंक्ति (उवाच)",
       "label_en": "Speaker line",
@@ -128,6 +139,7 @@
   "verse_fields": {
     "sanskrit": "sanskrit",
     "translit": "translit",
+    "translit_iast": "translit_iast",
     "words": "words",
     "speaker": "speaker",
     "hindi": "translation_hindi",
