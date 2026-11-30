@@ -131,6 +131,15 @@ export const UI = {
     skipToContent: { hi: "मुख्य सामग्री पर जाएँ", en: "Skip to main content" },
     sceneLabel: { hi: "दृश्य", en: "Scene" },
   },
+  help: {
+    button: { hi: "सहायता", en: "Help" },
+    title: { hi: "सहायता — आप अकेले नहीं हैं", en: "Help — you are not alone" },
+    intro: {
+      hi: "अगर मन भारी है, तो किसी से बात करना सबसे अच्छा कदम है। ये सेवाएँ मुफ़्त और गोपनीय हैं।",
+      en: "If things feel heavy, talking to someone is the best step. These services are free and confidential.",
+    },
+    close: { hi: "बंद करें", en: "Close" },
+  },
   chips: {
     story: { hi: "पूरी कहानी", en: "Full story" },
     animate: { hi: "एनिमेशन", en: "Animate" },

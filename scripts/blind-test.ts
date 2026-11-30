@@ -14,18 +14,17 @@ import { isPureGreeting } from "../src/lib/gita/nlu";
 import { normalizeVerse } from "../src/lib/gita/verse";
 import { normalizeText } from "../src/lib/gita/text";
 import type { GitaStory, GitaVerse, Synonyms, Templates } from "../src/lib/gita/types";
+import { DATA_MODE, loadJson, loadVerses } from "./lib/data";
 
-import synonyms from "../public/data/synonyms.json";
-import templates from "../public/data/templates.json";
-import stories from "../public/data/stories.json";
+// mode-aware data loading (Task 0e): GITA_DATA_MODE=dev reads public/data-dev
+const synonyms = loadJson<Synonyms>("synonyms.json");
+const templates = loadJson<Templates>("templates.json");
+const stories = loadJson<{ stories: GitaStory[] }>("stories.json");
+const rawVerses = loadVerses<GitaVerse>();
 
-const verses: GitaVerse[] = [];
-for (let c = 1; c <= 18; c++) {
-  const p = `../public/data/ch${String(c).padStart(2, "0")}.json`;
-  if (!existsSync(new URL(p, import.meta.url))) continue;
-  const ch = JSON.parse(readFileSync(new URL(p, import.meta.url), "utf8")) as { verses: GitaVerse[] };
-  verses.push(...ch.verses.map((v) => normalizeVerse(v as unknown as Record<string, unknown>)));
-}
+console.log("[data mode: " + DATA_MODE + "] " + (DATA_MODE === "dev" ? "public/data-dev (full dataset)" : "public/data (release)"));
+
+const verses = rawVerses.map((v) => normalizeVerse(v as unknown as Record<string, unknown>));
 
 // Chat index excludes fallback verses once meta_status exists (ADDENDUM v2 §3);
 // verses without meta_status (pre-fix data) all count as non-fallback here.
@@ -34,9 +33,9 @@ const chatVerses = verses.filter(
 );
 const index = new VerseSearchIndex(chatVerses);
 const ctxBase = {
-  templates: templates as unknown as Templates,
-  synonyms: synonyms as unknown as Synonyms,
-  stories: (stories as { stories: GitaStory[] }).stories,
+  templates,
+  synonyms,
+  stories: stories.stories,
   index,
 };
 

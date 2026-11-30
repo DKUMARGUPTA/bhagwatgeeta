@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev -p 3000 2>&1 | tee dev.log",
+    "prebuild": "bun scripts/release-check.ts && bun scripts/check-prebuild.ts",
     "build": "next build",
+    "postbuild": "bun scripts/check-out.ts",
     "lint": "eslint .",
     "test": "bun scripts/persona-test.ts && bun scripts/crisis-test.ts && bun scripts/blind-test.ts",
     "test:persona": "bun scripts/persona-test.ts",

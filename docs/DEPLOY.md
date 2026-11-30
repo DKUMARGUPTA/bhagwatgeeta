@@ -27,11 +27,27 @@ literal "undefined".
 
 ```bash
 bun install
-bun run test          # persona + crisis + blind suites
+bun run test          # persona + crisis + blind suites (GITA_DATA_MODE=dev runs the same suites against public/data-dev)
 bun run test:release  # release gate
 bun run lint
-bun run build         # next build -> out/  (static export)
+bun run build         # prebuild guard -> next build -> out/ -> postbuild guard (static export)
 ```
+
+### Build guards (FIX PASS 2)
+
+`bun run build` is wrapped by two hard gates:
+
+- **`prebuild`** (`scripts/check-prebuild.ts`): runs the release gate
+  (`scripts/release-check.ts`), then fails the build when
+  `NEXT_PUBLIC_CONTENT_MODE=dev` is set or `public/data-dev/` exists — a static
+  export copies `public/` verbatim, so a leftover dev dataset would ship
+  restricted translations to end users.
+- **`postbuild`** (`scripts/check-out.ts`): scans `out/` and fails when
+  (1) any `data-dev` folder or the `"/data-dev"` path literal leaked into the
+  bundle, (2) any shipped provenance class is marked `shipped` with
+  `license_status` `restricted`/`unverified`, or (3) the literal string
+  `"undefined"` appears in `.json` values or rendered `.html` (minified `.js`
+  is exempt — the runtime identifier is legitimate there).
 
 Serve the export locally to smoke-test: `bunx serve out` (or any static file
 server). The service worker requires https or localhost.

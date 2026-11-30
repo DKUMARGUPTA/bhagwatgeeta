@@ -15,18 +15,15 @@ import { composeMessage, type ChatSession } from "../src/lib/gita/composer";
 import { phoneticSkeleton } from "../src/lib/gita/phonetics";
 import type { VerseSearchIndex } from "../src/lib/gita/search";
 import type { GitaStory, GitaVerse, Synonyms, Templates } from "../src/lib/gita/types";
+import { DATA_MODE, loadJson, loadVerses } from "./lib/data";
 
-import synonyms from "../public/data/synonyms.json";
-import templates from "../public/data/templates.json";
-import stories from "../public/data/stories.json";
+const synonyms = loadJson<Synonyms>("synonyms.json");
+const templates = loadJson<Templates>("templates.json");
+const stories = loadJson<{ stories: GitaStory[] }>("stories.json");
 
-const verses: GitaVerse[] = [];
-for (let c = 1; c <= 18; c++) {
-  const p = `../public/data/ch${String(c).padStart(2, "0")}.json`;
-  if (!existsSync(new URL(p, import.meta.url))) continue;
-  const ch = JSON.parse(readFileSync(new URL(p, import.meta.url), "utf8")) as { verses: GitaVerse[] };
-  verses.push(...ch.verses);
-}
+console.log("[data mode: " + DATA_MODE + "] " + (DATA_MODE === "dev" ? "public/data-dev (full dataset)" : "public/data (release)"));
+
+const verses = loadVerses<GitaVerse>();
 
 // Minimal stand-in search index stub is NOT needed: crisis responses never
 // reach search. composeMessage requires an index object only when it goes
@@ -41,9 +38,9 @@ const stubIndex = {
 } as unknown as VerseSearchIndex;
 
 const ctxBase = {
-  templates: templates as unknown as Templates,
-  synonyms: synonyms as unknown as Synonyms,
-  stories: (stories as { stories: GitaStory[] }).stories,
+  templates,
+  synonyms,
+  stories: stories.stories,
   index: stubIndex,
 };
 

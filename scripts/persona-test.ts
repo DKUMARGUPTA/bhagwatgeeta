@@ -7,26 +7,22 @@ import { VerseSearchIndex } from "../src/lib/gita/search";
 import { composeMessage, type ChatSession } from "../src/lib/gita/composer";
 import { assessSafety } from "../src/lib/gita/safety";
 import type { GitaStory, GitaVerse, Synonyms, Templates } from "../src/lib/gita/types";
+import { DATA_MODE, loadJson, loadVerses } from "./lib/data";
 
-import synonyms from "../public/data/synonyms.json";
-import templates from "../public/data/templates.json";
-import stories from "../public/data/stories.json";
-import { existsSync, readFileSync } from "node:fs";
+// mode-aware data loading (Task 0e): GITA_DATA_MODE=dev reads public/data-dev
+const synonyms = loadJson<Synonyms>("synonyms.json");
+const templates = loadJson<Templates>("templates.json");
+const stories = loadJson<{ stories: GitaStory[] }>("stories.json");
 
-// load every chapter file that exists (works with partial and full content)
-const verses: GitaVerse[] = [];
-for (let c = 1; c <= 18; c++) {
-  const p = `../public/data/ch${String(c).padStart(2, "0")}.json`;
-  if (!existsSync(new URL(p, import.meta.url))) continue;
-  const ch = JSON.parse(readFileSync(new URL(p, import.meta.url), "utf8")) as { verses: GitaVerse[] };
-  verses.push(...ch.verses);
-}
+console.log("[data mode: " + DATA_MODE + "] " + (DATA_MODE === "dev" ? "public/data-dev (full dataset)" : "public/data (release)"));
+
+const verses = loadVerses<GitaVerse>();
 
 const index = new VerseSearchIndex(verses);
 const ctxBase = {
-  templates: templates as unknown as Templates,
-  synonyms: synonyms as unknown as Synonyms,
-  stories: (stories as { stories: GitaStory[] }).stories,
+  templates,
+  synonyms,
+  stories: stories.stories,
   index,
 };
 
