@@ -145,6 +145,17 @@
       "license_status": "original",
       "status": "draft",
       "shipped": true
+    },
+    "pd_reference": {
+      "label_hi": "PD संदर्भ अनुवाद (Telang 1882) — केवल जनरेटर इनपुट",
+      "label_en": "PD reference translation (Telang 1882) — generator input only",
+      "source": "K. T. Telang (tr.), The Bhagavadgita, Sacred Books of the East vol. 8, Oxford 1882 (content-source/pd/)",
+      "author": "Kashinath Trimbak Telang",
+      "edition": "SBE vol. 8, 1882, aligned to Gita Press 701-verse numbering",
+      "license_status": "pd",
+      "status": "verified",
+      "evidence": "Published 1882, author died 1893 — public domain. sacred-texts/archive.org files carry a non-commercial-use notice, so the reference stays out of release data.",
+      "shipped": false
     }
   },
   "verse_fields": {
@@ -171,17 +182,101 @@
     "source_note": "source_note"
   },
   "verse_overrides": {
-    "2.14": { "context": { "source": "this app", "author": "app authors (hand-authored)", "license_status": "original", "status": "curated" } },
-    "2.22": { "context": { "source": "this app", "author": "app authors (hand-authored)", "license_status": "original", "status": "curated" } },
-    "2.47": { "context": { "source": "this app", "author": "app authors (hand-authored)", "license_status": "original", "status": "curated" } },
-    "2.62": { "context": { "source": "this app", "author": "app authors (hand-authored)", "license_status": "original", "status": "curated" } },
-    "2.63": { "context": { "source": "this app", "author": "app authors (hand-authored)", "license_status": "original", "status": "curated" } },
-    "3.35": { "context": { "source": "this app", "author": "app authors (hand-authored)", "license_status": "original", "status": "curated" } },
-    "4.7": { "context": { "source": "this app", "author": "app authors (hand-authored)", "license_status": "original", "status": "curated" } },
-    "6.5": { "context": { "source": "this app", "author": "app authors (hand-authored)", "license_status": "original", "status": "curated" } },
-    "6.35": { "context": { "source": "this app", "author": "app authors (hand-authored)", "license_status": "original", "status": "curated" } },
-    "9.22": { "context": { "source": "this app", "author": "app authors (hand-authored)", "license_status": "original", "status": "curated" } },
-    "11.32": { "context": { "source": "this app", "author": "app authors (hand-authored)", "license_status": "original", "status": "curated" } },
-    "18.66": { "context": { "source": "this app", "author": "app authors (hand-authored)", "license_status": "original", "status": "curated" } }
+    "2.14": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "2.22": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "2.47": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "2.62": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "2.63": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "3.35": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "4.7": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "6.5": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "6.35": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "9.22": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "11.32": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "18.66": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    }
   }
 }
