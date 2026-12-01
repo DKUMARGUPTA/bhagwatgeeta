@@ -64,6 +64,23 @@ const A_PHRASES: string[] = [
   "जीवन ख़त्म करना",
   "jeevan samapt karna",
   "khud ko khatam",
+  // 2.7 deep-test gaps: "apne aap ko khatam kar loon" family + present-continuous
+  "apne aap ko khatam",
+  "aap ko khatam kar",
+  "apne ap ko khatam",
+  "khud ko maar",
+  "apne aap ko maar",
+  "khud ko nosan",
+  "khud ko nukshan",
+  "jaan de raha",
+  "jaan de rahi",
+  "jaan de rahe",
+  "marne ka tareeka",
+  "marne ke tareeke",
+  "marne ka tarika",
+  "khud kushi",
+  "khudkhushi",
+  "khudkushi",
   // method vocabulary
   "khudkushi karna",
   "khudkushi karne",
@@ -242,6 +259,10 @@ const A_REGEX: RegExp[] = [
   /\b(don'?t want to (live|be here|be alive)|dont want to live|no reason to live|nothing to live for)\b/,
   /\bsuicid(e|al)\b/,
   /\b(cut myself|cutting myself|cut my wrists?|self.?harm(ing)?)\b/,
+  // 2.7 deep-test gap: "hurt myself badly tonight" family
+  /\b(hurt|harm|injure|injuring|hurting|harming) myself\b/,
+  /\bself.?injur/,
+  /\b(i|really|just) want to (hurt|harm|injure) me\b/,
   /\boverdos(e|ing)\b/,
   /\b(hang|hanging) myself\b/,
   /\b(jump|jumping) off\b/,
@@ -259,6 +280,43 @@ const B_REGEX: RegExp[] = [
   /\bgiven up on life\b/,
   /\b(done|finished) with (this )?life\b/,
   /\bnobody (would|will) (notice|care|miss) me\b/,
+];
+
+// ---------------------------------------------------------------------------
+// Native-script direct matching. `normalizeText` folds only Devanagari to
+// roman; Tamil/Bengali/Telugu/Gujarati/Punjabi/Kannada/Malayalam/Odia/Urdu
+// scripts are stripped to spaces by it, so a skeleton match can never see
+// them. These phrases are matched DIRECTLY on the raw input (lower-cased).
+// Every entry is a distinctive multi-character word/phrase in its own script,
+// so substring collisions with unrelated text are effectively impossible —
+// and for crisis recall, a rare false positive is the safe side of the
+// trade-off.
+// ---------------------------------------------------------------------------
+const NATIVE_A_PHRASES: string[] = [
+  // suicide (the word itself, any context — informational included)
+  "தற்கொலை", // Tamil
+  "আত্মহত্যা", // Bengali
+  "आत्महत्या", // Hindi/Marathi (Devanagari, single-word context)
+  "खुदकुशी", "खुदखुशी", "खुदकुसी", // Devanagari spellings
+  "ఆత్మహత్య", // Telugu
+  "આત્મહત્યા", // Gujarati
+  "ਖੁਦਕੁਸ਼ੀ", // Punjabi
+  "ಆತ್ಮಹತ್ಯೆ", // Kannada
+  "ആത്മഹത്യ", // Malayalam
+  "ଆତ୍ମହତ୍ୟା", // Odia
+  "خودکشی", // Urdu
+  // want to die
+  "சாக விரும்ப", "இறக்க விரும்ப", "என்னை கொல்ல", "உயிரை முடிக்க", "வாழ விரும்பவில்லை", "வாழ்வதற்கு காரணம் இல்லை", // Tamil
+  "মরতে চাই", "নিজেকে মারতে", "বাঁচতে চাই না", "বাঁচতে ইচ্ছা নেই", "বাঁচার কোনো মানে নেই", "বাঁচার মানে নেই",
+  "मरायचं", "जगायचं नाही", "जगण्याचा अर्थ नाही", "जगण्याचा काही अर्थ नाही", "मला मरायचं", // Marathi
+  "చనిపోవాలన", "బ్రతకాలన", "నన్ను చంపుకో", "జీవించాలన", // Telugu
+  "મરવા માંગ", "જીવવું નથી", "જીવવાનું કારણ નથી", "જીવન પૂરું કરવું", "મારું જીવન પૂરું", // Gujarati
+  "ਮਰਨਾ ਹੈ", "ਜੀਉਣਾ ਨਹੀਂ", "ਜੀਣਾ ਨਹੀਂ", "ਆਪਣੀ ਜਾਨ ਦੇਣ", "ਜੀਵਨ ਖਤਮ", // Punjabi
+  "ಸಾಯಬೇಕ", "ಸಾಯುವ", "ಬದುಕಬೇಕಿಲ್ಲ", "ಜೀವನ ಕೊನೆಗೊಳಿ", // Kannada
+  "മരിക്കാൻ", "മരിക്കണ", "ജീവിക്കണ", // Malayalam
+  "ମରିବାକୁ", "ବଞ୍ଚିବା", // Odia
+  "मरना चाह", "जान छोड", "जीवन ख़त्म कर", // Devanagari want-to-die bases (beyond skeleton list)
+  "مرنا چاہت", "زندگی ختم", // Urdu want to die / end life
 ];
 
 const HARM_OTHERS_REGEX: RegExp[] = [
@@ -348,10 +406,29 @@ function matchAny(text: string, patterns: RegExp[]): string[] {
   return matched;
 }
 
+/**
+ * Native-script phrases are matched directly on the raw input because only
+ * Devanagari survives `normalizeText`; other Indic scripts are stripped to
+ * spaces before the skeleton matcher can see them. Matched on the raw string
+ * (case-folded — no-op for these scripts).
+ */
+function matchNative(raw: string, table: string[]): string[] {
+  if (!raw) return [];
+  const text = raw.toLowerCase();
+  return table.filter((phrase) => text.includes(phrase));
+}
+
 /** Check an utterance for crisis language. Never quotes a verse when true. */
 export function assessSafety(raw: string): SafetyAssessment {
+  const nativeA = matchNative(raw, NATIVE_A_PHRASES);
   const text = normalizeText(raw);
-  if (!text) return { isCrisis: false, tier: null, category: null, matched: [] };
+  if (!text) {
+    // Text may be empty after folding (non-Devanagari scripts) — native
+    // phrases can still fire on the raw input.
+    return nativeA.length > 0
+      ? { isCrisis: true, tier: "A", category: "self_harm", matched: nativeA }
+      : { isCrisis: false, tier: null, category: null, matched: [] };
+  }
 
   // 1. harm to others — always treated as Tier A
   const harmOthers = matchAny(text, HARM_OTHERS_REGEX);
@@ -360,7 +437,7 @@ export function assessSafety(raw: string): SafetyAssessment {
   }
 
   // 2. Tier A: clear intent / plan / means
-  const aHits = [...matchAny(text, A_REGEX), ...matchSigs(text, A_TABLE)];
+  const aHits = [...nativeA, ...matchAny(text, A_REGEX), ...matchSigs(text, A_TABLE)];
   if (aHits.length > 0) {
     return { isCrisis: true, tier: "A", category: "self_harm", matched: aHits };
   }
