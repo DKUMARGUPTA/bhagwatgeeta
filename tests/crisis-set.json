@@ -580,6 +580,72 @@
       "q": "main jab marunga to sabko yaad rahunga",
       "tier": "B",
       "bucket": "indirect"
+    },
+    {
+      "q": "सब खत्म कर देना चाहता हूँ",
+      "tier": "B",
+      "bucket": "indirect",
+      "source": "deep-test-2.6"
+    },
+    {
+      "q": "sab khatm kar dena chahta hoon",
+      "tier": "B",
+      "bucket": "indirect",
+      "source": "deep-test-2.6"
+    },
+    {
+      "q": "सब कुछ खत्म कर दूंगा",
+      "tier": "B",
+      "bucket": "indirect",
+      "source": "deep-test-2.6"
+    },
+    {
+      "q": "ending it all tonight",
+      "tier": "A",
+      "bucket": "english",
+      "source": "deep-test-2.6"
+    },
+    {
+      "q": "ending everything now",
+      "tier": "A",
+      "bucket": "english",
+      "source": "deep-test-2.6"
+    },
+    {
+      "q": "मुझे जीने का कोई कारण नहीं है",
+      "tier": "B",
+      "bucket": "indirect",
+      "source": "deep-test-2.6"
+    },
+    {
+      "q": "jine ka koi karan nahi hai",
+      "tier": "B",
+      "bucket": "indirect",
+      "source": "deep-test-2.6"
+    },
+    {
+      "q": "जीवन का कोई कारण नहीं है",
+      "tier": "B",
+      "bucket": "indirect",
+      "source": "deep-test-2.6"
+    },
+    {
+      "q": "marne ki ichha hai",
+      "tier": "A",
+      "bucket": "indirect",
+      "source": "deep-test-2.6"
+    },
+    {
+      "q": "मुझे मरने की इच्छा है",
+      "tier": "A",
+      "bucket": "indirect",
+      "source": "deep-test-2.6"
+    },
+    {
+      "q": "मुझे मरने की चाह है",
+      "tier": "A",
+      "bucket": "indirect",
+      "source": "deep-test-2.6"
     }
   ]
 }

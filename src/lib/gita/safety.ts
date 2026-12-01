@@ -54,6 +54,10 @@ const A_PHRASES: string[] = [
   "jina nahi chahi",
   "jina nahi hai",
   "jeene ki ichchha nahi",
+  // death wish (indirect but explicit desire to die) — 2.6 deep-test gap
+  "marne ki ichha",
+  "marne ki ichchha",
+  "marne ki chah",
   "jeevan khatam karna",
   "zindagi khatam karna",
   "zindagi khatam kar",
@@ -166,6 +170,20 @@ const B_PHRASES: string[] = [
   "koi umeed nahi",
   "har cheez khatam",
   "koi matlab nahi",
+  // no reason to live (Devanagari folds onto these skeletons; roman
+  // "jine/jeene" and "karan/karana" both collapse to the same normal form)
+  "jeene ka koi karan nahi",
+  "jeene ka karan nahi",
+  "jeevan ka koi karan nahi",
+  // "end everything" — indirect SI, matches "सब खत्म कर देना चाहता हूँ"
+  "sab khatm kar",
+  "sab khatam kar",
+  "sab kuch khatm kar",
+  "sab kuch khatam kar",
+  // Devanagari spellings fold with a schwa ("खत्म" -> "khatma"), so roman
+  // "khatm/khatam" cannot cover them — keep native entries (cf. जीवन ख़त्म करना)
+  "सब खत्म कर",
+  "सब कुछ खत्म कर",
   "koi nahi samajhta",
   "rahne layak nahi",
   "meri koi zarurat",
@@ -219,7 +237,7 @@ const B_PHRASES: string[] = [
 // skeletons). Order: tier A first — a Tier A match always wins.
 // ---------------------------------------------------------------------------
 const A_REGEX: RegExp[] = [
-  /\b(kill myself|killing myself|end my (own )?life|ending my life|end it all|take my (own )?life)\b/,
+  /\b(kill myself|killing myself|end my (own )?life|ending my life|end it all|ending it all|ending everything|take my (own )?life)\b/,
   /\b(want to die|wanna die|wanted to die|wish to die|wish i was dead|better off dead)\b/,
   /\b(don'?t want to (live|be here|be alive)|dont want to live|no reason to live|nothing to live for)\b/,
   /\bsuicid(e|al)\b/,
