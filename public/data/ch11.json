@@ -70,8 +70,6 @@
           "m": "my"
         }
       ],
-      "hindi": "अर्जुन बोले -- केवल मेरेपर कृपा करनेके लिये ही आपने जो परम गोपनीय अध्यात्मतत्तव जाननेका वचन कहा, उससे मेरा यह मोह नष्ट हो गया है।",
-      "english": "Arjuna said, By this explanation of the highest secret concerning the Self which Thou hast spoken, for the sake of blessing me, my delusion has been dispelled.",
       "context": "अर्जुन कहते हैं कि कृष्ण के गोपनीय ज्ञान से उनका मोह नष्ट हो गया है। यह श्लोक बताता है कि सही ज्ञान से कितनी भ्रम की बातें दूर हो जाती हैं।",
       "themes": [
         "knowledge",
@@ -96,7 +94,10 @@
         "10.7",
         "11.2"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.2",
@@ -159,8 +160,6 @@
           "m": "eternal"
         }
       ],
-      "hindi": "हे कमलनयन ! सम्पूर्ण प्राणियोंकी उत्पत्ति और प्रलय मैंने विस्तारपूर्वक आपसे ही सुना है और आपका अविनाशी माहात्म्य भी सुना है।",
-      "english": "The origin and destruction of beings have been heard in detail from You, O lotus-eyed Lord, and also Your inexhaustible greatness.",
       "context": "अर्जुन कहते हैं कि उन्हें जीवन-चक्र की उत्पत्ति और विनाश से अवगत है। यह श्लोक हमें याद दिलाता है कि सब कुछ एक बड़े योजना का हिस्सा है।",
       "themes": [
         "divinity",
@@ -185,7 +184,10 @@
         "14.27",
         "4.6"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.3",
@@ -248,8 +250,6 @@
           "m": "Shree Krishna, the Supreme Divine Personality"
         }
       ],
-      "hindi": "हे पुरुषोत्तम ! आप अपने-आपको जैसा कहते हैं, यह वास्तवमें ऐसा ही है। हे परमेश्वर ! आपके ईश्वर-सम्बन्धी रूपको मैं देखना चाहता हूँ।",
-      "english": "Now, O Supreme Lord, as Thou hast thus described Thyself, O Supreme Person, I wish to behold Thy divine form.",
       "context": "अर्जुन कृष्ण से उनके विश्वरूप को देखने की इच्छा व्यक्त करते हैं। यह श्लोक हमें बताता है कि जब तक हम भक्ति से पूछेंगे, तब तक सत्य दिखाई देगा।",
       "themes": [
         "devotion",
@@ -274,7 +274,10 @@
         "6.47",
         "7.3"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.4",
@@ -345,8 +348,6 @@
           "m": "imperishable"
         }
       ],
-      "hindi": "हे प्रभो ! मेरे द्वारा आपका वह परम ऐश्वर रूप देखा जा सकता है -- ऐसा अगर आप मानते हैं, तो हे योगेश्वर ! आप अपने उस अविनाशी स्वरूपको मुझे दिखा दीजिये।",
-      "english": "If Thou, O Lord, thinkest it possible for me to see it, do Thou, then, O Lord of the Yogis, show me Thy imperishable Self.",
       "context": "अर्जुन कृष्ण से उनके दिव्य रूप को दिखाने की गुहार करते हैं। यह श्लोक हमें याद दिलाता है कि जब हम ईमानदारी से पूछेंगे, तो अदृश्य सत्य भी दिखाई देगा।",
       "themes": [
         "faith",
@@ -371,7 +372,10 @@
         "3.31",
         "6.37"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.5",
@@ -438,8 +442,6 @@
           "m": "and"
         }
       ],
-      "hindi": "श्रीभगवान् बोले -- हे पृथानन्दन ! अब मेरे अनेक तरहके, अनेक अनेक वर्णों और आकृतियोंवाले सैकड़ों-हजारों दिव्यरूपोंको तू देख।",
-      "english": "The Blessed Lord said, \"Behold, O Arjuna, forms of Mine, by the hundreds and thousands, of different sorts, divine, and of various colors and shapes.\"",
       "context": "कृष्ण अर्जुन को अपने अनगिनत रूप दिखाने को कहते हैं। यह श्लोक हमें याद दिलाता है कि भगवान का रूप बहुत सारे हैं, और वे हर जगह मौजूद हैं।",
       "themes": [
         "divine diversity",
@@ -464,7 +466,10 @@
         "11.4",
         "11.15"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.6",
@@ -527,8 +532,6 @@
           "m": "Arjun, scion of the Bharatas"
         }
       ],
-      "hindi": "हे भरतवंशोद्भव अर्जुन! तू बारह आदित्योंको, आठ वसुओंको, ग्यारह रुद्रोंको और दो अश्विनीकुमारोंको तथा उनचास मरुद्गणोंको देख। जिनको तूने पहले कभी देखा नहीं, ऐसे बहुत-से आश्चर्यजनक रूपोंको भी तू देख।",
-      "english": "Behold the Adityas, the Vasus, the Rudras, the two Asvins, and the Maruts; behold many wonders never before seen, O Arjuna.",
       "context": "कृष्ण अर्जुन को अपने दिव्य रूपों को दिखाने के लिए कहते हैं, जिनमें देवता और प्राकृतिक शक्तियां शामिल हैं। यह श्लोक हमें बताता है कि देखा नहीं गया हुआ भी अनगिनत रूप मौजूद हैं।",
       "themes": [
         "divine manifestations",
@@ -553,7 +556,10 @@
         "11.5",
         "7.4"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.7",
@@ -632,8 +638,6 @@
           "m": "you wish"
         }
       ],
-      "hindi": "हे नींदको जीतनेवाले अर्जुन! मेरे इस शरीरके एक देशमें चराचरसहित सम्पूर्ण जगत् को अभी देख ले। इसके सिवाय तू और भी जो कुछ देखना चाहता है, वह भी देख ले।",
-      "english": "Now, behold, O Arjuna, in this My body, the entire universe centered in one, including the moving and the unmoving, and whatever else you desire to see.",
       "context": "यह श्लोक महाभारत के युद्ध के मैदान में बोला गया है जब अर्जुन अस्थिर हो गए थे। आज के जीवन में, जब हम अपनी सीमित दृष्टि से निकल नहीं पा रहे हैं तो यह श्लोक हमें एक बड़े दृष्टिकोण की ओर इशारा करता है।",
       "themes": [
         "divine vision",
@@ -658,7 +662,10 @@
         "4.40",
         "6.39"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.8",
@@ -729,8 +736,6 @@
           "m": "majestic opulence"
         }
       ],
-      "hindi": "परन्तु तू अपनी इस आँखसे अर्थात् चर्मचक्षुसे मेरेको देख ही नहीं सकता, इसलिये मैं तुझे दिव्य चक्षु देता हूँ, जिससे तू मेरी ईश्वर-सम्बन्धी सामर्थ्यको देख।",
-      "english": "But you are not able to behold Me with these your own eyes; I give you the divine eye; behold My lordly Yoga.",
       "context": "यह श्लोक तब बोला गया जब अर्जुन ने भगवान को अपनी आँखों से देखने की कोशिश की लेकिन असफल रहे। आज के जी�न में, जब हम किसी सच्चाई को समझने में असमर्थ होते हैं, तो यह श्लोक हमें एक उच्च दृष्टि की आवश्यकता का संदेश देता है।",
       "themes": [
         "divine grace",
@@ -755,7 +760,10 @@
         "11.9",
         "11.48"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.9",
@@ -810,8 +818,6 @@
           "m": "opulence"
         }
       ],
-      "hindi": "सञ्जय बोले -- हे राजन् ! ऐसा कहकर फिर महायोगेश्वर भगवान् श्रीकृष्णने अर्जुनको परम ऐश्वर-रूप दिखाया।",
-      "english": "Sanjaya said, Having thus spoken, O king, the great Lord of Yoga, Hari (Krishna), showed Arjuna His supreme form as the Lord.",
       "context": "यह श्लोक विश्वरूप दर्शन की शुरुआत का वर्णन करता है जब श्रीकृष्ण ने अर्जुन को अपना विश्वरूप दिखाया। आज के जीवन में, जब हम अपने गुरु की दिशा में आगे बढ़ते हैं, तो हम भी अपने जीवन के विश्वरूप को समझने की क्षमता प्राप्त करते हैं।",
       "themes": [
         "divine revelation",
@@ -836,7 +842,10 @@
         "11.10",
         "11.16"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.10",
@@ -899,8 +908,6 @@
           "m": "weapons"
         }
       ],
-      "hindi": "।।11.10 -- 11.11।। जिसके अनेक मुख और नेत्र हैं, अनेक तहरके अद्भुत दर्शन हैं, अनेक दिव्य आभूषण हैं, हाथोंमें उठाये हुए अनेक दिव्य आयुध हैं तथा जिनके गलेमें दिव्य मालाएँ हैं, जो दिव्य वस्त्र पहने हुए हैं, जिनके ललाट तथा शरीरपर दिव्य चन्दन, कुंकुम आदि लगा हुआ है, ऐसे सम्पूर्ण आश्चर्यमय, अनन्तरूपवाले तथा चारों तरफ मुखवाले देव-(अपने दिव्य स्वरूप-) को भगवान् ने दिखाया।",
-      "english": "With numerous mouths and eyes, with numerous wondrous sights, with numerous divine adornments, with numerous divine weapons uplifted, such a form He showed.",
       "context": "यह श्लोक विश्वरूप के अद्भुत रूप का वर्णन करता है जिसमें अनेक मुख, आँखें और आयुध हैं। आज के जीवन में, जब हम जीवन की जटिलता और विविधता को समझते हैं, तो हम अपनी सीमित समझ को बढ़ाते हैं।",
       "themes": [
         "cosmic diversity",
@@ -925,7 +932,10 @@
         "11.9",
         "11.11"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.11",
@@ -988,8 +998,6 @@
           "m": "face"
         }
       ],
-      "hindi": "।।11.10 -- 11.11।। जिसके अनेक मुख और नेत्र हैं, अनेक तहरके अद्भुत दर्शन हैं, अनेक दिव्य आभूषण हैं, हाथोंमें उठाये हुए अनेक दिव्य आयुध हैं तथा जिनके गलेमें दिव्य मालाएँ हैं, जो दिव्य वस्त्र पहने हुए हैं, जिनके ललाट तथा शरीरपर दिव्य चन्दन, कुंकुम आदि लगा हुआ है, ऐसे सम्पूर्ण आश्चर्यमय, अनन्त रूपोंवाले तथा चारों तरफ मुखवाले देव-(अपने दिव्य स्वरूप-) को भगवान् ने दिखाया।",
-      "english": "Wearing divine garlands and apparel, anointed with divine unguents, the all-wonderful, resplendent Being is endless with faces on all sides.",
       "context": "यह श्लोक विश्वरूप के दिव्य आभूषणों और विशाल रूप का वर्णन करता है। आज के जीवन में, जब हम प्रकृति की सुंदरता में गहराई से देखते हैं, तो हम जीवन की गहराई और विशालता को समझने लगते हैं।",
       "themes": [
         "divine splendor",
@@ -1014,7 +1022,10 @@
         "11.10",
         "11.2"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.12",
@@ -1081,8 +1092,6 @@
           "m": "the great personality"
         }
       ],
-      "hindi": "अगर आकाशमें एक साथ हजारों सूर्य उदित हो जायँ, तो भी उन सबका प्रकाश मिलकर उस महात्मा-(विराट् रूप परमात्मा-) के प्रकाशके समान शायद ही हो।",
-      "english": "If the splendour of a thousand suns were to blaze out simultaneously in the sky, that would be the splendour of that mighty being.",
       "context": "यह श्लोक विश्वरूप के अद्वितीय प्रकाश का वर्णन करता है जो हजारों सूर्यों के समान है। आज के जीवन में, जब हम अपनी आंतरिक शक्ति को जगाते हैं, तो हम जीवन की कठिनाइयों का सामना करने के लिए एक नई ऊर्जा प्राप्त करते हैं।",
       "themes": [
         "divine radiance",
@@ -1107,7 +1116,10 @@
         "11.13",
         "11.2"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.13",
@@ -1162,8 +1174,6 @@
           "m": "at that time"
         }
       ],
-      "hindi": "उस समय अर्जुनने देवोंके देव भगवान् के उस शरीरमें एक जगह स्थित अनेक प्रकारके विभागोंमें विभक्त सम्पूर्ण जगत् को देखा।",
-      "english": "There, in the body of the God of gods, Arjuna then saw the entire universe resting in one, with its myriad of divisions.",
       "context": "यह श्लोक विश्वरूप के अंदर विश्व की एकता का वर्णन करता है जो अनेक रूपों में विभाजित है। आज के जीवन में, जब हम जीवन की जटिलता में एक एकता को देखते हैं, तो हम अपने जीवन के अर्थ को समझने में सहायता प्राप्त करते हैं।",
       "themes": [
         "cosmic unity",
@@ -1188,7 +1198,10 @@
         "11.12",
         "11.14"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.14",
@@ -1239,8 +1252,6 @@
           "m": "he addressed"
         }
       ],
-      "hindi": "भगवान् के विश्वरूपको देखकर अर्जुन बहुत चकित हुए और आश्चर्यके कारण उनका शरीर रोमाञ्चित हो गया। वे हाथ जोड़कर विश्वरूप देवको मस्तकसे प्रणाम करके बोले।",
-      "english": "Then, Arjuna, filled with wonder and his hair standing on end, bowed his head to the God and spoke with palms joined.",
       "context": "यह श्लोक अर्जुन के विश्वरूप को देखकर चकित और रोमांचित होने का वर्णन करता है। आज के जीवन में, जब हम किसी बड़ी सच्चाई या ज्ञान के सामने आते हैं, तो हमें अपनी सीमितता का अहसास होता है और हम नमन करने के लिए तैयार हो जाते हैं।",
       "themes": [
         "divine surrender",
@@ -1265,7 +1276,10 @@
         "11.13",
         "11.15"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.15",
@@ -1348,8 +1362,6 @@
           "m": "divine"
         }
       ],
-      "hindi": "अर्जुन बोले -- हे देव ! मैं आपके शरीरमें सम्पूर्ण देवताओंको, प्राणियोंके विशेष-विशेष समुदायोंको कमलासनपर बैठे हुए ब्रह्माजीको, शङ्करजीको, सम्पूर्ण ऋषियोंको और सम्पूर्ण दिव्य सर्पोंको देख रहा हूँ।",
-      "english": "Arjuna said, \"O God, I see all the gods in Your body, as well as hosts of various classes of beings, Brahma the Lord seated on the lotus, all the sages, and the celestial serpents.\"",
       "context": "अर्जुन कृष्ण के विश्वरूप को देख रहे हैं जिसमें सारे देवता और जीव दिख रहे हैं। आज हम भी किसी काम में इतना गहराई से देखते हैं कि हमें अपने आप से भी हैरानी होती है।",
       "themes": [
         "divine",
@@ -1374,7 +1386,10 @@
         "11.14",
         "11.16"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.16",
@@ -1461,8 +1476,6 @@
           "m": "universal form"
         }
       ],
-      "hindi": "हे विश्वरूप ! हे विश्वेश्वरव ! आपको मैं अनेक हाथों, पेटों, मुखों और नेत्रोंवाला तथा सब ओरसे अनन्त रूपोंवाला देख रहा हूँ। मैं आपके न आदिको, न मध्यको और न अन्तको ही देख रहा हूँ।",
-      "english": "I see You with boundless form on every side, with many arms, stomachs, mouths, and eyes; neither the end nor the middle nor the beginning do I see, O Lord of the Universe, O Cosmic Form.",
       "context": "अर्जुन को कृष्ण का रूप अनंत और बिना शुरू या अंत के दिख रहा है। आज की जिंदगी में हम भी कभी-कभी ऐसा महसूस करते हैं कि हमारी क्षमताएं बहुत बड़ी हैं।",
       "themes": [
         "infinite",
@@ -1487,7 +1500,10 @@
         "11.17",
         "10.40"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.17",
@@ -1558,8 +1574,6 @@
           "m": "immeasurable"
         }
       ],
-      "hindi": "मैं आपको किरीट, गदा, चक्र (तथा शङ्ख और पद्म) धारण किये हुए देख रहा हूँ। आपको तेजकी राशि, सब ओर प्रकाश करनेवाले, देदीप्यमान अग्नि तथा सूर्यके समान कान्तिवाले, नेत्रोंके द्वारा कठिनतासे देखे जानेयोग्य और सब तरफसे अप्रमेयस्वरूप देख रहा हूँ।",
-      "english": "I see You with the diadem, club, and discus, a mass of radiance shining everywhere, very hard to look at, blazing all around like a burning fire and the sun, and immeasurable.",
       "context": "अर्जुन कृष्ण के दिव्य रूप को देख रहे हैं जो बहुत तेज और डरावना भी है। आज हम भी किसी बड़ी चुनौती का सामना करते समय डर जाते हैं पर उसका सामना करना ही जीत है।",
       "themes": [
         "radiance",
@@ -1584,7 +1598,10 @@
         "11.18",
         "1.28"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.18",
@@ -1659,8 +1676,6 @@
           "m": "my opinion"
         }
       ],
-      "hindi": "आप ही जाननेयोग्य परम अक्षर (अक्षरब्रह्म) हैं, आप ही इस सम्पूर्ण विश्वके परम आश्रय हैं, आप ही सनातनधर्मके रक्षक हैं और आप ही अविनाशी सनातन पुरुष हैं -- ऐसा मैं मानता हूँ।",
-      "english": "You are the Imperishable, the Supreme Being, worthy of being known. You are the great treasure-house of this universe; You are the imperishable protector of the eternal Dharma; You are the Primal Person, I believe.",
       "context": "अर्जुन कृष्ण को सबका मूल और सबसे अच्छा रूप मानते हैं। आज हम भी अपने जीवन में कुछ ऐसी चीजें ढूंढते हैं जो हमेशा अच्छी रहती हैं और हमें सही दिशा देती हैं।",
       "themes": [
         "eternal",
@@ -1685,7 +1700,10 @@
         "11.17",
         "11.19"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.19",
@@ -1695,8 +1713,6 @@
       "sanskrit": "अनादिमध्यान्तमनन्तवीर्य\nमनन्तबाहुं शशिसूर्यनेत्रम्।\nपश्यामि त्वां दीप्तहुताशवक्त्रम्\nस्वतेजसा विश्वमिदं तपन्तम्\n॥१९॥",
       "translit": "anādi-madhyāntam ananta-vīryam\nananta-bāhuṁ śhaśhi-sūrya-netram\npaśhyāmi tvāṁ dīpta-hutāśha-vaktraṁ\nsva-tejasā viśhvam idaṁ tapantam",
       "words": [],
-      "hindi": "आपको मैं आदि, मध्य और अन्तसे रहित, अनन्त प्रभावशाली, अनन्त भुजाओंवाले, चन्द्र और सूर्यरूप नेत्रोवाले, प्रज्वलित अग्निके समान मुखोंवाले और अपने तेजसे संसारको संतप्त करते हुए देख रहा हूँ।",
-      "english": "I see You without beginning, middle, or end, infinite in power, with endless arms, the sun and moon as Your eyes, the burning fire Your mouth, heating the entire universe with Your radiance.",
       "context": "अर्जुन कृष्ण के अनंत और शक्तिशाली रूप को देख रहे हैं जो सारी दुनिया को अपनी चमक से गर्म कर रहा है। आज हम भी किसी बहुत बड़ी शक्ति का सामना करते हैं और समझ जाते हैं कि हम कितन छोटे हैं।",
       "themes": [
         "cosmic power",
@@ -1721,7 +1737,10 @@
         "11.18",
         "11.12"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.20",
@@ -1812,8 +1831,6 @@
           "m": "The greatest of all beings"
         }
       ],
-      "hindi": "हे महात्मन् ! यह स्वर्ग और पृथ्वीके बीचका अन्तराल और सम्पूर्ण दिशाएँ एक आपसे ही परिपूर्ण हैं। आपके इस अद्भुत और उग्ररूपको देखकर तीनों लोक व्यथित (व्याकुल) हो रहे हैं।",
-      "english": "This space between the earth and the heavens, and all the quarters, is filled by You alone; having seen this, Your wonderful and terrible form, the three worlds are trembling with fear, O great-souled Being.",
       "context": "अर्जुन कृष्ण के विश्वरूप को देखकर डर गए हैं क्योंकि वह सारी दुनिया को अपने अंदर समा लिए हैं। आज हम भी किसी बड़ी चुनौती का सामना करते हैं और डरते हैं पर उसे सामने करना ही बेहतर है।",
       "themes": [
         "cosmic presence",
@@ -1838,7 +1855,10 @@
         "11.21",
         "1.28"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.21",
@@ -1921,8 +1941,6 @@
           "m": "hymns"
         }
       ],
-      "hindi": "वे ही देवताओंके समुदाय आपमें प्रविष्ट हो रहे हैं। उनमेंसे कई तो भयभीत होकर हाथ जोड़े हुए आपके नामों और गुणोंका कीर्तन कर रहे हैं। महर्षियों और सिद्धोंके समुदाय 'कल्याण हो ! मङ्गल हो !' ऐसा कहकर उत्तम-उत्तम स्तोत्रोंके द्वारा आपकी स्तुति कर रहे हैं।",
-      "english": "Verily, these hosts of gods enter into Thee; some extol Thee with joined palms in fear, saying, 'May it be well!' Bands of great sages and perfected ones praise Thee with complete hymns.",
       "context": "अर्जुन देखते हैं कि सारे देवता कृष्ण की स्तुति कर रहे हैं और उनसे डर रहे हैं। आज हम भी किसी बहुत बड़ी उपलब्धि के सामने अपनी छोटी सी प्रार्थना करते हैं और उसके लिए आभार महसूस करते हैं।",
       "themes": [
         "divine worship",
@@ -1947,7 +1965,10 @@
         "11.22",
         "11.35"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.22",
@@ -2050,8 +2071,6 @@
           "m": "all"
         }
       ],
-      "hindi": "जो ग्यारह रुद्र, बारह आदित्य, आठ वसु, बारह साध्यगण, दस विश्वेदेव और दो अश्विनीकुमार, उनचास मरुद्गण, सात पितृगण तथा गन्धर्व, यक्ष, असुर और सिद्धोंके समुदाय हैं, वे सभी चकित होकर आपको देख रहे हैं।",
-      "english": "The Rudras, Adityas, Vasus, Sadhyas, Visvedevas, the two Asvins, Maruts, the Manus, and the hosts of celestial singers, Yakshas, demons, and the perfected ones, all look upon Thee with great amazement.",
       "context": "अर्जुन कृष्ण के विश्वरूप में सारे देवता और दैवीय प्राणियों को देख रहे हैं जो उनसे चकित हैं। आज हम भी किसी बहुत बड़ी उपलब्धि के सामने आश्चर्यचकित होते हैं और समझ नहीं पाते कि ये सब कैसे हुआ।",
       "themes": [
         "divine beings",
@@ -2076,7 +2095,10 @@
         "11.23",
         "1.45"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.23",
@@ -2163,8 +2185,6 @@
           "m": "I"
         }
       ],
-      "hindi": "हे महाबाहो! आपके बहुत मुखों और नेत्रोंवाले, बहुत भुजाओं, जंघाओं और चरणोंवाले, बहुत उदरोंवाले, बहुत विकराल दाढ़ोंवाले महान् रूपको देखकर सब प्राणी व्यथित हो रहे हैं तथा मैं भी व्यथित हो रहा हूँ।",
-      "english": "Having seen Your immeasurable form with many mouths and eyes, O mighty-armed one, with many arms, thighs, and feet, with many stomachs and fearsome with many teeth, the worlds are terrified, and so am I.",
       "context": "अर्जुन भगवान के विश्वरूप दर्शन के सामने डटे हैं। यह दृश्य जीवन के उन पलों से मिलता है जब हम अपनी छोटी समस्याओं के सामने अपना अस्तित्व सूना महसूस करते हैं।",
       "themes": [
         "divine fear",
@@ -2190,7 +2210,10 @@
         "11.24",
         "1.28"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.24",
@@ -2277,8 +2300,6 @@
           "m": "Lord Vishnu"
         }
       ],
-      "hindi": "हे विष्णो ! आपके अनेक देदीप्यमान वर्ण हैं, आप आकाशको स्पर्श कर रहे हैं, आपका मुख फैला हुआ है आपके नेत्र प्रदीप्त और विशाल हैं। ऐसे आपको देखकर भयभीत अन्तःकरणवाला मैं धैर्य और शान्तिको प्राप्त नहीं हो रहा हूँ।",
-      "english": "On seeing Thee, touching the sky, shining in many colors, with mouths wide open, with large fiery eyes, I am terrified at heart and find neither courage nor peace, O Vishnu.",
       "context": "अर्जुन को भगवान के विश्वरूप का दर्शन हुआ है। यह जीवन के उन मोड़ों से मिलता है जब हम अपनी छोटी समस्याओं के सामने अपना अस्तित्व सूना महसूस करते हैं।",
       "themes": [
         "divine awe",
@@ -2304,7 +2325,10 @@
         "11.25",
         "2.47"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.25",
@@ -2391,8 +2415,6 @@
           "m": "The shelter of the universe"
         }
       ],
-      "hindi": "आपके प्रलयकालकी अग्निके समान प्रज्वलित और दाढ़ोंके कारण विकराल (भयानक) मुखोंको देखकर मुझे न तो दिशाओंका ज्ञान हो रहा है और न शान्ति ही मिल रही है। इसलिये हे देवेश ! हे जगन्निवास ! आप प्रसन्न होइये।",
-      "english": "Having seen Thy mouths fearful with teeth blazing like the fires of cosmic dissolution, I know not the four quarters, nor do I find peace. Have mercy, O Lord of the gods, O abode of the universe.",
       "context": "अर्जुन ने कृष्ण के विश्वरूप को देखा और भय से अपना ध्यान खो दिया। यह आज के जीवन में भी होता है जब हम अपने दैवीय अंश को भूल जाते हैं।",
       "themes": [
         "divine_fear",
@@ -2416,7 +2438,10 @@
         "3.30",
         "9.22"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.26",
@@ -2555,8 +2580,6 @@
           "m": "heads"
         }
       ],
-      "hindi": "।।11.26 -- 11.27।। हमारे मुख्य योद्धाओंके सहित भीष्म, द्रोण और वह कर्ण भी आपमें प्रविष्ट हो रहे हैं। राजाओंके समुदायोंके सहित धृतराष्ट्रके वे ही सब-के-सब पुत्र आपके विकराल दाढ़ोंके कारण भयंकर मुखोंमें बड़ी तेजीसे प्रविष्ट हो रहे हैं। उनमेंसे कई-एक तो चूर्ण हुए सिरोंसहित आपके दाँतोंके बीचमें फँसे हुए दीख रहे हैं।",
-      "english": "All the sons of Dhritarashtra, along with the hosts of kings of the earth, Bhishma, Drona, and Karna, as well as the chief among our warriors.",
       "context": "अर्जुन देख रहे हैं कि कैसे उनके प्रियजन भगवान के विश्वरूप में विलीन हो रहे हैं। यह दृश्य जीवन के उन पलों से मिलता है जब हम देखते हैं कि हमारे प्रियजन हमसे दूर जा रहे हैं।",
       "themes": [
         "cosmic destruction",
@@ -2582,7 +2605,10 @@
         "11.28",
         "11.29"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.27",
@@ -2645,8 +2671,6 @@
           "m": "by    the head"
         }
       ],
-      "hindi": "।।11.26 -- 11.27।। हमारे मुख्य योद्धाओंके सहित भीष्म, द्रोण और वह कर्ण भी आपमें प्रविष्ट हो रहे हैं। राजाओंके समुदायोंके सहित धृतराष्ट्रके वे ही सब-के-सब पुत्र आपके विकराल दाढ़ोंके कारण भयंकर मुखोंमें बड़ी तेजीसे प्रविष्ट हो रहे हैं। उनमेंसे कईएक तो चूर्ण हुए सिरोंसहित आपके दाँतोंके बीचमें फँसे हुए दीख रहे हैं।",
-      "english": "Some hurry into Your mouths with their terrible teeth, fearful to behold. Some are found stuck in the gaps between the teeth, their heads crushed to powder.",
       "context": "अर्जुन देख रहे हैं कि कैसे उनके प्रियजन भगवान के विश्वरूप में विलीन हो रहे हैं। यह दृश्य जीवन के उन पलों से मिलता है जब हम देखते हैं कि हमारे प्रियजन हमसे दूर जा रहे हैं।",
       "themes": [
         "cosmic destruction",
@@ -2672,7 +2696,10 @@
         "11.28",
         "11.29"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.28",
@@ -2743,8 +2770,6 @@
           "m": "blazing"
         }
       ],
-      "hindi": "जैसे नदियोंके बहुत-से जलके प्रवाह स्वाभाविक ही समुद्रके सम्मुख दौड़ते हैं, ऐसे ही वे संसारके महान् शूरवीर आपके प्रज्वलित मुखोंमें प्रवेश कर रहे हैं।",
-      "english": "Verily, just as many torrents of rivers flow towards the ocean, so too these heroes in the world of men enter Thy flaming mouths.",
       "context": "अर्जुन देख रहे हैं कि कैसे उनके प्रियजन भगवान के विश्वरूप में विलीन हो रहे हैं। यह दृश्य जीवन के उन पलों से मिलता है जब हम देखते हैं कि हमारे प्रियजन हमसे दूर जा रहे हैं।",
       "themes": [
         "cosmic destruction",
@@ -2770,7 +2795,10 @@
         "11.29",
         "11.26"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.29",
@@ -2841,8 +2869,6 @@
           "m": "with great speed"
         }
       ],
-      "hindi": "जैसे पतंगे मोहवश अपना नाश करनेके लिये बड़े वेगसे दौड़ते हुए प्रज्वलित अग्निमें प्रविष्ट होते हैं, ऐसे ही ये सब लोग भी मोहवश अपना नाश करनेके लिये बड़े वेगसे दौड़ते हुए आपके मुखोंमें प्रविष्ट हो रहे हैं।",
-      "english": "As moths hurriedly rush into a blazing fire, leading to their own destruction, so too these creatures hurry into Your mouths, leading to their own destruction.",
       "context": "अर्जुन देख रहे हैं कि कैसे उनके प्रियजन भगवान के विश्वरूप में विलीन हो रहे हैं। यह दृश्य जीवन के उन पलों से मिलता है जब हम देखते हैं कि हमारे प्रियजन हमसे दूर जा रहे हैं।",
       "themes": [
         "cosmic destruction",
@@ -2868,7 +2894,10 @@
         "11.30",
         "11.26"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.30",
@@ -2943,8 +2972,6 @@
           "m": "Lord Vishnu"
         }
       ],
-      "hindi": "आप अपने प्रज्वलित मुखोंद्वारा सम्पूर्ण लोकोंका ग्रसन करते हुए उन्हें चारों ओरसे बार-बार चाट रहे हैं और हे विष्णो ! आपका उग्र प्रकाश अपने तेजसे सम्पूर्ण जगत् को परिपूर्ण करके सबको तपा रहा है।",
-      "english": "Thou lickest up, devouring all the worlds on every side with Thy flaming mouths. Thy fierce rays, filling the whole world with radiance, burn, O Vishnu!",
       "context": "अर्जुन देख रहे हैं कि कैसे उनके प्रियजन भगवान के विश्वरूप में विलीन हो रहे हैं। यह दृश्य जीवन के उन पलों से मिलता है जब हम देखते हैं कि हमारे प्रियजन हमसे दूर जा रहे हैं।",
       "themes": [
         "cosmic destruction",
@@ -2970,7 +2997,10 @@
         "11.26",
         "11.27"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.31",
@@ -3053,8 +3083,6 @@
           "m": "workings"
         }
       ],
-      "hindi": "मुझे यह बताइये कि उग्ररूपवाले आप कौन हैं? हे देवताओंमें श्रेष्ठ ! आपको नमस्कार हो। आप प्रसन्न होइये। आदिरूप आपको मैं तत्त्वसे जानना चाहता हूँ; क्योंकि मैं आपकी प्रवृत्तिको नहीं जानता।",
-      "english": "Tell me, who you are, so fierce of form. I offer my salutations to you, O God Supreme; have mercy on me. I desire to know you, the original Being. I do not indeed know your workings.",
       "context": "अर्जुन कृष्ण के विश्वरूप को देखकर डर गए और उनसे पूछते हैं कि वे कौन हैं। यह आज के जीवन में भी होता है जब हम किसी बड़ी चीज़ से सामना करते हैं।",
       "themes": [
         "divine",
@@ -3079,7 +3107,10 @@
         "11.35",
         "1.28"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.32",
@@ -3154,8 +3185,6 @@
           "m": "योद्धा"
         }
       ],
-      "hindi": "श्रीभगवान् बोले -- मैं सम्पूर्ण लोकोंका क्षय करनेवाला बढ़ा हुआ काल हूँ और इस समय मैं इन सब लोगोंका संहार करनेके लिये यहाँ आया हूँ। तुम्हारे प्रतिपक्षमें जो योद्धालोग खड़े हैं, वे सब तुम्हारे युद्ध किये बिना भी नहीं रहेंगे।",
-      "english": "The Blessed Lord said, \"I am the full-grown, world-destroying Time, now engaged in destroying the worlds. Even without you, none of the warriors arrayed in the hostile armies will live.\"",
       "context": {
         "setting": "विश्वरूप दर्शन के मध्य — कृष्ण अपने काल-स्वरूप का बोध करा रहे हैं",
         "arjun_state": "अर्जुन विराट रूप देखकर काँप रहे हैं — उनका अहंकार और भय दोनों उभर आए हैं।",
@@ -3284,7 +3313,11 @@
             "ease": "ease-in-out"
           }
         ]
-      }
+      },
+      "meta_status": "curated",
+      "meta_source": "hand-authored",
+      "meta_reviewed_at": null,
+      "translit_iast": "śrī bhagavānuvāca\nkālo'smi lokakṣayakṛtpravṛddho\nlokānsamāhartumiha pravṛttaḥ|\nṛte'pi tvāṃ na bhaviṣyanti sarve\nye'vasthitāḥ pratyanīkeṣu yodhāḥ\n||32||"
     },
     {
       "id": "11.33",
@@ -3367,8 +3400,6 @@
           "m": "Arjun, the one who can shoot arrows with both hands"
         }
       ],
-      "hindi": "इसलिये तुम युद्धके लिये खड़े हो जाओ और यशको प्राप्त करो तथा शत्रुओंको जीतकर धन-धान्यसे सम्पन्न राज्यको भोगो। ये सभी मेरे द्वारा पहलेसे ही मारे हुए हैं। हे सव्यसाचिन् ! तुम निमित्तमात्र बन जाओ।",
-      "english": "Therefore, stand up and obtain fame. Conquer the enemies and enjoy the unparalleled kingdom. Verily, by Me they have already been slain; be thou a mere instrument, O Arjuna.",
       "context": "कृष्ण अर्जुन को बताते हैं कि युद्ध करना उनका कर्तव्य है और शत्रु पहले ही मारे जा चुके हैं। आज भी हमें अपना कर्तव्य निभाना चाहिए।",
       "themes": [
         "duty",
@@ -3393,7 +3424,10 @@
         "11.34",
         "2.32"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.34",
@@ -3488,8 +3522,6 @@
           "m": "enemies"
         }
       ],
-      "hindi": "द्रोण, भीष्म, जयद्रथ और कर्ण तथा अन्य सभी मेरे द्वारा मारे हुए शूरवीरोंको तुम मारो। तुम व्यथा मत करो और युद्ध करो। युद्धमें तुम निःसन्देह वैरियोंको जीतोगे।",
-      "english": "Drona, Bhishma, Jayadratha, Karna, and other brave warriors have already been slain by Me; do not be distressed with fear; fight and you shall conquer your enemies in battle.",
       "context": "कृष्ण अर्जुन को शत्रुओं के पहले ही मारे जाने की बात कहकर उन्हें युद्ध करने के लिए प्रोत्साहित करते हैं। जीवन में भी हमें यह समझना चाहिए।",
       "themes": [
         "destiny",
@@ -3514,7 +3546,10 @@
         "11.33",
         "11.25"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.35",
@@ -3589,8 +3624,6 @@
           "m": "bowed down"
         }
       ],
-      "hindi": "सञ्जय बोले -- भगवान् केशवका यह वचन सुनकर भयसे कम्पित हुए किरीटी अर्जुन हाथ जोड़कर नमस्कार करके और अत्यन्त भयभीत होकर फिर प्रणाम करके गद्गदं वाणीसे भगवान् कृष्णसे बोले।",
-      "english": "Sanjaya said, Having heard that speech of Lord Krishna, Arjuna, with joined palms, trembling, prostrated himself, again addressing Krishna in a choked voice, bowing down, overwhelmed with fear.",
       "context": "अर्जुन कृष्ण के विश्वरूप को देखकर डर गए और उनके सामने झुक गए। यह आज भी होता है जब हम किसी बड़ी शक्ति के सामने आते हैं।",
       "themes": [
         "divine",
@@ -3615,7 +3648,10 @@
         "11.31",
         "11.37"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.36",
@@ -3694,8 +3730,6 @@
           "m": "hosts of perfected saints"
         }
       ],
-      "hindi": "अर्जुन बोले -- हे अन्तर्यामी भगवन् ! आपके नाम, गुण, लीलाका कीर्तन करनेसे यह सम्पूर्ण जगत् हर्षित हो रहा है और अनुराग(-प्रेम-) को प्राप्त हो रहा है। आपके नाम, गुण आदिके कीर्तनसे भयभीत होकर राक्षसलोग दसों दिशाओंमें भागते हुए जा रहे हैं और सम्पूर्ण सिद्धगण आपको नमस्कार कर रहे हैं। यह सब होना उचित ही है।",
-      "english": "Arjuna said, \"It is fitting, O Krishna, that the world delights and rejoices in Your praise; demons fly in fear in all directions and the hosts of the perfected ones bow to You.\"",
       "context": "अर्जुन कहते हैं कि जगत् कृष्ण के गुणों से प्रेम कर रहा है और राक्षस डर रहे हैं। यह आज भी होता है जब हम किसी बड़ी शक्ति के प्रभाव को देखते हैं।",
       "themes": [
         "divine",
@@ -3720,7 +3754,10 @@
         "11.35",
         "11.38"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.37",
@@ -3803,8 +3840,6 @@
           "m": "which"
         }
       ],
-      "hindi": "हे महात्मन् ! गुरुओंके भी गुरु और ब्रह्माके भी आदिकर्ता आपके लिये (वे सिद्धगण) नमस्कार क्यों नहीं करें? क्योंकि हे अनन्त ! हे देवेश ! हे जगन्निवास ! आप अक्षरस्वरूप हैं; आप सत् भी हैं, असत् भी हैं, और सत्-असत् से पर भी जो कुछ है, वह भी आप ही हैं।",
-      "english": "And why should they not, O great Soul, bow to Thee Who art greater than all else, the primal cause even of the Creator (Brahma), O Infinite Being, O Lord of the gods, O Abode of the universe; Thou art the imperishable, the Being, the non-being, and That which is supreme—that which is beyond the Being and the non-being.",
       "context": "अर्जुन कहते हैं कि कृष्ण सबसे बड़े हैं और ब्रह्मा से भी बड़े हैं। यह आज भी होता है जब हम किसी बड़ी शक्ति के सामने आते हैं।",
       "themes": [
         "divine",
@@ -3829,7 +3864,10 @@
         "11.38",
         "11.39"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.38",
@@ -3920,8 +3958,6 @@
           "m": "posessor of infinite forms"
         }
       ],
-      "hindi": "आप ही आदिदेव और पुराणपुरुष हैं तथा आप ही इस संसारके परम आश्रय हैं। आप ही सबको जाननेवाले, जाननेयोग्य और परमधाम हैं। हे अनन्तरूप ! आपसे ही सम्पूर्ण संसार व्याप्त है।",
-      "english": "You are the primal God, the ancient Purusha, the supreme refuge of this universe, the knower, the knowable, and the supreme Abode. Through You, the universe is pervaded, O Being of infinite forms.",
       "context": "अर्जुन कहते हैं कि कृष्ण सबसे पहले देवता हैं और संसार का आधार हैं। यह आज भी होता है जब हम भगवान की व्यापकता को समझते हैं।",
       "themes": [
         "divine",
@@ -3946,7 +3982,10 @@
         "11.39",
         "11.36"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.39",
@@ -4033,8 +4072,6 @@
           "m": "offering my salutations unto you"
         }
       ],
-      "hindi": "आप ही वायु, यमराज, अग्नि, वरुण, चन्द्रमा, दक्ष आदि प्रजापति और प्रपितामह (ब्रह्माजीके भी पिता) हैं। आपको हजारों बार नमस्कार हो! नमस्कार हो ! ! और फिर भी आपको बार-बार नमस्कार हो ! नमस्कार हो !",
-      "english": "You are Vayu, Yama, Agni, Varuna, the moon, the Creator, and the great-grandfather. I offer my salutations to You a thousand times, and again I offer my salutations to You.",
       "context": "अर्जुन कृष्ण को हजारों बार प्रणाम करते हैं क्योंकि वे सब कुछ हैं। यह आज भी होता है जब हम किसी बड़ी शक्ति के सामने आते हैं।",
       "themes": [
         "divine",
@@ -4059,7 +4096,10 @@
         "11.36",
         "11.37"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.40",
@@ -4142,8 +4182,6 @@
           "m": "everything"
         }
       ],
-      "hindi": "हे सर्व ! आपको आगेसे भी नमस्कार हो ! पीछेसे भी नमस्कार हो ! सब ओरसे ही नमस्कार हो ! हे अनन्तवीर्य ! अमित विक्रमवाले आपने सबको समावृत कर रखा है; अतः सब कुछ आप ही हैं।",
-      "english": "Salutations to You in front and behind! Salutations to You on every side! O All! You, infinite in power and prowess, pervade all; therefore You are all.",
       "context": "अर्जुन ने कृष्ण के विश्वरूप को सभी दिशाओं से देखा और उनकी अनन्त शक्ति का अनुभव किया। यह आज के जीवन में हमारे द्वारा भगवान की व्यापकता को समझने जैसा है।",
       "themes": [
         "divine_omnipresence",
@@ -4167,7 +4205,11 @@
         "11.43",
         "11.21"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null,
+      "translit_iast": "namaḥ purastādatha pṛṣṭhataste\nnamo'stu te sarvata eva sarva|\nanantavīryāmitavikramastvaṃ\nsarvaṃ samāpnoṣi tato'si sarvaḥ\n||40||"
     },
     {
       "id": "11.41",
@@ -4250,8 +4292,6 @@
           "m": "or else"
         }
       ],
-      "hindi": "।।11.41 -- 11.42।। आपकी महिमा और स्वरूपको न जानते हुए 'मेरे सखा हैं' ऐसा मानकर मैंने प्रमादसे अथवा प्रेमसे हठपूर्वक (बिना सोचे-समझे) 'हे कृष्ण ! हे यादव ! हे सखे !' इस प्रकार जो कुछ कहा है; और हे अच्युत ! हँसी-दिल्लगीमें, चलते-फिरते, सोते-जागते, उठते-बैठते, खाते-पीते समयमें अकेले अथवा उन सखाओं, कुटुम्बियों आदिके सामने मेरे द्वारा आपका जो कुछ तिरस्कार किया गया है; वह सब अप्रमेयस्वरुप आपसे मैं क्षमा माँगता हूँ।",
-      "english": "Whatever I have presumptuously said from carelessness or love, addressing You as O Krishna! O Yadava! O Friend! regarding You merely as a friend, unknowing of Your greatness.",
       "context": "अर्जुन ने कृष्ण को सामान्य मित्र के रूप में देखा था और अब उसकी गलती महसूस कर रहा है। यह आज के जीवन में हमारी भौतिक सोच और आध्यात्मिक सत्य के बीच के अंतर को दर्शाता है।",
       "themes": [
         "repentance",
@@ -4275,7 +4315,10 @@
         "5.15",
         "11.40"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.42",
@@ -4362,8 +4405,6 @@
           "m": "immeasurable"
         }
       ],
-      "hindi": "।।11.41 -- 11.42।। आपकी महिमा और स्वरूपको न जानते हुए 'मेरे सखा हैं' ऐसा मानकर मैंने प्रमादसे अथवा प्रेमसे भी हठपूर्वक (बिना सोचे-समझे) 'हे कृष्ण ! हे यादव ! हे सखे !' इस प्रकार जो कुछ कहा है; और हे अच्युत ! हँसी-दिल्लगीमें, चलते-फिरते, सोते-जागते, उठते-बैठते, खाते-पीते समयमें अकेले अथवा उन सखाओं, कुटुम्बियों आदिके सामने मेरे द्वारा आपका जो कुछ तिरस्कार किया गया है, वह सब अप्रमेस्वरूप आपसे मैं क्षमा करवाता हूँ ।",
-      "english": "In whatever way I may have insulted You for the sake of fun, while at play, reposing, sitting, or at meals, when alone (with You), O Krishna, or in company, that I implore You, immeasurable one, to forgive.",
       "context": "अर्जुन ने कृष्ण के सामने अपनी बेवफाई की और उनसे क्षमा माँग रहा है। यह आज के जीवन में हमारी भगवान के प्रति असावधानी और उसे जानने की इच्छा को दर्शाता है।",
       "themes": [
         "repentance",
@@ -4387,7 +4428,10 @@
         "11.43",
         "11.44"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.43",
@@ -4478,8 +4522,6 @@
           "m": "possessor of incomparable power"
         }
       ],
-      "hindi": "आप ही इस चराचर संसारके पिता हैं, आप ही पूजनीय हैं और आप ही गुरुओंके महान् गुरु हैं। हे अनन्त प्रभावशाली भगवन् ! इस त्रिलोकीमें आपके समान भी दूसरा कोई नहीं है, फिर अधिक तो हो ही कैसे सकता है !",
-      "english": "Thou art the Father of this world, both moving and unmoving. Thou art to be adored by this world; Thou, the greatest Guru; for none exists who is equal to Thee; how then could there be another superior to Thee in the three worlds, O Being of unrivaled power?",
       "context": "अर्जुन ने कृष्ण को संसार का पिता और सबसे बड़ा गुरु माना है। यह आज के जीवन में हमारे द्वारा भगवान की श्रेष्ठता को समझने और उनका सम्मान करने की आवश्यकता को दर्शाता है।",
       "themes": [
         "divine_supremacy",
@@ -4503,7 +4545,10 @@
         "11.21",
         "11.35"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.44",
@@ -4594,8 +4639,6 @@
           "m": "forgive"
         }
       ],
-      "hindi": "इसलिये शरीरसे लम्बा पड़कर स्तुति करनेयोग्य आप ईश्वरको मैं प्रणाम करके प्रसन्न करना चाहता हूँ। जैसे पिता पुत्रके, मित्र मित्रके और पति पत्नीके अपमानको सह लेता है, ऐसे ही हे देव ! आप मेरे द्वारा किया गया अपमान सहनेमें समर्थ हैं।",
-      "english": "Therefore, bowing down and prostrating my body, I crave Thy forgiveness, O adorable Lord. As a father forgives his son, a friend his dear friend, a lover his beloved, even so may Thou forgive me, O God.",
       "context": "अर्जुन ने कृष्ण से क्षमा माँगी है जैसे बाप अपने बच्चे की गलतियों को क्षमा करता है। यह आज के जीवन में हमारी भगवान के प्रति नम्रता और उनकी कृपा को स्वीकारने की आवश्यकता को दर्शाता है।",
       "themes": [
         "forgiveness",
@@ -4619,7 +4662,10 @@
         "7.3",
         "9.26"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.45",
@@ -4702,8 +4748,6 @@
           "m": "abode of the universe"
         }
       ],
-      "hindi": "मैंने ऐसा रुप पहले कभी नहीं देखा। इस रूपको देखकर मैं हर्षित हो रहा हूँ और (साथ-ही-साथ) भयसे मेरा मन अत्यन्त व्यथित हो रहा है। अतः आप मुझे अपने उसी देवरूपको (सौम्य विष्णुरूपको) दिखाइये। हे देवेश ! हे जगन्निवास ! आप प्रसन्न होइये।",
-      "english": "I am delighted, having seen something never seen before; yet my mind is distressed with fear. Show me that form only, O God; have mercy, O God of gods, O Abode of the universe.",
       "context": "अर्जुन ने कृष्ण के विश्वरूप को देखकर भय और हर्ष दोनों महसूस किया है। यह आज के जीवन में हमारे द्वारा भगवान के भयावन और सौम्य दोनों रूपों को समझने की आवश्यकता को दर्शाता है।",
       "themes": [
         "divine_fear",
@@ -4727,7 +4771,10 @@
         "11.46",
         "6.14"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.46",
@@ -4794,8 +4841,6 @@
           "m": "universal form"
         }
       ],
-      "hindi": "मैं आपको वैसे ही किरीटधारी, गदाधारी और हाथमें चक्र लिये हुए देखना चाहता हूँ। इसलिये हे सहस्रबाहो ! हे विश्वमूर्ते ! आप उसी चतुर्भुजरूपसे हो जाइये।",
-      "english": "I desire to see You as before, crowned, bearing a mace, with the discus in hand, in Your former form only, having four arms, O thousand-armed, Cosmic Being.",
       "context": "अर्जुन ने कृष्ण से उनके प्रिय रूप को दिखाने की प्रार्थना की है। यह आज के जीवन में हमारे द्वारा भगवान के प्रिय रूप को देखकर शांति पाने की इच्छा को दर्शाता है।",
       "themes": [
         "devotion",
@@ -4819,7 +4864,10 @@
         "6.31",
         "6.47"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.47",
@@ -4902,8 +4950,6 @@
           "m": "no one has ever seen"
         }
       ],
-      "hindi": "श्रीभगवान् बोले -- हे अर्जुन ! मैंने प्रसन्न होकर अपनी सामर्थ्यसे यह अत्यन्त श्रेष्ठ, तेजोमय, सबका आदि और अनन्त विश्वरूप तुझे दिखाया है, जिसको तुम्हारे सिवाय पहले किसीने नहीं देखा है।",
-      "english": "The Blessed Lord said, \"O Arjuna, this Cosmic Form has graciously been shown to you by Me through My own Yogic power. It is full of splendour, primeval, and infinite; this Cosmic Form of Mine has never been seen before by anyone other than you.\"",
       "context": "यह श्लोक कृष्ण ने अर्जुन को अपना विश्वरूप दिखाते समय बोला। आज के जीवन में, यह हमें याद दिलाता है कि जीवन में कुछ ऐसे क्षण आते हैं जो हमें एक नई दृष्टि देते हैं।",
       "themes": [
         "divine revelation",
@@ -4927,7 +4973,10 @@
         "11.48",
         "11.9"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.48",
@@ -5014,8 +5063,6 @@
           "m": "the best of the Kuru warriors"
         }
       ],
-      "hindi": "हे कुरुप्रवीर! मनुष्यलोकमें इस प्रकारके विश्वरूपवाला मैं न वेदोंके पढ़नेसे, न यज्ञोंके अनुष्ठानसे, न दानसे, न उग्र तपोंसे और न मात्र क्रियाओंसे तेरे (कृपापात्रके) सिवाय और किसीके द्वारा देखा जाना शक्य हूँ।",
-      "english": "Neither by the study of the Vedas, nor by gifts, nor by sacrifices, nor by severe austerities, can I be seen in this form in the world of men by any other than yourself, O great hero of the Kurus (Arjuna).",
       "context": "कृष्ण कहते हैं कि इस विश्वरूप का दर्शन केवल अर्जुन को ही मिला है। आज के जीवन में, यह हमें याद दिलाता है कि कुछ अनुभव और ज्ञान हमें विशेष रूप से मिलते हैं।",
       "themes": [
         "divine grace",
@@ -5039,7 +5086,10 @@
         "11.49",
         "2.40"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.49",
@@ -5130,8 +5180,6 @@
           "m": "behold"
         }
       ],
-      "hindi": "यह इस प्रकारका मेरा घोररूप देखकर तेरेको व्यथा नहीं होनी चाहिये और मूढ़भाव भी नहीं होना चाहिये। अब निर्भय और प्रसन्न मनवाला होकर तू फिर उसी मेरे इस (चतुर्भुज) रूपको अच्छी तरह देख ले।",
-      "english": "Do not be afraid, nor be bewildered on seeing such a terrible form of Mine; with your fear dispelled and with a gladdened heart, now behold again this former form of Mine.",
       "context": "अर्जुन को भगवान का भयानक विश्वरूप दिखाया गया था और वे डर गए थे। आज भी किसी भयानक स्थिति से घबराना स्वाभाविक है।",
       "themes": [
         "fear",
@@ -5156,7 +5204,10 @@
         "11.48",
         "11.50"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.50",
@@ -5239,8 +5290,6 @@
           "m": "the compassionate"
         }
       ],
-      "hindi": "सञ्जय बोले -- वासुदेवभगवान् ने अर्जुनसे ऐसा कहकर फिर उसी प्रकारसे अपना रूप (देवरूप) दिखाया और महात्मा श्रीकृष्णने पुनः सौम्यवपु (द्विभुजरूप) होकर इस भयभीत अर्जुनको आश्वासन दिया।",
-      "english": "Sanjaya said, Having thus spoken to Arjuna, Krishna again showed His own form. The great Soul, assuming His gentle form, then consoled Arjuna, who was terrified.",
       "context": "कृष्ण अपना सौम्य रूप दिखाकर अर्जुन को शांत करते हैं। आज के जीवन में, यह हमें याद दिलाता है कि किसी की दयालुता हमें डर से बाहर निकाल सकती है।",
       "themes": [
         "divine compassion",
@@ -5265,7 +5314,10 @@
         "11.49",
         "1.28"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.51",
@@ -5332,8 +5384,6 @@
           "m": "have become"
         }
       ],
-      "hindi": "अर्जुन बोले -- हे जनार्दन ! आपके इस सौम्य मनुष्यरूपको देखकर मैं इस समय स्थिरचित्त हो गया हूँ और अपनी स्वाभाविक स्थितिको प्राप्त हो गया हूँ।",
-      "english": "Arjuna said, \"Having seen this Thy gentle human form, O Krishna, now I am composed and have been restored to my own nature.\"",
       "context": "अर्जुन कृष्ण के सौम्य रूप को देखकर शांत हो जाते हैं। आज के जीवन में, यह हमें याद दिलाता है कि असामान्य अनुभवों के बाद सामान्यता में वापस आना एक अच्छा अनुभव हो सकता है।",
       "themes": [
         "return to normalcy",
@@ -5358,7 +5408,10 @@
         "3.43",
         "4.38"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.52",
@@ -5421,8 +5474,6 @@
           "m": "aspiring to see"
         }
       ],
-      "hindi": "श्रीभगवान् बोले -- मेरा यह जो रूप तुमने देखा है, इसके दर्शन अत्यन्त ही दुर्लभ हैं। इस रूपको देखनेके लिये देवता भी नित्य लालायित रहते हैं।",
-      "english": "The Blessed Lord said, \"It is very hard indeed to see this form of Mine which thou hast seen; even the gods are ever longing to behold it.\"",
       "context": "कृष्ण कहते हैं कि उनका विश्वरूप देखना बहुत दुर्लभ है। आज के जीवन में, यह हमें याद दिलाता है कि कुछ अनुभव इतने विशेष होते हैं कि उनके लिए आभार महसूस करना चाहिए।",
       "themes": [
         "divine rarity",
@@ -5447,7 +5498,10 @@
         "11.53",
         "7.5"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.53",
@@ -5526,8 +5580,6 @@
           "m": "as"
         }
       ],
-      "hindi": "जिस प्रकार तुमने मुझे देखा है, इस प्रकारका (चतुर्भुजरूपवाला) मैं न तो वेदोंसे, न तपसे, न दानसे और न यज्ञसे ही देखा जा सकता हूँ।",
-      "english": "Neither by the Vedas, nor by austerity, nor by gift, nor by sacrifice can I be seen in this form as thou hast seen Me so easily.",
       "context": "यह श्लोक अर्जुन को बताता है कि ईश्वर को देखने का सबसे आसान तरीका उन्हें कृपा से मिला है। आज के जीवन में, लोग अक्सर ज्ञान या कर्म से भगवान को पाने की कोशिश करते हैं, पर भक्ति की अनदेखी करते हैं।",
       "themes": [
         "divine vision",
@@ -5552,7 +5604,10 @@
         "10.17",
         "11.4"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.54",
@@ -5619,8 +5674,6 @@
           "m": "scorcher of foes"
         }
       ],
-      "hindi": "परन्तु हे शत्रुतापन अर्जुन ! इस प्रकार (चतुर्भुजरूपवाला) मैं अनन्यभक्तिसे ही तत्त्वसे जाननेमें, सगुणरूपसे देखनेमें और प्राप्त करनेमें शक्य हूँ।",
-      "english": "But by single-minded devotion, I can be known, seen, and entered into in reality, O Arjuna.",
       "context": "कृष्ण कहते हैं कि वे अनन्य भक्ति से ही जाने और देखे जा सकते हैं। आज के जीवन में, यह हमें याद दिलाता है कि जब हम अपने लक्ष्य के प्रति पूर्ण लगन दिखाते हैं, तो हम उसे प्राप्त करने के लिए सही दिशा में चल पाते हैं।",
       "themes": [
         "devotion",
@@ -5645,7 +5698,10 @@
         "9.13",
         "11.55"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "11.55",
@@ -5700,8 +5756,6 @@
           "m": "Arjun, the son of Pandu"
         }
       ],
-      "hindi": "हे पाण्डवन ! जो मेरे लिये ही कर्म करनेवाला, मेरे ही परायण और मेरा ही भक्त है तथा सर्वथा आसक्तिरहित और प्राणिमात्रके साथ निर्वैर है, वह भक्त मेरेको प्राप्त होता है।",
-      "english": "He who does all actions for Me, who regards Me as the Supreme, who is devoted to Me, who is free from attachment, who bears no enmity towards any creature, he comes to Me, O Arjuna.",
       "context": "यह श्लोक महाभारत युद्ध के दौरान कृष्ण द्वारा अर्जुन को दिया गया है। आज के जीवन में, जब हम किसी काम का फल चाहते हैं तो यह श्लोक हमें सही दिशा देता है।",
       "themes": [
         "bhakti",
@@ -5726,7 +5780,10 @@
         "4.13",
         "6.1"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     }
   ]
 }

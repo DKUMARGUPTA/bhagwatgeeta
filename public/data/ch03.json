@@ -74,8 +74,6 @@
           "m": "Krishna, the killer of the demon named Keshi"
         }
       ],
-      "hindi": "।।3.1 -- 3.2।। अर्जुन बोले -- हे जनार्दन! अगर आप कर्मसे बुद्धि- (ज्ञान-) को श्रेष्ठ मानते हैं, तो फिर हे केशव ! मुझे घोर कर्ममें क्यों लगाते हैं ? आप अपने मिले हुए-से वचनोंसे मेरी बुद्धिको मोहित-सी कर रहे हैं। अतः आप निश्चय करके उस एक बात को कहिये, जिससे मैं कल्याणको प्राप्त हो जाऊँ।",
-      "english": "Arjuna said: If Thou thinkest that knowledge is superior to action, O Krishna, why then, O Kesava, doest Thou ask me to engage in this terrible action?",
       "context": "अर्जुन श्रीकृष्ण से पूछता है कि अगर ज्ञान कर्म से बेहतर है, तो उन्हें युद्ध क्यों करना चाहिए।",
       "themes": [
         "duty",
@@ -100,7 +98,10 @@
         "3.2",
         "6.1"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.2",
@@ -167,8 +168,6 @@
           "m": "may attain"
         }
       ],
-      "hindi": "।।3.1 -- 3.2।। अर्जुन बोले -- हे जनार्दन! अगर आप कर्मसे बुद्धि- (ज्ञान-) को श्रेष्ठ मानते हैं, तो फिर हे केशव! मुझे घोर कर्ममें क्यों लगाते हैं ? आप अपने मिले हुए-से वचनोंसे मेरी बुद्धिको मोहित-सी कर रहे हैं। अतः आप निश्चय करके एक बात को कहिये, जिससे मैं कल्याणको प्राप्त हो जाऊँ।",
-      "english": "With this seemingly perplexing speech, you seem to be confusing my understanding; therefore, tell me one certain way by which I may attain bliss.",
       "context": "अर्जुन श्रीकृष्ण से कहता है कि उनके वचन उनकी बुद्धि को उलझा रहे हैं, और वह एक निश्चित रास्ता चाहते हैं।",
       "themes": [
         "clarity",
@@ -194,7 +193,10 @@
         "2.63",
         "3.3"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.3",
@@ -257,8 +259,6 @@
           "m": "of the yogis"
         }
       ],
-      "hindi": "श्रीभगवान् बोले - हे निष्पाप अर्जुन! इस मनुष्यलोकमें दो प्रकारसे होनेवाली निष्ठा मेरे द्वारा पहले कही गयी है। उनमें ज्ञानियोंकी निष्ठा ज्ञानयोगसे और योगियोंकी निष्ठा कर्मयोगसे होती है।",
-      "english": "The Blessed Lord said, \"In this world, there is a twofold path, as I said before, O sinless one: the path of knowledge of the Sankhyas and the path of action of the Yogins.\"",
       "context": "श्रीकृष्ण अर्जुन को बताते हैं कि इस संसार में दो मार्ग हैं - ज्ञान का मार्ग और कर्म का मार्ग।",
       "themes": [
         "path",
@@ -284,7 +284,10 @@
         "4.42",
         "3.2"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.4",
@@ -343,8 +346,6 @@
           "m": "attains"
         }
       ],
-      "hindi": "मनुष्य न तो कर्मोंका आरम्भ किये बिना निष्कर्मताको प्राप्त होता है और न कर्मोंके त्यागमात्रसे सिद्धिको ही प्राप्त होता है।",
-      "english": "Man does not reach actionlessness by not performing actions; nor does he attain perfection by mere renunciation.",
       "context": "श्रीकृष्ण कहते हैं कि मनुष्य कर्म न करके निष्कर्म्य प्राप्त नहीं कर सकता और केवल त्याग करके पूर्णता भी नहीं पा सकता।",
       "themes": [
         "action",
@@ -370,7 +371,10 @@
         "5.2",
         "3.5"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.5",
@@ -441,8 +445,6 @@
           "m": "by the qualities"
         }
       ],
-      "hindi": "कोई भी मनुष्य किसी भी अवस्थामें क्षणमात्र भी कर्म किये बिना नहीं रह सकता; क्योंकि (प्रकृतिके) परवश हुए सब प्राणियोंसे प्रकृतिजन्य गुण कर्म कराते हैं।",
-      "english": "Verily, no one can remain for even a moment without performing action; for everyone is made to act helplessly, indeed, by the qualities born of Nature.",
       "context": "अर्जुन कर्म न करने का बहाना बना रहे थे, जबकि श्रीकृष्ण कहते हैं कि कोई भी क्षण भी बिना कर्म किए नहीं रह सकता।",
       "themes": [
         "karma",
@@ -468,7 +470,10 @@
         "18.3",
         "2.47"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.6",
@@ -523,8 +528,6 @@
           "m": "are called"
         }
       ],
-      "hindi": "जो कर्मेन्द्रियों- (सम्पूर्ण इन्द्रियों-) को हठपूर्वक रोककर मनसे इन्द्रियोंके विषयोंका चिन्तन करता रहता है, वह मूढ़ बुद्धिवाला मनुष्य मिथ्याचारी (मिथ्या आचरण करनेवाला) कहा जाता है।",
-      "english": "He who, restraining the organs of action, sits thinking of the sense-objects in his mind, he of deluded understanding is called a hypocrite.",
       "context": "यह श्लोक उन लोगों की निंदा करता है जो इंद्रियों को रोककर भी मन में इच्छाओं को नहीं मारते। आज के जीवन में यह उन्हें समझाता है जो बिना काम किए बैठे रहने का दिखावा करते हैं।",
       "themes": [
         "karma",
@@ -548,7 +551,10 @@
         "3.7",
         "2.47"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.7",
@@ -607,8 +613,6 @@
           "m": "are superior"
         }
       ],
-      "hindi": "हे अर्जुन! जो मनुष्य मनसे इन्द्रियोंपर नियन्त्रण करके आसक्तिरहित होकर (निष्काम भावसे) समस्त इन्द्रियोंके द्वारा कर्मयोगका आचरण करता है, वही श्रेष्ठ है।",
-      "english": "But whoever, controlling the senses by the mind, O Arjuna, engages himself in Karma Yoga with the organs of action, without attachment, he excels.",
       "context": "यह श्लोक अर्जुन को बताता है कि जो मन से इंद्रियों को नियंत्रित करके बिना लालच के काम करे वही श्रेष्ठ है। आज के जीवन में यह हमें एक-एक काम पूरा करने की शिक्षा देता है।",
       "themes": [
         "karma",
@@ -632,7 +636,10 @@
         "2.47",
         "2.50"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.8",
@@ -703,8 +710,6 @@
           "m": "inaction"
         }
       ],
-      "hindi": "तू शास्त्रविधिसे नियत किये हुए कर्तव्य-कर्म कर; क्योंकि कर्म न करनेकी अपेक्षा कर्म करना श्रेष्ठ है तथा कर्म न करनेसे तेरा शरीर-निर्वाह भी सिद्ध नहीं होगा।",
-      "english": "Perform your bounden duty, for action is superior to inaction, and even the maintenance of the body would not be possible for you through inaction.",
       "context": "यह श्लोक अर्जुन को युद्ध करने का आदेश देता है क्योंकि कर्म करना अकर्म करने से बेहतर है। आज के जीवन में यह हमें बिना काम किए बैठने के खिलाफ सचेत करता है।",
       "themes": [
         "duty",
@@ -728,7 +733,10 @@
         "6.1",
         "2.9"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.9",
@@ -787,8 +795,6 @@
           "m": "perform properly"
         }
       ],
-      "hindi": "यज्ञ (कर्तव्यपालन) के लिये किये जानेवाले कर्मोंसे अन्यत्र (अपने लिये किये जानेवाले) कर्मोंमें लगा हुआ यह मनुष्य-समुदाय कर्मोंसे बँधता है, इसलिये हे कुन्तीनन्दन ! तू आसक्ति-रहित होकर उस यज्ञके लिये ही कर्तव्य-कर्म कर।",
-      "english": "The world is bound by actions other than those performed for the sake of sacrifice; do thou, therefore, O son of Kunti (Arjuna), perform actions for that sake alone, free from attachment.",
       "context": "यह श्लोक अर्जुन को बताता है कि केवल यज्ञ (कर्तव्य) के लिए किया गया काम ही मुक्ति देता है। आज के जीवन में यह हमें लालच के बिना काम करने की शिक्षा देता है।",
       "themes": [
         "detachment",
@@ -812,7 +818,11 @@
         "3.10",
         "3.5"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null,
+      "translit_iast": "yajñārthātkarmaṇo'nyatra loko'yaṃ karmabandhanaḥ|\ntadarthaṃ karma kaunteya muktasaṃgaḥ samācara\n||9||"
     },
     {
       "id": "3.10",
@@ -875,8 +885,6 @@
           "m": "bestower of all wishes"
         }
       ],
-      "hindi": "।।3.10 -- 3.11।। प्रजापति ब्रह्माजीने सृष्टिके आदिकालमें कर्तव्य-कर्मोंके विधानसहित प्रजा-(मनुष्य आदि-) की रचना करके उनसे (प्रधानतया मनुष्योंसे) कहा कि तुमलोग इस कर्तव्यके द्वारा सबकी वृद्धि करो और वह कर्तव्य-कर्म-रूप यज्ञ तुमलोगोंको कर्तव्य-पालनकी आवश्यक सामग्री प्रदान करनेवाला हो। अपने कर्तव्य-कर्मके द्वारा तुमलोग देवताओंको उन्नत करो और वे देवतालोग अपने कर्तव्यके द्वारा तुमलोगोंको उन्नत करें। इस प्रकार एक-दूसरेको उन्नत करते हुए तुमलोग परम कल्याणको प्राप्त हो जाओगे।",
-      "english": "The Creator, having in the beginning created mankind together with sacrifice, said, \"By this shall you propagate; let this be the milch cow of your desires—the cow that yields all the desired objects.\"",
       "context": "यह श्लोक बताता है कि ब्रह्मा ने मनुष्यों को यज्ञ के लिए बनाया था ताकि वे एक-दूसरे को बढ़ाएं। आज के जीवन में यह हमें साझा करने और देने की शिक्षा देता है।",
       "themes": [
         "duty",
@@ -900,7 +908,10 @@
         "3.9",
         "3.14"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.11",
@@ -959,8 +970,6 @@
           "m": "shall achieve"
         }
       ],
-      "hindi": "।।3.10 -- 3.11।। प्रजापति ब्रह्माजीने सृष्टिके आदिकालमें कर्तव्य-कर्मोंके विधानसहित प्रजा-(मनुष्य आदि-) की रचना करके (उनसे, प्रधानतया मनुष्योंसे) कहा कि तुमलोग इस कर्तव्यके द्वारा सबकी वृद्धि करो और वह कर्तव्य-कर्म-रूप यज्ञ तुमलोगोंको कर्तव्य-पालनकी आवश्यक सामग्री प्रदान करनेवाला हो। अपने कर्तव्य-कर्मके द्वारा तुमलोग देवताओंको उन्नत करो और वे देवतालोग अपने कर्तव्यके द्वारा तुमलोगोंको उन्नत करें। इस प्रकार एक-दूसरेको उन्नत करते हुए तुमलोग परम कल्याणको प्राप्त हो जाओगे।",
-      "english": "With this, nourish the gods, and may the gods nourish you; thus, nourishing each other, you shall attain the highest good.",
       "context": "यह श्लोक बताता है कि देवता और मनुष्य एक-दूसरे को बढ़ाते हैं। आज के जीवन में यह हमें दूसरों की मदद करने और उनकी मदद को स्वीकार करने की शिक्षा देता है।",
       "themes": [
         "sacrifice",
@@ -984,7 +993,10 @@
         "3.12",
         "3.14"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.12",
@@ -1059,8 +1071,6 @@
           "m": "they"
         }
       ],
-      "hindi": "यज्ञसे भावित (पुष्ट) हुए देवता भी तुमलोगोंको (बिना माँगे ही) कर्तव्य-पालनकी आवश्यक सामग्री देते रहेंगे। इस प्रकार उन देवताओंसे प्राप्त हुई सामग्रीको दूसरोंकी सेवामें लगाये बिना जो मनुष्य स्वयं ही उसका उपभोग करता है, वह चोर ही है।",
-      "english": "The gods, nourished by the sacrifice, will give you the desired objects. So, he who enjoys the objects given by the gods without offering anything in return is indeed a thief.",
       "context": "यह श्लोक बताता है कि जो भगवान से प्राप्त सुख का उपभोग बिना दूसरों को दिए करता है वह चोर है। आज के जीवन में यह हमें उपहारों का आभार जताने की शिक्षा देता है।",
       "themes": [
         "generosity",
@@ -1084,7 +1094,10 @@
         "3.13",
         "17.20"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.13",
@@ -1151,8 +1164,6 @@
           "m": "for their own sake"
         }
       ],
-      "hindi": "यज्ञशेष- (योग-) का अनुभव करनेवाले श्रेष्ठ मनुष्य सम्पूर्ण पापोंसे मुक्त हो जाते हैं। परन्तु जो केवल अपने लिये ही पकाते अर्थात् सब कर्म करते हैं, वे पापीलोग तो पापका ही भक्षण करते हैं।",
-      "english": "The righteous who eat the remnants of the sacrifice are freed from all sins; but those sinful ones who cook food solely for their own sake indeed consume sin.",
       "context": "श्रीकृष्ण अर्जुन को समझा रहे हैं कि यज्ञ (सेवा) के अंश खाने से पाप दूर होते हैं, जबकि स्वार्थपूर्ण कर्म से पाप बढ़ते हैं।",
       "themes": [
         "karma",
@@ -1178,7 +1189,10 @@
         "2.47",
         "2.50"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.14",
@@ -1237,8 +1251,6 @@
           "m": "born of"
         }
       ],
-      "hindi": "।।3.14 -- 3.15।। सम्पूर्ण प्राणी अन्नसे उत्पन्न होते हैं। अन्न वर्षासे होती है। वर्षा यज्ञसे होती है। यज्ञ कर्मोंसे निष्पन्न होता है। कर्मोंको तू वेदसे उत्पन्न जान और वेदको अक्षरब्रह्मसे प्रकट हुआ जान। इसलिये वह सर्वव्यापी परमात्मा यज्ञ (कर्तव्य-कर्म) में नित्य प्रतिष्ठित है।",
-      "english": "From food come forth beings; from rain, food is produced; from sacrifice arises rain, and sacrifice is born of action.",
       "context": "श्रीकृष्ण अर्जुन को प्रकृति के चक्र की बात कर रहे हैं जहाँ कर्म से यज्ञ होता है, यज्ञ से वर्षा होती है, वर्षा से अन्न होता है, और अन्न से सब कुछ उत्पन्न होता है।",
       "themes": [
         "interconnectedness",
@@ -1264,7 +1276,10 @@
         "3.15",
         "3.10"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.15",
@@ -1327,8 +1342,6 @@
           "m": "established"
         }
       ],
-      "hindi": "।।3.14 -- 3.15।। सम्पूर्ण प्राणी अन्नसे उत्पन्न होते हैं। अन्न वर्षासे होती है। वर्षा यज्ञसे होती है। यज्ञ कर्मोंसे निष्पन्न होता है। कर्मोंको तू वेदसे उत्पन्न जान और वेदको अक्षरब्रह्मसे प्रकट हुआ जान। इसलिये वह सर्वव्यापी परमात्मा यज्ञ (कर्तव्य-कर्म) में नित्य प्रतिष्ठित है।",
-      "english": "Know that action comes from Brahma, and Brahma comes from the Imperishable. Therefore, the all-pervasive Brahma ever rests in sacrifice.",
       "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि कर्म (कार्य) ब्रह्म से उत्पन्न होता है, और ब्रह्म अक्षरब्रह्म से, इसलिए परमात्मा ही यज्ञ में नित्य विद्यमान है।",
       "themes": [
         "dharma",
@@ -1354,7 +1367,10 @@
         "4.31",
         "3.16"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.16",
@@ -1417,8 +1433,6 @@
           "m": "live"
         }
       ],
-      "hindi": "हे पार्थ! जो मनुष्य इस लोकमें इस प्रकार परम्परासे प्रचलित सृष्टिचक्रके अनुसार नहीं चलता, वह इन्द्रियोंके द्वारा भोगोंमें रमण करनेवाला अघायु (पापमय जीवन बितानेवाला) मनुष्य संसारमें व्यर्थ ही जीता है।",
-      "english": "He who does not follow the wheel thus set in motion, who is of sinful life, rejoicing in the senses, lives in vain, O Arjuna.",
       "context": "श्रीकृष्ण अर्जुन को चेतावनी दे रहे हैं कि जो लोग सृष्टि के प्राकृतिक चक्र का पालन नहीं करते और इंद्रियों के भोग में लिपटे रहते हैं, वे व्यर्थ जीते हैं।",
       "themes": [
         "duty",
@@ -1444,7 +1458,10 @@
         "3.15",
         "3.17"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.17",
@@ -1519,8 +1536,6 @@
           "m": "exist"
         }
       ],
-      "hindi": "जो मनुष्य अपने-आपमें ही रमण करनेवाला और अपने-आपमें ही तृप्त तथा अपने-आपमें ही संतुष्ट है, उसके लिये कोई कर्तव्य नहीं है।",
-      "english": "But for that man who rejoices only in the Self, who is satisfied with the Self and is content in the Self alone, indeed there is nothing to do.",
       "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि जो व्यक्ति अपने आत्म-से ही प्रसन्न और संतुष्ट होता है, उसे कोई बाहरी कर्तव्य नहीं होता क्योंकि वह पूर्ण है।",
       "themes": [
         "self-contentment",
@@ -1546,7 +1561,10 @@
         "2.45",
         "3.16"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.18",
@@ -1621,8 +1639,6 @@
           "m": "to depend upon"
         }
       ],
-      "hindi": "उस (कर्मयोगसे सिद्ध हुए) महापुरुषका इस संसारमें न तो कर्म करनेसे कोई प्रयोजन रहता है, और न कर्म न करनेसे ही कोई प्रयोजन रहता है, तथा सम्पूर्ण प्राणियोंमें (किसी भी प्राणीके साथ) इसका किञ्चिन्मात्र भी स्वार्थका सम्बन्ध नहीं रहता।",
-      "english": "For him, there is no interest whatsoever in what is done or not done; nor does he depend on any being for any purpose.",
       "context": "श्रीकृष्ण अर्जुन को समझा रहे हैं कि पूर्ण ज्ञानी के लिए कर्म करना या न करना एक जैसा होता है, क्योंकि वह स्वार्थ से मुक्त होता है और किसी पर भी निर्भर नहीं होता।",
       "themes": [
         "detachment",
@@ -1648,7 +1664,10 @@
         "3.19",
         "4.41"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.19",
@@ -1711,8 +1730,6 @@
           "m": "a person"
         }
       ],
-      "hindi": "इसलिये तू निरन्तर आसक्तिरहित होकर कर्तव्य-कर्मका भलीभाँति आचरण कर; क्योंकि आसक्तिरहित होकर कर्म करता हुआ मनुष्य परमात्माको प्राप्त हो जाता है।",
-      "english": "Therefore, without attachment, always perform the actions that should be done; for by performing actions without attachment, one reaches the Supreme.",
       "context": "श्रीकृष्ण अर्जुन को निर्देश दे रहे हैं कि वे बिना आसक्ति के अपने कर्तव्य का पालन करें, क्योंकि निष्काम कर्म से ही परमात्मा को प्राप्त किया जा सकता है।",
       "themes": [
         "detachment",
@@ -1738,7 +1755,10 @@
         "17.25",
         "18.2"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.20",
@@ -1793,8 +1813,6 @@
           "m": "you should"
         }
       ],
-      "hindi": "राजा जनक-जैसे अनेक महापुरुष भी कर्मके द्वारा ही परमसिद्धिको प्राप्त हुए हैं। इसलिये लोकसंग्रहको देखते हुए भी तू (निष्कामभावसे) कर्म करनेके योग्य है।",
-      "english": "Janaka and others attained perfection indeed through action alone; even with the intention of protecting the masses, you should perform action.",
       "context": "श्रीकृष्ण अर्जुन को जनक जैसे महापुरुषों के उदाहरण देकर समझा रहे हैं कि वे कर्म के द्वारा ही परम सिद्धि प्राप्त करते थे और समाज की सेवा के लिए कर्म करने का आह्वान कर रहे हैं।",
       "themes": [
         "selfless service",
@@ -1820,7 +1838,10 @@
         "1.7",
         "10.24"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.21",
@@ -1887,8 +1908,6 @@
           "m": "pursues"
         }
       ],
-      "hindi": "श्रेष्ठ मनुष्य जो-जो आचरण करता है, दूसरे मनुष्य वैसा-वैसा ही आचरण करते हैं। वह जो कुछ प्रमाण देता है, दूसरे मनुष्य उसीके अनुसार आचरण करते हैं।",
-      "english": "Whatever a great man does, others also do; whatever he establishes as the standard, the world follows.",
       "context": "यह श्लोक अर्जुन से बोला गया है जब श्रीकृष्ण उन्हें बता रहे थे कि उनका क्या करना चाहिए। आज के जीवन में, यह बताता है कि हमारा व्यवहार समाज को प्रभावित करता है।",
       "themes": [
         "leadership",
@@ -1914,7 +1933,10 @@
         "1.7",
         "2.47"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.22",
@@ -1985,8 +2007,6 @@
           "m": "in prescribed duties"
         }
       ],
-      "hindi": "हे पार्थ! मुझे तीनों लोकोंमें न तो कुछ कर्तव्य है और न कोई प्राप्त करनेयोग्य वस्तु अप्राप्त है, फिर भी मैं कर्तव्यकर्ममें ही लगा रहता हूँ।",
-      "english": "There is nothing in the three worlds, O Arjuna, that needs to be done by Me, nor is there anything unattained that needs to be attained; yet I engage Myself in action.",
       "context": "श्रीकृष्न अर्जुन को बता रहे हैं कि उनका कर्तव्य क्या है। आज के जीवन में, यह बताता है कि हमें बिना लाभ के अपने कर्तव्यों को निभाना चाहिए।",
       "themes": [
         "duty",
@@ -2012,7 +2032,10 @@
         "2.18",
         "2.21"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.23",
@@ -2079,8 +2102,6 @@
           "m": "in all respects"
         }
       ],
-      "hindi": "।।3.23 -- 3.24।। हे पार्थ! अगर मैं किसी समय सावधान होकर कर्तव्यकर्म न करूँ तो बड़ी हानि हो जाय; क्योंकि मनुष्य सब प्रकारसे मेरे ही मार्गका अनुसरण करते हैं। यदि मैं कर्म न करूँ, तो ये सब मनुष्य नष्ट-भ्रष्ट हो जायँ और मैं वर्णसंकरताको करनेवाला होऊँ तथा इस समस्त प्रजाको नष्ट करनेवाला बनूँ।",
-      "english": "For, should I not ever engage myself in action, unwearied, people would in every way follow my path, O Arjuna.",
       "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि उनका कर्म समाज पर प्रभाव डालता है। आज के जीवन में, यह बताता है कि हमारे नेता और प्रेरक लोगों की ज़िम्मेदारी कितनी बड़ी होती है।",
       "themes": [
         "responsibility",
@@ -2106,7 +2127,10 @@
         "3.22",
         "1.2"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.24",
@@ -2177,8 +2201,6 @@
           "m": "living entities"
         }
       ],
-      "hindi": "।।3.23 -- 3.24।। हे पार्थ ! अगर मैं किसी समय सावधान होकर कर्तव्य-कर्म न करूँ (तो बड़ी हानि हो जाय; क्योंकि) मनुष्य सब प्रकारसे मेरे ही मार्गका अनुसरण करते हैं। यदि मैं कर्म न करूँ, तो ये सब मनुष्य नष्ट-भ्रष्ट हो जायँ और मैं वर्णसंकरताको करनेवाला तथा इस समस्त प्रजाको नष्ट करनेवाला बनूँ।",
-      "english": "These worlds would perish if I did not perform action; I would be the author of confusion of castes and destruction of these beings.",
       "context": "श्रीकृष्ण अर्जुन को चेतावनी दे रहे हैं कि यदि वह कर्म न करेंगे तो समाज बिगड़ जाएगा। आज के जीवन में, यह बताता है कि कुछ भूमिकाएँ इतनी महत्वपूर्ण हैं कि उन्हें निभाना ही है।",
       "themes": [
         "consequence",
@@ -2204,7 +2226,10 @@
         "3.25",
         "1.26"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.25",
@@ -2263,8 +2288,6 @@
           "m": "welfare of the world"
         }
       ],
-      "hindi": "।।3.25 -- 3.26।। हे भरतवंशोद्भव अर्जुन! कर्ममें आसक्त हुए अज्ञानीजन जिस प्रकार कर्म करते हैं, आसक्तिरहित विद्वान भी लोकसंग्रह करना चाहता हुआ उसी प्रकार कर्म करे। तत्त्वज्ञ महापुरुष कर्मोंमें आसक्तिवाले अज्ञानी मनुष्योंकी बुद्धिमें भ्रम उत्पन्न न करे, प्रत्युत स्वयं समस्त कर्मोंको अच्छी तरहसे करता हुआ उनसे भी वैसे ही करवाये।",
-      "english": "As the ignorant act out of attachment to action, O Bharata, so should the wise act without attachment, wishing for the welfare of the world.",
       "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि विद्वान कैसे कर्म करते हैं। आज के जीवन में, यह बताता है कि हमें अपने काम से जुड़े हुए रहे लेकिन उसके परिणामों से अलग रहना चाहिए।",
       "themes": [
         "detachment",
@@ -2290,7 +2313,10 @@
         "3.26",
         "2.49"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.26",
@@ -2345,8 +2371,6 @@
           "m": "performing properly"
         }
       ],
-      "hindi": "।।3.25 -- 3.26।। हे भरतवंशोद्भव अर्जुन! कर्ममें आसक्त हुए अज्ञानीजन जिस प्रकार कर्म करते हैं आसक्तिरहित विद्वान भी लोकसंग्रह करना चाहता हुआ उसी प्रकार कर्म करे। सावधान तत्त्वज्ञ महापुरुष कर्मोंमें आसक्तिवाले अज्ञानी मनुष्योंकी बुद्धिमें भ्रम उत्पन्न न करे, प्रत्युत स्वयं समस्त कर्मोंको अच्छी तरहसे करता हुआ उनसे भी वैसे ही करवाये।",
-      "english": "Let no wise man unsettle the minds of ignorant people who are attached to action; he should engage them in all actions, himself fulfilling them with devotion.",
       "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि विद्वान अज्ञानियों को भ्रमित नहीं करते। आज के जीवन में, यह बताता है कि हमें दूसरों को उनकी सीमाओं के साथ सहानुभूति से समझना चाहिए।",
       "themes": [
         "guidance",
@@ -2372,7 +2396,10 @@
         "2.10",
         "1.38"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.27",
@@ -2423,8 +2450,6 @@
           "m": "thinks"
         }
       ],
-      "hindi": "सम्पूर्ण कर्म सब प्रकारसे प्रकृतिके गुणोंद्वारा किये जाते हैं; परन्तु अहंकारसे मोहित अन्तःकरणवाला अज्ञानी मनुष्य 'मैं कर्ता हूँ' -- ऐसा मानता है।",
-      "english": "All actions are wrought in all cases by the qualities of Nature alone. He whose mind is deluded by egoism thinks, \"I am the doer.\"",
       "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि अहंकार हमें भ्रमित करता है। आज के जीवन में, यह बताता है कि हमारी सफलता केवल हमारी नहीं होती, बल्कि कई बाहरी कारकों का परिणाम होती है।",
       "themes": [
         "ego",
@@ -2450,7 +2475,10 @@
         "16.14",
         "16.17"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.28",
@@ -2509,8 +2537,6 @@
           "m": "becomes attached"
         }
       ],
-      "hindi": "हे महाबाहो! गुण-विभाग और कर्म-विभागको तत्त्वसे जाननेवाला महापुरुष 'सम्पूर्ण गुण ही गुणोंमें बरत रहे हैं' -- ऐसा मानकर उनमें आसक्त नहीं होता।",
-      "english": "But he who knows the Truth, O mighty-armed Arjuna, about the divisions of the qualities and their functions, knowing that the Gunas, as senses, move amidst the Gunas, as the sense-objects, is not attached.",
       "context": "श्रीकृष्ण अर्जुन को बता रहे हैं कि प्रकृति के गुणों को समझने से जुड़ाव दूर हो जाता है। आज के जीवन में, यह बताता है कि जब हम जीवन की गहरी सच्चाई समझ लेते हैं, तो हम इससे जुड़े नहीं रहते।",
       "themes": [
         "understanding",
@@ -2536,7 +2562,10 @@
         "2.26",
         "2.41"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.29",
@@ -2587,8 +2616,6 @@
           "m": "should not unsettle"
         }
       ],
-      "hindi": "प्रकृतिजन्य गुणोंसे अत्यन्त मोहित हुए अज्ञानी मनुष्य गुणों और कर्मोंमें आसक्त रहते हैं। उन पूर्णतया न समझनेवाले मन्दबुद्धि अज्ञानियोंको पूर्णतया जाननेवाला ज्ञानी मनुष्य विचलित न करे।",
-      "english": "Those deluded by the qualities of Nature are attached to the functions of the qualities. The man of perfect knowledge should not unsettle the foolish one who is of imperfect knowledge.",
       "context": "अर्जुन युद्ध से डर गए हैं और श्रीकृष्ण उन्हें बता रहे हैं कि अज्ञानी लोग गुणों में उलझे रहते हैं, लेकिन ज्ञानी को उन्हें विचलित नहीं करना चाहिए।",
       "themes": [
         "karma",
@@ -2613,7 +2640,10 @@
         "2.47",
         "3.5"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.30",
@@ -2664,8 +2694,6 @@
           "m": "without mental fever"
         }
       ],
-      "hindi": "तू विवेकवती बुद्धिके द्वारा सम्पूर्ण कर्तव्य-कर्मोंको मेरे अर्पण करके कामना, ममता और संताप-रहित होकर युद्धरूप कर्तव्य-कर्मको कर।",
-      "english": "Renouncing all actions in Me, with the mind centered on the Self, free from hope and egoism, and from mental fever, fight thou.",
       "context": "अर्जुन को युद्ध करने से डर लग रहा है, श्रीकृष्ण उन्हें बता रहे हैं कि वे अपने कर्मों को ईश्वर को समर्पित करके बिना चिंता के युद्ध करें।",
       "themes": [
         "surrender",
@@ -2690,7 +2718,10 @@
         "12.11",
         "17.15"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.31",
@@ -2753,8 +2784,6 @@
           "m": "from the bondage of karma"
         }
       ],
-      "hindi": "जो मनुष्य दोष-दृष्टिसे रहित होकर श्रद्धापूर्वक मेरे इस (पूर्वश्लोकमें वर्णित) मतका सदा अनुसरण करते हैं, वे भी कर्मोंके बन्धनसे मुक्त हो जाते हैं।",
-      "english": "Those who constantly practice this teaching of Mine with faith and without caviling, they too are freed from actions.",
       "context": "श्रीकृष्ण कहते हैं कि वे जो उनके उपदेश को विश्वास के साथ अपनाते हैं, वे कर्म के बंधन से मुक्त हो जाते हैं।",
       "themes": [
         "faith",
@@ -2778,7 +2807,10 @@
         "17.17",
         "17.21"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.32",
@@ -2845,8 +2877,6 @@
           "m": "devoid of discrimination"
         }
       ],
-      "hindi": "परन्तु जो मनुष्य मेरे इस मतमें दोष-दृष्टि करते हुए इसका अनुष्ठान नहीं करते, उन सम्पूर्ण ज्ञानोंमें मोहित और अविवेकी मनुष्योंको नष्ट हुए ही समझो।",
-      "english": "But those who criticize My teaching and do not practice it, deprived of all knowledge and lacking discernment, know them to be doomed to destruction.",
       "context": "श्रीकृष्ण कहते हैं कि जो उनके उपदेश की आलोचना करते हैं और नहीं मानते, वे अंततः नष्ट हो जाते हैं।",
       "themes": [
         "faith",
@@ -2870,7 +2900,10 @@
         "3.33",
         "9.3"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.33",
@@ -2929,8 +2962,6 @@
           "m": "will do"
         }
       ],
-      "hindi": "सम्पूर्ण प्राणी प्रकृतिको प्राप्त होते हैं। ज्ञानी महापुरुष भी अपनी प्रकृतिके अनुसार चेष्टा करता है। फिर इसमें किसीका हठ क्या करेगा?",
-      "english": "Even a wise man acts in accordance with his own nature; beings will follow their nature; what can restraint do?",
       "context": "श्रीकृष्ण कहते हैं कि भले ही ज्ञानी हों, सभी अपनी प्रकृति के अनुसार काम करते हैं, इसलिए इस प्रवृत्ति को दबाने की बजाय समझना बेहतर है।",
       "themes": [
         "nature",
@@ -2954,7 +2985,10 @@
         "3.34",
         "3.28"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.34",
@@ -3017,8 +3051,6 @@
           "m": "foes"
         }
       ],
-      "hindi": "इन्द्रिय-इन्द्रियके अर्थमें (प्रत्येक इन्द्रियके प्रत्येक विषयमें) मनुष्यके राग और द्वेष व्यवस्थासे (अनुकूलता और प्रतिकूलताको लेकर) स्थित हैं। मनुष्यको उन दोनोंके वशमें नहीं होना चाहिये; क्योंकि वे दोनों ही इसके (पारमार्थिक मार्गमें विघ्न डालनेवाले) शत्रु हैं।",
-      "english": "Attachment and aversion for the objects of the senses abide in the senses; let no one come under their sway; for, they are his enemies.",
       "context": "श्रीकृष्ण कहते हैं कि इंद्रियों के प्रति आकर्षण और घृणा हमारे शत्रु हैं, इनसे बचने के लिए हमें अपने मन पर नियंत्रण रखना चाहिए।",
       "themes": [
         "desire",
@@ -3042,7 +3074,10 @@
         "2.70",
         "3.33"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.35",
@@ -3093,8 +3128,6 @@
           "m": "भयावहा"
         }
       ],
-      "hindi": "अच्छी तरह आचरणमें लाये हुए दूसरेके धर्मसे गुणोंकी कमीवाला अपना धर्म श्रेष्ठ है। अपने धर्ममें तो मरना भी कल्याणकारक है और दूसरेका धर्म भयको देनेवाला है।",
-      "english": "Better is one's own duty, though devoid of merit, than the duty of another well discharged. Better is death in one's own duty; the duty of another is fraught with fear.",
       "context": {
         "setting": "रथ पर — अर्जुन युद्ध करने में अपने क्षत्रिय धर्म पर पुनर्विचार कर रहे हैं",
         "arjun_state": "अर्जुन सोच रहे हैं कि क्या युद्ध न करके भिक्षु जैसा जीवन अधिक श्रेयस्कर होगा।",
@@ -3148,7 +3181,11 @@
         "2.47",
         "18.66"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "curated",
+      "meta_source": "hand-authored",
+      "meta_reviewed_at": null,
+      "translit_iast": "śreyānsvadharmo viguṇaḥ paradharmātsvanuṣṭhitāt|\nsvadharme nidhanaṃ śreyaḥ paradharmo bhayāvahaḥ\n||35||"
     },
     {
       "id": "3.36",
@@ -3215,8 +3252,6 @@
           "m": "engaged"
         }
       ],
-      "hindi": "अर्जुन बोले - हे वार्ष्णेय ! फिर यह मनुष्य न चाहता हुआ भी जबर्दस्ती लगाये हुएकी तरह किससे प्रेरित होकर पापका आचरण करता है?",
-      "english": "Arjuna said, \"But what compels man to commit sin, even against his wishes, O Varshneya (Krishna), as if constrained by force?\"",
       "context": "अर्जुन पूछते हैं कि मनुष्य क्यों बिना चाहे पाप का आचरण करता है, जैसे कोई बाह्य शक्ति द्वारा उसे मजबूर किया गया हो।",
       "themes": [
         "impulse",
@@ -3240,7 +3275,10 @@
         "3.35",
         "2.60"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.37",
@@ -3303,8 +3341,6 @@
           "m": "the enemy"
         }
       ],
-      "hindi": "श्रीभगवान् बोले - रजोगुणसे उत्पन्न हुआ यह काम ही क्रोध है। यह बहुत खानेवाला और महापापी है। इस विषयमें तू इसको ही वैरी जान।",
-      "english": "The Blessed Lord said, \"It is desire and it is anger, both of the quality of Rajas, all-devouring and all-sinful; know this as the foe here in this world.\"",
       "context": "श्रीकृष्ण कहते हैं कि कामना और क्रोध रजोगुण से उत्पन्न होते हैं और ये ही हमारे सबसे बड़े शत्रु हैं जिन्हें हमें जानना चाहिए।",
       "themes": [
         "desire",
@@ -3329,7 +3365,10 @@
         "2.62",
         "5.23"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.38",
@@ -3400,8 +3439,6 @@
           "m": "is covered"
         }
       ],
-      "hindi": "जैसे धुएँसे अग्नि और मैलसे दर्पण ढक जाता है तथा जैसे जेरसे गर्भ ढका रहता है, ऐसे ही उस कामके द्वारा यह ज्ञान ( विवेक) ढका हुआ है।",
-      "english": "As fire is enveloped by smoke, as a mirror is covered by dust, and as an embryo is surrounded by the amniotic sac, so is this enveloped by that.",
       "context": "यह श्लोक श्रीकृष्ण अर्जुन को कर्म योग के बारे में समझा रहे हैं। आज के जीवन में, हमारे ज्ञान को विकार और इच्छाएँ ढक देते हैं, जैसे धुआँ अग्नि को।",
       "themes": [
         "attachment",
@@ -3427,7 +3464,10 @@
         "9.12",
         "1.33"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.39",
@@ -3478,8 +3518,6 @@
           "m": "and"
         }
       ],
-      "hindi": "और हे कुन्तीनन्दन ! इस अग्निके समान कभी तृप्त न होनेवाले और विवेकियोंके नित्य वैरी इस कामके द्वारा मनुष्यका विवेक ढका हुआ है।",
-      "english": "O Arjuna, wisdom is enveloped by this constant enemy of the wise, in the form of desire, which is insatiable like fire.",
       "context": "श्रीकृष्ण बता रहे हैं कि इच्छा ज्ञान का सबसे बड़ा दुश्मन है। आज के जीवन में, हमारी अनगिनत इच्छाएँ हमें अपने लक्ष्यों से विचलित करती हैं।",
       "themes": [
         "desire",
@@ -3506,7 +3544,10 @@
         "1.32",
         "2.43"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.40",
@@ -3565,8 +3606,6 @@
           "m": "the embodied soul"
         }
       ],
-      "hindi": "इन्द्रियाँ, मन और बुद्धि इस कामके वास-स्थान कहे गये हैं। यह काम इन- (इन्द्रियाँ, मन और बुद्धि-) के द्वारा ज्ञानको ढककर देहाभिमानी मनुष्यको मोहित करता है।",
-      "english": "The senses, the mind, and the intellect are said to be its seat; through these, it deludes the embodied one, veiling their wisdom.",
       "context": "यह श्लोक समझाता है कि कैसे हमारी इंद्रियाँ, मन और बुद्धि हमारे ज्ञान को ढक देती हैं। आज के जीवन में, हमारी लगातार डिस्ट्रैक्शन हमें अपने आंतरिक शांति से विचलित करती है।",
       "themes": [
         "senses",
@@ -3594,7 +3633,10 @@
         "13.6",
         "15.7"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.41",
@@ -3657,8 +3699,6 @@
           "m": "the destroyer"
         }
       ],
-      "hindi": "इसलिये हे भरतवंशियोंमें श्रेष्ठ अर्जुन ! तू सबसे पहले इन्द्रियोंको वशमें करके इस ज्ञान और विज्ञानका नाश करनेवाले महान् पापी कामको अवश्य ही बलपूर्वक मार डाल।",
-      "english": "Therefore, O best of the Bharatas, control your senses first and then kill this sinful thing, which destroys knowledge and realization.",
       "context": "श्रीकृष्ण अर्जुन को समझा रहे हैं कि पहले इंद्रियों पर काबू पाना है, फिर इच्छा को मारना है। आज के जीवन में, हमें अपनी नकारात्मक आदतों पर काबू पाने की जरूरत है।",
       "themes": [
         "self-control",
@@ -3685,7 +3725,10 @@
         "4.27",
         "2.61"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.42",
@@ -3756,8 +3799,6 @@
           "m": "that (soul)"
         }
       ],
-      "hindi": "।।3.42 -- 3.43।। इन्द्रियोंको (स्थूलशरीरसे) पर (श्रेष्ठ, सबल, प्रकाशक, व्यापक तथा सूक्ष्म) कहते हैं। इन्द्रियोंसे पर मन है, मनसे भी पर बुद्धि है औऱ जो बुद्धिसे भी पर है, वह (काम) है। इस तरह बुद्धिसे पर - (काम-) को जानकर अपने द्वारा अपने-आपको वशमें करके हे महाबाहो ! तू इस कामरूप दुर्जय शत्रुको मार डाल।",
-      "english": "They say that the senses are superior to the body; the mind is superior to the senses; the intellect is superior to the mind; and He (the Self) is superior even to the intellect.",
       "context": "यह श्लोक बताता है कि हमारी चेतना कितनी सूक्ष्म स्तर पर जाती है। आज के जीवन में, हमें अपनी आंतरिक शक्तियों को समझने और उन पर काबू पाने की जरूरत है।",
       "themes": [
         "hierarchy of consciousness",
@@ -3784,7 +3825,10 @@
         "3.43",
         "5.25"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "3.43",
@@ -3843,8 +3887,6 @@
           "m": "formidable"
         }
       ],
-      "hindi": "।।3.42 -- 3.43।। इन्द्रियोंको (स्थूलशरीरसे) पर (श्रेष्ठ, सबल, प्रकाशक, व्यापक तथा सूक्ष्म) कहते हैं। इन्द्रियोंसे पर मन है, मनसे भी पर बुद्धि है औऱ जो बुद्धिसे भी पर है वह (काम) है। इस तरह बुद्धिसे पर - (काम-) को जानकर अपने द्वारा अपने-आपको वशमें करके हे महाबाहो ! तू इस कामरूप दुर्जय शत्रुको मार डाल।",
-      "english": "Thus, knowing Him who is superior to the intellect and restraining the self by the Self, slay thou, O mighty-armed Arjuna, the enemy in the form of desire, hard to conquer.",
       "context": "श्रीकृष्ण अर्जुन को समझा रहे हैं कि अपने आत्मा से जुड़कर ही वे इच्छा जैसे�त्रु को मार सकते हैं। आज के जीवन में, हमें अपनी आंतरिक शक्ति से जुड़ना है।",
       "themes": [
         "self-realization",
@@ -3871,7 +3913,10 @@
         "4.41",
         "5.16"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     }
   ]
 }

@@ -8,15 +8,36 @@ interface FieldSpec {
 
 /**
  * BM25 field weights. Life situations carry the most signal because they are
- * the phrases users actually type.
+ * the phrases users actually type. Context is NOT indexed (ADDENDUM v2 §2d):
+ * the chapter-level notes diluted BM25 (A/B tested worse) and most verses
+ * carried no verse-specific context at all.
+ *
+ * FIX PASS 2 Task 3 (search A/B): the clean-room meaning_hi/meaning_en are
+ * appended as LOW-WEIGHT fields. They are inert for verses without meanings
+ * (empty field) and only add matches where a meaning exists. Applied only if
+ * the measured top-3 does not drop (see the Task 4 report).
+ *
+ * DEEP TEST 2.6 (SEARCH-1 fix): the Sanskrit source text (sanskrit,
+ * translit_iast) is indexed at low weight. Users very often search by the
+ * line they remember ("धर्मक्षेत्रे", "karmannyevadhikaraste"); without these
+ * fields such queries returned zero hits. Safe by construction: situation
+ * queries contain no Sanskrit tokens, so these fields only ADD matches for
+ * Sanskrit/transliteration queries — they cannot dilute existing rankings.
  */
 const FIELDS: FieldSpec[] = [
   { weight: 3.4, text: (v) => v.life_situations.join(" ") },
   { weight: 2.2, text: (v) => `${v.themes.join(" ")} ${v.emotions.join(" ")}` },
-  { weight: 1.9, text: (v) => `${v.context.situation_hi} ${v.context.arjun_state}` },
-  { weight: 1.3, text: (v) => v.hindi },
-  { weight: 1.1, text: (v) => `${v.example_hi} ${v.action_step_hi}` },
-  { weight: 0.9, text: (v) => v.english },
+  { weight: 1.3, text: (v) => v.hindi ?? "" },
+  { weight: 1.1, text: (v) => `${v.example_hi ?? ""} ${v.action_step_hi ?? ""}` },
+  { weight: 0.9, text: (v) => v.english ?? "" },
+  { weight: 0.8, text: (v) => v.meaning_hi ?? "" },
+  { weight: 0.7, text: (v) => v.meaning_en ?? "" },
+  // Sanskrit source text + deterministic IAST (DEEP TEST 2.6 SEARCH-1).
+  // normalizeText folds Devanagari → roman, so a Devanagari query and its
+  // IAST spelling land on the same token set; sandhi compounds stay whole
+  // tokens and match exactly as typed.
+  { weight: 1.0, text: (v) => v.sanskrit ?? "" },
+  { weight: 0.9, text: (v) => v.translit_iast ?? "" },
 ];
 
 export interface SearchResult {
@@ -56,7 +77,7 @@ const K1 = 1.45;
  * phrase bags — a verse that lists many situations must not be punished for
  * being rich, so its field gets a much softer B than the prose fields.
  */
-const B_FIELDS = [0.3, 0.6, 0.72, 0.72, 0.72, 0.72];
+const B_FIELDS = [0.3, 0.6, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72];
 
 /**
  * Tokens shorter than this only match the curated fields (life situations and

@@ -1,0 +1,36 @@
+{
+  "note": "PILOT 2 manifest (FIX PASS 2.5 Task 4). Regenerate these 50 verses with generator v2 (Sanskrit + Telang PD reference grounding). Blocked until content-source/pd/telang-1882.json exists — see content-source/pd/README.md. Run after upload: bun scripts/build-pd-reference.ts && bun scripts/gen-meanings.ts --ids=<all 50 joined by comma> --state=content-review/meanings/state-v2.json --force",
+  "pilot_v1_ids": [
+    "1.1", "2.13", "2.14", "2.22", "2.47", "2.62", "2.63", "2.72", "3.9", "3.35",
+    "4.7", "4.8", "6.5", "6.16", "6.35", "7.7", "9.22", "9.26", "11.32", "11.40",
+    "12.13", "12.15", "13.3", "16.1", "17.15", "18.62", "18.65", "18.66", "18.73", "18.78"
+  ],
+  "new_ids_rationale": "20 NEW verses: famous + concrete vocabulary + long compounds + Arjuna's questions (the v1 failure classes the v2 prompt targets)",
+  "new_ids": [
+    "1.30", "2.7", "2.48", "2.54", "2.56", "2.58", "2.69", "2.71", "3.36", "3.43",
+    "4.42", "6.19", "8.6", "11.36", "12.19", "13.1", "14.21", "15.1", "16.24", "18.1"
+  ],
+  "new_id_notes": {
+    "1.30": "Arjuna's distress, concrete: bow slips from hand (gāṇḍīvaṃ sraṃsate hastāt), skin burns",
+    "2.7": "Arjuna's confession — kārpaṇya-doṣopahata-svabhāvaḥ, dharma-saṃmūḍha-cetāḥ (long compounds + question)",
+    "2.48": "yoga-sthaḥ kuru karmāṇi — famous, sangāṃ tyaktvā",
+    "2.54": "Arjuna's question: sthiti-prajñasya kā bhāṣā (famous)",
+    "2.56": "duḥkheṣv anudvigna-manāḥ — famous stanza",
+    "2.58": "tortoise limbs (kūrmo 'ṅgānīva) — concrete image",
+    "2.69": "night/day of the sage — famous paradox",
+    "2.71": "vihāya kāmān yaḥ sarvān — famous",
+    "3.36": "Arjuna's question: atha kena prakāṣayed (what compels sin)",
+    "3.43": "indriyāṇi parāṇy āhur — concrete ladder of self",
+    "4.42": "cut doubt with the sword of knowledge (jñānāsinaḥ) — concrete + imperative",
+    "6.19": "lamp in a windless place (dīpo nivāṭa-sthito) — concrete",
+    "8.6": "yaṃ yaṃ vāpi smaran — famous, concrete remembering at the end",
+    "11.36": "Arjuna speaks: sthāne hṛṣīka-īśa tava prasādena",
+    "12.19": "nirvairaḥ samaḥ śāntaḥ — concrete qualities list",
+    "13.1": "Arjuna's question (prakṛtiṃ puruṣaṃ... kṣetraṃ kṣetrajñam) — the Gita-Press ch13 split verse",
+    "14.21": "Arjuna's question: liṅgaṃ triguṇasya (marks of the transcender)",
+    "15.1": "ūrdhva-mūlam adhaḥ-śākham aśvattham — concrete tree, long compound",
+    "16.24": "Arjuna's question: śāstra-vidhim utsṛjya (what guides action)",
+    "18.1": "Arjuna's question: sannyāsasya tattvam icchāmi veditum"
+  },
+  "compare_ids_v1_vs_v2": ["2.22", "9.22", "17.15", "6.16", "11.40", "3.9", "4.7"]
+}

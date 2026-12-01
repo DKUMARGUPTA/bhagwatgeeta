@@ -15,8 +15,11 @@ deterministic verse animations, save bookmarks and keep a private journal —
   BM25 search and answer composer all run locally in the browser.
 - **Animations are deterministic.** A Scene DSL + validator + Web Animations API
   renderer produce the same scene for the same verse every time. No AI, no network.
-- **Safety first.** Crisis language (self-harm etc.) never produces a verse —
-  it shows a caring message with Tele-MANAS 14416 / 112 helplines.
+- **Safety first, two tiers.** Crisis language (self-harm etc.) never produces
+  a verse — clear intent gets a care block with Tele-MANAS 14416 /
+  1-800-891-4416 / 112 helplines; ambiguous distress gets a gentle check-in.
+  Roman and Devanagari match through one phonetic skeleton, and the session
+  stays verse-free (sticky safety) until the user continues.
 - **Optional AI polish is OFF by default** and only paraphrases retrieved text
   (user's own OpenRouter key). Verse text is always rendered from the content DB.
 - **Hindi-first UI** with an English toggle; Hinglish input supported everywhere.
@@ -34,10 +37,18 @@ scripts/draft-metadata.ts         LLM drafts THEMES/EMOTIONS/LIFE_SITUATIONS/EXA
                                   (batched, checkpointed in content-review/drafts/, resumable)
 scripts/apply-metadata.ts         merge drafts → public/data/chNN.json, compute related,
                                   fallback metadata, refresh index.json, review.csv
-scripts/build-content-index.mjs   sha256 + size for every shipped file → index.json
+scripts/stamp-meta-status.mjs     stamps meta_status/meta_source per verse (curated/draft/fallback)
+scripts/build-release-data.mjs    strips unverified-license fields from public/data,
+                                  writes full dataset to git-ignored public/data-dev
+scripts/build-content-index.mjs   sha256 + size for every shipped file → index.json (--release runs the gate)
+scripts/release-check.ts          release gate: provenance, verified flag, absence-safe UI
 scripts/persona-test.ts           persona-driven engine tests (student, housewife,
                                   businessman, professional, devotee, teen, farmer,
                                   greetings, follow-ups, safety, typos)
+scripts/crisis-test.ts            crisis safety suite: 112 dev variants (20 audit cases),
+                                  24 held-out, 75 benign; per-bucket recall + FP rate
+scripts/blind-test.ts             50 blind Hinglish queries: top-1/top-3, greeting-swallow,
+                                  block guards
 ```
 
 Numbering follows the Gita Press tradition: **701 shlokas** (Chapter 9 has 34).
@@ -48,9 +59,11 @@ LLM output is limited to metadata fields and is reviewable in
 
 ```bash
 bun install
-bun run dev          # http://localhost:3000
-bun ./scripts/persona-test.ts     # engine tests
+bun run dev              # http://localhost:3000 (release-safe data)
+bun run test             # persona + crisis + blind suites
+bun run test:release     # release gate
 bun run lint
+NEXT_PUBLIC_CONTENT_MODE=dev bun run dev   # full data incl. translations
 ```
 
 ## Tech
@@ -63,8 +76,12 @@ Web Speech API for verse listening (hi-IN / en-IN, male & female voice hints).
 ## Legal & authenticity
 
 - Shloka text: public domain scripture (dataset by bhagavadgita.io, Unlicense).
-- Hindi translation: Swami Ramsukhdas (Gita Press tradition, public domain).
-- English translation: Swami Sivananda (public domain).
+- Hindi translation: Swami Ramsukhdas (Gita Press tradition) — license status
+  unverified, **excluded from release data** (dev mode only).
+- English translation: Swami Sivananda — license status unverified, **excluded
+  from release data** (dev mode only).
+- Per-field provenance with honest license status ships in
+  `public/data/provenance.json`; Settings > "स्रोत और श्रेय" renders it.
 - Chapter summaries and modern examples are edited content, flagged for review.
 - The app provides spiritual guidance only — never medical, psychiatric or
   legal advice; crisis situations route to official helplines.

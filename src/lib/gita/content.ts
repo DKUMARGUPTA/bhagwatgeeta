@@ -1,11 +1,13 @@
 import { DATA_BASE } from "./config";
 import { idbGet, idbSet } from "./idb";
+import { normalizeVerse } from "./verse";
 import type {
   GitaChapter,
   GitaIndex,
   GitaVerse,
   GitaStoryFile,
   Motifs,
+  Provenance,
   Synonyms,
   Templates,
 } from "./types";
@@ -20,6 +22,7 @@ export interface GitaAux {
   templates: Templates;
   stories: GitaStoryFile;
   motifs: Motifs;
+  provenance: Provenance | null;
 }
 
 /**
@@ -76,7 +79,9 @@ export function getChapter(chapter: number): Promise<GitaChapter | null> {
     const meta = index.chapters.find((c) => c.chapter === chapter);
     if (!meta || !meta.available) return null;
     try {
-      return await fetchJson<GitaChapter>(meta.file);
+      const ch = await fetchJson<GitaChapter>(meta.file);
+      // Normalize verse records at load time (context union, ADDENDUM v2 §2b).
+      return { ...ch, verses: ch.verses.map((v) => normalizeVerse(v as unknown as Record<string, unknown>)) };
     } catch {
       return null;
     }
@@ -115,16 +120,27 @@ export async function getVerse(id: string): Promise<GitaVerse | null> {
 export function getAux(): Promise<GitaAux> {
   if (!auxPromise) {
     auxPromise = (async () => {
-      const [synonyms, templates, stories, motifs] = await Promise.all([
+      const [synonyms, templates, stories, motifs, provenance] = await Promise.all([
         fetchJson<Synonyms>("synonyms.json"),
         fetchJson<Templates>("templates.json"),
         fetchJson<GitaStoryFile>("stories.json"),
         fetchJson<Motifs>("motifs.json"),
+        // provenance.json is hashed in index.json; older cached indexes may
+        // not carry it, so a load failure is tolerated.
+        fetchJsonSafe<Provenance>("provenance.json"),
       ]);
-      return { synonyms, templates, stories, motifs };
+      return { synonyms, templates, stories, motifs, provenance };
     })();
   }
   return auxPromise;
+}
+
+async function fetchJsonSafe<T>(file: string): Promise<T | null> {
+  try {
+    return await fetchJson<T>(file);
+  } catch {
+    return null;
+  }
 }
 
 /** Parse "2.47", "2-47", "Gita 2.47", "गीता २.४७" into "2.47". */

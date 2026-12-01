@@ -8,10 +8,17 @@ export const APP_NAME_EN = "Gita Sarathi";
 export const APP_TAGLINE_HI = "अपने प्रश्न का उत्तर — श्लोक, कथा और आज के उदाहरण के साथ";
 export const APP_TAGLINE_EN = "Answers to your questions — with verse, story and a modern example";
 export const APP_VERSION = "0.1.0";
-export const DATA_BASE = "/data";
+/**
+ * Content mode (ADDENDUM v2 §4d): "release" ships only release-safe fields
+ * from /data; "dev" loads the full dataset from /data-dev (git-ignored,
+ * generated locally by scripts/build-release-data.mjs).
+ */
+export const CONTENT_MODE: "release" | "dev" =
+  process.env.NEXT_PUBLIC_CONTENT_MODE === "dev" ? "dev" : "release";
+export const DATA_BASE = CONTENT_MODE === "dev" ? "/data-dev" : "/data";
 
-/** Content version for cache-busting; must match public/data/index.json */
-export const CONTENT_VERSION = "0.1.2";
+// NOTE: the content version lives ONLY in public/data/index.json
+// (index.content_version) — single source of truth, ADDENDUM v2 §3.6.
 
 export const STORAGE_KEYS = {
   app: "gita-sarathi",
@@ -20,7 +27,9 @@ export const STORAGE_KEYS = {
 
 /**
  * Crisis helplines. Defaults target India.
- * "verify before release" — confirm numbers and operating hours with the provider.
+ * verifiedOn: numbers re-checked against PIB / MoHFW announcements on that
+ * date (Tele-MANAS 14416 + 1-800-891-4416, telemanas.mohfw.gov.in); 112 is
+ * the national emergency number (ERSS).
  */
 export const HELPLINES = [
   {
@@ -28,14 +37,24 @@ export const HELPLINES = [
     label_hi: "टेली-मानस (भारत सरकार, 24x7)",
     label_en: "Tele-MANAS (Government of India, 24x7)",
     number: "14416",
-    note: "verify before release",
+    url: "telemanas.mohfw.gov.in",
+    verifiedOn: "2026-11-30",
+  },
+  {
+    id: "tele-manas-tollfree",
+    label_hi: "टेली-मानस टोल-फ्री",
+    label_en: "Tele-MANAS toll-free",
+    number: "1-800-891-4416",
+    url: "telemanas.mohfw.gov.in",
+    verifiedOn: "2026-11-30",
   },
   {
     id: "emergency",
     label_hi: "आपातकालीन नंबर",
     label_en: "Emergency number",
     number: "112",
-    note: "verify before release",
+    url: "",
+    verifiedOn: "2026-11-30",
   },
 ] as const;
 

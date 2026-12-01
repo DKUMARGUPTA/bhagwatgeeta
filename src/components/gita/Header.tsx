@@ -4,6 +4,7 @@ import { useTheme } from "next-themes";
 import { Moon, Settings, Sun } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { LotusMark } from "./motifs";
+import { HelpControl } from "./HelpDialog";
 import { useGitaStore } from "@/lib/gita/store";
 import { APP_NAME, APP_NAME_EN } from "@/lib/gita/config";
 
@@ -38,6 +39,9 @@ export function Header({ onSettings }: { onSettings: () => void }) {
         </div>
 
         <div className="flex shrink-0 items-center gap-1.5">
+          {/* Persistent care control — one tap from every view, independent
+              of crisis detection (FIX PASS 2 Task 0d). */}
+          <HelpControl />
           <Button
             variant="outline"
             size="sm"

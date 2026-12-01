@@ -1,0 +1,2420 @@
+{
+  "verses": {
+    "2.14": {
+      "id": "2.14",
+      "priority": "curated",
+      "sanskrit": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः।\nआगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत\n॥१४॥",
+      "meaning_hi": "कौन्तेय, शरीर अस्थायी हैं जो ठंडे-गर्म, सुख और दुःख का अनुभव करते हैं। इन्हें झेलो, भारत के वंशज।",
+      "meaning_en": "Kunteya, these bodies are temporary and experience cold, heat, pleasure, and pain. Endure them, O descendant of Bharata!",
+      "key_terms": [
+        {
+          "sa": "शीतोष्णसुखदुःखदाः",
+          "hi": "ठंडे-गर्म, सुख-दुःख",
+          "en": "cold, heat, pleasure, pain"
+        },
+        {
+          "sa": "तितिक्षस्व",
+          "hi": "झेलो",
+          "en": "endure"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:शीतोष्णसुखदुःखदाः:hi",
+        "nonword?ठंडे,गर्म,इन्हें,झेलो,वंशज",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.22": {
+      "id": "2.22",
+      "priority": "curated",
+      "sanskrit": "वासांसि जीर्णानि यथा विहाय\nनवानि गृह्णाति नरोऽपराणि।\nतथा शरीराणि विहाय जीर्णा\nन्यन्यानि संयाति नवानि देही\n॥२२॥",
+      "meaning_hi": "जैसे आदमी पुराने कपड़े उतारकर नए कपड़े पहनता है, वैसे ही आत्मा पुराने शरीर छोड़कर नए शरीर में जाता है।",
+      "meaning_en": "As a person discards old clothes and wears new ones, so the soul discards old bodies and enters new ones.",
+      "key_terms": [
+        {
+          "sa": "वासांसि",
+          "hi": "पुराने कपड़े",
+          "en": "old clothes"
+        },
+        {
+          "sa": "जीर्णानि",
+          "hi": "पुराने",
+          "en": "worn-out"
+        },
+        {
+          "sa": "गृह्णाति",
+          "hi": "पहनता है",
+          "en": "puts on"
+        },
+        {
+          "sa": "शरीराणि",
+          "hi": "शरीर",
+          "en": "bodies"
+        },
+        {
+          "sa": "देही",
+          "hi": "आत्मा",
+          "en": "embodied self"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:जीर्णानि:en",
+        "anchor:गृह्णाति:en",
+        "anchor:देही:en",
+        "nonword?आदमी,उतारकर,पहनता",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.47": {
+      "id": "2.47",
+      "priority": "curated",
+      "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि\n॥४७॥",
+      "meaning_hi": "आपका कर्म करने का अधिकार है, फलों पर नहीं। फल के लिए कर्म न करें, और कर्म में लगे रहें।",
+      "meaning_en": "You have a right to perform your duty, but not to the results. Don't work for rewards, and don't avoid your duty.",
+      "key_terms": [
+        {
+          "sa": "कर्मण्येवाधिकारस्ते",
+          "hi": "कर्म का अधिकार",
+          "en": "right to perform duty"
+        },
+        {
+          "sa": "मा फलेषु कदाचन",
+          "hi": "फलों पर न मत",
+          "en": "not to the results"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:मा फलेषु कदाचन:hi",
+        "nonword?रहें",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.62": {
+      "id": "2.62",
+      "priority": "curated",
+      "sanskrit": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते।\nसङ्गात् संजायते कामः कामात्क्रोधोऽभिजायते\n॥६२॥",
+      "meaning_hi": "जो इंद्रियों को नियंत्रित रखकर विषयों पर ध्यान देता है, वह शांति प्राप्त करता है।",
+      "meaning_en": "A person who controls their senses and focuses on objects attains peace.",
+      "key_terms": [
+        {
+          "sa": "विषयान्",
+          "hi": "विषयों",
+          "en": "objects"
+        },
+        {
+          "sa": "पुंसः",
+          "hi": "व्यक्ति",
+          "en": "person"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:पुंसः:hi",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "3.35": {
+      "id": "3.35",
+      "priority": "curated",
+      "sanskrit": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्।\nस्वधर्मे निधनं श्रेयः परधर्मो भयावहः\n॥३५॥",
+      "meaning_hi": "अपने धर्म का पालन करना बेहतर है, भले ही वह दोषपूर्ण हो। दूसरे के धर्म का पालन करना खतरनाक है।",
+      "meaning_en": "Following one's own duty is better, even if flawed. Following another's duty is dangerous.",
+      "key_terms": [
+        {
+          "sa": "स्वधर्मो",
+          "hi": "अपना धर्म",
+          "en": "one's own duty"
+        },
+        {
+          "sa": "विगुणः",
+          "hi": "दोषपूर्ण",
+          "en": "flawed"
+        },
+        {
+          "sa": "परधर्मात्",
+          "hi": "दूसरे का धर्म",
+          "en": "another's duty"
+        },
+        {
+          "sa": "भयावहः",
+          "hi": "खतरनाक",
+          "en": "dangerous"
+        },
+        {
+          "sa": "निधनं",
+          "hi": "मृत्यु",
+          "en": "death"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:स्वधर्मो:hi",
+        "anchor:निधनं:hi",
+        "anchor:निधनं:en",
+        "nonword?खतरनाक",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "4.7": {
+      "id": "4.7",
+      "priority": "curated",
+      "sanskrit": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत।\nअभ्युत्थानमधर्मस्य तदाऽऽत्मानं सृजाम्यहम्\n॥७॥",
+      "meaning_hi": "भारत, जब धर्म का लोप होता है और अधर्म का उदय होता है, तो मैं अपना आत्मा अवतरित करता हूँ।",
+      "meaning_en": "Whenever righteousness declines and unrighteousness grows, I manifest myself to protect the good and destroy evil.",
+      "key_terms": [
+        {
+          "sa": "धर्मस्य",
+          "hi": "धर्म का",
+          "en": "righteousness"
+        },
+        {
+          "sa": "भारत",
+          "hi": "भारत",
+          "en": "Arjuna"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:भारत:en",
+        "nonword?लोप",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.63": {
+      "id": "2.63",
+      "priority": "curated",
+      "sanskrit": "क्रोधाद्भवति संमोहः संमोहात्स्मृतिविभ्रमः।\nस्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशात्प्रणश्यति\n॥६३॥",
+      "meaning_hi": "क्रोध से भ्रम होता है, भ्रम से स्मरण शक्ति बिगड़ती है, और स्मरण शक्ति खराब होने से बुद्धि नष्ट हो जाती है।",
+      "meaning_en": "Anger leads to confusion, confusion destroys memory, and memory loss destroys wisdom.",
+      "key_terms": [
+        {
+          "sa": "संमोहः",
+          "hi": "भ्रम",
+          "en": "confusion"
+        },
+        {
+          "sa": "स्मृतिविभ्रमः",
+          "hi": "स्मरण शक्ति बिगाड़ना",
+          "en": "memory loss"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:स्मृतिविभ्रमः:hi",
+        "nonword?बिगड़ती,खराब",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "9.22": {
+      "id": "9.22",
+      "priority": "curated",
+      "sanskrit": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते।\nतेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्\n॥२२॥",
+      "meaning_hi": "जो लोग मुझे अकेले ही चिंता करते हैं और मेरी पूजा करते हैं, उनकी नित्य चिंता मैं खुद उठाता हूँ।",
+      "meaning_en": "Those who constantly think of me alone and worship me, I myself take care of their well-being and worries.",
+      "key_terms": [
+        {
+          "sa": "अनन्याश्चिन्तयन्तो",
+          "hi": "अकेले चिंता करते हुए",
+          "en": "thinking of me alone"
+        },
+        {
+          "sa": "जनाः",
+          "hi": "लोग",
+          "en": "people"
+        },
+        {
+          "sa": "पर्युपासते",
+          "hi": "पूजा करते हैं",
+          "en": "worship"
+        },
+        {
+          "sa": "नित्याभियुक्तानां",
+          "hi": "नित्य चिंता वाले",
+          "en": "constantly worried"
+        },
+        {
+          "sa": "योगक्षेमं",
+          "hi": "चिंता और भलाई",
+          "en": "well-being and worries"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:अनन्याश्चिन्तयन्तो:hi",
+        "anchor:जनाः:en",
+        "anchor:नित्याभियुक्तानां:en",
+        "anchor:योगक्षेमं:hi",
+        "anchor:योगक्षेमं:en",
+        "nonword?उठाता",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "6.5": {
+      "id": "6.5",
+      "priority": "curated",
+      "sanskrit": "उद्धरेदात्मनाऽऽत्मानं नात्मानमवसादयेत्।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः\n॥५॥",
+      "meaning_hi": "व्यक्ति अपने आत्मा से अपने आत्मा को उठाए और उसे नीचा न बनाए। आत्मा ही आत्मा का मित्र और शत्रु है।",
+      "meaning_en": "A person should elevate their self through their self; they should not degrade themselves, for one's own self is both friend and foe to oneself.",
+      "key_terms": [
+        {
+          "sa": "उद्धरेद",
+          "hi": "उठाए",
+          "en": "elevate"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Tejomayananda (12 words)"
+        ],
+        "anchors": "pass",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "6.35": {
+      "id": "6.35",
+      "priority": "curated",
+      "sanskrit": "श्री भगवानुवाच\nअसंशयं महाबाहो मनो दुर्निग्रहं चलं।\nअभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते\n॥३५॥",
+      "meaning_hi": "महाबाहो, मन को नियंत्रित करना बहुत कठिन है। कौन्तेय, अभ्यास और वैराग्य से यह नियंत्रण संभव है।",
+      "meaning_en": "O mighty one, controlling the mind is very difficult. O Kaunteya, this control is possible through practice and detachment.",
+      "key_terms": [
+        {
+          "sa": "मनो",
+          "hi": "मन",
+          "en": "mind"
+        },
+        {
+          "sa": "दुर्निग्रहं",
+          "hi": "नियंत्रण",
+          "en": "control"
+        },
+        {
+          "sa": "अभ्यासेन",
+          "hi": "अभ्यास",
+          "en": "practice"
+        },
+        {
+          "sa": "वैराग्येण",
+          "hi": "वैराग्य",
+          "en": "detachment"
+        },
+        {
+          "sa": "गृह्यते",
+          "hi": "संभव है",
+          "en": "possible"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Ramsukhdas (7 words)",
+          "run>=7 with Swami Tejomayananda (8 words)"
+        ],
+        "anchors": "pass",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "11.32": {
+      "id": "11.32",
+      "priority": "curated",
+      "sanskrit": "श्री भगवानुवाच\nकालोऽस्मि लोकक्षयकृत्प्रवृद्धो\nलोकान्समाहर्तुमिह प्रवृत्तः।\nऋतेऽपि त्वां न भविष्यन्ति सर्वे\nयेऽवस्थिताः प्रत्यनीकेषु योधाः\n॥३२॥",
+      "meaning_hi": "मैं समय हूँ जो लोकों का विनाश करने के लिए आया हूँ। तुम्हारे शत्रुओं में खड़े सभी योद्धा मर जाएँगे।",
+      "meaning_en": "I am Time, the destroyer of worlds. All your enemies in battle will be killed.",
+      "key_terms": [
+        {
+          "sa": "लोकक्षयकृत्",
+          "hi": "लोकों का विनाश करने वाला",
+          "en": "destroyer of worlds"
+        },
+        {
+          "sa": "प्रवृत्तः",
+          "hi": "आया हूँ",
+          "en": "come"
+        },
+        {
+          "sa": "योधाः",
+          "hi": "योद्धा",
+          "en": "warriors"
+        },
+        {
+          "sa": "प्रत्यनीकेषु",
+          "hi": "शत्रुओं में",
+          "en": "enemies"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:प्रवृत्तः:en",
+        "anchor:योधाः:en",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.13": {
+      "id": "2.13",
+      "priority": "hero",
+      "sanskrit": "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा।\nतथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति\n॥१३॥",
+      "meaning_hi": "शरीर बदलते हैं जैसे बचपन, युवावस्था और बुढ़ापा। बुद्धिमान व्यक्ति इस शरीर परिवर्तन से उलझता नहीं है।",
+      "meaning_en": "The body changes through childhood, youth, and old age. A wise person does not get confused by this body change.",
+      "key_terms": [
+        {
+          "sa": "देहे",
+          "hi": "शरीर में",
+          "en": "in the body"
+        },
+        {
+          "sa": "न मुह्यति",
+          "hi": "न उलझता",
+          "en": "does not get confused"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "nonword?बुढ़ापा,उलझता",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "18.66": {
+      "id": "18.66",
+      "priority": "curated",
+      "sanskrit": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः\n॥६६॥",
+      "meaning_hi": "सभी धर्मों को छोड़कर मुझे एकमात्र शरण आओ। मैं तुम्हें सभी पापों से मुक्त करूँगा, चिंता मत करो।",
+      "meaning_en": "Give up all duties and take me as your only refuge. I will free you from all sins, don't worry.",
+      "key_terms": [
+        {
+          "sa": "सर्वधर्मान्",
+          "hi": "सभी धर्म",
+          "en": "all duties"
+        },
+        {
+          "sa": "शरणं",
+          "hi": "शरण",
+          "en": "refuge"
+        },
+        {
+          "sa": "मोक्षयिष्यामि",
+          "hi": "मुक्त करूँगा",
+          "en": "will free"
+        },
+        {
+          "sa": "मा शुचः",
+          "hi": "चिंता मत करो",
+          "en": "don't worry"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Ramsukhdas (7 words)",
+          "run>=7 with Swami Tejomayananda (7 words)",
+          "run>=7 with Swami Gambirananda (7 words)",
+          "run>=7 with Dr. S. Sankaranarayan (7 words)"
+        ],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "nonword?एकमात्र",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "1.1": {
+      "id": "1.1",
+      "priority": "hero",
+      "sanskrit": "धृतराष्ट्र उवाच\nधर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः।\nमामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय\n॥१॥",
+      "meaning_hi": "धृतराष्ट्र ने संजय से पूछा: कुरुक्षेत्र के धर्म क्षेत्र पर पांडव और हमारे लोग मिलकर युद्ध करने के इच्छुक थे, तो उन्होंने क्या किया?",
+      "meaning_en": "Dhritarashtra asked Sanjaya: When the Pandavas and my people met on the field of Kurukshetra, eager to fight, what did they do?",
+      "key_terms": [
+        {
+          "sa": "धृतराष्ट्र",
+          "hi": "धृतराष्ट्र",
+          "en": "Dhritarashtra"
+        },
+        {
+          "sa": "समवेता",
+          "hi": "मिलकर",
+          "en": "assembled together"
+        },
+        {
+          "sa": "युयुत्सवः",
+          "hi": "युद्ध करने इच्छुक",
+          "en": "desirous to fight"
+        },
+        {
+          "sa": "कुरुक्षेत्रे",
+          "hi": "कुरुक्षेत्र पर",
+          "en": "on Kurukshetra field"
+        },
+        {
+          "sa": "सञ्जय",
+          "hi": "संजय",
+          "en": "Sanjaya"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "pass_after_regen",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:समवेता:en",
+        "anchor:युयुत्सवः:en",
+        "nonword?पूछा,पांडव",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.48": {
+      "id": "2.48",
+      "priority": "hero",
+      "sanskrit": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय।\nसिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते\n॥४८॥",
+      "meaning_hi": "योग में तत्पर रहकर कर्म करो, धनञ्जय। सफलता और असफलता में समता बनाए रखो, यही योग है।",
+      "meaning_en": "Perform actions while established in yoga, Dhannjay. Maintain equanimity in success and failure, that is yoga.",
+      "key_terms": [
+        {
+          "sa": "योगस्थः",
+          "hi": "योग में तत्पर",
+          "en": "established in yoga"
+        },
+        {
+          "sa": "कर्माणि",
+          "hi": "कर्म",
+          "en": "actions"
+        },
+        {
+          "sa": "सङ्गं",
+          "hi": "संलग्नता",
+          "en": "attachment"
+        },
+        {
+          "sa": "समो भूत्वा",
+          "hi": "समता बनाए रखकर",
+          "en": "maintaining equanimity"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:सङ्गं:hi",
+        "anchor:सङ्गं:en",
+        "anchor:समो भूत्वा:hi",
+        "nonword?असफलता,रखो",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.54": {
+      "id": "2.54",
+      "priority": "hero",
+      "sanskrit": "अर्जुन उवाच\nस्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव।\nस्थितधीः किं प्रभाषेत किमासीत व्रजेत किम्\n॥५४॥",
+      "meaning_hi": "अर्जुन बोले: केशव! स्थितप्रज्ञ का व्यवहार कैसा होता है? वह कैसे बोलता, बैठता और चलता है?",
+      "meaning_en": "Arjuna asked: O Keshava! How does a person of steady mind behave? How do they speak, sit, and move?",
+      "key_terms": [
+        {
+          "sa": "स्थितप्रज्ञस्य",
+          "hi": "स्थितप्रज्ञ का",
+          "en": "steady mind's"
+        },
+        {
+          "sa": "समाधिस्थस्य",
+          "hi": "समाधिस्थ का",
+          "en": "absorbed in meditation's"
+        },
+        {
+          "sa": "भाषा",
+          "hi": "व्यवहार",
+          "en": "behavior"
+        },
+        {
+          "sa": "प्रभाषेत",
+          "hi": "बोले",
+          "en": "should speak"
+        },
+        {
+          "sa": "व्रजेत",
+          "hi": "चले",
+          "en": "should move"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "pass_after_regen",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:समाधिस्थस्य:hi",
+        "anchor:समाधिस्थस्य:en",
+        "anchor:भाषा:en",
+        "anchor:व्रजेत:hi",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.56": {
+      "id": "2.56",
+      "priority": "hero",
+      "sanskrit": "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः।\nवीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते\n॥५६॥",
+      "meaning_hi": "दुख में उदास न होता है, सुख में लालच नहीं रखता। उसे राग, भय और क्रोध से मुक्त कहते हैं।",
+      "meaning_en": "He is not disturbed in sorrow and has no craving for pleasure. Free from attachment, fear, and anger, he is called a steady-minded sage.",
+      "key_terms": [
+        {
+          "sa": "सुखेषु",
+          "hi": "सुख में",
+          "en": "in pleasure"
+        },
+        {
+          "sa": "विगतस्पृहः",
+          "hi": "लालच नहीं रखता",
+          "en": "no craving"
+        },
+        {
+          "sa": "वीतरागभयक्रोधः",
+          "hi": "राग-भय-क्रोध से मुक्त",
+          "en": "free from attachment, fear, anger"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Tejomayananda (7 words)",
+          "run>=7 with Swami Sivananda (12 words)"
+        ],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "nonword?लालच",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.72": {
+      "id": "2.72",
+      "priority": "hero",
+      "sanskrit": "एषा ब्राह्मी स्थितिः पार्थ नैनां प्राप्य विमुह्यति।\nस्थित्वाऽस्यामन्तकालेऽपि ब्रह्मनिर्वाणमृच्छति\n॥७२॥",
+      "meaning_hi": "पार्थ, यह ब्रह्म की स्थिति है, जिसे पाकर व्यक्ति भ्रम में नहीं पड़ता। अंतकाल में भी इसे पकड़े रहने पर वह मोक्ष की प्राप्ति करता है।",
+      "meaning_en": "Partha, this is the state of Brahman; attaining it, one does not get confused. Even at death, if one remains in it, they attain liberation.",
+      "key_terms": [
+        {
+          "sa": "ब्राह्मी",
+          "hi": "ब्रह्म की",
+          "en": "of Brahman"
+        },
+        {
+          "sa": "स्थितिः",
+          "hi": "स्थिति",
+          "en": "state"
+        },
+        {
+          "sa": "प्राप्य",
+          "hi": "पाकर",
+          "en": "attaining"
+        },
+        {
+          "sa": "विमुह्यति",
+          "hi": "भ्रम में पड़ता है",
+          "en": "gets confused"
+        },
+        {
+          "sa": "मृच्छति",
+          "hi": "प्राप्ति करता है",
+          "en": "attains"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "pass_after_regen",
+        "similarity_detail": [],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "nonword?अंतकाल,पकड़े",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "3.9": {
+      "id": "3.9",
+      "priority": "hero",
+      "sanskrit": "यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः।\nतदर्थं कर्म कौन्तेय मुक्तसंगः समाचर\n॥९॥",
+      "meaning_hi": "कर्म के बंधन से मुक्त होकर यज्ञ के लिए कर्म करो।",
+      "meaning_en": "Perform actions for sacrifice to be free from karma bondage.",
+      "key_terms": [
+        {
+          "sa": "यज्ञार्थात्",
+          "hi": "यज्ञ के लिए",
+          "en": "for sacrifice"
+        },
+        {
+          "sa": "कर्मबन्धनः",
+          "hi": "कर्म बंधन",
+          "en": "karma bondage"
+        },
+        {
+          "sa": "मुक्तसंगः",
+          "hi": "मुक्त संग",
+          "en": "free from attachment"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:मुक्तसंगः:hi",
+        "anchor:मुक्तसंगः:en",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "3.36": {
+      "id": "3.36",
+      "priority": "hero",
+      "sanskrit": "अर्जुन उवाच\nअथ केन प्रयुक्तोऽयं पापं चरति पूरुषः।\nअनिच्छन्नपि वार्ष्णेय बलादिव नियोजितः\n॥३६॥",
+      "meaning_hi": "अर्जुन बोले, वार्ष्णेय, यह पाप कैसे इंसान को अपना बना लेता है? बल से बाध्य होकर भी वह इच्छा न करते हुए भी ऐसा करता है।",
+      "meaning_en": "Arjuna said, O descendant of Vrishni, how does this sinful act bind a person? Even against his will, he is compelled by force to do it.",
+      "key_terms": [
+        {
+          "sa": "पापं",
+          "hi": "पा�प",
+          "en": "sinful act"
+        },
+        {
+          "sa": "अनिच्छन्नपि",
+          "hi": "इच्छा न करते हुए",
+          "en": "against his will"
+        },
+        {
+          "sa": "बलादिव",
+          "hi": "बल से",
+          "en": "by force"
+        },
+        {
+          "sa": "नियोजितः",
+          "hi": "बाध्य होकर",
+          "en": "compelled"
+        }
+      ],
+      "uncertain": [
+        "वार्ष्णेय"
+      ],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:पापं:hi",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "3.43": {
+      "id": "3.43",
+      "priority": "hero",
+      "sanskrit": "एवं बुद्धेः परं बुद्ध्वा संस्तभ्यात्मानमात्मना।\nजहि शत्रुं महाबाहो कामरूपं दुरासदम्\n॥४३॥",
+      "meaning_hi": "इस तरह समझकर अपने आत्मा को नियंत्रित करो, महाबाहो, और उस दुर्लभ काम के रूप के शत्रु को मारो।",
+      "meaning_en": "Understanding this, control yourself, great hero, and destroy that elusive enemy in the form of desire.",
+      "key_terms": [
+        {
+          "sa": "दुरासदम्",
+          "hi": "दुर्लभ",
+          "en": "elusive"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "pass",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "4.8": {
+      "id": "4.8",
+      "priority": "hero",
+      "sanskrit": "परित्राणाय साधूनां विनाशाय च दुष्कृताम्।\nधर्मसंस्थापनार्थाय संभवामि युगे युगे\n॥८॥",
+      "meaning_hi": "मैं युग-युग में सद्गुणवानों की रक्षा और बुराई का नाश करने, तथा धर्म की स्थापना के लिए अवतरित होता हूँ।",
+      "meaning_en": "I appear in every age to protect the good, destroy the wicked, and establish righteousness.",
+      "key_terms": [
+        {
+          "sa": "परित्राणाय",
+          "hi": "रक्षा के लिए",
+          "en": "for protection"
+        },
+        {
+          "sa": "विनाशाय",
+          "hi": "नाश के लिए",
+          "en": "for destruction"
+        },
+        {
+          "sa": "धर्मसंस्थापनार्थाय",
+          "hi": "धर्म स्थापना के लिए",
+          "en": "to establish righteousness"
+        },
+        {
+          "sa": "संभवामि",
+          "hi": "अवतरित होता हूँ",
+          "en": "I appear"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "pass_after_regen",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:विनाशाय:en",
+        "nonword?सद्गुणवानों,बुराई",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "6.16": {
+      "id": "6.16",
+      "priority": "hero",
+      "sanskrit": "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः।\nन चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन\n॥१६॥",
+      "meaning_hi": "योगी न बहुत खाता है और न ही पूरी तरह नहीं खाता। वह न ज्यादा सोता है और न ही जागते रहता।",
+      "meaning_en": "A yogi doesn't overeat or starve themselves. They don't sleep excessively or stay awake all the time.",
+      "key_terms": [],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "pass",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "11.40": {
+      "id": "11.40",
+      "priority": "hero",
+      "sanskrit": "नमः पुरस्तादथ पृष्ठतस्ते\nनमोऽस्तु ते सर्वत एव सर्व।\nअनन्तवीर्यामितविक्रमस्त्वं\nसर्वं समाप्नोषि ततोऽसि सर्वः\n॥४०॥",
+      "meaning_hi": "तुम सब को पार करते हो, अनंत शक्ति और वीर्य वाले! तुम ही बादल, यम, अग्नि, वरुण, चंद्रमा, प्रजापति और महान पितामह हो।",
+      "meaning_en": "You pervade all, O one of infinite power and valor! You are the wind, Yama, fire, Varuna, the moon, Prajapati, and the great grandsire.",
+      "key_terms": [
+        {
+          "sa": "अनन्तवीर्यामितविक्रमस्त्वं",
+          "hi": "अनंत शक्ति और वीर्य वाले",
+          "en": "infinite power and valor"
+        },
+        {
+          "sa": "सर्वं समाप्नोषि",
+          "hi": "सब को पार करते हो",
+          "en": "pervade all"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "nonword?वीर्य,बादल,चंद्रमा,महान",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "17.15": {
+      "id": "17.15",
+      "priority": "hero",
+      "sanskrit": "अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत्।स्वाध्यायाभ्यसनं चैव वाङ्मयं तप उच्यते\n॥१५॥",
+      "meaning_hi": "शांत मन, नम्रता, ईमानदारी, संयम और शुद्ध हृदय को मानसिक तप कहा जाता है।",
+      "meaning_en": "Calm mind, gentleness, honesty, self-control, and pure heart are called mental penance.",
+      "key_terms": [
+        {
+          "sa": "अनुद्वेगकरं",
+          "hi": "शांत",
+          "en": "calm"
+        },
+        {
+          "sa": "स्वाध्यायाभ्यसनं",
+          "hi": "अध्ययन",
+          "en": "study"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:स्वाध्यायाभ्यसनं:hi",
+        "anchor:स्वाध्यायाभ्यसनं:en",
+        "nonword?नम्रता,ईमानदारी,मानसिक",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "6.19": {
+      "id": "6.19",
+      "priority": "hero",
+      "sanskrit": "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता।\nयोगिनो यतचित्तस्य युञ्जतो योगमात्मनः\n॥१९॥",
+      "meaning_hi": "जैसे दीपक वायु में नहीं झगड़ता, वैसे योगी अपने मन को एकाग्र करके आत्मा के योग में लगा रहता है।",
+      "meaning_en": "Like a lamp sheltered from the wind, a yogi remains focused on the union with the self, with mind undisturbed.",
+      "key_terms": [
+        {
+          "sa": "यतचित्तस्य",
+          "hi": "एकाग्र मन के",
+          "en": "of focused mind"
+        },
+        {
+          "sa": "योगमात्मनः",
+          "hi": "आत्मा के योग में",
+          "en": "union with the self"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "nonword?झगड़ता",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "7.7": {
+      "id": "7.7",
+      "priority": "hero",
+      "sanskrit": "मत्तः परतरं नान्यत्किञ्चिदस्ति धनञ्जय।\nमयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव\n॥७॥",
+      "meaning_hi": "धनञ्जय, मैं से ऊपर कुछ भी नहीं है। सारा जगत मुझ पर निर्भर है, जैसे मोती धागे पर।",
+      "meaning_en": "Dhanañgaya, nothing exists above me. The entire universe depends on me, like pearls on a thread.",
+      "key_terms": [
+        {
+          "sa": "मत्तः",
+          "hi": "मेरे से ऊपर",
+          "en": "above me"
+        },
+        {
+          "sa": "परतरं",
+          "hi": "अन्य",
+          "en": "other"
+        },
+        {
+          "sa": "धनञ्जय",
+          "hi": "अर्जुन",
+          "en": "Dhanañgaya"
+        },
+        {
+          "sa": "सूत्रे",
+          "hi": "धागे पर",
+          "en": "on a thread"
+        },
+        {
+          "sa": "मणिगणा",
+          "hi": "मोतियों का समूह",
+          "en": "pearls"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:मत्तः:hi",
+        "anchor:परतरं:hi",
+        "anchor:परतरं:en",
+        "anchor:धनञ्जय:hi",
+        "anchor:मणिगणा:hi",
+        "nonword?जगत,मोती,धागे",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "9.26": {
+      "id": "9.26",
+      "priority": "hero",
+      "sanskrit": "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।\nतदहं भक्त्युपहृतमश्नामि प्रयतात्मनः\n॥२६॥",
+      "meaning_hi": "जो मेरे भक्त नमन से पत्ता, फूल, फल या पानी चढ़ाता है, मैं उसे भक्त से प्राप्त करता हूं।",
+      "meaning_en": "I accept with devotion the leaf, flower, fruit, or water that a devotee offers me with love.",
+      "key_terms": [
+        {
+          "sa": "भक्त्या",
+          "hi": "नमन से",
+          "en": "with devotion"
+        },
+        {
+          "sa": "प्रयच्छति",
+          "hi": "चढ़ाता है",
+          "en": "offers"
+        },
+        {
+          "sa": "भक्त्युपहृतम",
+          "hi": "भक्त से प्राप्त",
+          "en": "accepted with devotion"
+        },
+        {
+          "sa": "प्रयतात्मनः",
+          "hi": "प्रयत करता हूं",
+          "en": "I accept"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "pass_after_regen",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:प्रयतात्मनः:hi",
+        "nonword?नमन,चढ़ाता",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "12.13": {
+      "id": "12.13",
+      "priority": "hero",
+      "sanskrit": "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च।निर्ममो निरहङ्कारः समदुःखसुखः क्षमी\n॥१३॥",
+      "meaning_hi": "वह भक्त सब प्राणियों को नहीं नापसंद करता, मैत्री और करुणा रखता है, अहंकार और ममता से रहित है, दुख-सुख में समान रूप से व्यवहार करता है, और क्षमाशील है।",
+      "meaning_en": "That devotee hates no living being, is friendly and compassionate, free from ego and attachment, treats happiness and sorrow equally, and is forgiving.",
+      "key_terms": [
+        {
+          "sa": "अद्वेष्टा",
+          "hi": "नापसंद न करने वाला",
+          "en": "hates no being"
+        },
+        {
+          "sa": "मैत्रः",
+          "hi": "मैत्रीपूर्ण",
+          "en": "friendly"
+        },
+        {
+          "sa": "करुण",
+          "hi": "करुणा रखने वाला",
+          "en": "compassionate"
+        },
+        {
+          "sa": "समदुःखसुखः",
+          "hi": "दुख-सुख में समान",
+          "en": "equal in happiness and sorrow"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "pass_after_regen",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:अद्वेष्टा:hi",
+        "anchor:करुण:hi",
+        "anchor:समदुःखसुखः:hi",
+        "nonword?नापसंद,मैत्री",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "12.15": {
+      "id": "12.15",
+      "priority": "hero",
+      "sanskrit": "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः।हर्षामर्षभयोद्वेगैर्मुक्तो यः स च मे प्रियः\n॥१५॥",
+      "meaning_hi": "वो भक्त मेरा प्रिय है जो लोगों और दुनिया से न डरता है, और खुशी, गुस्सा, भय और उत्साह से मुक्त है।",
+      "meaning_en": "That devotee is dear to me who is not disturbed by people or the world, and is free from joy, anger, fear, and excitement.",
+      "key_terms": [
+        {
+          "sa": "यः",
+          "hi": "जो",
+          "en": "who"
+        },
+        {
+          "sa": "नोद्विजते",
+          "hi": "न डरता है",
+          "en": "is not disturbed"
+        },
+        {
+          "sa": "प्रियः",
+          "hi": "प्रिय है",
+          "en": "is dear"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "pass_after_regen",
+        "similarity_detail": [],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "nonword?दुनिया",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "13.3": {
+      "id": "13.3",
+      "priority": "hero",
+      "sanskrit": "क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु भारत।\nक्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत्तज्ज्ञानं मतं मम\n॥३॥",
+      "meaning_hi": "भारत, सभी क्षेत्रों में क्षेत्रज्ञ को जानो और मेरे मत से क्षेत्र और क्षेत्रज्ञ का ज्ञान ही सच्चा ज्ञान है।",
+      "meaning_en": "O Bharata, know the knower of the field in all fields, and understand that my view is that knowledge of the field and the knower is true knowledge.",
+      "key_terms": [
+        {
+          "sa": "क्षेत्रज्ञ",
+          "hi": "क्षेत्र का जानने वाला",
+          "en": "knower of the field"
+        },
+        {
+          "sa": "क्षेत्र",
+          "hi": "क्षेत्र",
+          "en": "field"
+        },
+        {
+          "sa": "ज्ञान",
+          "hi": "ज्ञान",
+          "en": "knowledge"
+        },
+        {
+          "sa": "मतं",
+          "hi": "मेरा मत",
+          "en": "my view"
+        },
+        {
+          "sa": "सर्वक्षेत्रेषु",
+          "hi": "सभी क्षेत्रों में",
+          "en": "in all fields"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Tejomayananda (12 words)",
+          "run>=7 with Swami Gambirananda (11 words)",
+          "run>=7 with Swami Sivananda (8 words)",
+          "run>=7 with Dr. S. Sankaranarayan (7 words)"
+        ],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "anchor:क्षेत्रज्ञ:hi",
+        "anchor:मतं:hi",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "16.1": {
+      "id": "16.1",
+      "priority": "hero",
+      "sanskrit": "श्री भगवानुवाच\nअभयं सत्त्वसंशुद्धिः ज्ञानयोगव्यवस्थितिः।\nदानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम्\n॥१॥",
+      "meaning_hi": "कृष्ण बोले - भयरहितता, शुद्ध सत्व, ज्ञानयोग का नियम, दान, दम, यज्ञ, अध्ययन, तप और सरलता देवत्व के गुण हैं।",
+      "meaning_en": "Krishna said: Fearlessness, purity, yoga wisdom, charity, self-control, ritual, study, austerity, and simplicity are divine qualities.",
+      "key_terms": [
+        {
+          "sa": "अभयं",
+          "hi": "भयरहितता",
+          "en": "fearlessness"
+        },
+        {
+          "sa": "सत्त्वसंशुद्धिः",
+          "hi": "शुद्ध सत्व",
+          "en": "purity"
+        },
+        {
+          "sa": "ज्ञानयोगव्यवस्थितिः",
+          "hi": "ज्ञानयोग का नियम",
+          "en": "yoga wisdom"
+        },
+        {
+          "sa": "आर्जवम्",
+          "hi": "सरलता",
+          "en": "simplicity"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "pass_after_regen",
+        "similarity_detail": [],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "nonword?देवत्व",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "18.62": {
+      "id": "18.62",
+      "priority": "hero",
+      "sanskrit": "तमेव शरणं गच्छ सर्वभावेन भारत।तत्प्रसादात्परां शान्तिं स्थानं प्राप्स्यसि शाश्वतम्\n॥६२॥",
+      "meaning_hi": "भारत, सब कर्म करते हुए मुझ पर निर्भर रहो। मेरी कृपा से तुम अमर और शाश्वत शांति का स्थान पाओगे।",
+      "meaning_en": "Performing all actions while depending on me, you will obtain the imperishable and eternal abode of peace through my grace.",
+      "key_terms": [
+        {
+          "sa": "शरणं",
+          "hi": "शरण",
+          "en": "refuge"
+        },
+        {
+          "sa": "सर्वभावेन",
+          "hi": "सब तरह से",
+          "en": "completely"
+        },
+        {
+          "sa": "प्रसादात्",
+          "hi": "कृपा से",
+          "en": "through grace"
+        },
+        {
+          "sa": "शान्तिं",
+          "hi": "शांति",
+          "en": "peace"
+        },
+        {
+          "sa": "शाश्वतम्",
+          "hi": "शाश्वत",
+          "en": "eternal"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:शरणं:hi",
+        "anchor:शरणं:en",
+        "anchor:सर्वभावेन:hi",
+        "anchor:सर्वभावेन:en",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "18.1": {
+      "id": "18.1",
+      "priority": "hero",
+      "sanskrit": "अर्जुन उवाच\nसंन्यासस्य महाबाहो तत्त्वमिच्छामि वेदितुम्।\nत्यागस्य च हृषीकेश पृथक्केशिनिषूदन\n॥१॥",
+      "meaning_hi": "अर्जुन बोला: हे महाबलवान! हे हृषीकेश! हे केशिनिषूदन! मैं संन्यास और त्याग के तत्त्व को सीखना चाहता हूँ।",
+      "meaning_en": "Arjuna said: O mighty-armed! O Hrishikesha! O destroyer of Kesin! I want to learn the truth about renunciation and abandonment.",
+      "key_terms": [
+        {
+          "sa": "संन्यासस्य",
+          "hi": "संन्यास",
+          "en": "renunciation"
+        },
+        {
+          "sa": "त्यागस्य",
+          "hi": "त्याग",
+          "en": "abandonment"
+        },
+        {
+          "sa": "हृषीकेश",
+          "hi": "हृषीकेश",
+          "en": "Hrishikesha"
+        },
+        {
+          "sa": "पृथक्केशिनिषूदन",
+          "hi": "केशिनिषूदन",
+          "en": "destroyer of Kesin"
+        },
+        {
+          "sa": "वेदितुम्",
+          "hi": "सीखना",
+          "en": "learn"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Ramsukhdas (19 words)",
+          "4gram-jaccard>=0.25 with Swami Ramsukhdas (0.41)",
+          "run>=7 with Swami Tejomayananda (12 words)",
+          "4gram-jaccard>=0.25 with Swami Tejomayananda (0.25)"
+        ],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "nonword?महाबलवान,सीखना",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "18.78": {
+      "id": "18.78",
+      "priority": "hero",
+      "sanskrit": "यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः।\nतत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम।।18.78।\n॥७८॥",
+      "meaning_hi": "जहाँ कृष्ण योगेश्वर और पार्थ धनुर्धर हैं, वहाँ श्री, विजय, भूति, ध्रुवा, नीति और मति मेरी है।",
+      "meaning_en": "Where Krishna the Lord of Yoga and Partha the wielder of the bow are, there prosperity, victory, welfare, stability, ethics and wisdom are mine.",
+      "key_terms": [
+        {
+          "sa": "योगेश्वरः",
+          "hi": "योगेश्वर",
+          "en": "Lord of Yoga"
+        },
+        {
+          "sa": "कृष्णो",
+          "hi": "कृष्ण",
+          "en": "Krishna"
+        },
+        {
+          "sa": "पार्थो",
+          "hi": "पार्थ",
+          "en": "Partha"
+        },
+        {
+          "sa": "धनुर्धरः",
+          "hi": "धनुर्धर",
+          "en": "wielder of the bow"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "nonword?ध्रुवा",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "18.65": {
+      "id": "18.65",
+      "priority": "hero",
+      "sanskrit": "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु।मामेवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे\n॥६५॥",
+      "meaning_hi": "मेरे भक्त बनो, मुझे अर्पित करो, मुझे नमस्कार करो। तुम मुझे ही प्रेम करोगे, यह सच है।",
+      "meaning_en": "Be my devotee, worship me, and bow to me. You will love me alone, this is true.",
+      "key_terms": [
+        {
+          "sa": "मन्मना",
+          "hi": "मेरे अनुसार",
+          "en": "according to me"
+        },
+        {
+          "sa": "मद्भक्तो",
+          "hi": "मेरा भक्त",
+          "en": "my devotee"
+        },
+        {
+          "sa": "मद्याजी",
+          "hi": "मुझे अर्पित करने वाला",
+          "en": "one who worships me"
+        },
+        {
+          "sa": "मामेवैष्यसि",
+          "hi": "मुझे ही प्रेम करोगे",
+          "en": "you will love me alone"
+        },
+        {
+          "sa": "सत्यं",
+          "hi": "सच",
+          "en": "true"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Tejomayananda (9 words)"
+        ],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "anchor:मन्मना:hi",
+        "anchor:मन्मना:en",
+        "anchor:मद्भक्तो:hi",
+        "anchor:मद्याजी:hi",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "18.73": {
+      "id": "18.73",
+      "priority": "hero",
+      "sanskrit": "अर्जुन उवाचनष्टो मोहः स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत।स्थितोऽस्मि गतसन्देहः करिष्ये वचनं तव\n॥७३॥",
+      "meaning_hi": "अर्जुन बोला: मोह नष्ट हो गया, तुम्हारे कृपा से मुझे सब याद आ गया। मैं अब संदेह मुक्त हूँ और तुम्हारा आदेश मानूँगा।",
+      "meaning_en": "Arjuna said: My confusion is gone, your grace has restored my memory. I'm free from doubt now and will follow your command.",
+      "key_terms": [
+        {
+          "sa": "मोहः",
+          "hi": "भ्रम",
+          "en": "confusion"
+        },
+        {
+          "sa": "सन्देहः",
+          "hi": "संदेह",
+          "en": "doubt"
+        },
+        {
+          "sa": "वचनं",
+          "hi": "आदेश",
+          "en": "command"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "pass_after_regen",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:मोहः:hi",
+        "nonword?आदेश,मानूँगा",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "1.30": {
+      "id": "1.30",
+      "priority": "chapter",
+      "sanskrit": "गाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्यते।\nन च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः\n॥३०॥",
+      "meaning_hi": "गांडीव धनुष और तलवार हाथ से टूट जाएगी, और मेरा मन भी भ्रमित हो रहा है।",
+      "meaning_en": "My Gandiva bow will break in my hands, and my mind is also confused.",
+      "key_terms": [
+        {
+          "sa": "गाण्डीवं",
+          "hi": "धनुष",
+          "en": "bow"
+        },
+        {
+          "sa": "स्रंसते",
+          "hi": "टूट जाएगा",
+          "en": "will break"
+        },
+        {
+          "sa": "हस्तात्त्वक्चैव",
+          "hi": "हाथ से",
+          "en": "from hands"
+        },
+        {
+          "sa": "परिदह्यते",
+          "hi": "जल जाएगा",
+          "en": "will burn"
+        },
+        {
+          "sa": "मे मनः",
+          "hi": "मेरा मन",
+          "en": "my mind"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:स्रंसते:hi",
+        "anchor:परिदह्यते:hi",
+        "anchor:परिदह्यते:en",
+        "nonword?गांडीव,तलवार,जाएगी",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.7": {
+      "id": "2.7",
+      "priority": "chapter",
+      "sanskrit": "कार्पण्यदोषोपहतस्वभावः\nपृच्छामि त्वां धर्मसंमूढचेताः।\nयच्छ्रेयः स्यान्निश्िचतं ब्रूहि तन्मे\nशिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम्\n॥७॥",
+      "meaning_hi": "अर्जुन बोला, मैं डर गया हूँ और धर्म से भ्रमित हूँ। मुझे बताओ कि क्या बेहतर है, तुम मेरे गुरु हो।",
+      "meaning_en": "Arjuna said, I am confused and afraid. Tell me what is better, you are my teacher.",
+      "key_terms": [
+        {
+          "sa": "कार्पण्यदोषोपहतस्वभावः",
+          "hi": "डर गया हूँ",
+          "en": "I am afraid"
+        },
+        {
+          "sa": "धर्मसंमूढचेताः",
+          "hi": "धर्म से भ्रमित",
+          "en": "confused about duty"
+        },
+        {
+          "sa": "पृच्छामि",
+          "hi": "पूछ रहा हूँ",
+          "en": "I am asking"
+        },
+        {
+          "sa": "शिष्यस्ते",
+          "hi": "तुम मेरे गुरु हो",
+          "en": "you are my teacher"
+        },
+        {
+          "sa": "प्रपन्नम्",
+          "hi": "शरण में आया हूँ",
+          "en": "I have surrendered"
+        }
+      ],
+      "uncertain": [
+        "कार्पण्यदोषोपहतस्वभावः"
+      ],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:धर्मसंमूढचेताः:en",
+        "anchor:पृच्छामि:hi",
+        "anchor:पृच्छामि:en",
+        "anchor:प्रपन्नम्:hi",
+        "anchor:प्रपन्नम्:en",
+        "nonword?बताओ",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.69": {
+      "id": "2.69",
+      "priority": "chapter",
+      "sanskrit": "या निशा सर्वभूतानां तस्यां जागर्ति संयमी।\nयस्यां जाग्रति भूतानि सा निशा पश्यतो मुनेः\n॥६९॥",
+      "meaning_hi": "जब सभी प्राणियों के लिए रात होती है, तब संयमी जागता है। जब सभी प्राणी जागते हैं, तब मुनि के लिए रात होती है।",
+      "meaning_en": "When it is night for all beings, the self-restrained man is awake. When all beings are awake, it is night for the sage.",
+      "key_terms": [
+        {
+          "sa": "संयमी",
+          "hi": "संयमी",
+          "en": "self-restrained man"
+        },
+        {
+          "sa": "जागर्ति",
+          "hi": "जागता है",
+          "en": "is awake"
+        },
+        {
+          "sa": "निशा",
+          "hi": "रात",
+          "en": "night"
+        },
+        {
+          "sa": "भूतानि",
+          "hi": "प्राणी",
+          "en": "beings"
+        },
+        {
+          "sa": "मुनेः",
+          "hi": "मुनि",
+          "en": "sage"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Tejomayananda (7 words)",
+          "run>=7 with Swami Adidevananda (7 words)",
+          "run>=7 with Swami Sivananda (8 words)"
+        ],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "anchor:संयमी:en",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.58": {
+      "id": "2.58",
+      "priority": "chapter",
+      "sanskrit": "यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः।\nइन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता\n॥५८॥",
+      "meaning_hi": "जब कछुआ अपने अंगों को सभी ओर से खींच लेता है, तो जब मनुष्य अपनी इंद्रियों को इंद्रियों के विषयों से वापस ले लेता है, तब उसकी प्रज्ञा स्थिर हो जाती है।",
+      "meaning_en": "When a tortoise withdraws its limbs from all sides, and when a man withdraws his senses from sense objects, then his wisdom becomes steady.",
+      "key_terms": [
+        {
+          "sa": "संहरते",
+          "hi": "वापस लेता है",
+          "en": "withdraws"
+        },
+        {
+          "sa": "प्रज्ञा",
+          "hi": "बुद्धि",
+          "en": "wisdom"
+        },
+        {
+          "sa": "प्रतिष्ठिता",
+          "hi": "स्थिर होती है",
+          "en": "becomes steady"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Ramsukhdas (7 words)",
+          "run>=7 with Swami Tejomayananda (7 words)",
+          "run>=7 with Swami Sivananda (7 words)"
+        ],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "anchor:प्रज्ञा:hi",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "4.42": {
+      "id": "4.42",
+      "priority": "chapter",
+      "sanskrit": "तस्मादज्ञानसंभूतं हृत्स्थं ज्ञानासिनाऽऽत्मनः।\nछित्त्वैनं संशयं योगमातिष्ठोत्तिष्ठ भारत\n॥४२॥",
+      "meaning_hi": "इसलिए जो अज्ञान से उत्पन्न होकर आत्मा में बस जाता है, उसे नष्ट करके भारत, उस संशय को छोड़कर योग में खड़े हो।",
+      "meaning_en": "Therefore, destroy this doubt born of ignorance, O Bharata, and stand firm in yoga, giving up all uncertainty.",
+      "key_terms": [
+        {
+          "sa": "भारत",
+          "hi": "भारत",
+          "en": "O Bharata"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Tejomayananda (7 words)"
+        ],
+        "anchors": "pass",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "2.71": {
+      "id": "2.71",
+      "priority": "chapter",
+      "sanskrit": "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः।\nनिर्ममो निरहंकारः स शांतिमधिगच्छति\n॥७१॥",
+      "meaning_hi": "वह सभी कामों को छोड़कर निर्लिप्त होकर चलता है, लालच और अहंकार से रहित होकर शांति प्राप्त करता है।",
+      "meaning_en": "He gives up all desires, moves without attachment, free from ego and arrogance, and attains peace.",
+      "key_terms": [
+        {
+          "sa": "कामान्",
+          "hi": "कामों",
+          "en": "desires"
+        },
+        {
+          "sa": "निःस्पृहः",
+          "hi": "निर्लिप्त",
+          "en": "without attachment"
+        },
+        {
+          "sa": "निरहंकारः",
+          "hi": "अहंकार से रहित",
+          "en": "free from ego"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Tejomayananda (7 words)"
+        ],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "nonword?कामों,निर्लिप्त,लालच",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "8.6": {
+      "id": "8.6",
+      "priority": "chapter",
+      "sanskrit": "यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम्।\nतं तमेवैति कौन्तेय सदा तद्भावभावितः\n॥६॥",
+      "meaning_hi": "जिस भाव को याद करते हैं, उसी को छोड़ देते हैं शरीर को। कौन्तेय, वही भाव हमेशा हमारे मन में रहता है।",
+      "meaning_en": "Whatever state you remember, you leave your body behind. O Kaunteya, that state alone remains with you always.",
+      "key_terms": [
+        {
+          "sa": "वापि",
+          "hi": "याद करते हैं",
+          "en": "remember"
+        },
+        {
+          "sa": "स्मरन्",
+          "hi": "याद करना",
+          "en": "remembering"
+        },
+        {
+          "sa": "कलेवरम्",
+          "hi": "शरीर",
+          "en": "body"
+        },
+        {
+          "sa": "भावभावितः",
+          "hi": "मन में रहता है",
+          "en": "remains in mind"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:भावभावितः:en",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "11.36": {
+      "id": "11.36",
+      "priority": "chapter",
+      "sanskrit": "अर्जुन उवाच\nस्थाने हृषीकेश तव प्रकीर्त्या\nजगत् प्रहृष्यत्यनुरज्यते च।\nरक्षांसि भीतानि दिशो द्रवन्ति\nसर्वे नमस्यन्ति च सिद्धसङ्घाः\n॥३६॥",
+      "meaning_hi": "अर्जुन ने कहा, हृषीकेश, तुम्हारी प्रशंसा से जगत उत्साहित होता है और झुकता है। सभी दिशाओं में भयभीत रक्षक भागते हैं और सिद्ध संघ तुम्हें नमस्कार करते हैं।",
+      "meaning_en": "Arjuna said: O Hrishikesh, the world rejoices and bows down by your praise. All protectors in all directions flee in fear, and the Siddha assemblies bow to you.",
+      "key_terms": [
+        {
+          "sa": "हृषीकेश",
+          "hi": "कृष्ण",
+          "en": "Krishna"
+        },
+        {
+          "sa": "प्रकीर्त्या",
+          "hi": "प्रशंसा से",
+          "en": "by praise"
+        },
+        {
+          "sa": "जगत्",
+          "hi": "जगत",
+          "en": "world"
+        },
+        {
+          "sa": "भीतानि",
+          "hi": "भयभीत",
+          "en": "afraid"
+        },
+        {
+          "sa": "सिद्धसङ्घाः",
+          "hi": "सिद्ध समूह",
+          "en": "Siddha assemblies"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:हृषीकेश:hi",
+        "anchor:हृषीकेश:en",
+        "anchor:भीतानि:en",
+        "anchor:सिद्धसङ्घाः:hi",
+        "nonword?जगत,उत्साहित,झुकता,संघ",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "12.19": {
+      "id": "12.19",
+      "priority": "chapter",
+      "sanskrit": "तुल्यनिन्दास्तुतिर्मौनी सन्तुष्टो येनकेनचित्।अनिकेतः स्थिरमतिर्भक्ितमान्मे प्रियो नरः\n॥१९॥",
+      "meaning_hi": "वह निंदा-प्रशंसा से बराबर, मौन रहता है, संतुष्ट रहता है, और किसी भी जगह निवास करता है। वह मेरा प्रिय भक्त है।",
+      "meaning_en": "He is equal in criticism and praise, remains silent, is content, and lives anywhere. He is my dear devotee.",
+      "key_terms": [
+        {
+          "sa": "मौनी",
+          "hi": "मौन रहने वाला",
+          "en": "remains silent"
+        },
+        {
+          "sa": "अनिकेतः",
+          "hi": "किसी भी जगह निवास करने वाला",
+          "en": "lives anywhere"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:मौनी:hi",
+        "anchor:अनिकेतः:hi",
+        "nonword?बराबर",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "14.21": {
+      "id": "14.21",
+      "priority": "chapter",
+      "sanskrit": "अर्जुन उवाचकैर्लिंगैस्त्रीन्गुणानेतानतीतो भवति प्रभो।किमाचारः कथं चैतांस्त्रीन्गुणानतिवर्तते\n॥२१॥",
+      "meaning_hi": "अर्जुन बोले, प्रभु, ये तीन गुणों को पार करने वाले हैं, वे कैसे और क्या व्यवहार करते हैं?",
+      "meaning_en": "Arjuna asked, O Lord, how do those who transcend the three qualities behave and what is their conduct?",
+      "key_terms": [
+        {
+          "sa": "अर्जुन",
+          "hi": "अर्जुन",
+          "en": "Arjuna"
+        },
+        {
+          "sa": "कथं",
+          "hi": "कैसे",
+          "en": "how"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "pass",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "15.1": {
+      "id": "15.1",
+      "priority": "chapter",
+      "sanskrit": "श्री भगवानुवाचऊर्ध्वमूलमधःशाखमश्वत्थं प्राहुरव्ययम्।छन्दांसि यस्य पर्णानि यस्तं वेद स वेदवित्\n॥१॥",
+      "meaning_hi": "ऊपर की ओर मूल है और नीचे शाखें हैं, जिसके पत्ते वेद हैं। जो इसे जानता है वही वेदों को जानता है।",
+      "meaning_en": "It has roots above and branches below, with leaves as the Vedas. Whoever knows this understands the Vedas.",
+      "key_terms": [
+        {
+          "sa": "ऊर्ध्वमूलम",
+          "hi": "ऊपर का मूल",
+          "en": "roots above"
+        },
+        {
+          "sa": "पर्णानि",
+          "hi": "पत्ते",
+          "en": "leaves"
+        },
+        {
+          "sa": "वेद",
+          "hi": "वेद",
+          "en": "Vedas"
+        },
+        {
+          "sa": "वेदवित्",
+          "hi": "वेदों को जानने वाला",
+          "en": "knower of Vedas"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:वेदवित्:hi",
+        "nonword?शाखें",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "13.1": {
+      "id": "13.1",
+      "priority": "chapter",
+      "sanskrit": "अर्जुन उवाच\nप्रकृतिं पुरुषं चैव क्षेत्रं क्षेत्रज्ञमेव च।\nएतद्वेदितुमिच्छामि ज्ञानं ज्ञेयं च केशव\n॥१॥",
+      "meaning_hi": "अर्जुन ने कहा: प्रकृति और पुरुष दोनों, क्षेत्र और क्षेत्रज्ञ क्या हैं, इसका ज्ञान और ज्ञेय चाहिए। केशव, मुझे यह भी बताएं।",
+      "meaning_en": "Arjuna said: I want to know about nature and soul, the field and its knower. O Keshava, please tell me this knowledge too.",
+      "key_terms": [
+        {
+          "sa": "प्रकृतिं",
+          "hi": "प्रकृति",
+          "en": "nature"
+        },
+        {
+          "sa": "पुरुषं",
+          "hi": "पुरुष",
+          "en": "soul"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 1,
+      "gates": {
+        "similarity": "flagged",
+        "similarity_detail": [
+          "run>=7 with Swami Tejomayananda (10 words)",
+          "4gram-jaccard>=0.25 with Swami Tejomayananda (0.29)"
+        ],
+        "anchors": "pass",
+        "vocab": "flagged",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "similarity",
+        "nonword?बताएं",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    },
+    "16.24": {
+      "id": "16.24",
+      "priority": "chapter",
+      "sanskrit": "तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ।ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि\n॥२४॥",
+      "meaning_hi": "इसलिए यह शास्त्र तुम्हारा प्रमाण है। इसका ज्ञान करके तुम्हें यह कर्म करना चाहिए।",
+      "meaning_en": "Therefore this scripture is your proof. Knowing it, you should perform this action.",
+      "key_terms": [
+        {
+          "sa": "कार्याकार्यव्यवस्थितौ",
+          "hi": "कार्याकार्य",
+          "en": "action and duty"
+        },
+        {
+          "sa": "ज्ञात्वा",
+          "hi": "जानकर",
+          "en": "knowing"
+        }
+      ],
+      "uncertain": [],
+      "attempts": 1,
+      "regenerations": 0,
+      "gates": {
+        "similarity": "pass",
+        "similarity_detail": [],
+        "anchors": "flagged",
+        "vocab": "pass",
+        "fidelity_hi": "judge_unavailable",
+        "fidelity_en": "judge_unavailable",
+        "oracle_hi": "judge_unavailable",
+        "oracle_en": "judge_unavailable"
+      },
+      "flags": [
+        "anchor:कार्याकार्यव्यवस्थितौ:hi",
+        "anchor:कार्याकार्यव्यवस्थितौ:en",
+        "anchor:ज्ञात्वा:hi",
+        "fidelity_hi:judge_unavailable",
+        "fidelity_en:judge_unavailable",
+        "judge_unavailable"
+      ],
+      "status": "needs_review"
+    }
+  }
+}

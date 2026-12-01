@@ -1,0 +1,4920 @@
+{
+  "source": "Telang 1882, SBE vol. 8",
+  "license_status": "pd",
+  "shipped": false,
+  "role": "generator_input_and_reviewer_aid_only",
+  "note": "Public-domain reference translation (K. T. Telang, tr., The Bhagavadgita, SBE vol. 8, 1882). Generator input + independent check. The scan-derived reconstruction (format C) comes from the Wikimedia Commons scan of SBE vol. 8 (pages 43-137) via the WikimediaOCR service; raw OCR pages and the audit trail live in content-source/pd/scan-ocr/. This aligned JSON never ships in release data (shipped: false).",
+  "numbering": "aligned to Gita Press (701 verses)",
+  "alignment_notes": [
+    "ch13 offset: SBE 13.31 renders BOTH GP 13.31 and GP 13.32 (length 42 > median 25)"
+  ],
+  "verses": [
+    {
+      "id": "1.1",
+      "chapter": 1,
+      "verse": 1,
+      "sbe_id": "1.1",
+      "text": "Dhvitardshéra said :\nWhat did my (people) and the Pandavas do, O Sangaya! when they assembled together on the holy field of Kurukshetra, desirous to do battle?"
+    },
+    {
+      "id": "1.2",
+      "chapter": 1,
+      "verse": 2,
+      "sbe_id": "1.2",
+      "text": "Sangaya said:\nSeeing the army of the Pandavas drawn up in battle-array, the prince Duryodhana approached the preceptor, and spoke (these) words: 'O pre- ceptor observe this grand army of the sons of Pându, drawn up in battle-array by your talented pupil, the son of Drupada."
+    },
+    {
+      "id": "1.3",
+      "chapter": 1,
+      "verse": 3,
+      "sbe_id": "1.3",
+      "text": "In it are heroes (bearing) large bows, the equals of Bhima and Arguna in battle-(namely), Yuyudhâna, Virâta, and Drupadla, the master of a great car 2, and Dhrishta- ketu, Kekitâna, and the valiant king of"
+    },
+    {
+      "id": "1.4",
+      "chapter": 1,
+      "verse": 4,
+      "sbe_id": "1.4",
+      "text": "Kâst, Purugit and Kuntibloga, and that eminent man Saibya; the heroic Yudhâmanyu, the valiant Uttamaugas, the son of Subhadrâ, and the sons of Draupadi-all masters of great cars."
+    },
+    {
+      "id": "1.5",
+      "chapter": 1,
+      "verse": 5,
+      "sbe_id": "1.5",
+      "text": "And now, O best of Brâh-"
+    },
+    {
+      "id": "1.6",
+      "chapter": 1,
+      "verse": 6,
+      "sbe_id": "1.6",
+      "text": "This is a literal rendering; the technical meaning is 'a warrior proficient in military science, who can fight single-handed a thou- sand archers.'"
+    },
+    {
+      "id": "1.7",
+      "chapter": 1,
+      "verse": 7,
+      "sbe_id": "1.7",
+      "text": "Asvatthâman, and Vikarza, and also the son of Somadatta, and many other brave men, who have given up their lives for me. who fight with various weapons, (and are) all dex- terous in battle."
+    },
+    {
+      "id": "1.8",
+      "chapter": 1,
+      "verse": 8,
+      "sbe_id": "1.8",
+      "text": "Thus our army which is protected by Bhishma is unlimited; while this army of theirs which is protected by Bhima is very limited."
+    },
+    {
+      "id": "1.9",
+      "chapter": 1,
+      "verse": 9,
+      "sbe_id": "1.9",
+      "text": "And therefore do ye all, occupying respectively the posi- tions assigned to you, protect Bhishma 2 only.'"
+    },
+    {
+      "id": "1.10",
+      "chapter": 1,
+      "verse": 10,
+      "sbe_id": "1.10",
+      "text": "Then his powerful grandsire, Bhishma, the oldest of the Kauravas, roaring aloud like a lion, blew his conch, (thereby) affording delight to Duryodhana."
+    },
+    {
+      "id": "1.11",
+      "chapter": 1,
+      "verse": 11,
+      "sbe_id": "1.11",
+      "text": "And then all at once, conchs, and kettledrums, and tabors, and trumpets were played upon; and there was a tumultuous din."
+    },
+    {
+      "id": "1.12",
+      "chapter": 1,
+      "verse": 12,
+      "sbe_id": "1.12",
+      "text": "Then, too, Madhava and the son of Pandu (Arguna), seated in a grand chariot to which white steeds were yoked, blew their heavenly conchs, Hyéshtkesa* blew the PafiZaganya‘, and Dhanafigaya the Devadatta, and Bhima, (the doer) of fearful deeds, blew the great conch Paundra."
+    },
+    {
+      "id": "1.13",
+      "chapter": 1,
+      "verse": 13,
+      "sbe_id": "1.13",
+      "text": "King Yudhishthira, the son of Kunti, blew the Anan- tavigaya, and Nakula and Sahadeva (respectively) conchs."
+    },
+    {
+      "id": "1.14",
+      "chapter": 1,
+      "verse": 14,
+      "sbe_id": "1.14",
+      "text": "Hrishikesa³ blew the Pâñkaganya+, and Dhanañgaya the Devadatta, and Bhima, (the doer) of\nWho, as generalissimo, remained in the centre of the army."
+    },
+    {
+      "id": "1.15",
+      "chapter": 1,
+      "verse": 15,
+      "sbe_id": "1.15",
+      "text": "So called, par excellence, apparently."
+    },
+    {
+      "id": "1.16",
+      "chapter": 1,
+      "verse": 16,
+      "sbe_id": "1.16",
+      "text": "And the king of Kast, too, who has an excellent bow, and Sikhan- din, the master of a great car, and Dhrishtadyumna, Virâta, and the unconquered Sâtyaki, and Drupada, and the sons of Draupadi, and the son of Subhadra, of mighty arms, blew conchs severally from all sides, O king of the earth!"
+    },
+    {
+      "id": "1.17",
+      "chapter": 1,
+      "verse": 17,
+      "sbe_id": "1.17",
+      "text": "That tumultuous din rent the hearts of all (the people) of Dhritarashtra's (party), causing reverberations throughout heaven and earth."
+    },
+    {
+      "id": "1.18",
+      "chapter": 1,
+      "verse": 18,
+      "sbe_id": "1.18",
+      "text": "Then seeing (the people of) Dhri- tarashtra's party regularly marshalled, the son of Pându, whose standard is the ape, raised his bow ¹, after the discharge of missiles had commenced, and"
+    },
+    {
+      "id": "1.19",
+      "chapter": 1,
+      "verse": 19,
+      "sbe_id": "1.19",
+      "text": "O king of the earth! spake these words to Hrishi- kesa: ‘OQ undegraded one! station my chariot between the two armies, while I observe those, who stand here desirous to engage in battle, and with whom, in the labours of this struggle, I must do battle."
+    },
+    {
+      "id": "1.20",
+      "chapter": 1,
+      "verse": 20,
+      "sbe_id": "1.20",
+      "text": "I will observe those who are assembled here and who are about to engage in battle, wishing to do service in battle to the evil-minded son of Dhritarashtra.'"
+    },
+    {
+      "id": "1.21",
+      "chapter": 1,
+      "verse": 21,
+      "sbe_id": "1.21",
+      "text": "Sangaya said: kesa: 'undegraded one! station my chariot"
+    },
+    {
+      "id": "1.22",
+      "chapter": 1,
+      "verse": 22,
+      "sbe_id": "1.22",
+      "text": "Thus addressed by Gudâkesa 3, O descendant of Bharata Hrishikesa stationed that excellent cha- riot between the two armies, in front of Bhishma and Drona and of all the kings of the earth, and"
+    },
+    {
+      "id": "1.23",
+      "chapter": 1,
+      "verse": 23,
+      "sbe_id": "1.23",
+      "text": "In the original, several derivatives from the root yudh, mean- ing to fight,' occur with the same frequency as 'battle' here."
+    },
+    {
+      "id": "1.24",
+      "chapter": 1,
+      "verse": 24,
+      "sbe_id": "1.24",
+      "text": "The son of Dushyanta and Sakuntala, after whom India is called Bharatavarsha,' and from whom both Pândavas and Kauravas were descended."
+    },
+    {
+      "id": "1.25",
+      "chapter": 1,
+      "verse": 25,
+      "sbe_id": "1.25",
+      "text": "There the son of Pritha saw in both armies, fathers and grandfathers, preceptors, ma- ternal uncles, brothers, sons¹, grandsons, companions, fathers-in-law, as well as friends."
+    },
+    {
+      "id": "1.26",
+      "chapter": 1,
+      "verse": 26,
+      "sbe_id": "1.26",
+      "text": "And seeing all those kinsmen standing (there), the son of Kunti was overcome by excessive pity, and spake thus despondingly. Arguna said:"
+    },
+    {
+      "id": "1.27",
+      "chapter": 1,
+      "verse": 27,
+      "sbe_id": "1.27",
+      "text": "Seeing these kinsmen, O Krishna! standing (here) desirous to engage in battle, my limbs droop down; my mouth is quite dried up; a tremor comes on my body; and my hairs stand on end; the Gandiva (bow) slips from my hand; my skin burns intensely."
+    },
+    {
+      "id": "1.28",
+      "chapter": 1,
+      "verse": 28,
+      "sbe_id": "1.28",
+      "text": "I am unable, too, to stand up; my mind whirls round, as it were; O Kesava! I see adverse omens; and I do not perceive any good (to accrue) after killing (my) kinsmen in the battle."
+    },
+    {
+      "id": "1.29",
+      "chapter": 1,
+      "verse": 29,
+      "sbe_id": "1.29",
+      "text": "I do not wish for victory, O Krishna! nor sovereignty, nor plea- sures: what is sovereignty to us, O Govinda! what enjoyments, and even life?"
+    },
+    {
+      "id": "1.30",
+      "chapter": 1,
+      "verse": 30,
+      "sbe_id": "1.30",
+      "text": "Even those, for whose sake we desire sovereignty, enjoyments, and plea- sures, are standing here for battle, abandoning life and wealth-preceptors, fathers, sons as well as grandfathers, maternal uncles, fathers-in-law, grand- sons, brothers-in-law, as also (other) relatives."
+    },
+    {
+      "id": "1.31",
+      "chapter": 1,
+      "verse": 31,
+      "sbe_id": "1.31",
+      "text": "These I do not wish to kill, though they kill (me), O destroyer of Madhu! even for the sake of sovereignty over the three worlds, how much less then for this earth"
+    },
+    {
+      "id": "1.32",
+      "chapter": 1,
+      "verse": 32,
+      "sbe_id": "1.32",
+      "text": "The words in this list include all standing in similar relation- ships to those directly signified.\nA demon of this name."
+    },
+    {
+      "id": "1.33",
+      "chapter": 1,
+      "verse": 33,
+      "sbe_id": "1.33",
+      "text": "What joy shall be ours, O Ganârdana! after killing Dhritarashtra's sons? Killing these felons we shall only incur sin."
+    },
+    {
+      "id": "1.34",
+      "chapter": 1,
+      "verse": 34,
+      "sbe_id": "1.34",
+      "text": "Therefore it is not proper for us to kill our own kinsmen, the sons of Dhritarashtra."
+    },
+    {
+      "id": "1.35",
+      "chapter": 1,
+      "verse": 35,
+      "sbe_id": "1.35",
+      "text": "For how, O Madhava! shall we be happy after killing our own relatives?"
+    },
+    {
+      "id": "1.36",
+      "chapter": 1,
+      "verse": 36,
+      "sbe_id": "1.36",
+      "text": "Although having their consciences corrupted by avarice, they do not see the evils flowing from the extinction of a family, and the sin in treachery to friends, still, O Ganârdana! should not we, who do see the evils flowing from the extinction of a family, learn to refrain from that sin?"
+    },
+    {
+      "id": "1.37",
+      "chapter": 1,
+      "verse": 37,
+      "sbe_id": "1.37",
+      "text": "On the extinction of a family, the eternal rites of families are destroyed. Those rites being destroyed, impiety predominates over the whole family."
+    },
+    {
+      "id": "1.38",
+      "chapter": 1,
+      "verse": 38,
+      "sbe_id": "1.38",
+      "text": "In consequence of the predominance of impiety, O Krishna! the women of the family become corrupt; and the women becoming corrupt, O descendant of"
+    },
+    {
+      "id": "1.39",
+      "chapter": 1,
+      "verse": 39,
+      "sbe_id": "1.39",
+      "text": "Vrishni intermingling of castes re- sults, that intermingling necessarily leads the family and the destroyers of the family to hell; for when the ceremonies of (offering) the balls of food and water (to them) fail, their ancestors fall down (to hell)."
+    },
+    {
+      "id": "1.40",
+      "chapter": 1,
+      "verse": 40,
+      "sbe_id": "1.40",
+      "text": "By these transgressions of the destroyers of families, which occasion interminglings of castes, the eternal rites of castes and rites of families are"
+    },
+    {
+      "id": "1.41",
+      "chapter": 1,
+      "verse": 41,
+      "sbe_id": "1.41",
+      "text": "Six classes are mentioned: an incendiary; one who administers poison; one who assaults another-weapon in hand; one who destroys property; one who iobs another of his wife; or his fields."
+    },
+    {
+      "id": "1.42",
+      "chapter": 1,
+      "verse": 42,
+      "sbe_id": "1.42",
+      "text": "I. c. there being none to attend to the 'rites,' women being"
+    },
+    {
+      "id": "1.43",
+      "chapter": 1,
+      "verse": 43,
+      "sbe_id": "1.43",
+      "text": "I.e the surviving members. I. c. either by the mere fact of relationship to such men, or by"
+    },
+    {
+      "id": "1.44",
+      "chapter": 1,
+      "verse": 44,
+      "sbe_id": "1.44",
+      "text": "There being no qualified person to perform them; 'their ancestors' that is to say, of the 'destroyers of families.'"
+    },
+    {
+      "id": "1.45",
+      "chapter": 1,
+      "verse": 45,
+      "sbe_id": "1.45",
+      "text": "subverted. And O Ganârdana! we have heard that men whose family-rites are subverted, must necessarily live in hell."
+    },
+    {
+      "id": "1.46",
+      "chapter": 1,
+      "verse": 46,
+      "sbe_id": "1.46",
+      "text": "Alas! we are engaged in committing a heinous sin, seeing that we are making efforts for killing our own kinsmen out of greed of the pleasures of sovereignty."
+    },
+    {
+      "id": "1.47",
+      "chapter": 1,
+      "verse": 47,
+      "sbe_id": "1.47",
+      "text": "If the sons of Dhrita- râshtra, weapon in hand, should kill me in battle, me weaponless and not defending (myself), that would be better for me.\nSangaya said:\nHaving spoken thus, Arguna cast aside his bow\ntogether with the arrows, on the battle-field, and"
+    },
+    {
+      "id": "2.1",
+      "chapter": 2,
+      "verse": 1,
+      "sbe_id": "2.1",
+      "text": "The Deity said:\nHow (comes it that) this delusion, O Arguna! which is discarded by the good, which excludes from heaven, and occasions infamy, has overtaken you in this (place of) peril?"
+    },
+    {
+      "id": "2.2",
+      "chapter": 2,
+      "verse": 2,
+      "sbe_id": "2.2",
+      "text": "Be not effeminate, O son of Pritha! it is not worthy of you. Cast off this base weakness of heart, and arise, O terror of (your) foes!"
+    },
+    {
+      "id": "2.3",
+      "chapter": 2,
+      "verse": 3,
+      "sbe_id": "2.3",
+      "text": "Arguna said:\nHow, O destroyer of Madhu! shall I encounter with arrows in the battle Bhishma and Droza- both, O destroyer of enemies! entitled to reverence? Not\nCHAPTER I, 11. 43"
+    },
+    {
+      "id": "2.4",
+      "chapter": 2,
+      "verse": 4,
+      "sbe_id": "2.4",
+      "text": "Nor do we know which of the two is better for 11s-whether that we should vanquish them, or that they should vanquish us. Even those, whom having killed, we do not wish to live-even those sons of Dhritarashtra stand (arrayed) against us."
+    },
+    {
+      "id": "2.5",
+      "chapter": 2,
+      "verse": 5,
+      "sbe_id": "2.5",
+      "text": "With a heart contaminated by the taint of helplessness', with a mind confounded about my duty, I ask you. Tell me what is assuredly good for me. I am your clisciple; instruct me, who have thrown myself on your (indulgence)."
+    },
+    {
+      "id": "2.6",
+      "chapter": 2,
+      "verse": 6,
+      "sbe_id": "2.6",
+      "text": "For I do not perceive what is to dispel that grief which will dry up my organs after I shall have obtained a prosperous kingdom on earth without a foe, or even the sovereignty of the gods\". Safigaya said: But"
+    },
+    {
+      "id": "2.7",
+      "chapter": 2,
+      "verse": 7,
+      "sbe_id": "2.7",
+      "text": "Having spoken thus to Hrishikesa, O terror of (your) foes! Gudâkesa said to Govinda, 'I shall not engage in battle;' and verily remained silent."
+    },
+    {
+      "id": "2.8",
+      "chapter": 2,
+      "verse": 8,
+      "sbe_id": "2.8",
+      "text": "To him thus desponding between the two armies, O descendant of Bharata! Hrishikesa spoke these words with a slight smile."
+    },
+    {
+      "id": "2.9",
+      "chapter": 2,
+      "verse": 9,
+      "sbe_id": "2.9",
+      "text": "The Deity said: You have grieved for those who deserve no grief,\n44 suacavape!TA,"
+    },
+    {
+      "id": "2.10",
+      "chapter": 2,
+      "verse": 10,
+      "sbe_id": "2.10",
+      "text": "As in this body, infancy and youth and old age (come) to the embodied (self), so does the acquisition of another body; a sensible man is not deceived about that."
+    },
+    {
+      "id": "2.11",
+      "chapter": 2,
+      "verse": 11,
+      "sbe_id": "2.11",
+      "text": "The contacts of the senses³, O son of Kunti! which produce cold and heat, pleasure and pain, are not permanent, they are ever coming and going."
+    },
+    {
+      "id": "2.12",
+      "chapter": 2,
+      "verse": 12,
+      "sbe_id": "2.12",
+      "text": "Bear them, O descendant of Bharata! For, O chief of men that sensible man whom they (pain and pleasure being alike to him) afflict not, he merits immortality. There is no existence for that which is unreal; there is no non-existence for that which is real."
+    },
+    {
+      "id": "2.13",
+      "chapter": 2,
+      "verse": 13,
+      "sbe_id": "2.13",
+      "text": "And the (correct) conclusion about both\" is perceived by those who perceive the truth. Know that to be indestructible which pervades all this: the destruction of that inexhaustible (principle) none can bring about."
+    },
+    {
+      "id": "2.14",
+      "chapter": 2,
+      "verse": 14,
+      "sbe_id": "2.14",
+      "text": "These bodies appertaining to the embodied (self) which is eternal, indestructible, and indefinable, are said to be perishable; therefore do engage in battle, O descendant of Bharata! He who thinks it to be the killer and he who thinks 4"
+    },
+    {
+      "id": "2.15",
+      "chapter": 2,
+      "verse": 15,
+      "sbe_id": "2.15",
+      "text": "The sense is this-there are two things apparently, the soul which is indestructible, and the feelings of pain &c. which come and go.' The true philosopher knows that the former only is real and exists; and that the latter is unreal and non-existent."
+    },
+    {
+      "id": "2.16",
+      "chapter": 2,
+      "verse": 16,
+      "sbe_id": "2.16",
+      "text": "He therefore does not mind the latter."
+    },
+    {
+      "id": "2.17",
+      "chapter": 2,
+      "verse": 17,
+      "sbe_id": "2.17",
+      "text": "Unborn, everlasting, unchangeable, and primeval, it is not killed when the body is killed. O son of Prithâ! how can that man who knows it thus to be indestructible, everlasting, unborn, and inexhausti- ble, how and whom can he kill, whom can he cause to be killed?"
+    },
+    {
+      "id": "2.18",
+      "chapter": 2,
+      "verse": 18,
+      "sbe_id": "2.18",
+      "text": "One looks upon it 2 as a wonder; another similarly speaks of it as a wonder; another too hears of it as a wonder; and even after having heard of it, no one does really know it ³. This embodied (self), O descendant of Bharata! within every one's body is ever indestructible."
+    },
+    {
+      "id": "2.19",
+      "chapter": 2,
+      "verse": 19,
+      "sbe_id": "2.19",
+      "text": "It is not divisible; it is not combustible; it is not to be moistened; it is not to be dried up. It is everlasting, all-pervading, stable, firm, and eternal. It is said to be unperceived, to be unthink- able, to be unchangeable. Therefore knowing it to be such, you ought not to grieve."
+    },
+    {
+      "id": "2.20",
+      "chapter": 2,
+      "verse": 20,
+      "sbe_id": "2.20",
+      "text": "But even if you think that it is constantly born, and constantly dies, still, O you of mighty arms! you ought not to grieve thus. For to one that is born, death is certain; and to one that dies, birth is certain."
+    },
+    {
+      "id": "2.21",
+      "chapter": 2,
+      "verse": 21,
+      "sbe_id": "2.21",
+      "text": "Therefore\nabout (this) unavoidable thing, you ought not to grieve. The source of things, descendant of Bharata is unperceived; their middle state is per- ceived; and their end again is unperceived. What (occasion is there for any) lamentation regarding them?"
+    },
+    {
+      "id": "2.22",
+      "chapter": 2,
+      "verse": 22,
+      "sbe_id": "2.22",
+      "text": "As a man, casting off old clothes, puts on others and new ones, so the embodied (self) casting off old bodies, goes to others and new ones. Weapons do not divide it (into pieces); fire does not burn it; waters do not moisten it; the wind does not dry it up."
+    },
+    {
+      "id": "2.23",
+      "chapter": 2,
+      "verse": 23,
+      "sbe_id": "2.23",
+      "text": "Therefore you ought not to grieve for any being. Having regard to your own duty also, you ought not to falter, for there is nothing better for a Kshatriya than a righteous battle."
+    },
+    {
+      "id": "2.24",
+      "chapter": 2,
+      "verse": 24,
+      "sbe_id": "2.24",
+      "text": "Happy those Kshatriyas, O son of Pritha! who can find such a battle (to fight)-come of itself an open door to heaven! But if you will not fight this righteous battle, then you will have abandoned your own duty and your fame, and you will incur sin."
+    },
+    {
+      "id": "2.25",
+      "chapter": 2,
+      "verse": 25,
+      "sbe_id": "2.25",
+      "text": "All beings, too, will tell of your everlasting infamy; and to one who has been honoured, infamy is (a) greater (evil) than death. (Warriors who are) masters of gre"
+    },
+    {
+      "id": "2.26",
+      "chapter": 2,
+      "verse": 26,
+      "sbe_id": "2.26",
+      "text": "at cars will think that you abstained from the battle through fear, and having been highly thought of by them, you will fall down to littleness. Your enemics, too,"
+    },
+    {
+      "id": "2.27",
+      "chapter": 2,
+      "verse": 27,
+      "sbe_id": "2.27",
+      "text": "Without any effort, that is to say, of one's own."
+    },
+    {
+      "id": "2.28",
+      "chapter": 2,
+      "verse": 28,
+      "sbe_id": "2.28",
+      "text": "decrying your power, will speak much about you that should not be spoken."
+    },
+    {
+      "id": "2.29",
+      "chapter": 2,
+      "verse": 29,
+      "sbe_id": "2.29",
+      "text": "And what, indeed, more lamentable than that?"
+    },
+    {
+      "id": "2.30",
+      "chapter": 2,
+      "verse": 30,
+      "sbe_id": "2.30",
+      "text": "Killed, you will obtain heaven; victorious, you will enjoy the earth."
+    },
+    {
+      "id": "2.31",
+      "chapter": 2,
+      "verse": 31,
+      "sbe_id": "2.31",
+      "text": "There- fore arise, O son of Kunti! resolved to (engage in) battle."
+    },
+    {
+      "id": "2.32",
+      "chapter": 2,
+      "verse": 32,
+      "sbe_id": "2.32",
+      "text": "Looking alike on pleasure and pain, on gain and loss, on victory and defeat, then prepare for battle, and thus you will not incur sin."
+    },
+    {
+      "id": "2.33",
+      "chapter": 2,
+      "verse": 33,
+      "sbe_id": "2.33",
+      "text": "The know- ledge here declared to you is that relating to the Sankhya."
+    },
+    {
+      "id": "2.34",
+      "chapter": 2,
+      "verse": 34,
+      "sbe_id": "2.34",
+      "text": "Now hear that relating to the Yoga."
+    },
+    {
+      "id": "2.35",
+      "chapter": 2,
+      "verse": 35,
+      "sbe_id": "2.35",
+      "text": "Possessed of this knowledge, O son of Pritha! you will cast off the bonds of action."
+    },
+    {
+      "id": "2.36",
+      "chapter": 2,
+      "verse": 36,
+      "sbe_id": "2.36",
+      "text": "In this (path to final emancipation) nothing that is commenced be- comes abortive; no obstacles exist; and even a little of this (form of) piety protects one from great danger."
+    },
+    {
+      "id": "2.37",
+      "chapter": 2,
+      "verse": 37,
+      "sbe_id": "2.37",
+      "text": "There is here 3, O descendant of Kuru! but one state of mind consisting in firm understand- ing."
+    },
+    {
+      "id": "2.38",
+      "chapter": 2,
+      "verse": 38,
+      "sbe_id": "2.38",
+      "text": "But the states of mind of those who have no firm understanding are many-branched and endless."
+    },
+    {
+      "id": "2.39",
+      "chapter": 2,
+      "verse": 39,
+      "sbe_id": "2.39",
+      "text": "The state of mind consisting in firm understanding regarding steady contemplation* does not belong to those, O son of Prithâ! who are strongly attached to (worldly) pleasures and"
+    },
+    {
+      "id": "2.40",
+      "chapter": 2,
+      "verse": 40,
+      "sbe_id": "2.40",
+      "text": "power, and whose minds are drawn away by that flowery talk which is full of (ordinances of) specific acts for the attainment of (those) pleasures and (that) power, and which pro- 1"
+    },
+    {
+      "id": "2.41",
+      "chapter": 2,
+      "verse": 41,
+      "sbe_id": "2.41",
+      "text": "Viz. this mortal mundane life. 48 BuacavanelTA. 5 i. -"
+    },
+    {
+      "id": "2.42",
+      "chapter": 2,
+      "verse": 42,
+      "sbe_id": "2.42",
+      "text": "mises birth as the fruit of acts 1-(that flowery talk) which those unwise ones utter, who are ena- moured of Vedic words, who say there is nothing else, who are full of desires, and whose goal is heaven."
+    },
+    {
+      "id": "2.43",
+      "chapter": 2,
+      "verse": 43,
+      "sbe_id": "2.43",
+      "text": "The Vedas (merely) relate to the effects of the three qualities³; do you, O Arguna! rise above those effects of the three qualities, and be free from the pairs of opposites, always preserve courage, be free from anxiety for new acquisitions or protection of old acquisitions, and be self-con- trolled."
+    },
+    {
+      "id": "2.44",
+      "chapter": 2,
+      "verse": 44,
+      "sbe_id": "2.44",
+      "text": "To the instructed Brâhmaza, there is in all the Vedas as much utility as in a reservoir of water into which waters flow from all sides. Your business is with action alone; not by any means with fruit. Let not the fruit of action be your motive (to action)."
+    },
+    {
+      "id": "2.45",
+      "chapter": 2,
+      "verse": 45,
+      "sbe_id": "2.45",
+      "text": "Let not your attachment be (fixed) on inaction. Having recourse to devotion, © Dhanafigaya! perform actions, casting off (all) attachment, and being equable in success or ill- O Dhanañgaya! perform actions, casting off (all)"
+    },
+    {
+      "id": "2.46",
+      "chapter": 2,
+      "verse": 46,
+      "sbe_id": "2.46",
+      "text": "This is a merely temporary good, and not therefore deserving to be aspired to before final emancipation."
+    },
+    {
+      "id": "2.47",
+      "chapter": 2,
+      "verse": 47,
+      "sbe_id": "2.47",
+      "text": "Keeping the mind from worldly objects."
+    },
+    {
+      "id": "2.48",
+      "chapter": 2,
+      "verse": 48,
+      "sbe_id": "2.48",
+      "text": "The meaning here is not easily apprehended. I suggest the following explanation:-Having said that the Vedas are concerned with actions for special benefits, Krishna compares them to a reservoir which provides water for various special purposes, drinking, bathing, &c."
+    },
+    {
+      "id": "2.49",
+      "chapter": 2,
+      "verse": 49,
+      "sbe_id": "2.49",
+      "text": "The Vedas similarly picscribe particular rites and ceremonies for going to heaven, or destroying an enemy, &c. But, says Krishna, man's duty is merely to perform the actions prescribed for him among these, and not entertain desires for the\nCHAPTER 11, 55. 49"
+    },
+    {
+      "id": "2.50",
+      "chapter": 2,
+      "verse": 50,
+      "sbe_id": "2.50",
+      "text": "Action, O Dhanafigaya! is far inferior to the devotion of the mind. In that devotion seek shelter. Wretched are those whose motive (to action) is the fruit (of action)."
+    },
+    {
+      "id": "2.51",
+      "chapter": 2,
+      "verse": 51,
+      "sbe_id": "2.51",
+      "text": "He who has obtained devotion in this world casts off both merit and sin'. Therefore apply yourself to devotion; devotion in (all) actions is wisdom."
+    },
+    {
+      "id": "2.52",
+      "chapter": 2,
+      "verse": 52,
+      "sbe_id": "2.52",
+      "text": "The wise who have obtained devotion cast off the fruit of action; and released from the shackles of (repeated) births\", repair to that seat where no unhappiness®, When your mind shall <d beyond the taint of delusion, then will you become indifferent to all that you have heard or will hear."
+    },
+    {
+      "id": "2.53",
+      "chapter": 2,
+      "verse": 53,
+      "sbe_id": "2.53",
+      "text": "When your mind, confounded by what you have heard, will stand firm and steady in con- templation\", then will you acquire devotion. O Dhanañgaya! is far inferior to the devotion of there is no unhappiness\". When your mind shall have crossed beyond the taint of delusion, then will"
+    },
+    {
+      "id": "2.54",
+      "chapter": 2,
+      "verse": 54,
+      "sbe_id": "2.54",
+      "text": "Arguna said:\nWhat are the characteristics, O Kesava! of one whose mind is steady, and who is intent on con- templation? How should one of steady mind speak, how sit, how move?"
+    },
+    {
+      "id": "2.55",
+      "chapter": 2,
+      "verse": 55,
+      "sbe_id": "2.55",
+      "text": "The Deity said: When a man, O son of Prithâ! abandons all the\nThis, according to Anandagiri, means all writings other than hose on the science of the soul."
+    },
+    {
+      "id": "2.56",
+      "chapter": 2,
+      "verse": 56,
+      "sbe_id": "2.56",
+      "text": "[8] E\ndesires of his heart, and is pleased in his self only and by his self, he is then called one of steady mind. He whose heart is not agitated in the midst of calamities, who has no longing for pleasures, and from whom (the feelings of) affection, fear, and wrath have departed, is called a sage of steady mind."
+    },
+    {
+      "id": "2.57",
+      "chapter": 2,
+      "verse": 57,
+      "sbe_id": "2.57",
+      "text": "His mind is steady, who, being without attachments anywhere, feels no exultation and no aversion on encountering the various agreeable and disagreeable (things of this world)."
+    },
+    {
+      "id": "2.58",
+      "chapter": 2,
+      "verse": 58,
+      "sbe_id": "2.58",
+      "text": "A man's mind is steady, when he withdraws his senses from (all) objects of sense, as the tortoise (withdraws) its limbs from all sides."
+    },
+    {
+      "id": "2.59",
+      "chapter": 2,
+      "verse": 59,
+      "sbe_id": "2.59",
+      "text": "Objects of sense draw back from a person who is abstinent; not so the taste (for those objects). But even the taste departs from him, when he has seen the Supreme. The boisterous senses, O son of Kunti! carry away by force the mind even of a wise man, who exerts himself (for final emancipation)."
+    },
+    {
+      "id": "2.60",
+      "chapter": 2,
+      "verse": 60,
+      "sbe_id": "2.60",
+      "text": "Restraining them all, a man should remain engaged in devotion, making me his only resort. whose senses are under his control. The man who ponders over objects of sense forms an attachment to them; from (that) attachment is produced desire; and from desire anger is produced; from anger results want of discrimination; from want of dis- For his mind is steady"
+    },
+    {
+      "id": "2.61",
+      "chapter": 2,
+      "verse": 61,
+      "sbe_id": "2.61",
+      "text": "I e. pleased, without regard to external objects, by self-con- templation alone."
+    },
+    {
+      "id": "2.62",
+      "chapter": 2,
+      "verse": 62,
+      "sbe_id": "2.62",
+      "text": "But the self-restrained man who moves among¹ objects with senses under the control of his own self, and free from affection and aversion, obtains tranquillity 2."
+    },
+    {
+      "id": "2.63",
+      "chapter": 2,
+      "verse": 63,
+      "sbe_id": "2.63",
+      "text": "When there is tranquillity, all his miseries are de- stroyed, for the mind of him whose heart is tranquil soon becomes steady."
+    },
+    {
+      "id": "2.64",
+      "chapter": 2,
+      "verse": 64,
+      "sbe_id": "2.64",
+      "text": "He who is not self-restrained has no steadiness of mind; nor has he who is not self- restrained"
+    },
+    {
+      "id": "2.65",
+      "chapter": 2,
+      "verse": 65,
+      "sbe_id": "2.65",
+      "text": "perseverance³ in the pursuit of self-know- ledge; there is no tranquillity for him who does not persevere"
+    },
+    {
+      "id": "2.66",
+      "chapter": 2,
+      "verse": 66,
+      "sbe_id": "2.66",
+      "text": "in the pursuit of self-knowledge; and whence can there be happiness for one who is not tranquil?"
+    },
+    {
+      "id": "2.67",
+      "chapter": 2,
+      "verse": 67,
+      "sbe_id": "2.67",
+      "text": "For the heart which follows the rambling senses leads away his judgment, as the wind leads a boat astray upon the waters."
+    },
+    {
+      "id": "2.68",
+      "chapter": 2,
+      "verse": 68,
+      "sbe_id": "2.68",
+      "text": "Therefore, O you of mighty arms his mind is steady whose senses are restrained on all sides from objects of sense."
+    },
+    {
+      "id": "2.69",
+      "chapter": 2,
+      "verse": 69,
+      "sbe_id": "2.69",
+      "text": "The self-restrained man is awake, when it is night for all beings; and when all beings are awake, that is the night of the right-seeing sage."
+    },
+    {
+      "id": "2.70",
+      "chapter": 2,
+      "verse": 70,
+      "sbe_id": "2.70",
+      "text": "He into whom all objects of desire enter, as waters enter the ocean, which, (though) replenished, (still) keeps its position unmoved, he only obtains tranquillity; not he who desires (those) objects of desire. The man who, casting"
+    },
+    {
+      "id": "2.71",
+      "chapter": 2,
+      "verse": 71,
+      "sbe_id": "2.71",
+      "text": "Spiritual matters are dark as night to the common run of men, while they are wide awake in all worldly pursuits."
+    },
+    {
+      "id": "2.72",
+      "chapter": 2,
+      "verse": 72,
+      "sbe_id": "2.72",
+      "text": "With the sage the case is exactly the reverse.\nE 2\n52 pHacavapeirA."
+    },
+    {
+      "id": "3.1",
+      "chapter": 3,
+      "verse": 1,
+      "sbe_id": "3.1",
+      "text": "You seem, indeed, to confuse my mind by equivocal words. Therefore, declare one thing determinately, by which I may attain the highest good."
+    },
+    {
+      "id": "3.2",
+      "chapter": 3,
+      "verse": 2,
+      "sbe_id": "3.2",
+      "text": "The Deity said:\nO sinless one! I have already declared, that in this world there is a twofold path \"--that of the Sankhyas by devotion in the shape of (true) know- ledge; and that of the Yogins by devotion in the shape of action."
+    },
+    {
+      "id": "3.3",
+      "chapter": 3,
+      "verse": 3,
+      "sbe_id": "3.3",
+      "text": "A man does not attain freedom from action merely by not engaging in action; nor does he attain perfection\" by mere renunciation."
+    },
+    {
+      "id": "3.4",
+      "chapter": 3,
+      "verse": 4,
+      "sbe_id": "3.4",
+      "text": "For nobody ever remains even for an instant without\nCHAPTER Il, 13. 53"
+    },
+    {
+      "id": "3.5",
+      "chapter": 3,
+      "verse": 5,
+      "sbe_id": "3.5",
+      "text": "The deluded man who, restraining the organs of action 2, continues to think in his mind about objects of sense, is called a hypocrite."
+    },
+    {
+      "id": "3.6",
+      "chapter": 3,
+      "verse": 6,
+      "sbe_id": "3.6",
+      "text": "But he, O Arguna! who restraining his senses by his mind 3, and being free from attach- ments, engages in devotion (in the shape) of action, with the organs of action, is far superior."
+    },
+    {
+      "id": "3.7",
+      "chapter": 3,
+      "verse": 7,
+      "sbe_id": "3.7",
+      "text": "Do you perform prescribed action, for action is better than inaction, and the support of your body, too, cannot be accomplished with inaction."
+    },
+    {
+      "id": "3.8",
+      "chapter": 3,
+      "verse": 8,
+      "sbe_id": "3.8",
+      "text": "This world is fet- tered by all action other than action for the purpose of the sacrifice. Therefore, O son of Kunt!! do you, casting off attachment, perform action for that purpose."
+    },
+    {
+      "id": "3.9",
+      "chapter": 3,
+      "verse": 9,
+      "sbe_id": "3.9",
+      "text": "The Creator, having in olden times created men together with the sacrifice, said: 'Propagate with this. May it be the giver to you of the things you desire."
+    },
+    {
+      "id": "3.10",
+      "chapter": 3,
+      "verse": 10,
+      "sbe_id": "3.10",
+      "text": "Please the gods with this, and may those gods please you. Pleasing each other, you will attain the highest good."
+    },
+    {
+      "id": "3.11",
+      "chapter": 3,
+      "verse": 11,
+      "sbe_id": "3.11",
+      "text": "For pleased with the sacrifices, the gods will give you the enjoyments you desire. And he who enjoys himself without giving them what they have given, is, indeed, a thief.'"
+    },
+    {
+      "id": "3.12",
+      "chapter": 3,
+      "verse": 12,
+      "sbe_id": "3.12",
+      "text": "The good, who eat the leavings of a sacrifice, are released from all sins. But the unrighteous ones, who prepare food for themselves only, incur sin\". 8"
+    },
+    {
+      "id": "3.13",
+      "chapter": 3,
+      "verse": 13,
+      "sbe_id": "3.13",
+      "text": "By means of true discrimination keeping the senses from attachments to worldly objects, which lead to sin and evil."
+    },
+    {
+      "id": "3.14",
+      "chapter": 3,
+      "verse": 14,
+      "sbe_id": "3.14",
+      "text": "Therefore the all-comprehending Vedas are always concerned with sacrifices. He who in this world does not turn round the wheel revolving thus, is of sinful life, indulging his senses, and, O son of Prithâ! he lives in vain."
+    },
+    {
+      "id": "3.15",
+      "chapter": 3,
+      "verse": 15,
+      "sbe_id": "3.15",
+      "text": "But the man who is attached to his self only, who is con- tented in his self, and is pleased with his self, has nothing to do."
+    },
+    {
+      "id": "3.16",
+      "chapter": 3,
+      "verse": 16,
+      "sbe_id": "3.16",
+      "text": "He has no interest at all in what is done, and none whatever in what is not done, in this world; nor is any interest of his dependent on any being."
+    },
+    {
+      "id": "3.17",
+      "chapter": 3,
+      "verse": 17,
+      "sbe_id": "3.17",
+      "text": "Therefore always perform action, which must be performed, without attachment. For a man, performing action without attachment, attains the Supreme."
+    },
+    {
+      "id": "3.18",
+      "chapter": 3,
+      "verse": 18,
+      "sbe_id": "3.18",
+      "text": "By action alone, did Ganaka and the rest work for perfection 5. And having regard also to the keeping of people (to their duties) you should perform action."
+    },
+    {
+      "id": "3.19",
+      "chapter": 3,
+      "verse": 19,
+      "sbe_id": "3.19",
+      "text": "Whatever a great man does, that other men also do. And people follow whatever he receives as authority. There is nothing, O son of Pritha! for me to do in (all) the three worlds,"
+    },
+    {
+      "id": "3.20",
+      "chapter": 3,
+      "verse": 20,
+      "sbe_id": "3.20",
+      "text": "The distinctions here are rather nice,-an ordinary man is 'attached' to worldly objects, is 'contented' with goods &c., and is 'pleased' with special gains."
+    },
+    {
+      "id": "3.21",
+      "chapter": 3,
+      "verse": 21,
+      "sbe_id": "3.21",
+      "text": "No good or evil accrues to him from anything he does or omits to do."
+    },
+    {
+      "id": "3.22",
+      "chapter": 3,
+      "verse": 22,
+      "sbe_id": "3.22",
+      "text": "nothing to acquire which has not been acquired. Still I do engage in action. For should I at any time not engage without sloth in action, men would follow in my path from all sides, O son of Pritha!"
+    },
+    {
+      "id": "3.23",
+      "chapter": 3,
+      "verse": 23,
+      "sbe_id": "3.23",
+      "text": "If I did not perform actions, these worlds would be destroyed, I should be the cause of caste- interminglings; and I should be ruining these people."
+    },
+    {
+      "id": "3.24",
+      "chapter": 3,
+      "verse": 24,
+      "sbe_id": "3.24",
+      "text": "As the ignorant act, () descendant of Bharata! with attachment to action, so should a wise man act without attachment, wishing to keep the people (to A wise man should not shake the convictions of the ignorant who are attached to action, but acting with devotion (himself) should @ them apply themselves to all action."
+    },
+    {
+      "id": "3.25",
+      "chapter": 3,
+      "verse": 25,
+      "sbe_id": "3.25",
+      "text": "He whose mind is deluded by egoism thinks himself the doer of the actions, which, in every way, are done by the qualities of nature."
+    },
+    {
+      "id": "3.26",
+      "chapter": 3,
+      "verse": 26,
+      "sbe_id": "3.26",
+      "text": "But he, O you of mighty arms! who knows the truth about the difference from qualities and the difference from tions 4, forms no attachments, believing that quali- ties deal with qualities."
+    },
+    {
+      "id": "3.27",
+      "chapter": 3,
+      "verse": 27,
+      "sbe_id": "3.27",
+      "text": "But those who are deluded by the qualities of nature form attachments to the actions of the qualities. A man of perfect knowledge should not shake these men of imperfect know- ledge (in their convictions)."
+    },
+    {
+      "id": "3.28",
+      "chapter": 3,
+      "verse": 28,
+      "sbe_id": "3.28",
+      "text": "Dedicating all actions to me with a mind knowing the relation of the supreme and individual self, engage in battle with- their duties)."
+    },
+    {
+      "id": "3.29",
+      "chapter": 3,
+      "verse": 29,
+      "sbe_id": "3.29",
+      "text": "A wise man should not shake the make them apply themselves to all action. He actions, forms no attachments, believing that quali-"
+    },
+    {
+      "id": "3.30",
+      "chapter": 3,
+      "verse": 30,
+      "sbe_id": "3.30",
+      "text": "st (jse, senses) dleal with qualities ic. objects of sense. «Te, all mundane affairs,\n56 BHacavaneiTA."
+    },
+    {
+      "id": "3.31",
+      "chapter": 3,
+      "verse": 31,
+      "sbe_id": "3.31",
+      "text": "But those who carp at my opinion and do not act upon it, know them to be devoid of dis- crimination, deluded as regards all knowledge, and ruined. Even a man of knowledge acts consonantly to his own nature."
+    },
+    {
+      "id": "3.32",
+      "chapter": 3,
+      "verse": 32,
+      "sbe_id": "3.32",
+      "text": "All beings follow nature. What will restraint effect? Every sense has its affections and aversions towards its objects fixed. One should not become subject to them, for they are one's opponents."
+    },
+    {
+      "id": "3.33",
+      "chapter": 3,
+      "verse": 33,
+      "sbe_id": "3.33",
+      "text": "One's own duty, though defective, is better than another's duty well performed. Death in (performing) one's own duty is preferable; the (performance of the) duty of others is dangerous."
+    },
+    {
+      "id": "3.34",
+      "chapter": 3,
+      "verse": 34,
+      "sbe_id": "3.34",
+      "text": "Arguna said:\nBut by whom, O descendant of Vrishni! is man impelled, even though unwilling, and, as it were, constrained by force, to commit sin?\nAbout the consequences of your actions."
+    },
+    {
+      "id": "3.35",
+      "chapter": 3,
+      "verse": 35,
+      "sbe_id": "3.35",
+      "text": "Of actions, or of the Brahman in its various forms."
+    },
+    {
+      "id": "3.36",
+      "chapter": 3,
+      "verse": 36,
+      "sbe_id": "3.36",
+      "text": "As fire is enveloped by smoke, a mirror by dust, the foetus by the womb, so is this enveloped by desire. Knowledge, O son of Kunti! is enveloped by this constant foe of the man of knowledge, in the shape of desire, which is like a fire and insatiable."
+    },
+    {
+      "id": "3.37",
+      "chapter": 3,
+      "verse": 37,
+      "sbe_id": "3.37",
+      "text": "The senses, the mind, and the understanding are said to be its seat*; with these it deludes the embodied (self) after en- veloping knowledge."
+    },
+    {
+      "id": "3.38",
+      "chapter": 3,
+      "verse": 38,
+      "sbe_id": "3.38",
+      "text": "Therefore, O chief of the descendants of Bharata! first restrain your senses, then cast off this sinful thing which destroys know- ledge and experience."
+    },
+    {
+      "id": "3.39",
+      "chapter": 3,
+      "verse": 39,
+      "sbe_id": "3.39",
+      "text": "It has been said, Great are the senses, greater than the senses is the mind, greater than the mind is the understanding. What is greater than the understanding is that\"."
+    },
+    {
+      "id": "3.40",
+      "chapter": 3,
+      "verse": 40,
+      "sbe_id": "3.40",
+      "text": "Thus know- ing that which is higher than the understanding, and restraining (your)self by (your)self, O you of mighty\nWhich becomes more powerful the more it is fed."
+    },
+    {
+      "id": "3.41",
+      "chapter": 3,
+      "verse": 41,
+      "sbe_id": "3.41",
+      "text": "The mind is that which ponders over things as such or such; the understanding is that which finally determines (cf. Lewes' History of Philosophy, II, 463-465)."
+    },
+    {
+      "id": "3.42",
+      "chapter": 3,
+      "verse": 42,
+      "sbe_id": "3.42",
+      "text": "These and the senses are the 'seat' of desire, because the perception of an object by the sense, the pondering over it by the mind, and the determination about it by the understanding are the preliminaries to the awakening of the desire; supra, p. 50."
+    },
+    {
+      "id": "3.43",
+      "chapter": 3,
+      "verse": 43,
+      "sbe_id": "3.43",
+      "text": "\"Knowledge is from books or teachers, experience is the result of personal perception."
+    },
+    {
+      "id": "4.1",
+      "chapter": 4,
+      "verse": 1,
+      "sbe_id": "4.1",
+      "text": "Coming thus by steps, it became known to royal sages. But, O terror of (your) foes! that devotion was lost to the world by long (lapse of) time."
+    },
+    {
+      "id": "4.2",
+      "chapter": 4,
+      "verse": 2,
+      "sbe_id": "4.2",
+      "text": "That same primeval devotion I have declared to you to-day, seeing that you are my devotee and friend, for it is the highest mystery."
+    },
+    {
+      "id": "4.3",
+      "chapter": 4,
+      "verse": 3,
+      "sbe_id": "4.3",
+      "text": "Arguna said:\nLater is your birth; the birth of the sun is prior. How then shall I understand that you declared (this) first?"
+    },
+    {
+      "id": "4.4",
+      "chapter": 4,
+      "verse": 4,
+      "sbe_id": "4.4",
+      "text": "The Deity said:\nI have passed through many births, O Arguna! and you also. I know them all, but you, O terror of (your) foes! do not know them."
+    },
+    {
+      "id": "4.5",
+      "chapter": 4,
+      "verse": 5,
+      "sbe_id": "4.5",
+      "text": "Even though I am unborn and inexhaustible in (my) essence, even though I am lord of all beings, still I take up the control of my own nature³, and am born by means"
+    },
+    {
+      "id": "4.6",
+      "chapter": 4,
+      "verse": 6,
+      "sbe_id": "4.6",
+      "text": "Nature is what goes to the formation of the material form in which he is born; the 'power' includes knowledge, omnipotence, &c."
+    },
+    {
+      "id": "4.7",
+      "chapter": 4,
+      "verse": 7,
+      "sbe_id": "4.7",
+      "text": "It is delusive because he is still really 'unborn.'"
+    },
+    {
+      "id": "4.8",
+      "chapter": 4,
+      "verse": 8,
+      "sbe_id": "4.8",
+      "text": "Whoever truly knows thus my divine birth and work, casts off (this) body and is not born again. He comes to me, O Arguna!"
+    },
+    {
+      "id": "4.9",
+      "chapter": 4,
+      "verse": 9,
+      "sbe_id": "4.9",
+      "text": "Many from whom affection, fear¹, and wrath have departed, who are full of me, who depen"
+    },
+    {
+      "id": "4.10",
+      "chapter": 4,
+      "verse": 10,
+      "sbe_id": "4.10",
+      "text": "d on me, and who are purified by the penance of know- ledge, have come into my essence."
+    },
+    {
+      "id": "4.11",
+      "chapter": 4,
+      "verse": 11,
+      "sbe_id": "4.11",
+      "text": "I serve men in the way in which they approach me³. In every way, O son of Pritha! men follow in my path'."
+    },
+    {
+      "id": "4.12",
+      "chapter": 4,
+      "verse": 12,
+      "sbe_id": "4.12",
+      "text": "Desiring the success of actions, men in this world worship the divinities, for in this world of mortals, the success produced by action is soon obtained."
+    },
+    {
+      "id": "4.13",
+      "chapter": 4,
+      "verse": 13,
+      "sbe_id": "4.13",
+      "text": "The fourfold division of castes was created by me according to the apportionment of qualities and duties."
+    },
+    {
+      "id": "4.14",
+      "chapter": 4,
+      "verse": 14,
+      "sbe_id": "4.14",
+      "text": "But though I am its author, know me to be inexhausti- ble, and not the author. Actions defile me not. I have no attachment to the fruit of actions."
+    },
+    {
+      "id": "4.15",
+      "chapter": 4,
+      "verse": 15,
+      "sbe_id": "4.15",
+      "text": "He who knows me thus is not tied down by actions. Knowing this, the men of old who wished for final emancipation, performed action."
+    },
+    {
+      "id": "4.16",
+      "chapter": 4,
+      "verse": 16,
+      "sbe_id": "4.16",
+      "text": "Therefore do you, too, perform action as was done by men of old in olden times. Even sages are confused as to what"
+    },
+    {
+      "id": "4.17",
+      "chapter": 4,
+      "verse": 17,
+      "sbe_id": "4.17",
+      "text": "n of sons, cattle, &,\n60 _Biypsavanetra."
+    },
+    {
+      "id": "4.18",
+      "chapter": 4,
+      "verse": 18,
+      "sbe_id": "4.18",
+      "text": "One must possess know- ledge about action; one must also possess knowledge a"
+    },
+    {
+      "id": "4.19",
+      "chapter": 4,
+      "verse": 19,
+      "sbe_id": "4.19",
+      "text": "bout prohibited action; and again one must possess knowledge about inaction."
+    },
+    {
+      "id": "4.20",
+      "chapter": 4,
+      "verse": 20,
+      "sbe_id": "4.20",
+      "text": "The truth regarding action is abstruse. He is wise among men, he is"
+    },
+    {
+      "id": "4.21",
+      "chapter": 4,
+      "verse": 21,
+      "sbe_id": "4.21",
+      "text": "possessed of devotion, and performs all actions who sees inaction in action, and action in inaction."
+    },
+    {
+      "id": "4.22",
+      "chapter": 4,
+      "verse": 22,
+      "sbe_id": "4.22",
+      "text": "The wise call him learned, whose acts are all free from desires and fancies, and whose actions are burnt down by the fire of knowledge."
+    },
+    {
+      "id": "4.23",
+      "chapter": 4,
+      "verse": 23,
+      "sbe_id": "4.23",
+      "text": "Forsaking all attachment to the fruit of action, always con- tented, dependent on none, he does nothing at all, though, he engages in action."
+    },
+    {
+      "id": "4.24",
+      "chapter": 4,
+      "verse": 24,
+      "sbe_id": "4.24",
+      "text": "Devoid of expecta- tions, restraining the mind and the self, and casting off all be"
+    },
+    {
+      "id": "4.25",
+      "chapter": 4,
+      "verse": 25,
+      "sbe_id": "4.25",
+      "text": "longings, he incurs no sin, per- forming actions merely for the sake of the body ³."
+    },
+    {
+      "id": "4.26",
+      "chapter": 4,
+      "verse": 26,
+      "sbe_id": "4.26",
+      "text": "Satisfied with earnings coming spontaneously*, rising above the pairs of opposites, free from all animos"
+    },
+    {
+      "id": "4.27",
+      "chapter": 4,
+      "verse": 27,
+      "sbe_id": "4.27",
+      "text": "ity, and equable on success or ill-success, he is not fettered down, even though he performs (actions)."
+    },
+    {
+      "id": "4.28",
+      "chapter": 4,
+      "verse": 28,
+      "sbe_id": "4.28",
+      "text": "The acts of one who is devoid of attachment, who is free*, whose mind is fixed on kno"
+    },
+    {
+      "id": "4.29",
+      "chapter": 4,
+      "verse": 29,
+      "sbe_id": "4.29",
+      "text": "wledge, and who performs action for (the purpose of) the sacrifice are all destroyed."
+    },
+    {
+      "id": "4.30",
+      "chapter": 4,
+      "verse": 30,
+      "sbe_id": "4.30",
+      "text": "⚫ Sacrifice here apparently means every act for the attainment of\nBrahman is the oblation; with Brahman (as a sacri- ficial instrument) it is offered up;"
+    },
+    {
+      "id": "4.31",
+      "chapter": 4,
+      "verse": 31,
+      "sbe_id": "4.31",
+      "text": "Brahman is in the fire; and by Brahman it is thrown; and"
+    },
+    {
+      "id": "4.32",
+      "chapter": 4,
+      "verse": 32,
+      "sbe_id": "4.32",
+      "text": "Brahman, too, is the goal to which he proceeds who meditates on Brahman in the action."
+    },
+    {
+      "id": "4.33",
+      "chapter": 4,
+      "verse": 33,
+      "sbe_id": "4.33",
+      "text": "Some devotees perform the sacrifice to the gods, some offer up the sacrifice by the sacrifice itself in the fire of Brahman²."
+    },
+    {
+      "id": "4.34",
+      "chapter": 4,
+      "verse": 34,
+      "sbe_id": "4.34",
+      "text": "Others offer up the senses, such as the sense of hearing and others, in the fires of restraint;"
+    },
+    {
+      "id": "4.35",
+      "chapter": 4,
+      "verse": 35,
+      "sbe_id": "4.35",
+      "text": "others offer up the objects of sense, such as sound and so forth, into the fires of the senses."
+    },
+    {
+      "id": "4.36",
+      "chapter": 4,
+      "verse": 36,
+      "sbe_id": "4.36",
+      "text": "Some again offer up all the operations of the senses and the operations of the life-breaths into the fire of devotion by self-restraint\", kindled by knowledge."
+    },
+    {
+      "id": "4.37",
+      "chapter": 4,
+      "verse": 37,
+      "sbe_id": "4.37",
+      "text": "Others perform the sacrifice of wealth, the sacrifice of penance, the sacrifice of concentration of mind, the sacrifice of Vedic study, and of knowledge, and others are ascetics of rigid vows."
+    },
+    {
+      "id": "4.38",
+      "chapter": 4,
+      "verse": 38,
+      "sbe_id": "4.38",
+      "text": "Some offer up the upward life-breath into the downward life-breath, and the downward life-breath into the upper life-breath, a"
+    },
+    {
+      "id": "4.39",
+      "chapter": 4,
+      "verse": 39,
+      "sbe_id": "4.39",
+      "text": "nd stopping up the motions of the upward and downward life-breaths, devote them- selves to the restraint of the life-breaths."
+    },
+    {
+      "id": "4.40",
+      "chapter": 4,
+      "verse": 40,
+      "sbe_id": "4.40",
+      "text": "Others, who (take) limited food, offer up the life-breaths into"
+    },
+    {
+      "id": "4.41",
+      "chapter": 4,
+      "verse": 41,
+      "sbe_id": "4.41",
+      "text": "Practise yoga and other like exercises.\nRemaining unattached to sensuous enjoyments.\nStopping the bodily operations mentioned, and engaging in contemplation."
+    },
+    {
+      "id": "4.42",
+      "chapter": 4,
+      "verse": 42,
+      "sbe_id": "4.42",
+      "text": "This is called Brahmayagña, Âsvalâyana Grihya-sutra III, 1, 3. BHacavapeira,"
+    },
+    {
+      "id": "5.1",
+      "chapter": 5,
+      "verse": 1,
+      "sbe_id": "5.1",
+      "text": "Cuarrrr V. Arguna said:\nO Krishna! you praise renunciation of actions and also the pursuit (of them). Tell me determinately which one of these two is superior."
+    },
+    {
+      "id": "5.2",
+      "chapter": 5,
+      "verse": 2,
+      "sbe_id": "5.2",
+      "text": "The Deity said:\nRenunciation and pursuit of action are both instruments of happiness. But of the two, pursuit of action is superior to renunciation of action. He should be understood, to be always an ascetic 3, who has no aversion, and no desire."
+    },
+    {
+      "id": "5.3",
+      "chapter": 5,
+      "verse": 3,
+      "sbe_id": "5.3",
+      "text": "For, O you of mighty arms he who is free from the pairs of opposites is easily released from (all) bonds. Children -not wise men-talk of sâñkhya and yoga as dis-\n64 snacavanata."
+    },
+    {
+      "id": "5.4",
+      "chapter": 5,
+      "verse": 4,
+      "sbe_id": "5.4",
+      "text": "One who pursues either well obtains the fruit of both. The seat which the sânkhyas obtain is reached by the yogas¹ also. He sees (truly), who sees the sânkhya and yoga as one."
+    },
+    {
+      "id": "5.5",
+      "chapter": 5,
+      "verse": 5,
+      "sbe_id": "5.5",
+      "text": "Renunciation, O you of mighty arms! is difficult to reach without devotion; the sage possessed of devotion attains Brahman without delay."
+    },
+    {
+      "id": "5.6",
+      "chapter": 5,
+      "verse": 6,
+      "sbe_id": "5.6",
+      "text": "He who is possessed of devotion, whose self is pure, who has restrained his self, and who has controlled his senses, and who identifies his self with every being, is not tainted though he performs (actions)."
+    },
+    {
+      "id": "5.7",
+      "chapter": 5,
+      "verse": 7,
+      "sbe_id": "5.7",
+      "text": "The man of devotion, who knows the truth, thinks he does nothing at all, when he sees, hears, touches, smells, eats, moves, sleeps, breathes, talks, throws out, takes, opens or closes the eyelids; he holds that the senses deal with the objects of the senses."
+    },
+    {
+      "id": "5.8",
+      "chapter": 5,
+      "verse": 8,
+      "sbe_id": "5.8",
+      "text": "He who, casting off (all) attachment, performs actions dedicating them to Brahman, is not tainted by sin, as the lotus-leaf (is not tainted) by water."
+    },
+    {
+      "id": "5.9",
+      "chapter": 5,
+      "verse": 9,
+      "sbe_id": "5.9",
+      "text": "De- votees, casting off attachment, perform actions for attaining purity of self, with the body, the mind, the understanding, or even the senses - (all) free (from"
+    },
+    {
+      "id": "5.10",
+      "chapter": 5,
+      "verse": 10,
+      "sbe_id": "5.10",
+      "text": "Those who follow the yoga 'path.' The form is noteworthy, grammatically.\n⚫ Here self is explained as body; in the line which goes before it is explained as heart."
+    },
+    {
+      "id": "5.11",
+      "chapter": 5,
+      "verse": 11,
+      "sbe_id": "5.11",
+      "text": "These are the various operations of the organs of perception, action, &e. action, &c.\n\"Body bathing, &c.; mind-meditation, &c.; understanding= ascertainment of truth; senses hearing and celebrating God's name."
+    },
+    {
+      "id": "5.12",
+      "chapter": 5,
+      "verse": 12,
+      "sbe_id": "5.12",
+      "text": "He who is possessed of devotion, abandoning the fruit of actions, attains the highest tranquillity. He who is without devotion, and attached to the fruit (of action), is tied down by (reason of his) acting in consequence of (some) desire."
+    },
+    {
+      "id": "5.13",
+      "chapter": 5,
+      "verse": 13,
+      "sbe_id": "5.13",
+      "text": "The self-restrained, embodied (self) lies at ease within the city of nine portals, renouncing all actions by the mind, not doing nor causing (any- thing) to be done."
+    },
+    {
+      "id": "5.14",
+      "chapter": 5,
+      "verse": 14,
+      "sbe_id": "5.14",
+      "text": "The Lord is not the cause of actions, or of the capacity of performing actions amongst men, or of the connexion of action and fruit. But nature only works. The Lord receives no one's sin, nor merit either."
+    },
+    {
+      "id": "5.15",
+      "chapter": 5,
+      "verse": 15,
+      "sbe_id": "5.15",
+      "text": "Knowledge is enveloped by ignorance, hence all creatures are deluded. But to those who have destroyed that ignorance by knowledge of the self, (such) know- ledge, like the sun, shows forth that supreme (principle)."
+    },
+    {
+      "id": "5.16",
+      "chapter": 5,
+      "verse": 16,
+      "sbe_id": "5.16",
+      "text": "And those whose mind is (centred) on it, whose (very) self it is, who are thoroughly devoted to it, and whose final goal it is, go never to return, having their sins destroyed by knowledge."
+    },
+    {
+      "id": "5.17",
+      "chapter": 5,
+      "verse": 17,
+      "sbe_id": "5.17",
+      "text": "The wise look upon a. Brahmana pos- sessed of learning and humility, on a cow, an ele- phant, a dog, and a Svapâka, as alike."
+    },
+    {
+      "id": "5.18",
+      "chapter": 5,
+      "verse": 18,
+      "sbe_id": "5.18",
+      "text": "Even here, those have conquered the material world, whose mind rests in equability; since Brahman is free from defects and equable, therefore they rest in Cf. Prasnopanishad, p. 202;"
+    },
+    {
+      "id": "5.19",
+      "chapter": 5,
+      "verse": 19,
+      "sbe_id": "5.19",
+      "text": "Svetâsvatara, p. 332; Sutta Nipâta,\nAs regards the Lord's relation to man's merit or sin.\nAs stated in the pieceding words. [8] F\n(4) ¥\n66 sHacavancira,"
+    },
+    {
+      "id": "5.20",
+      "chapter": 5,
+      "verse": 20,
+      "sbe_id": "5.20",
+      "text": "He who knows Brahman, whose mind is steady, who is not deluded, and who rests in Brahman, does not exult on finding anything agree- able, nor does he grieve on finding anything disagree- able."
+    },
+    {
+      "id": "5.21",
+      "chapter": 5,
+      "verse": 21,
+      "sbe_id": "5.21",
+      "text": "One whose self is not attached to external objects, obtains the happiness that is in (one's) self; and by means of concentration of mind, joining one's self (with the Brahman), one obtains indestructible happiness."
+    },
+    {
+      "id": "5.22",
+      "chapter": 5,
+      "verse": 22,
+      "sbe_id": "5.22",
+      "text": "For the enjoyments born of contact (be- tween senses and their objects) are, indeed, sources of misery; they have a beginning as well as an end². O son of Kunti! a wise man feels no pleasure in them."
+    },
+    {
+      "id": "5.23",
+      "chapter": 5,
+      "verse": 23,
+      "sbe_id": "5.23",
+      "text": "He who even in this world, before his release from the body, is able to bear the agitations produced from desire and wrath, is a devoted man, he is a happy man."
+    },
+    {
+      "id": "5.24",
+      "chapter": 5,
+      "verse": 24,
+      "sbe_id": "5.24",
+      "text": "The devotee whose happiness is within (himself), whose recreation is within (him- self), and whose light (of knowledge) also is within (himself), becoming (one with) the Brahman³, obtains the Brahmic bliss."
+    },
+    {
+      "id": "5.25",
+      "chapter": 5,
+      "verse": 25,
+      "sbe_id": "5.25",
+      "text": "The sages whose sins have perished, whose misgivings are destroyed, who are self-restrained, and who are intent on the welfare of all beings, obtain the Brahmic bliss."
+    },
+    {
+      "id": "5.26",
+      "chapter": 5,
+      "verse": 26,
+      "sbe_id": "5.26",
+      "text": "To the ascetics, who are free from desire and wrath\", and whose minds are restrained, and who have know- ledge of the self, the Brahmic bliss is on both sicles (of death). The sage who excludes (from his mind) BHAGAVADGITA."
+    },
+    {
+      "id": "5.27",
+      "chapter": 5,
+      "verse": 27,
+      "sbe_id": "5.27",
+      "text": "He is one with the Brahman as he is intent exclusively on the Brahman.\nThe bliss of assimilation with the Brahman, or, as Râmânuga puts it, the bliss of direct knowledge of the self."
+    },
+    {
+      "id": "5.28",
+      "chapter": 5,
+      "verse": 28,
+      "sbe_id": "5.28",
+      "text": "B\nexternal objects, (concentrates) the visual power between the brows, and making the upward and downward life-breaths even, confines their move- ments within the nose, who restrains senses, mind, and understanding 2, whose highest goal is final emancipation, from whom desire, fear, and wrath have departed, is, indeed, for ever released (from birth and death)."
+    },
+    {
+      "id": "5.29",
+      "chapter": 5,
+      "verse": 29,
+      "sbe_id": "5.29",
+      "text": "He knowing me to be the enjoyer of all sacrifices and penances, the great Lord of all worlds, and the friend of all beings, attains tran-"
+    },
+    {
+      "id": "6.1",
+      "chapter": 6,
+      "verse": 1,
+      "sbe_id": "6.1",
+      "text": "The Deity said:\nHe who, regardless of the fruit of actions, per- forms the actions which ought to be performed, is the devotee and renouncer; not he who discards the (sacred) fires\", nor he who performs no acts."
+    },
+    {
+      "id": "6.2",
+      "chapter": 6,
+      "verse": 2,
+      "sbe_id": "6.2",
+      "text": "Know, O son of Pându! that what is called renunciation is devotion; for nobody becomes a devotee who has not renounced (all) fancies."
+    },
+    {
+      "id": "6.3",
+      "chapter": 6,
+      "verse": 3,
+      "sbe_id": "6.3",
+      "text": "To the sage who wishes to rise to devotion, action is said to be a means, and to him, when he has risen to devotion, tranquillity is said to be a means."
+    },
+    {
+      "id": "6.4",
+      "chapter": 6,
+      "verse": 4,
+      "sbe_id": "6.4",
+      "text": "When one does not attach one- self to objects of sense, nor to action, renouncing all fancies, then is one said to have risen to devotion. (A"
+    },
+    {
+      "id": "6.5",
+      "chapter": 6,
+      "verse": 5,
+      "sbe_id": "6.5",
+      "text": "man) should elevate his self by his self*; he should not debase his self, for even (a man's) own self is his P. 57 and Kathopanishad, p. 157."
+    },
+    {
+      "id": "6.6",
+      "chapter": 6,
+      "verse": 6,
+      "sbe_id": "6.6",
+      "text": "To him who has subjugated his self by his self, his self is a friend; but to him who has not restrained his self, his own self behaves inimically, like an enemy."
+    },
+    {
+      "id": "6.7",
+      "chapter": 6,
+      "verse": 7,
+      "sbe_id": "6.7",
+      "text": "The self of one who has subjugated his self and is tranquil, is absolutely concentrated (on itself), in the midst of cold and heat, pleasure and pain, as well as honour and dishonour."
+    },
+    {
+      "id": "6.8",
+      "chapter": 6,
+      "verse": 8,
+      "sbe_id": "6.8",
+      "text": "The devotee whose self is contented with knowledge and experience ³, who is unmoved, who has restrained his senses, and to whom a sod, a stone, and gold are alike, is said to be devoted."
+    },
+    {
+      "id": "6.9",
+      "chapter": 6,
+      "verse": 9,
+      "sbe_id": "6.9",
+      "text": "And he is esteemed highest, who thinks alike about well-wishers, friends, and enemies, and those who are indifferent, and those who take part with both sides, and those who are objects of hatred, and relatives, as well as about the good and the sinful."
+    },
+    {
+      "id": "6.10",
+      "chapter": 6,
+      "verse": 10,
+      "sbe_id": "6.10",
+      "text": "A devotee should constantly devote his self to abstraction, remaining in a secret place', alone, with his mind and self restrained, without expectations, and without belongings."
+    },
+    {
+      "id": "6.11",
+      "chapter": 6,
+      "verse": 11,
+      "sbe_id": "6.11",
+      "text": "Fixing his seat firmly in a clean place, not too high nor too low, and covered over with a sheet of cloth, a deer- skin, and (blades of) Kusa (grass),—and there seated on (that) seat, fixing his mind exclusively on one point, with the workings of the mind and senses\nrestrained, he should practice devotion for purity of self."
+    },
+    {
+      "id": "6.12",
+      "chapter": 6,
+      "verse": 12,
+      "sbe_id": "6.12",
+      "text": "Holding his body, head, and neck even and unmoved, (remaining) steady, looking at the tip of his own nose, and not looking about in (all) directions, with a tranquil self, devoid of fear, and adhering to the rules of Brahmakârins, he should restrain his mind, and (concentrate it) on me, and sit down engaged in devotion, regarding me as his final goal."
+    },
+    {
+      "id": "6.13",
+      "chapter": 6,
+      "verse": 13,
+      "sbe_id": "6.13",
+      "text": "Thus constantly devoting his self to abstraction, a devotee whose mind is restrained, attains that tranquillity which culminates in final emancipation, and assimilation with me."
+    },
+    {
+      "id": "6.14",
+      "chapter": 6,
+      "verse": 14,
+      "sbe_id": "6.14",
+      "text": "When (a man's) mind well restrained becomes steady upon the self alone, then he being indifferent to all objects of desire, is said to be devoted."
+    },
+    {
+      "id": "6.15",
+      "chapter": 6,
+      "verse": 15,
+      "sbe_id": "6.15",
+      "text": "That devotion which destroys (all) misery is his, who takes due food and exercise, who toils duly in all works, and who sleeps and awakes (in) due (time)."
+    },
+    {
+      "id": "6.16",
+      "chapter": 6,
+      "verse": 16,
+      "sbe_id": "6.16",
+      "text": "Devotion is not his, O Arguna! who eats too much, nor his who eats not at all; not his who is addicted to too much sleep, nor his who is (ever) awake."
+    },
+    {
+      "id": "6.17",
+      "chapter": 6,
+      "verse": 17,
+      "sbe_id": "6.17",
+      "text": "As a light standing in a windless (place) flickers not, that is declared to be the parallel for a devotee, whose mind is restrained, and who devotes his self to abstraction."
+    },
+    {
+      "id": "6.18",
+      "chapter": 6,
+      "verse": 18,
+      "sbe_id": "6.18",
+      "text": "That (mental condition), in which the mind restrained by practice of abstraction, ceases to work; in which too, one seeing the self by the self³, is pleased in"
+    },
+    {
+      "id": "6.19",
+      "chapter": 6,
+      "verse": 19,
+      "sbe_id": "6.19",
+      "text": "the self; in which one experiences that infinite happi- ness which transcends the senses, and which can be grasped by the understanding only; and"
+    },
+    {
+      "id": "6.20",
+      "chapter": 6,
+      "verse": 20,
+      "sbe_id": "6.20",
+      "text": "adhering to which, one never swerves from the truth; acquiring which, one thinks no other acquisition higher than it; and adhering to which, one is"
+    },
+    {
+      "id": "6.21",
+      "chapter": 6,
+      "verse": 21,
+      "sbe_id": "6.21",
+      "text": "not shaken off even by great misery; that should be understood to be called devotion in which there is a severance of all con- nexion with pain."
+    },
+    {
+      "id": "6.22",
+      "chapter": 6,
+      "verse": 22,
+      "sbe_id": "6.22",
+      "text": "That devotion should be practised with steadiness and with an undesponding heart."
+    },
+    {
+      "id": "6.23",
+      "chapter": 6,
+      "verse": 23,
+      "sbe_id": "6.23",
+      "text": "Abandoning, without exception, all desires', which are produced from fancies, and restraining the whole group of the senses on all sides by the mind only\", one should by slow steps become quiescent ³, with a firm resolve coupled with courage*; and fixing his mind upon the self, should think of nothing."
+    },
+    {
+      "id": "6.24",
+      "chapter": 6,
+      "verse": 24,
+      "sbe_id": "6.24",
+      "text": "Wherever the active and unsteady mind breaks forth, there one should ever restrain it, and fix it steadily on the self alone."
+    },
+    {
+      "id": "6.25",
+      "chapter": 6,
+      "verse": 25,
+      "sbe_id": "6.25",
+      "text": "The highest happiness comes to such a devotee, whose mind is fully tranquil, in whom the quality of passion has been suppressed, who is free from sin, and who is become (one with) the Brahman."
+    },
+    {
+      "id": "6.26",
+      "chapter": 6,
+      "verse": 26,
+      "sbe_id": "6.26",
+      "text": "Thus constantly devoting his self to abstraction, a devotee, freed from sin, easily obtains that supreme happiness-contact with the Brahman."
+    },
+    {
+      "id": "6.27",
+      "chapter": 6,
+      "verse": 27,
+      "sbe_id": "6.27",
+      "text": "He who has devoted his self to ab- straction, by devotion, looking alike on everything, sees the self abiding in all beings, and all beings in\nthe self."
+    },
+    {
+      "id": "6.28",
+      "chapter": 6,
+      "verse": 28,
+      "sbe_id": "6.28",
+      "text": "To him who sees me in everything, and everything in me, I am never lost, and he is not lost to me."
+    },
+    {
+      "id": "6.29",
+      "chapter": 6,
+      "verse": 29,
+      "sbe_id": "6.29",
+      "text": "The devotee who worships me abiding in all beings, holding that all is one³, lives in me, i | That devotee, O Arguna is deemed to be the best, who looks alike on pleasure or pain, whatever it may be, in all (creatures), comparing all with his own (pleasure or pain) 6 however he may be living. That devotee, ( pain)."
+    },
+    {
+      "id": "6.30",
+      "chapter": 6,
+      "verse": 30,
+      "sbe_id": "6.30",
+      "text": "Arguna said:\nI cannot sce, O destroyer of Madhu! (how) the sustained existence (is to be secured) of this devotion by means of equanimity which you have declared in consequence of fickleness."
+    },
+    {
+      "id": "6.31",
+      "chapter": 6,
+      "verse": 31,
+      "sbe_id": "6.31",
+      "text": "For, O Krishna! the mind is fickle, boisterous\", strong, and obstinate; and I think that to restrain it is as difficult as (to restrain) the wind."
+    },
+    {
+      "id": "6.32",
+      "chapter": 6,
+      "verse": 32,
+      "sbe_id": "6.32",
+      "text": "The Deity said:\nDoubtless, you of mighty arms! the mind is difficult to restrain, and fickle. Still, () son of Kunti! it may be restrained by constant practice and by indifference (to worldly objects)."
+    },
+    {
+      "id": "6.33",
+      "chapter": 6,
+      "verse": 33,
+      "sbe_id": "6.33",
+      "text": "It is my belief, that devotion is hard to obtain for one who does not restrain his self. But by one who is self-restrained"
+    },
+    {
+      "id": "6.34",
+      "chapter": 6,
+      "verse": 34,
+      "sbe_id": "6.34",
+      "text": "Realises the essential unity of everything."
+    },
+    {
+      "id": "6.35",
+      "chapter": 6,
+      "verse": 35,
+      "sbe_id": "6.35",
+      "text": "He has access to me, and I am kind to him."
+    },
+    {
+      "id": "6.36",
+      "chapter": 6,
+      "verse": 36,
+      "sbe_id": "6.36",
+      "text": "Who believes that pleasure and pain are as much liked or disliked by others as by himself, and puts himself in fact in the place of others."
+    },
+    {
+      "id": "6.37",
+      "chapter": 6,
+      "verse": 37,
+      "sbe_id": "6.37",
+      "text": "Troublesome to the body, senses, &c."
+    },
+    {
+      "id": "6.38",
+      "chapter": 6,
+      "verse": 38,
+      "sbe_id": "6.38",
+      "text": "Arguna said:\nWhat is the end of him, O Krishna! who does not attain the consummation of his devotion, being not assiduous, and having a mind shaken off from devotion, (though) full of faith?"
+    },
+    {
+      "id": "6.39",
+      "chapter": 6,
+      "verse": 39,
+      "sbe_id": "6.39",
+      "text": "Does he, fallen from both (paths), go to ruin like a broken cloud, being, O you of mighty arms! without support, and deluded on the path (leading) to the Brahman?"
+    },
+    {
+      "id": "6.40",
+      "chapter": 6,
+      "verse": 40,
+      "sbe_id": "6.40",
+      "text": "Be pleased, O Krishna! to entirely destroy this doubt of mine, for none else than you can destroy this doubt."
+    },
+    {
+      "id": "6.41",
+      "chapter": 6,
+      "verse": 41,
+      "sbe_id": "6.41",
+      "text": "The Deity said:\nO son of Prithâ! neither in this world nor the next, is ruin for him; for, O dear friend! none who performs good (deeds) comes to an evil end."
+    },
+    {
+      "id": "6.42",
+      "chapter": 6,
+      "verse": 42,
+      "sbe_id": "6.42",
+      "text": "He who is fallen from devotion attains the works of those who perform meritorious acts, dwells (there) for many a year, and is afterwards born into a family of holy and illustrious 3 men."
+    },
+    {
+      "id": "6.43",
+      "chapter": 6,
+      "verse": 43,
+      "sbe_id": "6.43",
+      "text": "Or he is even born into a family of talented devotees; for such a birth as that in this world is more difficult to obtain."
+    },
+    {
+      "id": "6.44",
+      "chapter": 6,
+      "verse": 44,
+      "sbe_id": "6.44",
+      "text": "There he comes into contact with the knowledge which belonged to him in his former body, and then again, O descendant of Kuru! he works for perfection."
+    },
+    {
+      "id": "6.45",
+      "chapter": 6,
+      "verse": 45,
+      "sbe_id": "6.45",
+      "text": "For even though reluctant 5, he is led away by the 3"
+    },
+    {
+      "id": "6.46",
+      "chapter": 6,
+      "verse": 46,
+      "sbe_id": "6.46",
+      "text": "The path to heaven, and that to final emancipation."
+    },
+    {
+      "id": "6.47",
+      "chapter": 6,
+      "verse": 47,
+      "sbe_id": "6.47",
+      "text": "Kings or emperors,' says Madhusudana."
+    },
+    {
+      "id": "7.1",
+      "chapter": 7,
+      "verse": 1,
+      "sbe_id": "7.1",
+      "text": "I will now tell you exhaustively about knowledge together with experience; that being known, there is nothing further left in this world to know."
+    },
+    {
+      "id": "7.2",
+      "chapter": 7,
+      "verse": 2,
+      "sbe_id": "7.2",
+      "text": "Among thou- sands of men, only some work for perfection ³; and even of those who have reached perfection, and who are assiduous, only some know me truly."
+    },
+    {
+      "id": "7.3",
+      "chapter": 7,
+      "verse": 3,
+      "sbe_id": "7.3",
+      "text": "Earth, water, fire, air, space, mind, understanding,"
+    },
+    {
+      "id": "7.4",
+      "chapter": 7,
+      "verse": 4,
+      "sbe_id": "7.4",
+      "text": "Some one' in the original."
+    },
+    {
+      "id": "7.5",
+      "chapter": 7,
+      "verse": 5,
+      "sbe_id": "7.5",
+      "text": "and egoism, thus is my nature divided eightfold. But this is a lower (form of my) nature."
+    },
+    {
+      "id": "7.6",
+      "chapter": 7,
+      "verse": 6,
+      "sbe_id": "7.6",
+      "text": "Know (that there is) another (form of my) nature, and higher than this, which is animate, O you of mighty arms and by which this universe is upheld. Know that all things have these (for their) source."
+    },
+    {
+      "id": "7.7",
+      "chapter": 7,
+      "verse": 7,
+      "sbe_id": "7.7",
+      "text": "I am the producer and the destroyer of the whole universe. There is nothing else, O Dhanañgaya! higher than myself; all this is woven upon me, like numbers of pearls upon a thread."
+    },
+    {
+      "id": "7.8",
+      "chapter": 7,
+      "verse": 8,
+      "sbe_id": "7.8",
+      "text": "I am the taste in water, () son of Kunti! I am the light of the sun and moon."
+    },
+    {
+      "id": "7.9",
+      "chapter": 7,
+      "verse": 9,
+      "sbe_id": "7.9",
+      "text": "I am 'Om' in all the Vedas, sound in space, and manliness in human beings; I am the fragrant smell in the earth, refulgence in the fire; I am life in all beings, and penance\" in those who perform penance."
+    },
+    {
+      "id": "7.10",
+      "chapter": 7,
+      "verse": 10,
+      "sbe_id": "7.10",
+      "text": "Know me, O son of Pritha! to be the eternal seed of all beings;"
+    },
+    {
+      "id": "7.11",
+      "chapter": 7,
+      "verse": 11,
+      "sbe_id": "7.11",
+      "text": "I am the discernment of the discerning ones, and I the glory of the glorious. I am also the strength, unaccompanied by fondness or desire\", of the strong. And, O chief of the descendants of Bharata! I am love unopposed to piety\" among all BILAGAVADGÍTÁ."
+    },
+    {
+      "id": "7.12",
+      "chapter": 7,
+      "verse": 12,
+      "sbe_id": "7.12",
+      "text": "Glory here seems to mean dignity, greatness.\nDesire is the wish to obtain new things; fondness is the anxiety to retain what has been obtained. The strength here spoken of, therefore, is that which is applied to the performance of one's own duties only."
+    },
+    {
+      "id": "7.13",
+      "chapter": 7,
+      "verse": 13,
+      "sbe_id": "7.13",
+      "text": "beings. And all entities which are of the quality of goodness, and those which are of the quality of passion and of darkness, know that they are, indeed, all from me; I am not in them, but they are in me¹."
+    },
+    {
+      "id": "7.14",
+      "chapter": 7,
+      "verse": 14,
+      "sbe_id": "7.14",
+      "text": "The whole universe deluded by these three states of mind, developed from the qualities, does not know me, who am beyond them and inexhaustible; for this delusion of mine, developed from the qualities, is divine and difficult to transcend."
+    },
+    {
+      "id": "7.15",
+      "chapter": 7,
+      "verse": 15,
+      "sbe_id": "7.15",
+      "text": "Those cross be- yond this delusion who resort to me alone. Wicked men, doers of evil (acts), who are deluded, who are deprived of their knowledge by (this) delusion, and who incline to the demoniac state of mind 2, do not resort to me."
+    },
+    {
+      "id": "7.16",
+      "chapter": 7,
+      "verse": 16,
+      "sbe_id": "7.16",
+      "text": "But, O Arguna doers of good (acts) of four classes worship me: 'one who is dis- “ne who is secking after knowles tressed, one who is seeking after knowledge, one who wants wealth, and one, O chief of the descendants of"
+    },
+    {
+      "id": "7.17",
+      "chapter": 7,
+      "verse": 17,
+      "sbe_id": "7.17",
+      "text": "r Of these, id of knowledge, who is always devoted, and whose worship is (addressed) to one (Being) only, is esteemed highest."
+    },
+    {
+      "id": "7.18",
+      "chapter": 7,
+      "verse": 18,
+      "sbe_id": "7.18",
+      "text": "For to the man of knowledge I am clear above all things, and he is dear to me. All these are noble. But the man possessed of knowledge is deemed by me to be my own self."
+    },
+    {
+      "id": "7.19",
+      "chapter": 7,
+      "verse": 19,
+      "sbe_id": "7.19",
+      "text": "For he with (his) self devoted to abstrac- tion, has taken to me as the goal than which there is nothing higher."
+    },
+    {
+      "id": "7.20",
+      "chapter": 7,
+      "verse": 20,
+      "sbe_id": "7.20",
+      "text": "At the end of many lives, the man possessed of knowledge approaches me, (believing) that Vasudeva is everything. Such a high-souled man is very hard to find."
+    },
+    {
+      "id": "7.21",
+      "chapter": 7,
+      "verse": 21,
+      "sbe_id": "7.21",
+      "text": "Those who are deprived of knowledge by various desires approach other Bharata! who is possessed of knowledge. Of these, he who is possessed of knowledge, who is always\ndivinities, observing various regulations, and con- trolled by their own natures."
+    },
+    {
+      "id": "7.22",
+      "chapter": 7,
+      "verse": 22,
+      "sbe_id": "7.22",
+      "text": "Whichever form (of deity) any worshipper wishes to worship with faith, to that form I render his faith steady."
+    },
+    {
+      "id": "7.23",
+      "chapter": 7,
+      "verse": 23,
+      "sbe_id": "7.23",
+      "text": "Possessed of that faith, he seeks to propitiate (the deity in) that (form), and obtains from it those beneficial things which he desires, (though they are) really given by me."
+    },
+    {
+      "id": "7.24",
+      "chapter": 7,
+      "verse": 24,
+      "sbe_id": "7.24",
+      "text": "But the fruit thus (obtained) by them, who have little judgment, is perishable. Those who worship the divinities go to the divinities 3, and my worshippers, too, go to me."
+    },
+    {
+      "id": "7.25",
+      "chapter": 7,
+      "verse": 25,
+      "sbe_id": "7.25",
+      "text": "The undiscerning ones, not knowing my transcendent and inexhaustible essence, than which there is nothing higher, think me, who am un- perceived, to have become perceptible*."
+    },
+    {
+      "id": "7.26",
+      "chapter": 7,
+      "verse": 26,
+      "sbe_id": "7.26",
+      "text": "Surrounded by the delusion of my mystic power³, I am not manifest to all. This deluded world knows not me unborn and inexhaustible. I know, O Arguna! the things which have been, those which are, and those which are to be. But me nobody knows."
+    },
+    {
+      "id": "7.27",
+      "chapter": 7,
+      "verse": 27,
+      "sbe_id": "7.27",
+      "text": "All beings, O terror of (your) foes! are deluded at the time of birth by the delusion, O descendant of Bharata! caused by the pairs of opposites arising from desire and aversion. But the men of meritorious actions, whose sins have terminated, worship me, being re- leased from the delusion (caused) by the pairs of"
+    },
+    {
+      "id": "7.28",
+      "chapter": 7,
+      "verse": 28,
+      "sbe_id": "7.28",
+      "text": "result of the actions done in previous lives.\nAnd the"
+    },
+    {
+      "id": "7.29",
+      "chapter": 7,
+      "verse": 29,
+      "sbe_id": "7.29",
+      "text": "divinities are not eternal, so the"
+    },
+    {
+      "id": "7.30",
+      "chapter": 7,
+      "verse": 30,
+      "sbe_id": "7.30",
+      "text": "fruit obtained is ephemeral."
+    },
+    {
+      "id": "8.1",
+      "chapter": 8,
+      "verse": 1,
+      "sbe_id": "8.1",
+      "text": "And what is called the Adhibhuta? And who is the Adhiyagña, and how in this body, O destroyer of Madhu?"
+    },
+    {
+      "id": "8.2",
+      "chapter": 8,
+      "verse": 2,
+      "sbe_id": "8.2",
+      "text": "And how, too, are you to be known at the time of departure (from this world) by those who restrain their selfs?"
+    },
+    {
+      "id": "8.3",
+      "chapter": 8,
+      "verse": 3,
+      "sbe_id": "8.3",
+      "text": "The Deity said:\nThe Brahman is the supreme, the indestructible. Its manifestation (as an individual self) is called the Adhyatma."
+    },
+    {
+      "id": "8.4",
+      "chapter": 8,
+      "verse": 4,
+      "sbe_id": "8.4",
+      "text": "The offering (of an oblation to any divinity), which is the cause of the production and development of all things, is named action."
+    },
+    {
+      "id": "8.5",
+      "chapter": 8,
+      "verse": 5,
+      "sbe_id": "8.5",
+      "text": "The Adhibhuta is all perishable things. The Adhidai- vata is the (primal) being."
+    },
+    {
+      "id": "8.6",
+      "chapter": 8,
+      "verse": 6,
+      "sbe_id": "8.6",
+      "text": "And the Adhiyagña, O best of embodied (beings)! is I myself in this body*."
+    },
+    {
+      "id": "8.7",
+      "chapter": 8,
+      "verse": 7,
+      "sbe_id": "8.7",
+      "text": "Concerning the supreme principle and the mode of wor- shipping it."
+    },
+    {
+      "id": "8.8",
+      "chapter": 8,
+      "verse": 8,
+      "sbe_id": "8.8",
+      "text": "And he who leaves this body and departs (from this world) remembering me in (his) last moments, comes into my essence. There is no doubt of that."
+    },
+    {
+      "id": "8.9",
+      "chapter": 8,
+      "verse": 9,
+      "sbe_id": "8.9",
+      "text": "Also whichever form (of deity) he remembers when he finally leaves this body, to that he goes, () son of"
+    },
+    {
+      "id": "8.10",
+      "chapter": 8,
+      "verse": 10,
+      "sbe_id": "8.10",
+      "text": "Kunti! having been used to ponder on it."
+    },
+    {
+      "id": "8.11",
+      "chapter": 8,
+      "verse": 11,
+      "sbe_id": "8.11",
+      "text": "Therefore, at all times remember me, and engage in battle."
+    },
+    {
+      "id": "8.12",
+      "chapter": 8,
+      "verse": 12,
+      "sbe_id": "8.12",
+      "text": "Fixing your mind and understanding on me, you will come to me, there is no doubt."
+    },
+    {
+      "id": "8.13",
+      "chapter": 8,
+      "verse": 13,
+      "sbe_id": "8.13",
+      "text": "He who thinks of the supreme divine Being,O son of"
+    },
+    {
+      "id": "8.14",
+      "chapter": 8,
+      "verse": 14,
+      "sbe_id": "8.14",
+      "text": "Pritha! with a mind not (running) to other (objects), and possessed of abstraction in the shape of continuous meditation (about the supreme), goes to him."
+    },
+    {
+      "id": "8.15",
+      "chapter": 8,
+      "verse": 15,
+      "sbe_id": "8.15",
+      "text": "He who, possessed of reverence (for the supreme Being) with a steady mind, and with the power of devotion, properly concentrates the life-breath between the brows, and meditates on the ancient"
+    },
+    {
+      "id": "8.16",
+      "chapter": 8,
+      "verse": 16,
+      "sbe_id": "8.16",
+      "text": "Seer, the ruler, more minute than the minutest atom, the supporter of all, who is of an unthinkable form, whose bri"
+    },
+    {
+      "id": "8.17",
+      "chapter": 8,
+      "verse": 17,
+      "sbe_id": "8.17",
+      "text": "lliance is like that of the sun, and who is beyond all darkness', he attains to that transcendent and divine Being."
+    },
+    {
+      "id": "8.18",
+      "chapter": 8,
+      "verse": 18,
+      "sbe_id": "8.18",
+      "text": "I will tell you briefly about the seat, which those who know the"
+    },
+    {
+      "id": "8.19",
+      "chapter": 8,
+      "verse": 19,
+      "sbe_id": "8.19",
+      "text": "Vedas declare to be indestructible; which is entered by ascetics from whom all desires"
+    },
+    {
+      "id": "8.20",
+      "chapter": 8,
+      "verse": 20,
+      "sbe_id": "8.20",
+      "text": "have departed; and wishing for which, people pursue the\nmode of life of Brahmakârins."
+    },
+    {
+      "id": "8.21",
+      "chapter": 8,
+      "verse": 21,
+      "sbe_id": "8.21",
+      "text": "He who leaves the body and departs (from this world), stopping up all passages, and confining the mind within the hearts, placing t"
+    },
+    {
+      "id": "8.22",
+      "chapter": 8,
+      "verse": 22,
+      "sbe_id": "8.22",
+      "text": "he life-breath in the head, and adhering to uninterrupted meditation, repeating the single syllable 'Om,' (signifying) the eternal"
+    },
+    {
+      "id": "8.23",
+      "chapter": 8,
+      "verse": 23,
+      "sbe_id": "8.23",
+      "text": "Brahman, and meditating on me, he reaches the highest goal."
+    },
+    {
+      "id": "8.24",
+      "chapter": 8,
+      "verse": 24,
+      "sbe_id": "8.24",
+      "text": "To the devotee who constantly practises abstraction, O son of Prithâ! and who with a mind not (turned) to anything else, is ever and constantly meditating on me, I am easy of access."
+    },
+    {
+      "id": "8.25",
+      "chapter": 8,
+      "verse": 25,
+      "sbe_id": "8.25",
+      "text": "The high-souled ones, who achieve the highest perfection, attaining to me, do not again come to life, which is transient, a home of woes."
+    },
+    {
+      "id": "8.26",
+      "chapter": 8,
+      "verse": 26,
+      "sbe_id": "8.26",
+      "text": "All worlds, O Arguna! up to the world of Brahman, are (destined) to return."
+    },
+    {
+      "id": "8.27",
+      "chapter": 8,
+      "verse": 27,
+      "sbe_id": "8.27",
+      "text": "But, O son of Kuntt! after attaining to me, there is no birth again."
+    },
+    {
+      "id": "8.28",
+      "chapter": 8,
+      "verse": 28,
+      "sbe_id": "8.28",
+      "text": "Those who know a day of Brahman to end after one thousand ages, and the night to terminate after one thousand ages, are the persons"
+    },
+    {
+      "id": "9.1",
+      "chapter": 9,
+      "verse": 1,
+      "sbe_id": "9.1",
+      "text": "[8] G\nopposed to the sacred law. It is to be apprehended directly, and is easy to practise. O terror of your foes! those men who have no faith in this holy doctrine, return to the path of this mortal world, without attaining to me. This whole universe is pervaded by me in an unperceived form. All entities live in me, but I do not live in them%."
+    },
+    {
+      "id": "9.2",
+      "chapter": 9,
+      "verse": 2,
+      "sbe_id": "9.2",
+      "text": "Nor yet do all entities live in me. See my divine power. Supporting all entities and producing all entities, my self lives not in (those) entities. As the great and ubiquitous atmosphere always remains in space, know that similarly all entities live in me 3."
+    },
+    {
+      "id": "9.3",
+      "chapter": 9,
+      "verse": 3,
+      "sbe_id": "9.3",
+      "text": "At the expiration of a Kalpa, O son of Kunti! all entities enter my nature; and at the beginning of a Kalpa, I again bring them forth."
+    },
+    {
+      "id": "9.4",
+      "chapter": 9,
+      "verse": 4,
+      "sbe_id": "9.4",
+      "text": "Taking the control of my own nature, I bring forth again and again this whole collection of entities, without a will of its own, by the power of nature. But, O Arguna! these actions do not fetter me, who remain like one unconcerned, and who am unattached to those actions."
+    },
+    {
+      "id": "9.5",
+      "chapter": 9,
+      "verse": 5,
+      "sbe_id": "9.5",
+      "text": "Nature gives birth to movables and im- movables through me, the supervisor, and by reason of that, O son of Kunti! the universe revolves. Deluded people of vain hopes, vain acts, vain know- 1 I. c. by immediate consciousness, not mediately; 'not opposed"
+    },
+    {
+      "id": "9.6",
+      "chapter": 9,
+      "verse": 6,
+      "sbe_id": "9.6",
+      "text": "I am not affected by the differences in the conditions of these entities.\nViz. the supervision."
+    },
+    {
+      "id": "9.7",
+      "chapter": 9,
+      "verse": 7,
+      "sbe_id": "9.7",
+      "text": "But the high-souled ones, O son of Pritha! who are inclined to the godlike nature, knowing me as the inexhaustible source of (all) enti- ties, worship me with minds not (turned) elsewhere."
+    },
+    {
+      "id": "9.8",
+      "chapter": 9,
+      "verse": 8,
+      "sbe_id": "9.8",
+      "text": "Constantly glorifying me, and exerting themselves ³, firm in their vows, and saluting me with reverence, they worship me, being always devoted."
+    },
+    {
+      "id": "9.9",
+      "chapter": 9,
+      "verse": 9,
+      "sbe_id": "9.9",
+      "text": "And others again, offering up the sacrifice of knowledge, worship me as one, as distinct, and as all-pervading in nume- rous forms."
+    },
+    {
+      "id": "9.10",
+      "chapter": 9,
+      "verse": 10,
+      "sbe_id": "9.10",
+      "text": "I am the Kratu, I am the Yagña, I am the Svadhâ, I the product of the herbs. I am the sacred verse."
+    },
+    {
+      "id": "9.11",
+      "chapter": 9,
+      "verse": 11,
+      "sbe_id": "9.11",
+      "text": "I too am the sacrificial butter, and I the fire, I the offering\"."
+    },
+    {
+      "id": "9.12",
+      "chapter": 9,
+      "verse": 12,
+      "sbe_id": "9.12",
+      "text": "I am the father of this universe, the mother, the creator, the grandsire, the"
+    },
+    {
+      "id": "9.13",
+      "chapter": 9,
+      "verse": 13,
+      "sbe_id": "9.13",
+      "text": "thing to be known, the means of sanctification, the syllable Om³, the Rik,"
+    },
+    {
+      "id": "9.14",
+      "chapter": 9,
+      "verse": 14,
+      "sbe_id": "9.14",
+      "text": "Sâman, and Yagus also; the goal, the sustainer, the lord, the supervisor, the"
+    },
+    {
+      "id": "9.15",
+      "chapter": 9,
+      "verse": 15,
+      "sbe_id": "9.15",
+      "text": "For a knowledge of the supreme, or for the means of such knowledge."
+    },
+    {
+      "id": "9.16",
+      "chapter": 9,
+      "verse": 16,
+      "sbe_id": "9.16",
+      "text": "Vows veracity, harmlessness, &c."
+    },
+    {
+      "id": "9.17",
+      "chapter": 9,
+      "verse": 17,
+      "sbe_id": "9.17",
+      "text": "Sacrifice of knowledge, viz. the knowledge that Vasudeva is all; as one believing that all is one; as distinct-believing that sun, moon, &c. are different manifestations of 'me.'"
+    },
+    {
+      "id": "9.18",
+      "chapter": 9,
+      "verse": 18,
+      "sbe_id": "9.18",
+      "text": "I cause heat and I send forth and stop showers. I am immortality and also death; and I, O Arguna! am that which is and that which is not."
+    },
+    {
+      "id": "9.19",
+      "chapter": 9,
+      "verse": 19,
+      "sbe_id": "9.19",
+      "text": "Those who know the three (branches of) knowledge, who drink the"
+    },
+    {
+      "id": "9.20",
+      "chapter": 9,
+      "verse": 20,
+      "sbe_id": "9.20",
+      "text": "Soma juice, whose sins are washed away, offer sacrifices and pray to me for a passage into heaven; and reaching the holy world of the lord of gods, they enjoy in the celestial regions the celestial pleasures of the gods."
+    },
+    {
+      "id": "9.21",
+      "chapter": 9,
+      "verse": 21,
+      "sbe_id": "9.21",
+      "text": "And having enjoyed that great heavenly world, they enter the mortal world when (their) merit is ex- hausted."
+    },
+    {
+      "id": "9.22",
+      "chapter": 9,
+      "verse": 22,
+      "sbe_id": "9.22",
+      "text": "Thus those who wish for objects of desire, and resort to the ordinances of the three (Vedas), obtain (as the fruit) going and coming."
+    },
+    {
+      "id": "9.23",
+      "chapter": 9,
+      "verse": 23,
+      "sbe_id": "9.23",
+      "text": "To those men who worship me, meditating on me and on no one else, and who are constantly devoted, I give new gifts and preserve what is acquired by them."
+    },
+    {
+      "id": "9.24",
+      "chapter": 9,
+      "verse": 24,
+      "sbe_id": "9.24",
+      "text": "Even those, O son of Kunti! who being devotees of other divinities worship with faith, wor- ship me only, (but) irregularly. For I am the en- joyer as well as the lord\" of all sacrifices."
+    },
+    {
+      "id": "9.25",
+      "chapter": 9,
+      "verse": 25,
+      "sbe_id": "9.25",
+      "text": "But they know me not truly, therefore do they fall. Those who make vows to the gods go to the gods;\nThe gross and the subtle elements, or causes and effects.\nBecause in form they worship other divinities. 8"
+    },
+    {
+      "id": "9.26",
+      "chapter": 9,
+      "verse": 26,
+      "sbe_id": "9.26",
+      "text": "I e. return to the mortal world."
+    },
+    {
+      "id": "9.27",
+      "chapter": 9,
+      "verse": 27,
+      "sbe_id": "9.27",
+      "text": "Whatever you do, O son of Kunti! whatever you eat, whatever sacrifice you make, whatever you give, whatever penance you perform, do that as offered to me. Thus will you be released from the bonds of action, the fruits of which are agreeable or disagreeable."
+    },
+    {
+      "id": "9.28",
+      "chapter": 9,
+      "verse": 28,
+      "sbe_id": "9.28",
+      "text": "And with your self possessed of (this) devotion, (this) renun- ciation, you will be released (from the bonds of action) and will come to me. I am alike to all beings; to me none is hateful, none dear."
+    },
+    {
+      "id": "9.29",
+      "chapter": 9,
+      "verse": 29,
+      "sbe_id": "9.29",
+      "text": "But those who worship me with devotion (dwell) in me 3, and I too in them. Even if a very ill-conducted man worships me, not worshipping any one else, he must certainly be deemed to be good, for he has well resolved."
+    },
+    {
+      "id": "9.30",
+      "chapter": 9,
+      "verse": 30,
+      "sbe_id": "9.30",
+      "text": "He soon becomes devout of heart, and obtains lasting tranquillity. (You may) affirm, () son of Kunti! that my devotee is never ruined."
+    },
+    {
+      "id": "9.31",
+      "chapter": 9,
+      "verse": 31,
+      "sbe_id": "9.31",
+      "text": "For, O son of Pritha! even those who are of sinful birth, women, Vaisyas, and Sudras likewise, resorting to me, attain the supreme goal. What then (need Cf. p. 55 supra, and other passages."
+    },
+    {
+      "id": "9.32",
+      "chapter": 9,
+      "verse": 32,
+      "sbe_id": "9.32",
+      "text": "This mode of action is at once devotion and renunciation: the first, because one cares not for fruit; the second, because it is offered to the supreme."
+    },
+    {
+      "id": "9.33",
+      "chapter": 9,
+      "verse": 33,
+      "sbe_id": "9.33",
+      "text": "They dwell in me' by their devotion to me; I dwell in them as giver of happiness to them."
+    },
+    {
+      "id": "9.34",
+      "chapter": 9,
+      "verse": 34,
+      "sbe_id": "9.34",
+      "text": "Viz. that the supreme Being alone should be reverenced."
+    },
+    {
+      "id": "10.1",
+      "chapter": 10,
+      "verse": 1,
+      "sbe_id": "10.1",
+      "text": "Not the multitudes of gods, nor the great sages know my source; for I am in every way\" the origin of the gods and great sages."
+    },
+    {
+      "id": "10.2",
+      "chapter": 10,
+      "verse": 2,
+      "sbe_id": "10.2",
+      "text": "Of (all) mortals, he who knows me to be unborn, without beginning, the great lord of the world, being free from delusion, is released from all sins."
+    },
+    {
+      "id": "10.3",
+      "chapter": 10,
+      "verse": 3,
+      "sbe_id": "10.3",
+      "text": "Intelligence, knowledge, freedom from delusion, forgiveness, truth, restraint of the senses, tranquillity, pleasure, pain, birth, death, fear, and also se"
+    },
+    {
+      "id": "10.4",
+      "chapter": 10,
+      "verse": 4,
+      "sbe_id": "10.4",
+      "text": "curity, harmlessness, equability, contentment, penance, (making) gifts, glory, disgrace, all these different tempers' of living beings are from me alone."
+    },
+    {
+      "id": "10.5",
+      "chapter": 10,
+      "verse": 5,
+      "sbe_id": "10.5",
+      "text": "The seven great sages, and likewise the four ancient Manus, whose descendants are (all) these people in the world, were all born from my"
+    },
+    {
+      "id": "10.6",
+      "chapter": 10,
+      "verse": 6,
+      "sbe_id": "10.6",
+      "text": "As referring to the supreme soul.\nAs creator, as moving agent in workings of the intellect, &c."
+    },
+    {
+      "id": "10.7",
+      "chapter": 10,
+      "verse": 7,
+      "sbe_id": "10.7",
+      "text": "The names are not always names of tempers,' but the cone- sponding 'temper' must be understood."
+    },
+    {
+      "id": "10.8",
+      "chapter": 10,
+      "verse": 8,
+      "sbe_id": "10.8",
+      "text": "The words are also otherwise construed, 'The four ancients (Sanaka, Sanandana, Sanâtana, Sanatkumâra) and the Manus.'"
+    },
+    {
+      "id": "10.9",
+      "chapter": 10,
+      "verse": 9,
+      "sbe_id": "10.9",
+      "text": "According to the later mythology the Manus are fourteen."
+    },
+    {
+      "id": "10.10",
+      "chapter": 10,
+      "verse": 10,
+      "sbe_id": "10.10",
+      "text": "The wise, full of love*, worship me, believing that I am the origin of all, and that all moves on through me. (Placing their) minds on me, offering (their) lives to me, instructing each other, and speaking about me, they are always contented and happy."
+    },
+    {
+      "id": "10.11",
+      "chapter": 10,
+      "verse": 11,
+      "sbe_id": "10.11",
+      "text": "To these, who are con- stantly devoted, and who worship with love, I give that knowledge by which they attain to me."
+    },
+    {
+      "id": "10.12",
+      "chapter": 10,
+      "verse": 12,
+      "sbe_id": "10.12",
+      "text": "And remaining in their hearts, I destroy, with the brilliant lamp of knowledge, the darkness born of ignorance in such (men) only, out of compassion for them."
+    },
+    {
+      "id": "10.13",
+      "chapter": 10,
+      "verse": 13,
+      "sbe_id": "10.13",
+      "text": "Arguna said:\nYou are the supreme Brahman, the supreme goal, the holiest of the holy. All sages, as well as the divine sage Nárada, Asita, Devala, and Vyasa, call you the eternal being, divine, the first god, the un born, the all-pervading."
+    },
+    {
+      "id": "10.14",
+      "chapter": 10,
+      "verse": 14,
+      "sbe_id": "10.14",
+      "text": "And so, too, you tell me yourself, O Kesava! I believe all this that you tell me (to be) true; for, O lord! neither the gods nor demons understand your manifestation. You only know your self by your self."
+    },
+    {
+      "id": "10.15",
+      "chapter": 10,
+      "verse": 15,
+      "sbe_id": "10.15",
+      "text": "O best of beings! creator of all things! lord of all things! god of gods! lord of the universe! be pleased to declare without exception your divine emanations, by which emana-"
+    },
+    {
+      "id": "10.16",
+      "chapter": 10,
+      "verse": 16,
+      "sbe_id": "10.16",
+      "text": "teuth, Anandagiri calls Asita father of Devala. See also Davids'\ntion of demons."
+    },
+    {
+      "id": "10.17",
+      "chapter": 10,
+      "verse": 17,
+      "sbe_id": "10.17",
+      "text": "tions you stand pervading all these worlds. How shall I know you, O you of mystic power! always meditating on you? And in what various entities', O lord! should I meditate on you? Again, () Ganârdana! do you yourself declare your powers and emanations; because hearing this nectar, I (still) feel no satiety. The Deity said:"
+    },
+    {
+      "id": "10.18",
+      "chapter": 10,
+      "verse": 18,
+      "sbe_id": "10.18",
+      "text": "Well then, O best of Kauravas! I will state to you my own divine emanations; but (only) the chief (ones), for there is no end to the extent of my (ema- nations). I am the self, O Gudâkesa! seated in the hearts of all beings."
+    },
+    {
+      "id": "10.19",
+      "chapter": 10,
+      "verse": 19,
+      "sbe_id": "10.19",
+      "text": "I am the beginning and the middle and the end also of all beings. I am Vishu among the Adityas³, the beaming sun among the shining (bodies); I am Mariki among the Maruts, and the moon among the lunar mansions\"."
+    },
+    {
+      "id": "10.20",
+      "chapter": 10,
+      "verse": 20,
+      "sbe_id": "10.20",
+      "text": "Among the Vedas, I am the Sâma-veda. I am Indra among the gods. And I am mind among the senses. I am consciousness in (living) beings."
+    },
+    {
+      "id": "10.21",
+      "chapter": 10,
+      "verse": 21,
+      "sbe_id": "10.21",
+      "text": "And I am Sankara among the Rudras, the lord of wealth among Yakshas and Rakshases. And I am fire among the Vasus, and Meru\" among the high- topped (mountains). And know me, O Arguna! to 8"
+    },
+    {
+      "id": "10.22",
+      "chapter": 10,
+      "verse": 22,
+      "sbe_id": "10.22",
+      "text": "To know you fully being impossible, what special manifesta- tion of you should we resort to for our meditations?\nThe storm-gods, as Max Müller calls them.\nAs being, probably, full of music."
+    },
+    {
+      "id": "10.23",
+      "chapter": 10,
+      "verse": 23,
+      "sbe_id": "10.23",
+      "text": "Now the third member of our Trinity.\nKubera. 10 The Golden Mount.\n‘The Golden Mount."
+    },
+    {
+      "id": "10.24",
+      "chapter": 10,
+      "verse": 24,
+      "sbe_id": "10.24",
+      "text": "I am Skanda among generals. I am the ocean among reservoirs of water. I am Bhrigu among the great sages. I am the single syllable (Om 2) among words."
+    },
+    {
+      "id": "10.25",
+      "chapter": 10,
+      "verse": 25,
+      "sbe_id": "10.25",
+      "text": "Among sacrifices I am the Gapa sacrifice³; the Himalaya among the firmly-fixed (mountains); the Asvattha among all trees, and Narada among divine sages;"
+    },
+    {
+      "id": "10.26",
+      "chapter": 10,
+      "verse": 26,
+      "sbe_id": "10.26",
+      "text": "Kitraratha among the heavenly choris- ters, the sage Kapila among the Siddhas. Among horses know me to be Ukkaissravas, brought forth by (the labours for) the nectar; and Airavata among the great elephants, and the ruler of men among men."
+    },
+    {
+      "id": "10.27",
+      "chapter": 10,
+      "verse": 27,
+      "sbe_id": "10.27",
+      "text": "I am the thunderbolt among weapons, the wish-giving (cow) among cows. And I am love which generates 8. Among serpents I am Vasuki. Among Någa snakes I am Ananta; I am Varuza among aquatic beings."
+    },
+    {
+      "id": "10.28",
+      "chapter": 10,
+      "verse": 28,
+      "sbe_id": "10.28",
+      "text": "And I am Aryaman among the manes, and Yama\" among rulers. Among demons, too, I am Pralhâda. I am the king of death (Kâla, time) among those that count \". Among beasts I"
+    },
+    {
+      "id": "10.29",
+      "chapter": 10,
+      "verse": 29,
+      "sbe_id": "10.29",
+      "text": "Gapa is the silent meditation. Madhusudana says it is superior owing to its not involving the slaughter of any animal, &c.\nThis is Indra's horse, brought out at the churning of the ocean."
+    },
+    {
+      "id": "10.30",
+      "chapter": 10,
+      "verse": 30,
+      "sbe_id": "10.30",
+      "text": "Airâvata is Indra's elephant."
+    },
+    {
+      "id": "10.31",
+      "chapter": 10,
+      "verse": 31,
+      "sbe_id": "10.31",
+      "text": "am the lord of beasts, and the son of Vinata' among birds. I am the wind among those that blow 2. I am Râma among those that wield weapons. Among fishes I am Makara', and among streams the Gâhnavi."
+    },
+    {
+      "id": "10.32",
+      "chapter": 10,
+      "verse": 32,
+      "sbe_id": "10.32",
+      "text": "Of created things I am the begin- ning and the end and the middle also, O Arguna! Among sciences, I am the science of the Adhyatma, and I am the argument of controversialists."
+    },
+    {
+      "id": "10.33",
+      "chapter": 10,
+      "verse": 33,
+      "sbe_id": "10.33",
+      "text": "Among letters I am the letter A, and among the group of compounds the copulative compound. I myself am time inexhaustible, and I the creator whose faces are in all directions. I am death who seizes all, and the source of what is to be."
+    },
+    {
+      "id": "10.34",
+      "chapter": 10,
+      "verse": 34,
+      "sbe_id": "10.34",
+      "text": "And among females, fame, fortune, speech, memory, intellect, courage, forgiveness. Likewise among Sâman hymns, I am the Brzhat-sâman, and I the Gayatri\" among metres. I am Mârgastrsha among the months, the spring BHAGAVADGITÂ."
+    },
+    {
+      "id": "10.35",
+      "chapter": 10,
+      "verse": 35,
+      "sbe_id": "10.35",
+      "text": "this refers to time, with its divisions into years, months,' &c.; while a little further on it means 'time eternal.'\nThose who have the capacity of motion,' says Râmânuga."
+    },
+    {
+      "id": "10.36",
+      "chapter": 10,
+      "verse": 36,
+      "sbe_id": "10.36",
+      "text": "The hero of the Hindu epos, Râmâyaza, translated into verse by Mr. R. T. H. Griffiths. * The dolphin.\n«The dolphin, * The Ganges.\n\"This is said to be the best, because all its members are co-ordi- nate with one another, not one depending on another."
+    },
+    {
+      "id": "10.37",
+      "chapter": 10,
+      "verse": 37,
+      "sbe_id": "10.37",
+      "text": "wikara\namong the seasons¹; of cheats, I am the game of dice; I am the glory of the glorious; I am victory, I am industry, I am the goodness of the good."
+    },
+    {
+      "id": "10.38",
+      "chapter": 10,
+      "verse": 38,
+      "sbe_id": "10.38",
+      "text": "I am Vasudeva among the descendants of Vrishni 2, and Arguna among the Pândavas. Among sages also, I am Vyâsa 3; and among the discerning ones, I am the discerning Usanas."
+    },
+    {
+      "id": "10.39",
+      "chapter": 10,
+      "verse": 39,
+      "sbe_id": "10.39",
+      "text": "I am the rod of those that restrain, and the policy of those that desire victory. I am silence respecting secrets. I am the knowledge of those that have knowledge. And, O Arguna!"
+    },
+    {
+      "id": "10.40",
+      "chapter": 10,
+      "verse": 40,
+      "sbe_id": "10.40",
+      "text": "I am also that which is the seed of all things. There is nothing movable or im- movable which can exist without me. O terror of your foes! there is no end to my divine emana- tions."
+    },
+    {
+      "id": "10.41",
+      "chapter": 10,
+      "verse": 41,
+      "sbe_id": "10.41",
+      "text": "Here I have declared the extent of (those) emanations only in part. Whatever thing (there is) of power, or glorious, or splendid, know all that to be produced from portions of my energy."
+    },
+    {
+      "id": "10.42",
+      "chapter": 10,
+      "verse": 42,
+      "sbe_id": "10.42",
+      "text": "Or rather, O Arguna! what have you to do, knowing all this at large? I stand supporting all this by (but) a single portion (of myself). 1 Cf. Khandogya-upanishad, p. 126. Mârgasîrsha is November-"
+    },
+    {
+      "id": "11.1",
+      "chapter": 11,
+      "verse": 1,
+      "sbe_id": "11.1",
+      "text": "O you whose eyes are like lotus leaves! I have heard from you at large about the production and dissolution of things, and also about your inexhaustible greatness."
+    },
+    {
+      "id": "11.2",
+      "chapter": 11,
+      "verse": 2,
+      "sbe_id": "11.2",
+      "text": "O highest lord! what you have said about yourself is so. I wish, O best of beings! to see your divine form."
+    },
+    {
+      "id": "11.3",
+      "chapter": 11,
+      "verse": 3,
+      "sbe_id": "11.3",
+      "text": "If, O lord! you think that it is possible for me to look upon it, then, O lord of the possessors of mystic power! show your inexhaustible form to me."
+    },
+    {
+      "id": "11.4",
+      "chapter": 11,
+      "verse": 4,
+      "sbe_id": "11.4",
+      "text": "The Deity said: In hundreds and in thousands see my forms, O son of Pritha! various, divine, and of various colours and shapes."
+    },
+    {
+      "id": "11.5",
+      "chapter": 11,
+      "verse": 5,
+      "sbe_id": "11.5",
+      "text": "See the Adityas, Vasus, Rudras, the two Asvins, and Maruts likewise. And O descen- dant of Bharata! see wonders, in numbers, unscen before."
+    },
+    {
+      "id": "11.6",
+      "chapter": 11,
+      "verse": 6,
+      "sbe_id": "11.6",
+      "text": "Within my body, O Gudâkesa! see to-day the whole universe, including (everything) movable and immovable, (all) in one, and whatever else you wish to see."
+    },
+    {
+      "id": "11.7",
+      "chapter": 11,
+      "verse": 7,
+      "sbe_id": "11.7",
+      "text": "But you will not be able to see me with merely this eye of yours. I give you an eye divine. (Now) see my divine power."
+    },
+    {
+      "id": "11.8",
+      "chapter": 11,
+      "verse": 8,
+      "sbe_id": "11.8",
+      "text": "Sangaya said: Having spoken thus, O king! Hari, the great\nMadhusudana takes power to mean capacity of becoming"
+    },
+    {
+      "id": "11.9",
+      "chapter": 11,
+      "verse": 9,
+      "sbe_id": "11.9",
+      "text": "small or great, of obtaining what is wanted, &c.; the so-called eight Bhutis."
+    },
+    {
+      "id": "11.10",
+      "chapter": 11,
+      "verse": 10,
+      "sbe_id": "11.10",
+      "text": "If in the heavens, the lustre of a thousand suns burst forth all at once, that would be like the lustre of that mighty one."
+    },
+    {
+      "id": "11.11",
+      "chapter": 11,
+      "verse": 11,
+      "sbe_id": "11.11",
+      "text": "There the son of Pandu then observed in the body of the god of gods the whole universe (all) in one, and divided into numerous 2 (divisions)."
+    },
+    {
+      "id": "11.12",
+      "chapter": 11,
+      "verse": 12,
+      "sbe_id": "11.12",
+      "text": "Then Dhanañgaya filled with amaze- ment, and with hair standing on end, bowed his head before the god, and spoke with joined hands."
+    },
+    {
+      "id": "11.13",
+      "chapter": 11,
+      "verse": 13,
+      "sbe_id": "11.13",
+      "text": "Arguna said:\nO god! I see within your body the gods, as also all the groups of various beings; and the lord Brahman seated on (his) lotus seat, and all the sages and celestial snakes."
+    },
+    {
+      "id": "11.14",
+      "chapter": 11,
+      "verse": 14,
+      "sbe_id": "11.14",
+      "text": "I see you, who are of countless forms, possessed of many arms, stomachs, mouths, and eyes on all sides."
+    },
+    {
+      "id": "11.15",
+      "chapter": 11,
+      "verse": 15,
+      "sbe_id": "11.15",
+      "text": "And, O lord of the universe! O you of all forms! I do not see your end or middle or beginning."
+    },
+    {
+      "id": "11.16",
+      "chapter": 11,
+      "verse": 16,
+      "sbe_id": "11.16",
+      "text": "I see you bearing a coronet and a mace and a discus-a mass of glory, brilliant on all sides, difficult to look at, having on"
+    },
+    {
+      "id": "11.17",
+      "chapter": 11,
+      "verse": 17,
+      "sbe_id": "11.17",
+      "text": "Gods, manes, men, and so forth."
+    },
+    {
+      "id": "11.18",
+      "chapter": 11,
+      "verse": 18,
+      "sbe_id": "11.18",
+      "text": "all sides the effulgence of a blazing fire or sun, and indefinable. You are indestructible, the supreme one to be known. You are the highest support¹ of this universe. You are the inexhaustible protector of everlasting piety."
+    },
+    {
+      "id": "11.19",
+      "chapter": 11,
+      "verse": 19,
+      "sbe_id": "11.19",
+      "text": "I believe you to be the eternal being. I see you void of beginning, middle, end- of infinite power, of unnumbered arms, having the sun and moon for eyes, having a mouth like a blazing fire, and heating the universe with your radiance."
+    },
+    {
+      "id": "11.20",
+      "chapter": 11,
+      "verse": 20,
+      "sbe_id": "11.20",
+      "text": "For this space between heaven and earth and all the quarters are pervaded by you alone. Looking at this wonderful and terrible form of yours, O high-souled one! the three worlds are affrighted."
+    },
+    {
+      "id": "11.21",
+      "chapter": 11,
+      "verse": 21,
+      "sbe_id": "11.21",
+      "text": "For here these groups of gods are entering into you. Some being afraid are praying with joined hands, and the groups of great sages and Siddhas are saying 'Welfare!' and praising you with abundant (hymns) of praise."
+    },
+    {
+      "id": "11.22",
+      "chapter": 11,
+      "verse": 22,
+      "sbe_id": "11.22",
+      "text": "The Rudras, and Adityas, the Vasus, the Sadhyas, the Visvas, the two Asvins, the Maruts, and the Ushmapas, and the groups of Gandharvas, Yakshas, demons, and Sid- dhas are all looking at you amazed."
+    },
+    {
+      "id": "11.23",
+      "chapter": 11,
+      "verse": 23,
+      "sbe_id": "11.23",
+      "text": "Seeing your mighty form, with many mouths and eyes, with many arms, thighs, and feet, with many stomachs, and fearful with many jaws, all people, and I like- wise, are much alarmed, O you of mighty arms!"
+    },
+    {
+      "id": "11.24",
+      "chapter": 11,
+      "verse": 24,
+      "sbe_id": "11.24",
+      "text": "Sceing you, O Vishnu! touching the skies, radiant, possessed of many hues, with a gaping mouth, and with large blazing eyes, I am much alarmed in my inmost self, and feel no courage, no tranquillity."
+    },
+    {
+      "id": "11.25",
+      "chapter": 11,
+      "verse": 25,
+      "sbe_id": "11.25",
+      "text": "And all these sons of Dhritarashtra, together with all the bands of kings, and Bhishma and Drona, and this charioteer's son' likewise, together with our principal warriors also, are rapidly entering your mouths, fearful and horrific by (reason of your) jaws."
+    },
+    {
+      "id": "11.26",
+      "chapter": 11,
+      "verse": 26,
+      "sbe_id": "11.26",
+      "text": "And some with their heads smashed are seen (to be) stuck in the spaces between the teeth. As the many rapid currents of a river's waters run towards the sea alone, so do these heroes of the human world enter your mouths blazing all round."
+    },
+    {
+      "id": "11.27",
+      "chapter": 11,
+      "verse": 27,
+      "sbe_id": "11.27",
+      "text": "As butterflies, with increased velocity, enter a blazing fire to their destruction, so too do these people enter your mouths with increased velocity (only) to their destruction."
+    },
+    {
+      "id": "11.28",
+      "chapter": 11,
+      "verse": 28,
+      "sbe_id": "11.28",
+      "text": "Swallowing all these people, you are licking them over and over again from all sides, with your blazing mouths. Your fierce splendours, © Vishu! filling the whole universe with (their) effulgence, are heating it."
+    },
+    {
+      "id": "11.29",
+      "chapter": 11,
+      "verse": 29,
+      "sbe_id": "11.29",
+      "text": "Tell me who you are in this fierce form. Salutations be to thee, O chief of the gods! Be gracious. I wish to know you, the primeval one, for I do not understand your actions. O Vishzu! filling the whole universe with (their)"
+    },
+    {
+      "id": "11.30",
+      "chapter": 11,
+      "verse": 30,
+      "sbe_id": "11.30",
+      "text": "The Deity said: I am death, the destroyer of the worlds, fully developed, and I am now active about the over- L.e. Karna, who was really the eldest brother of the Pandavas,"
+    },
+    {
+      "id": "11.31",
+      "chapter": 11,
+      "verse": 31,
+      "sbe_id": "11.31",
+      "text": "Karva, who was really the eldest brother of the Péndavas, 1g heen immediately on birth abandoned by Kunti, was brought up by a charioteer."
+    },
+    {
+      "id": "11.32",
+      "chapter": 11,
+      "verse": 32,
+      "sbe_id": "11.32",
+      "text": "Karma was told of his true origin by Bhishma on his deathbed, and advised to join the Pândavas, but he declined. but having been immediately on birth abandoned by Kunti, was"
+    },
+    {
+      "id": "11.33",
+      "chapter": 11,
+      "verse": 33,
+      "sbe_id": "11.33",
+      "text": "By reason of the ruggedness and distortion of face."
+    },
+    {
+      "id": "11.34",
+      "chapter": 11,
+      "verse": 34,
+      "sbe_id": "11.34",
+      "text": "throw of the worlds. Even without you, the war- riors standing in the adverse hosts, shall all cease to be. Therefore, be up, obtain glory, and vanquishing (your) foes, enjoy a prosperous kingdom. All these have been already killed by me."
+    },
+    {
+      "id": "11.35",
+      "chapter": 11,
+      "verse": 35,
+      "sbe_id": "11.35",
+      "text": "Be only the in- strument, O Savyasâkin¹! Drona, and Bhishma, and Gayadratha, and Karna, and likewise other valiant warriors also, whom I have killed, do you kill. Be not alarmed. Do fight. And in the battle you will conquer (your) foes."
+    },
+    {
+      "id": "11.36",
+      "chapter": 11,
+      "verse": 36,
+      "sbe_id": "11.36",
+      "text": "Sangaya said:\nHearing these words of Kesava, the wearer of the coronet, trembling, and with joined hands, bowed down; and sorely afraid, and with throat choked up, he again spoke to Krishna after saluting him."
+    },
+    {
+      "id": "11.37",
+      "chapter": 11,
+      "verse": 37,
+      "sbe_id": "11.37",
+      "text": "Arguna said:\nIt is quite proper, O Hrishikesa! that the uni- verse is delighted and charmed by your renown, that the demons run away affrighted in all directions, and that all the assemblages of Siddhas bow down (to you). And why, O high-souled one! should. they not bow down to you (who are) greater than Brahman, and first cause?"
+    },
+    {
+      "id": "11.38",
+      "chapter": 11,
+      "verse": 38,
+      "sbe_id": "11.38",
+      "text": "O infinite lord of gods you pervading the universe! you are the indestructible, that which is, that which is not, and what is beyond them."
+    },
+    {
+      "id": "11.39",
+      "chapter": 11,
+      "verse": 39,
+      "sbe_id": "11.39",
+      "text": "You are the primal 1\nArguna, as he could shoot with his left hand as well as the right.-Siidhara.\nArguna, who had this coronet given him by Indra.-Madhu- stdana. sûdana."
+    },
+    {
+      "id": "11.40",
+      "chapter": 11,
+      "verse": 40,
+      "sbe_id": "11.40",
+      "text": "By you is this universe per- vaded, O you of infinite forms! You are the wind, Yama, fire, Varuna, the moon, you Pragâpati, and the great grandsire 2. Obeisance be to thee a thou- sand times, and again and again obeisance to thee!"
+    },
+    {
+      "id": "11.41",
+      "chapter": 11,
+      "verse": 41,
+      "sbe_id": "11.41",
+      "text": "In front and from behind obeisance to thee! Obei- sance be to thee from all sides, O you who are all ! You are of infinite power, of unmeasured glory; you pervade all, and therefore you are all! What- ever I have said contemptuously,-for instance, 'O Krishna! O Yadava!' 'O"
+    },
+    {
+      "id": "11.42",
+      "chapter": 11,
+      "verse": 42,
+      "sbe_id": "11.42",
+      "text": "friend\"-thinking you to be (my) friend, and not knowing your greatness (as shown in) this (universal form), or through friend- liness, or incautiously; and whatever disrespect"
+    },
+    {
+      "id": "11.43",
+      "chapter": 11,
+      "verse": 43,
+      "sbe_id": "11.43",
+      "text": "I have shown you for purposes of merriment, on (occa- sions of) play, sleep, dinner, or sitting (together), whether alone or in the presence (of friends).- for all that, O undegraded one!"
+    },
+    {
+      "id": "11.44",
+      "chapter": 11,
+      "verse": 44,
+      "sbe_id": "11.44",
+      "text": "I ask pardon of you who are indefinable\". You are the father of the world-movable and immovable-you its great and venerable master; there is none equal to you, whence can there be one greater, O you whose power is unparalleled in all the three worlds?"
+    },
+    {
+      "id": "11.45",
+      "chapter": 11,
+      "verse": 45,
+      "sbe_id": "11.45",
+      "text": "Therefore I bow and prostrate myself, and would propitiate you, the praiseworthy lord. Be pleased,\ni) u\nO god! to pardon (my guilt) as a father (that of his) son, a friend (that of his) friend, or a husband (that of his) beloved."
+    },
+    {
+      "id": "11.46",
+      "chapter": 11,
+      "verse": 46,
+      "sbe_id": "11.46",
+      "text": "I am delighted at seeing what I had never seen before, and my heart is also alarmed by fear. Show me that same form, O god! Be gracious, O lord of gods! O you pervading the universe! I wish to see you bearing the coronet and the mace, with the discus in hand, just the same (as before)."
+    },
+    {
+      "id": "11.47",
+      "chapter": 11,
+      "verse": 47,
+      "sbe_id": "11.47",
+      "text": "O you of thousand arms O you of all forms! assume that same four-handed form."
+    },
+    {
+      "id": "11.48",
+      "chapter": 11,
+      "verse": 48,
+      "sbe_id": "11.48",
+      "text": "shown you this supreme form, full of glory, universal, infinite, primeval, and which"
+    },
+    {
+      "id": "11.49",
+      "chapter": 11,
+      "verse": 49,
+      "sbe_id": "11.49",
+      "text": "has not been seen before by any one else but you, O you hero among the Kauravas!"
+    },
+    {
+      "id": "11.50",
+      "chapter": 11,
+      "verse": 50,
+      "sbe_id": "11.50",
+      "text": "I cannot be seen in this form by any one but you, (even) by (the help of) the study of the Vedas, or of 2 sacrifices, nor by gifts, nor by actions, nor by fierce penances."
+    },
+    {
+      "id": "11.51",
+      "chapter": 11,
+      "verse": 51,
+      "sbe_id": "11.51",
+      "text": "Be not alarmed, be not perplexed, at seeing this form of mine, fearful like this."
+    },
+    {
+      "id": "11.52",
+      "chapter": 11,
+      "verse": 52,
+      "sbe_id": "11.52",
+      "text": "Free from fear and with delighted heart, see now again that same form of mine."
+    },
+    {
+      "id": "11.53",
+      "chapter": 11,
+      "verse": 53,
+      "sbe_id": "11.53",
+      "text": "Sangaya said:\nHaving thus spoken to Arguna, Vasudeva again showed his own form, and the high-souled one be- coming again of a mild form, comforted him who had been affrighted."
+    },
+    {
+      "id": "11.54",
+      "chapter": 11,
+      "verse": 54,
+      "sbe_id": "11.54",
+      "text": "This is the ordinary form of Krishna. Arguna said: 99"
+    },
+    {
+      "id": "11.55",
+      "chapter": 11,
+      "verse": 55,
+      "sbe_id": "11.55",
+      "text": "O Ganardana! seeing this mild, human form of yours, I am now in my right mind, and have come to my normal state. 99"
+    },
+    {
+      "id": "12.1",
+      "chapter": 12,
+      "verse": 1,
+      "sbe_id": "12.1",
+      "text": "The Deity said:\nThose who being constantly devoted, and pos- sessed of the highest faith, worship me with a mind fixed on me, are deemed by me to be the most devoted."
+    },
+    {
+      "id": "12.2",
+      "chapter": 12,
+      "verse": 2,
+      "sbe_id": "12.2",
+      "text": "But those, who, restraining the (whole) group of the senses, and with a mind at all times\n100 suacavanelTA."
+    },
+    {
+      "id": "12.3",
+      "chapter": 12,
+      "verse": 3,
+      "sbe_id": "12.3",
+      "text": "For those whose minds are attached to the un- perceived, the trouble is much greater. Because the unperceived goal is obtained by embodied (beings) with difficulty."
+    },
+    {
+      "id": "12.4",
+      "chapter": 12,
+      "verse": 4,
+      "sbe_id": "12.4",
+      "text": "As to those, however, O son of Pritha! who, dedicating all their actions to me, and (holding) me as their highest (goal), worship me, meditating on me with a devotion towards none besides me, and whose minds are fixed on me,"
+    },
+    {
+      "id": "12.5",
+      "chapter": 12,
+      "verse": 5,
+      "sbe_id": "12.5",
+      "text": "I, without delay, come forward as their deliverer from the ocean of this world of death."
+    },
+    {
+      "id": "12.6",
+      "chapter": 12,
+      "verse": 6,
+      "sbe_id": "12.6",
+      "text": "Place your mind on me only; fix your understanding on me. In me you will dwell hereafter, (there is) no doubt."
+    },
+    {
+      "id": "12.7",
+      "chapter": 12,
+      "verse": 7,
+      "sbe_id": "12.7",
+      "text": "But if you are unable to fix your mind steadily on me, then, O Dhanafigaya! endeavour‘ to obtain me by the abstraction of mind (resulting) from continuous medi- tation."
+    },
+    {
+      "id": "12.8",
+      "chapter": 12,
+      "verse": 8,
+      "sbe_id": "12.8",
+      "text": "If you are unequal even to continuous meditation, then let acts for (propitiating) me be your highest (aim). Even performing actions for (propitiating) me, you will attain perfection."
+    },
+    {
+      "id": "12.9",
+      "chapter": 12,
+      "verse": 9,
+      "sbe_id": "12.9",
+      "text": "If you are unable to do even this, then resort to devo- tion to me, and, with self-restraint, abandon all fruit of action."
+    },
+    {
+      "id": "12.10",
+      "chapter": 12,
+      "verse": 10,
+      "sbe_id": "12.10",
+      "text": "For knowledge is better than conti- nuous meditation; concentration is esteemed higher O Dhanañgaya! endeavour to obtain me by the 3"
+    },
+    {
+      "id": "12.11",
+      "chapter": 12,
+      "verse": 11,
+      "sbe_id": "12.11",
+      "text": "Passively looking on what occurs on earth; immovable= changeless; constant=eternal.\nViz. the indestructible."
+    },
+    {
+      "id": "12.12",
+      "chapter": 12,
+      "verse": 12,
+      "sbe_id": "12.12",
+      "text": "Performing actions, but dedicating them to me."
+    },
+    {
+      "id": "12.13",
+      "chapter": 12,
+      "verse": 13,
+      "sbe_id": "12.13",
+      "text": "That devotee of mine, who hates no being, who is friendly and compas- sionate, who is free from egoism, and from (the idea that this or that is) mine, to whom happiness and misery are alike, who is forgiving, contented, constantly devoted, self-restrained, and firm in his determinations, and whose mind and understanding are devoted to me, he is dear to me."
+    },
+    {
+      "id": "12.14",
+      "chapter": 12,
+      "verse": 14,
+      "sbe_id": "12.14",
+      "text": "He through whom the world is not agitated, and who is not agitated by the world, who is free from joy and anger and fear and agitation, he too is dear to me."
+    },
+    {
+      "id": "12.15",
+      "chapter": 12,
+      "verse": 15,
+      "sbe_id": "12.15",
+      "text": "That devotee of mine, who is unconcerned, pure, assiduous, impartial, free from distress*, who abandons all actions (for fruit 5), he is dear to me."
+    },
+    {
+      "id": "12.16",
+      "chapter": 12,
+      "verse": 16,
+      "sbe_id": "12.16",
+      "text": "He who is full of devotion to me, who feels no joy and no aversion, who does not grieve and does not desire, who abandons (both what is) agreeable and (what is) disagreeable, he is dear to me."
+    },
+    {
+      "id": "12.17",
+      "chapter": 12,
+      "verse": 17,
+      "sbe_id": "12.17",
+      "text": "He who is alike to friend and foe, as also in honour and dishonour, who is alike in cold and heat, pleasure and pain, who is free from attachments, to whom"
+    },
+    {
+      "id": "12.18",
+      "chapter": 12,
+      "verse": 18,
+      "sbe_id": "12.18",
+      "text": "praise and blame are alike, who is taciturn, and contented with anything whatever (that comes), who is homeless, and of a steady mind, and full of devo- ΙΟΙ"
+    },
+    {
+      "id": "12.19",
+      "chapter": 12,
+      "verse": 19,
+      "sbe_id": "12.19",
+      "text": "Indifferent to worldly objects.\nReady to do work as it arises. Not feeling afflicted by other people's doing an injury to him."
+    },
+    {
+      "id": "12.20",
+      "chapter": 12,
+      "verse": 20,
+      "sbe_id": "12.20",
+      "text": "For fiuit' must be understood here. 102 BHacavaneiTA,"
+    },
+    {
+      "id": "13.1",
+      "chapter": 13,
+      "verse": 1,
+      "sbe_id": "13.1",
+      "text": "The Deity, said: This body, O son of Kunti! is called Kshetra¹, and the learned call him who knows it the Kshe- tragfia®, And know me also, O descendant of Bha- rata to be the Kshetragña in all Kshetras."
+    },
+    {
+      "id": "13.2",
+      "chapter": 13,
+      "verse": 2,
+      "sbe_id": "13.2",
+      "text": "The knowledge of Kshetra and Kshetragña is deemed by me (to be real) knowledge."
+    },
+    {
+      "id": "13.3",
+      "chapter": 13,
+      "verse": 3,
+      "sbe_id": "13.3",
+      "text": "Now hear from me in brief what that"
+    },
+    {
+      "id": "13.4",
+      "chapter": 13,
+      "verse": 4,
+      "sbe_id": "13.4",
+      "text": "Kshetra (is), what (it is) like, what changes (it undergoes), and whence (it comes), and what is he 3, and what his powers, (all which) is sung in vario"
+    },
+    {
+      "id": "13.5",
+      "chapter": 13,
+      "verse": 5,
+      "sbe_id": "13.5",
+      "text": "us ways by sages in numerous hymns*, distinctly, and in well-settled texts full of argu- ment, giving indications or full instruction about the Brahman."
+    },
+    {
+      "id": "13.6",
+      "chapter": 13,
+      "verse": 6,
+      "sbe_id": "13.6",
+      "text": "The great elements, egoism, the understanding, the unperceived also, the ten senses, and the one, and the five objects of sense, desire, tragña. And know me also, O descendant of Bha-"
+    },
+    {
+      "id": "13.7",
+      "chapter": 13,
+      "verse": 7,
+      "sbe_id": "13.7",
+      "text": "I retain the original for want of a good equivalent. I.e the Kshetraga."
+    },
+    {
+      "id": "13.8",
+      "chapter": 13,
+      "verse": 8,
+      "sbe_id": "13.8",
+      "text": "Hymns=scil, from the Vedas about ordinary or special actions and so forth. Argument=e. g. in texts like 'How can entity come from non-entity? Who could breathe, if &c. ?'"
+    },
+    {
+      "id": "13.9",
+      "chapter": 13,
+      "verse": 9,
+      "sbe_id": "13.9",
+      "text": "Absence of vanity, absence of os- tentatiousness, absence of hurtfulness, forgiveness, straightforwardness, devotion to a preceptor, purity ³, steadiness, self-restraint, indifference towards objects of sense,"
+    },
+    {
+      "id": "13.10",
+      "chapter": 13,
+      "verse": 10,
+      "sbe_id": "13.10",
+      "text": "and also absence of egoism; perception of the misery and evil of birth, death 3, old age, and disease; ab"
+    },
+    {
+      "id": "13.11",
+      "chapter": 13,
+      "verse": 11,
+      "sbe_id": "13.11",
+      "text": "sence of attachment, absence of self- identifying regard for son, wife, home, and so forth; and constant"
+    },
+    {
+      "id": "13.12",
+      "chapter": 13,
+      "verse": 12,
+      "sbe_id": "13.12",
+      "text": "equability on the approach of (both what is) agreeable and (what is) disagreeable; un- swerving devotion to me, without meditation on any one else; resorting to clean places, distaste for assemblages of men"
+    },
+    {
+      "id": "13.13",
+      "chapter": 13,
+      "verse": 13,
+      "sbe_id": "13.13",
+      "text": "5, constancy in knowledge of the relation of the individual self to the supreme, percep- tion of the o"
+    },
+    {
+      "id": "13.14",
+      "chapter": 13,
+      "verse": 14,
+      "sbe_id": "13.14",
+      "text": "bject of knowledge of the truth, this is called knowledge; that is ignorance which is opposed to this."
+    },
+    {
+      "id": "13.15",
+      "chapter": 13,
+      "verse": 15,
+      "sbe_id": "13.15",
+      "text": "I will declare that which is the object of knowledge, knowing which, one reaches immortality; the highest"
+    },
+    {
+      "id": "13.16",
+      "chapter": 13,
+      "verse": 16,
+      "sbe_id": "13.16",
+      "text": "Brahman, having no beginning nor end, which cannot be said to be existent or non-existent."
+    },
+    {
+      "id": "13.17",
+      "chapter": 13,
+      "verse": 17,
+      "sbe_id": "13.17",
+      "text": "It has hands and feet on all sides, it has eyes, heads, and faces on all sides, it has ears on all sides, it\nSee the last page. Changes development."
+    },
+    {
+      "id": "13.18",
+      "chapter": 13,
+      "verse": 18,
+      "sbe_id": "13.18",
+      "text": "Viz. removal of ignorance and acquisition of happiness."
+    },
+    {
+      "id": "13.19",
+      "chapter": 13,
+      "verse": 19,
+      "sbe_id": "13.19",
+      "text": "Pos- sessed of the qualities of all the senses, (but) devoid of all senses, unattached, it supports all, is devoid of qualities, and the enjoyer of qualities."
+    },
+    {
+      "id": "13.20",
+      "chapter": 13,
+      "verse": 20,
+      "sbe_id": "13.20",
+      "text": "It is within all things and without them; it is movable and also immovable; it is unknowable through (its) subtlety; it stands afar and near³."
+    },
+    {
+      "id": "13.21",
+      "chapter": 13,
+      "verse": 21,
+      "sbe_id": "13.21",
+      "text": "Not different in (different) things, but standing as though different, it should be known to be the supporter of (all) things, and that which absorbs and creates (them)."
+    },
+    {
+      "id": "13.22",
+      "chapter": 13,
+      "verse": 22,
+      "sbe_id": "13.22",
+      "text": "It is the radiance even of the radiant (bodies); it is said (to be) beyond darkness."
+    },
+    {
+      "id": "13.23",
+      "chapter": 13,
+      "verse": 23,
+      "sbe_id": "13.23",
+      "text": "It is knowledge, the object of knowledge, that which is to be attained to by knowledge, and placed in the heart of all."
+    },
+    {
+      "id": "13.24",
+      "chapter": 13,
+      "verse": 24,
+      "sbe_id": "13.24",
+      "text": "Thus in brief have Kshetra, knowledge, and the object of knowledge been declared."
+    },
+    {
+      "id": "13.25",
+      "chapter": 13,
+      "verse": 25,
+      "sbe_id": "13.25",
+      "text": "My devotee, knowing this, becomes fit for assimilation with me. Know nature and spirit both (to be) without beginning, and know all developments and qualities (to be) produced from nature."
+    },
+    {
+      "id": "13.26",
+      "chapter": 13,
+      "verse": 26,
+      "sbe_id": "13.26",
+      "text": "Nature is said to be the origin of the capacity of working (residing) in the body and the senses; and spirit is said (to be) the origin of the capacity of enjoying pleasures and\nDevelopments body, senses, &c."
+    },
+    {
+      "id": "13.27",
+      "chapter": 13,
+      "verse": 27,
+      "sbe_id": "13.27",
+      "text": "Qualities pleasure, pain, &c.; altogether the expression means the body and feelings and so forth."
+    },
+    {
+      "id": "13.28",
+      "chapter": 13,
+      "verse": 28,
+      "sbe_id": "13.28",
+      "text": "pains. For spirit with nature joined, enjoys the qualities born of nature. And the cause of its birth in good or evil wombs is the connexion with the qualities."
+    },
+    {
+      "id": "13.29",
+      "chapter": 13,
+      "verse": 29,
+      "sbe_id": "13.29",
+      "text": "The supreme spirit in this body is called supervisor, adviser³, supporter, enjoyer, the great lord, and the supreme self also. He who thus knows nature and spirit, together with the quali- ties, is not born again, however living."
+    },
+    {
+      "id": "13.30",
+      "chapter": 13,
+      "verse": 30,
+      "sbe_id": "13.30",
+      "text": "Some by concentration see the self in the self by the self; others by the Sankhya-yoga; and others still by the Karma-yoga; others yet, not knowing this, practise concentration, after hearing from others."
+    },
+    {
+      "id": "13.31",
+      "chapter": 13,
+      "verse": 31,
+      "sbe_id": "13.31",
+      "text": "They, too, being (thus) devoted to hearing (instruction) cross beyond death. Whatever thing movable or im- movable comes into existence, know that to be from the connexion of Kshetra and Kshetragña, O chief of the descendants of Bharata! He sees (truly) 105'"
+    },
+    {
+      "id": "13.32",
+      "chapter": 13,
+      "verse": 32,
+      "sbe_id": "13.31",
+      "text": "They, too, being (thus) devoted to hearing (instruction) cross beyond death. Whatever thing movable or im- movable comes into existence, know that to be from the connexion of Kshetra and Kshetragña, O chief of the descendants of Bharata! He sees (truly) 105'"
+    },
+    {
+      "id": "13.33",
+      "chapter": 13,
+      "verse": 33,
+      "sbe_id": "13.32",
+      "text": "Concentration-fixing of the mind exclusively on the soul, the senses being quiescent. 'See the self,' 1. e. the soul; 'in the self,' i. e. within themselves; 'by the self,' i. e. by the mind."
+    },
+    {
+      "id": "13.34",
+      "chapter": 13,
+      "verse": 34,
+      "sbe_id": "13.33",
+      "text": "Sankhya- yoga belief that qualities are distinct from the self, which is only a passive spectator of their operations. Cf. Svetasvatara, p. 109. Karma-yoga dedication of actions to the supreme."
+    },
+    {
+      "id": "13.35",
+      "chapter": 13,
+      "verse": 35,
+      "sbe_id": "13.34",
+      "text": "Cf. as to this the gloss on Sankara's Bhashya on Vedanta-sûtra IV, 2, 21. Buacavaneira."
+    },
+    {
+      "id": "14.1",
+      "chapter": 14,
+      "verse": 1,
+      "sbe_id": "14.1",
+      "text": "Those who, resorting to this knowledge, reach assimilation with my essence, are not born at the creation, and are not afflicted at the destruction (of the universe). The great Brahman is a womb for me, in which I cast the seed."
+    },
+    {
+      "id": "14.2",
+      "chapter": 14,
+      "verse": 2,
+      "sbe_id": "14.2",
+      "text": "From that, O descendant of Bha- rata! is the birth of all things. Of the bodies, O son of Kunti! which are born from all wombs, the (main) womb is the great Brahman, and I (am) the father, the giver of the seed."
+    },
+    {
+      "id": "14.3",
+      "chapter": 14,
+      "verse": 3,
+      "sbe_id": "14.3",
+      "text": "Goodness, passion, darkness, these qualities born from nature, O you of mighty arms! bind down the inexhaustible soul in the body."
+    },
+    {
+      "id": "14.4",
+      "chapter": 14,
+      "verse": 4,
+      "sbe_id": "14.4",
+      "text": "Of these, goodness, which, in consequence of being untainted, is enlightening and free from (all) misery, binds the soul, O sinless one! with the bond of pleasure and the bond of knowledge."
+    },
+    {
+      "id": "14.5",
+      "chapter": 14,
+      "verse": 5,
+      "sbe_id": "14.5",
+      "text": "Know that passion consists in being enamoured, and is produced from craving and attachment. That, O son of Kunt binds down the embodied (self) with the"
+    },
+    {
+      "id": "14.6",
+      "chapter": 14,
+      "verse": 6,
+      "sbe_id": "14.6",
+      "text": "These constitute nature. We must understand nature, with Professor Bhandarkar, as the hypothetical cause of the soul's feel- ing itself limited and conditioned."
+    },
+    {
+      "id": "14.7",
+      "chapter": 14,
+      "verse": 7,
+      "sbe_id": "14.7",
+      "text": "If nature is understood, as it usually is, to mean matter, its being made up of the qualities is inexplicable. Interpreted idealistically, as suggested by Professor Bhandarkar, the destruction of it spoken of at the close of the last chapter also becomes intelligible."
+    },
+    {
+      "id": "14.8",
+      "chapter": 14,
+      "verse": 8,
+      "sbe_id": "14.8",
+      "text": "By means of knowledge of the soul, the unreality of these manifestations is understood and nature is destroyed."
+    },
+    {
+      "id": "14.9",
+      "chapter": 14,
+      "verse": 9,
+      "sbe_id": "14.9",
+      "text": "bond of action. Darkness (you must) know to be born of ignorance, it deludes all embodied (selfs). And that, O descendant of Bharata! binds down (the self) with heedlessness, indolence, and sleep."
+    },
+    {
+      "id": "14.10",
+      "chapter": 14,
+      "verse": 10,
+      "sbe_id": "14.10",
+      "text": "Goodness unites (the self) with pleasure; passion, O descendant of Bharata! with action; and darkness with heedlessness, after shrouding up knowledge."
+    },
+    {
+      "id": "14.11",
+      "chapter": 14,
+      "verse": 11,
+      "sbe_id": "14.11",
+      "text": "Passion and darkness being repressed, goodness stands, descendant of Bharata Passion and goodness (being repressed), darkness; and likewise darkness and goodness (being repressed), passion 2."
+    },
+    {
+      "id": "14.12",
+      "chapter": 14,
+      "verse": 12,
+      "sbe_id": "14.12",
+      "text": "When in this body at all portals light (that is to say) knowledge prevails, then should one know goodness to be developed."
+    },
+    {
+      "id": "14.13",
+      "chapter": 14,
+      "verse": 13,
+      "sbe_id": "14.13",
+      "text": "Avarice, activity *, per- formance of actions, want of tranquillity, desire, these are produced, O chief of the descendants of Bha- rata! when passion is developed."
+    },
+    {
+      "id": "14.14",
+      "chapter": 14,
+      "verse": 14,
+      "sbe_id": "14.14",
+      "text": "Want of light, want of activity 5, heedlessness, and delusion, these are produced, O descendant of Kuru! when dark- ness is developed."
+    },
+    {
+      "id": "14.15",
+      "chapter": 14,
+      "verse": 15,
+      "sbe_id": "14.15",
+      "text": "When an embodied (self) en- counters death, while goodness is developed, then he reaches the untainted worlds of those who know the highest. Encountering death during (the preva-\nThe effects of each quality assert themselves, when the other two are held in check."
+    },
+    {
+      "id": "14.16",
+      "chapter": 14,
+      "verse": 16,
+      "sbe_id": "14.16",
+      "text": "From goodness is produced knowledge, from passion avarice 2, and from darkness heedlessness and delusion and igno- rance also."
+    },
+    {
+      "id": "14.17",
+      "chapter": 14,
+      "verse": 17,
+      "sbe_id": "14.17",
+      "text": "Those who adhere to (the ways of) goodness go up 3; the passionate remain in the middle; while those of the qualities of darkness, adhering to the ways of the lowest quality, go down."
+    },
+    {
+      "id": "14.18",
+      "chapter": 14,
+      "verse": 18,
+      "sbe_id": "14.18",
+      "text": "When a right-seeing person sees none but the qua- lities (to be) the doers (of all action), and knows what is above the qualities, he enters into my essence."
+    },
+    {
+      "id": "14.19",
+      "chapter": 14,
+      "verse": 19,
+      "sbe_id": "14.19",
+      "text": "The embodied (self), who transcends these three qualities, from which bodies are produced 5, attains immortality, being freed from birth and death and old age and misery."
+    },
+    {
+      "id": "14.20",
+      "chapter": 14,
+      "verse": 20,
+      "sbe_id": "14.20",
+      "text": "Arguna said:\nWhat are the characteristics, O lord! of one who has transcended these three qualities? What is his conduct, and how does he transcend these three qualities?"
+    },
+    {
+      "id": "14.21",
+      "chapter": 14,
+      "verse": 21,
+      "sbe_id": "14.21",
+      "text": "Lower creation, such as birds, beasts, &c."
+    },
+    {
+      "id": "14.22",
+      "chapter": 14,
+      "verse": 22,
+      "sbe_id": "14.22",
+      "text": "The Deity said:\nHe is said to have transcended the qualities, O son of"
+    },
+    {
+      "id": "14.23",
+      "chapter": 14,
+      "verse": 23,
+      "sbe_id": "14.23",
+      "text": "Pându! who is not averse to light and activity and delusion (when they) prevail, and who does not desire (them when they) cease¹; who sitting like one unconcerned is never perturbed by the qualities 2; who remains steady and moves 3 not, (thinking) merely that the qualities' exist; who is self-con- tained; to whom pain a"
+    },
+    {
+      "id": "14.24",
+      "chapter": 14,
+      "verse": 24,
+      "sbe_id": "14.24",
+      "text": "nd pleasure are alike; to whom a sod and a stone and gold are alike; to whom what is agreeable and what is disagreeable are alike; who has discernment; to whom censure and praise of himself are alike; who is alike in honour and dis- honour; who is alike towards the sides of friends and foes; and who abandons all action\"."
+    },
+    {
+      "id": "14.25",
+      "chapter": 14,
+      "verse": 25,
+      "sbe_id": "14.25",
+      "text": "And he who worships me with an unswerving devotion, transcends these qualities, and becomes fit for (entrance into) the essence of the Brahman."
+    },
+    {
+      "id": "14.26",
+      "chapter": 14,
+      "verse": 26,
+      "sbe_id": "14.26",
+      "text": "For I am the embodiment of the Brahman\", of indefea- sible immortality, of eternal piety, and of unbroken happiness."
+    },
+    {
+      "id": "14.27",
+      "chapter": 14,
+      "verse": 27,
+      "sbe_id": "14.27",
+      "text": "L.e. who does not feel troubled, for instance, thinking now I am actuated by a motive of passion or darkness, and so forth."
+    },
+    {
+      "id": "15.1",
+      "chapter": 15,
+      "verse": 1,
+      "sbe_id": "15.1",
+      "text": "He who knows it knows the Vedas. Upwards and downwards extend its branches, which are enlarged by the qualities, and the sprouts of which are sensuous objects. And downwards to this human world are continued its roots which lead on to action."
+    },
+    {
+      "id": "15.2",
+      "chapter": 15,
+      "verse": 2,
+      "sbe_id": "15.2",
+      "text": "Its form is not thus known here, nor (its) end, nor beginning, nor support. But having with the firm weapon of unconcern, cut this Asvat- tha, whose roots are firmly fixed, then should one seck for that seat from which those that go there never return, (thinking) that one rests on that same primal being from whom the ancient course (of worldly life) emanated."
+    },
+    {
+      "id": "15.3",
+      "chapter": 15,
+      "verse": 3,
+      "sbe_id": "15.3",
+      "text": "Those who are free from pride and delusion, who have overcome the evils of attachment, who are constant in (contemplating) the relation of the supreme and individual self, from whom desire has departed, who are free from the pairs (of opposites) called pleasure and pain, go undeluded to that imperishable seat. The"
+    },
+    {
+      "id": "15.4",
+      "chapter": 15,
+      "verse": 4,
+      "sbe_id": "15.4",
+      "text": "Asvattha stands here for the course of worldly life. Its roots are above, viz. the supreme being; its boughs are Hiranyagarbha and others of the higher beings. The Vedas are its leaves, pre- serving it as leaves preserve trees (another interpretation is that they are the causes of the fruit which the tree bears, i. e. salvation, &c.) Upwards and downwards, from the highest to the lowest of created things."
+    },
+    {
+      "id": "15.5",
+      "chapter": 15,
+      "verse": 5,
+      "sbe_id": "15.5",
+      "text": "Enlarged the qualities manifesting themselves, a6 Inily, senses, Ac; objects of sense are sprouts as they are at- tached to the senses, which are the tips of the branches above stated. The roots which extend downwards are the desires for various as body, senses, &c.; objects of sense are sprouts as they are at-"
+    },
+    {
+      "id": "15.6",
+      "chapter": 15,
+      "verse": 6,
+      "sbe_id": "15.6",
+      "text": "That is my highest abode, going to which none returns. An eternal portion of me it is, which, becoming an individual soul in the mortal world, draws (to itself) the senses with the mind as the sixth."
+    },
+    {
+      "id": "15.7",
+      "chapter": 15,
+      "verse": 7,
+      "sbe_id": "15.7",
+      "text": "Whenever the ruler (of the bodily frame) obtains or quits a body, he goes taking these (with him) as the wind (takes) perfumes from (their) seats 3."
+    },
+    {
+      "id": "15.8",
+      "chapter": 15,
+      "verse": 8,
+      "sbe_id": "15.8",
+      "text": "And presiding over the senses of hearing and seeing, and touch, and taste, and smell, and the mind, he enjoys sen- suous objects."
+    },
+    {
+      "id": "15.9",
+      "chapter": 15,
+      "verse": 9,
+      "sbe_id": "15.9",
+      "text": "Those who are deluded do not see (him) remaining in or quitting (a body), enjoying or joined to the qualities'; they see, who have eyes of knowledge. Devotees making efforts perceive him abiding within their selfs."
+    },
+    {
+      "id": "15.10",
+      "chapter": 15,
+      "verse": 10,
+      "sbe_id": "15.10",
+      "text": "But those whose selfs have not been refined, and who have no discern- ment, do not perceive him even (after) making efforts. Know that glory (to be) mine which, dwelling in the sun, lights up the whole world, or in the moon or fire. II2"
+    },
+    {
+      "id": "15.11",
+      "chapter": 15,
+      "verse": 11,
+      "sbe_id": "15.11",
+      "text": "enjoyments. Its form not thus known here, 1. e. to those who live and move in this world, thus viz. as above described."
+    },
+    {
+      "id": "15.12",
+      "chapter": 15,
+      "verse": 12,
+      "sbe_id": "15.12",
+      "text": "The man who knows the tree thus is said to know the Vedas, because knowledge of it is knowledge of the substance of the Vedas, which is, that the course of worldly life springs from the supreme, is kept up by Vedic rites, and destroyed by knowledge of the supreme."
+    },
+    {
+      "id": "15.13",
+      "chapter": 15,
+      "verse": 13,
+      "sbe_id": "15.13",
+      "text": "As to freedom fiom pride, cf. Sutta Nipâta, p. 4.\nPerceiving objects of sense, or feeling pleasure, pain, &c."
+    },
+    {
+      "id": "15.14",
+      "chapter": 15,
+      "verse": 14,
+      "sbe_id": "15.14",
+      "text": "I becoming the fire, and dwelling in the bodies of (all) creatures, and united with the upward and downward life-breaths, cause digestion of the fourfold food. And I am placed in the heart of all; from me (come) memory, knowledge, and their removal;"
+    },
+    {
+      "id": "15.15",
+      "chapter": 15,
+      "verse": 15,
+      "sbe_id": "15.15",
+      "text": "I alone am to be learnt from all the Vedas; I am the author of the Vedantas; and I alone know the Vedas. There are these two beings in the world, the destructible and the inde- structible. The destructible (includes) all things."
+    },
+    {
+      "id": "15.16",
+      "chapter": 15,
+      "verse": 16,
+      "sbe_id": "15.16",
+      "text": "The unconcerned one is (what is) called the inde- structible. But the being supreme is yet another, called the highest self, who as the inexhaustible lord, pervading the three worlds, supports (them). And since I transcend the destructible, and since I am higher also than the indestructible\", therefore As a"
+    },
+    {
+      "id": "15.17",
+      "chapter": 15,
+      "verse": 17,
+      "sbe_id": "15.17",
+      "text": "portion explains how souls do come back in some cases. general rule, 'all going ends in returning.' But the soul is an exception in some cases, as the 'going' to the Brahman is going to the fountain-head. Then the question arises, How does the severance come off at all? And that is what the lines up to this ex explain."
+    },
+    {
+      "id": "15.18",
+      "chapter": 15,
+      "verse": 18,
+      "sbe_id": "15.18",
+      "text": "Entering in the form of the goddess earth,' say Anandlagiri and Madhusudana. Support, i. e. by keeping the earth from falling or crumbling away. The moon is said to nourish herbs by commu- cating to them some of her ‘juice’ The moon, it may be noted, is called 'watery star' by Shakespeare."
+    },
+    {
+      "id": "15.19",
+      "chapter": 15,
+      "verse": 19,
+      "sbe_id": "15.19",
+      "text": "As to her relation to the vegetable kingdom, see Matsya-purâza XXIII, stanza 10 seq. nicating to them some of her 'juice.' The moon, it may be noted,\nThe two are the whole collection of things as they appear and their material cause."
+    },
+    {
+      "id": "15.20",
+      "chapter": 15,
+      "verse": 20,
+      "sbe_id": "15.20",
+      "text": "The supreme being is a third principle. [8] I\n(8) By\n14 sHAGavApetrA,"
+    },
+    {
+      "id": "16.1",
+      "chapter": 16,
+      "verse": 1,
+      "sbe_id": "16.1",
+      "text": "Ostentatiousness, pride, vanity\", anger, and also harshness and ignorance (are) his, O son of Prithâ! who is born to demoniac\" endowments. Godlike endowments are deemed to be (means) for"
+    },
+    {
+      "id": "16.2",
+      "chapter": 16,
+      "verse": 2,
+      "sbe_id": "16.2",
+      "text": "scil, of steeming oneself too highly; harsh-\nfinal emancipation, demoniac for bondage."
+    },
+    {
+      "id": "16.3",
+      "chapter": 16,
+      "verse": 3,
+      "sbe_id": "16.3",
+      "text": "Grieve not, O descendant of"
+    },
+    {
+      "id": "16.4",
+      "chapter": 16,
+      "verse": 4,
+      "sbe_id": "16.4",
+      "text": "Bharata! you are born to god- like endowments. (There are) two classes of created beings in this world, the godlike and the demoniac; the godlike (class) has been described at length; now hear from me, O son of Pritha! about the demoniac."
+    },
+    {
+      "id": "16.5",
+      "chapter": 16,
+      "verse": 5,
+      "sbe_id": "16.5",
+      "text": "Demoniac persons know not action or inaction, neither purity nor yet (correct) conduct nor veracity are in them."
+    },
+    {
+      "id": "16.6",
+      "chapter": 16,
+      "verse": 6,
+      "sbe_id": "16.6",
+      "text": "They say the universe is devoid of truth 3, devoid of fixed principle, and devoid of a ruler, produced by union (of male and female) caused by lust 5, and nothing else."
+    },
+    {
+      "id": "16.7",
+      "chapter": 16,
+      "verse": 7,
+      "sbe_id": "16.7",
+      "text": "Holding this view, (these) enemies of the world, of ruined selfs, of little knowledge, and of ferocious actions, are born for the destruction (of the world)."
+    },
+    {
+      "id": "16.8",
+      "chapter": 16,
+      "verse": 8,
+      "sbe_id": "16.8",
+      "text": "Entertaining insatiable desire, full of vanity, ostentatiousness, and frenzy, they adopt false notions through delusion, and engage in unholy observances."
+    },
+    {
+      "id": "16.9",
+      "chapter": 16,
+      "verse": 9,
+      "sbe_id": "16.9",
+      "text": "Indulging in boundless thoughts ending with death, given up to the enjoyment of objects of desire, being resolved that that is all, bound down by nets of hopes in hundreds, given up to anger and desire, they wish"
+    },
+    {
+      "id": "16.10",
+      "chapter": 16,
+      "verse": 10,
+      "sbe_id": "16.10",
+      "text": "\"Such as that by propitiating a certain divinity by a certain rite they may obtain treasure and so forth."
+    },
+    {
+      "id": "16.11",
+      "chapter": 16,
+      "verse": 11,
+      "sbe_id": "16.11",
+      "text": "Till their last moments, thinking of making new acquisitions and preserving old ones. I 2\nto obtain heaps of wealth unfairly for enjoying objects of desire."
+    },
+    {
+      "id": "16.12",
+      "chapter": 16,
+      "verse": 12,
+      "sbe_id": "16.12",
+      "text": "This have I obtained to-day; this wish I will obtain; this wealth is mine; and this also shall be mine; this foe I have killed; others too I will destroy;"
+    },
+    {
+      "id": "16.13",
+      "chapter": 16,
+      "verse": 13,
+      "sbe_id": "16.13",
+      "text": "I am lord, I am the enjoyer, I am perfect, strong, happy; I have wealth;"
+    },
+    {
+      "id": "16.14",
+      "chapter": 16,
+      "verse": 14,
+      "sbe_id": "16.14",
+      "text": "I am of noble birth; who else is like me? I will sacrifice\"; I will make gifts; I will rejoice.'"
+    },
+    {
+      "id": "16.15",
+      "chapter": 16,
+      "verse": 15,
+      "sbe_id": "16.15",
+      "text": "Thus deluded by ignorance, tossed about by numerous thoughts, sur- rounded by the net of delusion, and attached to the enjoyment of objects of desire, they fall down into impure hell."
+    },
+    {
+      "id": "16.16",
+      "chapter": 16,
+      "verse": 16,
+      "sbe_id": "16.16",
+      "text": "Honoured (only) by themselves, void of humility, and full of the pride and frenzy of wealth, these calumniators (of the virtuous) perform sacrifices, which are sacrifices only in nam"
+    },
+    {
+      "id": "16.17",
+      "chapter": 16,
+      "verse": 17,
+      "sbe_id": "16.17",
+      "text": "e, with ostentatiousness and against prescribed rules³; in- dulging (their) vanity, brute force, arrogance, lust, and anger; and hating me in their own bodies and in those of others."
+    },
+    {
+      "id": "16.18",
+      "chapter": 16,
+      "verse": 18,
+      "sbe_id": "16.18",
+      "text": "These enemies, ferocious, meanest of men, and unholy, I continually hurl down to these worlds, only into demoniac wombs."
+    },
+    {
+      "id": "16.19",
+      "chapter": 16,
+      "verse": 19,
+      "sbe_id": "16.19",
+      "text": "Coming into demoniac wombs, deluded in every birth, they go down to the vilest state, O son of Kunti! without ever coming to me."
+    },
+    {
+      "id": "16.20",
+      "chapter": 16,
+      "verse": 20,
+      "sbe_id": "16.20",
+      "text": "Threefold is this way to hell,-"
+    },
+    {
+      "id": "16.21",
+      "chapter": 16,
+      "verse": 21,
+      "sbe_id": "16.21",
+      "text": "for sacrifices than others."
+    },
+    {
+      "id": "16.22",
+      "chapter": 16,
+      "verse": 22,
+      "sbe_id": "16.22",
+      "text": "That is, because of indulgence in vanity, &c."
+    },
+    {
+      "id": "16.23",
+      "chapter": 16,
+      "verse": 23,
+      "sbe_id": "16.23",
+      "text": "Vanity believing oneself to have virtues which"
+    },
+    {
+      "id": "16.24",
+      "chapter": 16,
+      "verse": 24,
+      "sbe_id": "16.24",
+      "text": "one has not; arrogance proud dis- dain of others."
+    },
+    {
+      "id": "17.1",
+      "chapter": 17,
+      "verse": 1,
+      "sbe_id": "17.1",
+      "text": "The Deity said:\nFaith is of three kinds in embodied (beings), it is produced from dispositions."
+    },
+    {
+      "id": "17.2",
+      "chapter": 17,
+      "verse": 2,
+      "sbe_id": "17.2",
+      "text": "It is of the quality of goodness, of the quality of passion, and of the quality of darkness. Hear about it."
+    },
+    {
+      "id": "17.3",
+      "chapter": 17,
+      "verse": 3,
+      "sbe_id": "17.3",
+      "text": "The faith of all, O descendant of Bharata! is conformable to the\n118 BuacavapelTA."
+    },
+    {
+      "id": "17.4",
+      "chapter": 17,
+      "verse": 4,
+      "sbe_id": "17.4",
+      "text": "Those of the quality of goodness worship the gods; those of the quality of passion the Yakshas and Rakshases³; and the others, the people of the quality of darkness, worship departed (spirits) and the multitudes of Bhutas."
+    },
+    {
+      "id": "17.5",
+      "chapter": 17,
+      "verse": 5,
+      "sbe_id": "17.5",
+      "text": "Know those to be of demoniac convictions, who practise fierce penance * not ordained by scrip- ture; who are full of ostentatiousness and egoism, and of desire, attachment, and stubbornness; who are without discernment; and who torment the groups of organs in (their) bodies, and me also seated within (those) bodies."
+    },
+    {
+      "id": "17.6",
+      "chapter": 17,
+      "verse": 6,
+      "sbe_id": "17.6",
+      "text": "The food also, which is liked by all, and likewise the sacrifice, the penance, and gifts, are of three kinds. Listen to the distinctions regarding them as follows."
+    },
+    {
+      "id": "17.7",
+      "chapter": 17,
+      "verse": 7,
+      "sbe_id": "17.7",
+      "text": "The kinds of food which increase life, energy, strength, health, comfort, and relish, which are savoury, oleaginous, full of nutrition, and agreeable, are liked by the good."
+    },
+    {
+      "id": "17.8",
+      "chapter": 17,
+      "verse": 8,
+      "sbe_id": "17.8",
+      "text": "The kinds of food which are bitter, acid, saltish, too hot, sharp, rough, and burning, and which cause pain, grief, and disease, are desired by the passionate. And the food which is cold, tasteless, stinking, stale, impure, and even leavings, are liked by the dark."
+    },
+    {
+      "id": "17.9",
+      "chapter": 17,
+      "verse": 9,
+      "sbe_id": "17.9",
+      "text": "That sacrifice is good which, being prescribed in (scripture) ordinances, is performed by persons\nFaith is the dominant principle in man, and he is good, pas- sionate, or dark, as his faith is."
+    },
+    {
+      "id": "17.10",
+      "chapter": 17,
+      "verse": 10,
+      "sbe_id": "17.10",
+      "text": "Goldstücker, Remains, I, 154."
+    },
+    {
+      "id": "17.11",
+      "chapter": 17,
+      "verse": 11,
+      "sbe_id": "17.11",
+      "text": "But when a sacrifice is performed, O highest of the descendants of Bharata! with an expectation of fruit (from it), and for the purpose of ostentation, know that sacrifice (to be) passionate."
+    },
+    {
+      "id": "17.12",
+      "chapter": 17,
+      "verse": 12,
+      "sbe_id": "17.12",
+      "text": "They call that sacrifice dark, which is against the ordinances (of scripture), in which no food is dealt out (to Brâh- manas, &c.), which is devoid of Mantras ¹, devoid of Dakshinâ presents, and which is without faith."
+    },
+    {
+      "id": "17.13",
+      "chapter": 17,
+      "verse": 13,
+      "sbe_id": "17.13",
+      "text": "Paying reverence to gods, Brahmazas, preceptors, and men of knowledge; purity 2, straightforward- ness, life as Brahmakârin, and harmlessness, (this) is called the penance bodily."
+    },
+    {
+      "id": "17.14",
+      "chapter": 17,
+      "verse": 14,
+      "sbe_id": "17.14",
+      "text": "The speech which causes no sorrow, which is true, agreeable, and beneficial, and the study of the Vedas, (this) is called the penance vocal."
+    },
+    {
+      "id": "17.15",
+      "chapter": 17,
+      "verse": 15,
+      "sbe_id": "17.15",
+      "text": "Calmness of mind, mildness, taci- turnity, self-restraint, and purity of heart, this is called the penance mental."
+    },
+    {
+      "id": "17.16",
+      "chapter": 17,
+      "verse": 16,
+      "sbe_id": "17.16",
+      "text": "This threefold penance, practised with perfect faith, by men who do not wish for the fruit, and who are possessed of devotion, is called good. The penance which is done for respect, honour, and reverence, and with ostenta-"
+    },
+    {
+      "id": "17.17",
+      "chapter": 17,
+      "verse": 17,
+      "sbe_id": "17.17",
+      "text": "Cleanliness of body; straightforwardness=not doing prohibited acts; harmlessness not injuring any living beings. These are 'bodily,' because the body is the main instrument in these actions."
+    },
+    {
+      "id": "17.18",
+      "chapter": 17,
+      "verse": 18,
+      "sbe_id": "17.18",
+      "text": "Respect people rising to receive onc, &c.; honour-people saying 'this is a holy man,' &c.; reverence-people washing one's feet, &c."
+    },
+    {
+      "id": "17.19",
+      "chapter": 17,
+      "verse": 19,
+      "sbe_id": "17.19",
+      "text": "tiousness, and which is uncertain and transient¹, is here called passionate."
+    },
+    {
+      "id": "17.20",
+      "chapter": 17,
+      "verse": 20,
+      "sbe_id": "17.20",
+      "text": "And that penance is de- scribed as dark, which is performed under a mis- guided conviction, with pain to oneself, or for the destruction of another."
+    },
+    {
+      "id": "17.21",
+      "chapter": 17,
+      "verse": 21,
+      "sbe_id": "17.21",
+      "text": "That gift is said (to be) good, which is given, because it ought to be given, to one who (can) do no service (in return), at a (proper) place and time, and to a (proper) person."
+    },
+    {
+      "id": "17.22",
+      "chapter": 17,
+      "verse": 22,
+      "sbe_id": "17.22",
+      "text": "But that gift which is given with much difficulty, for a return of services, or even with an expectation of fruit, is said to be passionate."
+    },
+    {
+      "id": "17.23",
+      "chapter": 17,
+      "verse": 23,
+      "sbe_id": "17.23",
+      "text": "And that gift is described as dark, which is given to unfit persons, at an unfit place and time, without respect, and with contempt."
+    },
+    {
+      "id": "17.24",
+      "chapter": 17,
+      "verse": 24,
+      "sbe_id": "17.24",
+      "text": "Om, Tad, and Sat, this is said (to be) the threefold designation of the Brahman. By that, the Brahmanas and the Vedas and sacrifices were created in olden times."
+    },
+    {
+      "id": "17.25",
+      "chapter": 17,
+      "verse": 25,
+      "sbe_id": "17.25",
+      "text": "Hence, the performance by those who study the Brahman, of sacrifices, gifts, and penances, prescribed by the ordinances (of scrip- ture), always commence after saying 'Om."
+    },
+    {
+      "id": "17.26",
+      "chapter": 17,
+      "verse": 26,
+      "sbe_id": "17.26",
+      "text": "Those who desire final emancipation perform the various acts of sacrifice and penance, and the various acts of gift, without expectation of fruit, after (saying) 'Tad'.'"
+    },
+    {
+      "id": "17.27",
+      "chapter": 17,
+      "verse": 27,
+      "sbe_id": "17.27",
+      "text": "'Sat' is employed to express existence and good- ness; and likewise, O son of Prithâ! the word 'Sat' is used to express an auspicious act."
+    },
+    {
+      "id": "17.28",
+      "chapter": 17,
+      "verse": 28,
+      "sbe_id": "17.28",
+      "text": "Constancy in I20\nThe fruit of which is uncertain or perishable.\nHeaven &c. as a reward for liberality."
+    },
+    {
+      "id": "18.1",
+      "chapter": 18,
+      "verse": 1,
+      "sbe_id": "18.1",
+      "text": "Arguna said: O you of mighty arms! O Hrishikesa! O de- stroyer of Kesin! I wish to know the truth about renunciation and abandonment distinctly."
+    },
+    {
+      "id": "18.2",
+      "chapter": 18,
+      "verse": 2,
+      "sbe_id": "18.2",
+      "text": "The Deity said:\nBy renunciation the sages understand the rejection of actions done with desires. The wise call the abandonment of the fruit of all actions (by the name) abandonment."
+    },
+    {
+      "id": "18.3",
+      "chapter": 18,
+      "verse": 3,
+      "sbe_id": "18.3",
+      "text": "Some wise men say, that action should be abandoned as being full of evil; and others, that the actions of sacrifice, gift, and penance"
+    },
+    {
+      "id": "18.4",
+      "chapter": 18,
+      "verse": 4,
+      "sbe_id": "18.4",
+      "text": "The meaning of this whole passage seems to be that these three words, which designate the Brahman, have distinct uses, as specified. '"
+    },
+    {
+      "id": "18.5",
+      "chapter": 18,
+      "verse": 5,
+      "sbe_id": "18.5",
+      "text": "Om,' says Nilakantha, is employed whether the action is done with any special desire or not. Those who study the Brahman there means 'study the Vedas.' 'Tad' is employed in case of actions without desires only. '"
+    },
+    {
+      "id": "18.6",
+      "chapter": 18,
+      "verse": 6,
+      "sbe_id": "18.6",
+      "text": "Sat' is employed, according to Sankara, in case of existence, such as the birth of a first son; 'goodness,' the reclamation of a bad man; 'auspicious acts,' mar- riage, &c."
+    },
+    {
+      "id": "18.7",
+      "chapter": 18,
+      "verse": 7,
+      "sbe_id": "18.7",
+      "text": "The intelligent use of these terms as here specified is said to cure any defects in the actions, the various classes of which are mentioned before."
+    },
+    {
+      "id": "18.8",
+      "chapter": 18,
+      "verse": 8,
+      "sbe_id": "18.8",
+      "text": "should not be abandoned. As to that abandonment, O best of the descendants of Bharata! listen to my decision; for abandonment, O bravest of men! is described (to be) threefold."
+    },
+    {
+      "id": "18.9",
+      "chapter": 18,
+      "verse": 9,
+      "sbe_id": "18.9",
+      "text": "The actions of sacrifice, gift, and penance should not be abandoned; they must needs be performed; for sacrifices, gifts, and penances are means of sanctification to the wise."
+    },
+    {
+      "id": "18.10",
+      "chapter": 18,
+      "verse": 10,
+      "sbe_id": "18.10",
+      "text": "But even these actions, O son of Pritha! should be per- formed, abandoning attachment and fruit; such is my excellent and decided opinion."
+    },
+    {
+      "id": "18.11",
+      "chapter": 18,
+      "verse": 11,
+      "sbe_id": "18.11",
+      "text": "The renunciation of prescribed action is not proper. Its abandon- ment through delusion¹ is described as of the quality of darkness."
+    },
+    {
+      "id": "18.12",
+      "chapter": 18,
+      "verse": 12,
+      "sbe_id": "18.12",
+      "text": "When a man abandons action, merely as being troublesome, through fear of bodily afflic- tion, he does not obtain the fruit 2 of abandonment by making (such) passionate abandonment."
+    },
+    {
+      "id": "18.13",
+      "chapter": 18,
+      "verse": 13,
+      "sbe_id": "18.13",
+      "text": "When prescribed action is performed, O Arguna! aban- doning attachment and fruit also, merely because it ought to be performed, that is deemed (to be) a good abandonment."
+    },
+    {
+      "id": "18.14",
+      "chapter": 18,
+      "verse": 14,
+      "sbe_id": "18.14",
+      "text": "He who is possessed of abandon- ment, being full of goodness, and talented, and having his doubts destroyed, is not averse from unpleasant actions, is not attached to pleasant' (ones)."
+    },
+    {
+      "id": "18.15",
+      "chapter": 18,
+      "verse": 15,
+      "sbe_id": "18.15",
+      "text": "Since no embodied (being) can abandon actions without exception, he is said to be pos sessed of abandonment, who abandons the fruit of action."
+    },
+    {
+      "id": "18.16",
+      "chapter": 18,
+      "verse": 16,
+      "sbe_id": "18.16",
+      "text": "The threefold fruit of action, agreeable, dis- agreeable, and mixed, accrues after death to those who are not possessed of abandonment, but never to\nWithout delusion no such abandonment will occur.\nNamely, final emancipation, by means of purity of heart."
+    },
+    {
+      "id": "18.17",
+      "chapter": 18,
+      "verse": 17,
+      "sbe_id": "18.17",
+      "text": "The substratum, the agent likewise, the various sorts of organs, and the various and distinct movements, and with these the deities, too, as the fifth."
+    },
+    {
+      "id": "18.18",
+      "chapter": 18,
+      "verse": 18,
+      "sbe_id": "18.18",
+      "text": "Whatever action, just or otherwise, a man performs with his body, speech, and mind, these five are its causes."
+    },
+    {
+      "id": "18.19",
+      "chapter": 18,
+      "verse": 19,
+      "sbe_id": "18.19",
+      "text": "That being so, the undiscerning man, who being of an unrefined under- standing, sees the agent in the immaculate self, sees not (rightly)."
+    },
+    {
+      "id": "18.20",
+      "chapter": 18,
+      "verse": 20,
+      "sbe_id": "18.20",
+      "text": "He who has no feeling of egoism 4, and whose mind is not tainted, even though he kills (all) these people, kills not, is not fettered (by the action)."
+    },
+    {
+      "id": "18.21",
+      "chapter": 18,
+      "verse": 21,
+      "sbe_id": "18.21",
+      "text": "Knowledge, the object of knowledge, the knower-threefold is the prompting to action. The instrument, the action, the agent, thus in brief is action threefold."
+    },
+    {
+      "id": "18.22",
+      "chapter": 18,
+      "verse": 22,
+      "sbe_id": "18.22",
+      "text": "Knowledge and action and agent\nEgoism the feeling that he is the doer of the action; taint= the feeling that the fruit of the action must accrue to him."
+    },
+    {
+      "id": "18.23",
+      "chapter": 18,
+      "verse": 23,
+      "sbe_id": "18.23",
+      "text": "are declared in the enumeration of qualities' (to be). of three classes only, according to the difference of qualities. Hear about these also as they really are."
+    },
+    {
+      "id": "18.24",
+      "chapter": 18,
+      "verse": 24,
+      "sbe_id": "18.24",
+      "text": "Know that knowledge to be good, by which (a man) sees one entity, inexhaustible, and not different in all things (apparently) different2 (from one another)."
+    },
+    {
+      "id": "18.25",
+      "chapter": 18,
+      "verse": 25,
+      "sbe_id": "18.25",
+      "text": "Know that knowledge to be passionate, which is (based) on distinctions 3 (between different entities), which sees in all things various entities of different kinds."
+    },
+    {
+      "id": "18.26",
+      "chapter": 18,
+      "verse": 26,
+      "sbe_id": "18.26",
+      "text": "And that is described as dark, which clings to one created (thing) only as everything, which is devoid of reason, devoid of real principle, and in- significant."
+    },
+    {
+      "id": "18.27",
+      "chapter": 18,
+      "verse": 27,
+      "sbe_id": "18.27",
+      "text": "That action is called good, which is prescribed, which is devoid of attachment, which is not done from (motives of) affection or aversion, (and which is done) by one not wishing for the fruit."
+    },
+    {
+      "id": "18.28",
+      "chapter": 18,
+      "verse": 28,
+      "sbe_id": "18.28",
+      "text": "That is described as passionate, which (oc- casions) much trouble, is performed by one who wishes for objects of desire, or one who is full of egotism."
+    },
+    {
+      "id": "18.29",
+      "chapter": 18,
+      "verse": 29,
+      "sbe_id": "18.29",
+      "text": "The action is called dark, which is com- menced through delusion, without regard to con- sequences, loss, injury, or strength."
+    },
+    {
+      "id": "18.30",
+      "chapter": 18,
+      "verse": 30,
+      "sbe_id": "18.30",
+      "text": "That agent is called good, who has cast off attachment, who is free from egotistic talk, who is possessed of courage and energy, and unaffected by success or ill-success."
+    },
+    {
+      "id": "18.31",
+      "chapter": 18,
+      "verse": 31,
+      "sbe_id": "18.31",
+      "text": "That agent is called passionate, who is full of affections\",\nConsequences = good or evil resulting; loss of wealth or strength; injury to others; strength one's own capacity.\nj real principle=truth, view of in comprehionsiveness."
+    },
+    {
+      "id": "18.32",
+      "chapter": 18,
+      "verse": 32,
+      "sbe_id": "18.32",
+      "text": "who wishes for the fruit of actions, who is covetous, cruel, and impure, and feels joy and sorrow. That agent is called dark, who is without applica- tion, void of discernment, headstrong, crafty, ma- licious, lazy, melancholy, and slow."
+    },
+    {
+      "id": "18.33",
+      "chapter": 18,
+      "verse": 33,
+      "sbe_id": "18.33",
+      "text": "Now hear, O Dhanafigaya! the threefold division of intelligence® and courage, according to qualities, which I am about to declare exhaustively and distinctly."
+    },
+    {
+      "id": "18.34",
+      "chapter": 18,
+      "verse": 34,
+      "sbe_id": "18.34",
+      "text": "That intelligence, O son of Pritha! is good which under- stands action and inaction ³, what ought to be done and what ought not to be done, danger and the absence of danger, emancipation and bondage."
+    },
+    {
+      "id": "18.35",
+      "chapter": 18,
+      "verse": 35,
+      "sbe_id": "18.35",
+      "text": "That intelligence, O son of Prithâ! is passionate, by which one imperfectly understands piety and impiety, what ought to be done and also what ought not to be done. That intelligence,"
+    },
+    {
+      "id": "18.36",
+      "chapter": 18,
+      "verse": 36,
+      "sbe_id": "18.36",
+      "text": "O son of Prithâ! is dark, which shrouded by darkness, understands impiety (to be) picty, and all things incorrectly."
+    },
+    {
+      "id": "18.37",
+      "chapter": 18,
+      "verse": 37,
+      "sbe_id": "18.37",
+      "text": "That courage, O son of Prithâ! is good courage, which is unswerving, and by which one controls the operations of the mind, breath, and senses, through abstraction."
+    },
+    {
+      "id": "18.38",
+      "chapter": 18,
+      "verse": 38,
+      "sbe_id": "18.38",
+      "text": "But, O Arguna! that courage is passionate, by which one adheres to piety, lust, and wealth, and through attachment wishes, Dhanañgaya! the threefold division of intelligence 2"
+    },
+    {
+      "id": "18.39",
+      "chapter": 18,
+      "verse": 39,
+      "sbe_id": "18.39",
+      "text": "Always co-existing with mental abstraction and supporting it.\nThee of the aims of mankind, the highest being final emanci- pation."
+    },
+    {
+      "id": "18.40",
+      "chapter": 18,
+      "verse": 40,
+      "sbe_id": "18.40",
+      "text": "In the view of the Gîtâ, piety, leading only to heaven, is of doubtful benefit."
+    },
+    {
+      "id": "18.41",
+      "chapter": 18,
+      "verse": 41,
+      "sbe_id": "18.41",
+      "text": "That happiness is called good, in which one is pleased after repetition¹ (of enjoyment), and reaches the close of all misery,"
+    },
+    {
+      "id": "18.42",
+      "chapter": 18,
+      "verse": 42,
+      "sbe_id": "18.42",
+      "text": "which is like poison first and comparable to nectar in the long run, and which is produced from a clear knowledge of the self."
+    },
+    {
+      "id": "18.43",
+      "chapter": 18,
+      "verse": 43,
+      "sbe_id": "18.43",
+      "text": "That happiness is called passionate, which (flows) from contact between the senses and their objects, and which is at first comparable to nectar and in the long run like poison."
+    },
+    {
+      "id": "18.44",
+      "chapter": 18,
+      "verse": 44,
+      "sbe_id": "18.44",
+      "text": "That happiness is described as dark, which arises from sleep, laziness, heedlessness, which deludes the self, both at first and in its consequences."
+    },
+    {
+      "id": "18.45",
+      "chapter": 18,
+      "verse": 45,
+      "sbe_id": "18.45",
+      "text": "There is no entity either on earth or in heaven among the gods, which is free from these three qualities born of nature."
+    },
+    {
+      "id": "18.46",
+      "chapter": 18,
+      "verse": 46,
+      "sbe_id": "18.46",
+      "text": "The duties of Brahmanas, Kshatriyas, and Vaisyas, and of Sudras, too, O terror of your foes! are distin- guished according to the qualities born of nature\"."
+    },
+    {
+      "id": "18.47",
+      "chapter": 18,
+      "verse": 47,
+      "sbe_id": "18.47",
+      "text": "Tranquillity', restraint of the senses, penance, purity; forgiveness, straightforwardness, also knowledge, ex- perience, and belief (in a future world), this is the natural duty of Brahmanas."
+    },
+    {
+      "id": "18.48",
+      "chapter": 18,
+      "verse": 48,
+      "sbe_id": "18.48",
+      "text": "Valour, glory, courage,\ndexterity, not slinking away from battle, gifts, exer- cise of lordly power, this is the natural duty of Ksha- triyas."
+    },
+    {
+      "id": "18.49",
+      "chapter": 18,
+      "verse": 49,
+      "sbe_id": "18.49",
+      "text": "Agriculture, tending cattle, trade, (this) is the natural duty of Vaisyas."
+    },
+    {
+      "id": "18.50",
+      "chapter": 18,
+      "verse": 50,
+      "sbe_id": "18.50",
+      "text": "And the natural duty of Sudras, too, consists in service. (Every) man intent on his own respective duties obtains perfection³. Listen, now, how one intent on one's own duty obtains per- fection."
+    },
+    {
+      "id": "18.51",
+      "chapter": 18,
+      "verse": 51,
+      "sbe_id": "18.51",
+      "text": "Worshipping, by (the performance of) his own duty, him from whom all things proceed, and by whom all this is permeated, a man obtains per- fection."
+    },
+    {
+      "id": "18.52",
+      "chapter": 18,
+      "verse": 52,
+      "sbe_id": "18.52",
+      "text": "One's duty, though defective, is better than another's duty well performed. Performing the duty prescribed by nature, one does not incur sin."
+    },
+    {
+      "id": "18.53",
+      "chapter": 18,
+      "verse": 53,
+      "sbe_id": "18.53",
+      "text": "O son of Kunti! one should not abandon a natural duty though tainted with evil; for all actions are enve- loped by evil, as fire by smoke."
+    },
+    {
+      "id": "18.54",
+      "chapter": 18,
+      "verse": 54,
+      "sbe_id": "18.54",
+      "text": "One who is self- restrained, whose understanding is unattached every- where, from whom affections have departed, obtains the supreme perfection of freedom from action by renunciation."
+    },
+    {
+      "id": "18.55",
+      "chapter": 18,
+      "verse": 55,
+      "sbe_id": "18.55",
+      "text": "Learn from me, only in brief, O son of Kunti! how one who has obtained perfection at- tains the Brahman, which is the highest culmination of knowledge."
+    },
+    {
+      "id": "18.56",
+      "chapter": 18,
+      "verse": 56,
+      "sbe_id": "18.56",
+      "text": "A man possessed of a pure under- standing, controlling his self by courage, discarding sound and other objects of sense, casting off af"
+    },
+    {
+      "id": "18.57",
+      "chapter": 18,
+      "verse": 57,
+      "sbe_id": "18.57",
+      "text": "fection\nand aversion; who frequents clean places, who eats little, whose speech, body, and mind are restrained, who is always intent o"
+    },
+    {
+      "id": "18.58",
+      "chapter": 18,
+      "verse": 58,
+      "sbe_id": "18.58",
+      "text": "n meditation and mental abstrac- tion, and has recourse to unconcern, who abandoning egoism², stubbornness, arrogance, desire, anger, a"
+    },
+    {
+      "id": "18.59",
+      "chapter": 18,
+      "verse": 59,
+      "sbe_id": "18.59",
+      "text": "nd (all) belongings, has no (thought that this or that is) mine, and who is tranquil, becomes fit for assimila- tion with the Brahman."
+    },
+    {
+      "id": "18.60",
+      "chapter": 18,
+      "verse": 60,
+      "sbe_id": "18.60",
+      "text": "Thus reaching the Brah- man, and with a tranquil self, he grieves not, wishes not; but being alike to all beings, obtains the highest devotion to me."
+    },
+    {
+      "id": "18.61",
+      "chapter": 18,
+      "verse": 61,
+      "sbe_id": "18.61",
+      "text": "By (that) devotion he truly understands who I am and how great. And then understanding me truly, he forthwith enters into my (essence)."
+    },
+    {
+      "id": "18.62",
+      "chapter": 18,
+      "verse": 62,
+      "sbe_id": "18.62",
+      "text": "Even performing all actions, always depending on me, he, through my favour, obtains the imperishable and eternal seat."
+    },
+    {
+      "id": "18.63",
+      "chapter": 18,
+      "verse": 63,
+      "sbe_id": "18.63",
+      "text": "Dedi- cating in thought all actions to me, be constantly given up to me, (placing) your thoughts on me, through recourse to mental abstraction. (Placing) your thoughts on me, you will cross over all difficulties by my favour."
+    },
+    {
+      "id": "18.64",
+      "chapter": 18,
+      "verse": 64,
+      "sbe_id": "18.64",
+      "text": "But if you will not listen through egotism 5, you will be ruined. If entertaining egotism, you think that you may not fight, vain, indeed, is that resolution of yours."
+    },
+    {
+      "id": "18.65",
+      "chapter": 18,
+      "verse": 65,
+      "sbe_id": "18.65",
+      "text": "Nature will constrain you. That, O son of Kunti! which through delu- sion you do not wish to do, you will do involuntarily,\ntied down by your own duty, flowing from your nature."
+    },
+    {
+      "id": "18.66",
+      "chapter": 18,
+      "verse": 66,
+      "sbe_id": "18.66",
+      "text": "On me (place) your mind, become my devotee, sacrifice to me, reverence me, you will certainly come to me. I declare to you truly, you are dear to me. Forsaking all duties\", come to me as (your) sole refuge. I will release you from all sins. Be not grieved."
+    },
+    {
+      "id": "18.67",
+      "chapter": 18,
+      "verse": 67,
+      "sbe_id": "18.67",
+      "text": "Thus have I declared to you the knowledge more mysterious than any mystery. thoroughly, and then act as you like. Once more, listen to my excellent words-most mysterious of all. Strongly I like you, therefore I will declare what is for your welfare."
+    },
+    {
+      "id": "18.68",
+      "chapter": 18,
+      "verse": 68,
+      "sbe_id": "18.68",
+      "text": "The lord, O Arguna is seated in the region of the heart' of all beings, turning round all beings (as though) mounted on a machine, by his delusion. With him, O descendant of Bharata! seek shelter in every way2; by his favour you will obtain the highest tranquillity, the eternal seat."
+    },
+    {
+      "id": "18.69",
+      "chapter": 18,
+      "verse": 69,
+      "sbe_id": "18.69",
+      "text": "This you should never declare to one who performs no penance, who is not a devotee, nor to one who does not wait on (some preceptor), nor yet to one who calumniates me."
+    },
+    {
+      "id": "18.70",
+      "chapter": 18,
+      "verse": 70,
+      "sbe_id": "18.70",
+      "text": "He who, with the highest devotion to me, will pro- claim this supreme mystery among my devotees, will come to me, freed from (all) doubts. No one Ponder over it K\ntho~\n130 buacavancfa,"
+    },
+    {
+      "id": "18.71",
+      "chapter": 18,
+      "verse": 71,
+      "sbe_id": "18.71",
+      "text": "And the man, also, who with faith and without carping will listen (to this), will be freed (from sin), and attain to the holy regions of those who perform pious acts."
+    },
+    {
+      "id": "18.72",
+      "chapter": 18,
+      "verse": 72,
+      "sbe_id": "18.72",
+      "text": "Have you listened to this, O son of Pritha! with a mind (fixed) on (this) one point only? Has your delusion (caused) by ignorance been de- stroyed, O Dhanañgaya?"
+    },
+    {
+      "id": "18.73",
+      "chapter": 18,
+      "verse": 73,
+      "sbe_id": "18.73",
+      "text": "Arguna said:\nDestroyed is my delusion; by your favour, O undegraded one! I (now) recollect 3 myself. I stand freed from doubts. I will do your bidding."
+    },
+    {
+      "id": "18.74",
+      "chapter": 18,
+      "verse": 74,
+      "sbe_id": "18.74",
+      "text": "Sangaya said:\nThus did I hear this dialogue between Vasudeva and the high-minded son of Pritha, (a dialogue) wonderful and causing the hair to stand on end."
+    },
+    {
+      "id": "18.75",
+      "chapter": 18,
+      "verse": 75,
+      "sbe_id": "18.75",
+      "text": "By the favour of Vyasa, I heard this highest mystery, (this) devotion, from Krishna himself, the lord of the possessors of mystic power, who proclaimed it in person."
+    },
+    {
+      "id": "18.76",
+      "chapter": 18,
+      "verse": 76,
+      "sbe_id": "18.76",
+      "text": "O king! remembering and (again) re- membering this wonderful and holy dialogue of Kesava and Arguna, I rejoice over and over again. And remembering and (again) remembering that\nCh pga."
+    },
+    {
+      "id": "18.77",
+      "chapter": 18,
+      "verse": 77,
+      "sbe_id": "18.77",
+      "text": "excessively wonderful form of Hari also, great is my amazement, O king! and I rejoice over and over again. Wherever (is) Krishna, the lord of the possessors of mystic power, wherever (is) the (great) archer, the son of Prithâ, there in my opinion (are) fortune, victory, prosperity¹, and eternal justice. 1"
+    },
+    {
+      "id": "18.78",
+      "chapter": 18,
+      "verse": 78,
+      "sbe_id": "18.78",
+      "text": "Prosperity is the greater development of fortune."
+    }
+  ]
+}

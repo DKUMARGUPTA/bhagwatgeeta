@@ -78,8 +78,6 @@
           "m": "conclusively"
         }
       ],
-      "hindi": "अर्जुन बोले -- हे कृष्ण ! आप कर्मोंका स्वरूपसे त्याग करनेकी और फिर कर्मयोगकी प्रशंसा करते हैं। अतः इन दोनों साधनोंमें जो एक निश्चितरूपसे कल्याणकारक हो, उसको मेरे लिये कहिये।",
-      "english": "Arjuna said, \"O Krishna, you praise renunciation of actions and also yoga. Please tell me conclusively which is better of the two.\"",
       "context": "अर्जुन श्रीकृष्ण से पूछता है कि कर्मों का त्याग बेहतर है या कर्मयोग। आज के जीवन में भी लोग अक्सर यही भ्रम में रहते हैं कि क्या करें।",
       "themes": [
         "renunciation",
@@ -105,7 +103,10 @@
         "6.2",
         "18.1"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.2",
@@ -160,8 +161,6 @@
           "m": "is superior"
         }
       ],
-      "hindi": "श्रीभगवान् बोले -- संन्यास (सांख्ययोग) और कर्मयोग दोनों ही कल्याण करनेवाले हैं। परन्तु उन दोनोंमें भी कर्मसंन्यास- (सांख्ययोग-) से कर्मयोग श्रेष्ठ है।",
-      "english": "The Blessed Lord said, \"Renunciation and the Yoga of action both lead to the highest bliss; but of the two, the Yoga of action is superior to the renunciation of action.\"",
       "context": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।",
       "themes": [
         "renunciation",
@@ -185,7 +184,10 @@
         "3.4",
         "6.1"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.3",
@@ -256,8 +258,6 @@
           "m": "is liberated"
         }
       ],
-      "hindi": "हे महाबाहो ! जो मनुष्य न किसीसे द्वेष करता है और न किसीकी आकाङ्क्षा करता है; वह (कर्मयोगी) सदा संन्यासी समझनेयोग्य है; क्योंकि द्वन्द्वोंसे रहित मनुष्य सुखपूर्वक संसार-बन्धनसे मुक्त हो जाता है।",
-      "english": "He should be known as a perpetual Sannyasi who neither hates nor desires; for, free from the pairs of opposites, O mighty-armed Arjuna, he is easily freed from bondage.",
       "context": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।",
       "themes": [
         "equanimity",
@@ -281,7 +281,10 @@
         "2.57",
         "5.2"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.4",
@@ -348,8 +351,6 @@
           "m": "the result"
         }
       ],
-      "hindi": "बेसमझ लोग सांख्ययोग और कर्मयोगको अलग-अलग फलवाले कहते हैं, न कि पण्डितजन; क्योंकि इन दोनोंमेंसे एक साधनमें भी अच्छी तरहसे स्थित मनुष्य दोनोंके फलरूप परमात्माको प्राप्त कर लेता है।",
-      "english": "Children, not the wise, speak of knowledge and the Yoga of action, or the performance of action, as though they are distinct and different; he who is truly established in one, obtains the fruits of both.",
       "context": "श्रीकृष्ण अर्जुन को बताते हैं कि ज्ञान और कर्म दो अलग नहीं हैं; एक में अच्छे से स्थित रहकर दोनों का फल प्राप्त किया जा सकता है।",
       "themes": [
         "unity",
@@ -374,7 +375,10 @@
         "2.11",
         "2.39"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.5",
@@ -453,8 +457,6 @@
           "m": "actually sees"
         }
       ],
-      "hindi": "सांख्ययोगियोंके द्वारा जो तत्त्व प्राप्त किया जाता है, कर्मयोगियोंके द्वारा भी वही प्राप्त किया जाता है। अतः जो मनुष्य सांख्ययोग और कर्मयोगको (फलरूपमें) एक देखता है, वही ठीक देखता है।",
-      "english": "That place which is reached by the Sankhyas or the Jnanis is also reached by the Yogis (Karma Yogis). He who sees knowledge and the performance of action (Karma Yoga) as one, sees truly.",
       "context": "श्रीकृष्ण कहते हैं कि जो तत्व सांख्ययोगियों और कर्मयोगियों द्वारा प्राप्त किया जाता है, वह एक ही है; जो इन दोनों को एक देखता है, वह सच्चा देखता है।",
       "themes": [
         "unity",
@@ -478,7 +480,10 @@
         "5.6",
         "10.3"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.6",
@@ -533,8 +538,6 @@
           "m": "goes"
         }
       ],
-      "hindi": "परन्तु हे महाबाहो ! कर्मयोगके बिना संन्यास सिद्ध होना कठिन है। मननशील कर्मयोगी शीघ्र ही ब्रह्मको प्राप्त हो जाता है।",
-      "english": "But, O mighty-armed Arjuna, renunciation is hard to attain without Yoga; the sage who is in harmony with Yoga quickly goes to Brahman.",
       "context": "श्रीकृष्ण कहते हैं कि संन्यास कर्मयोग के बिना कठिन है; जो कर्मयोग में स्थिर रहता है, वह शीघ्र ब्रह्म को प्राप्त करता है।",
       "themes": [
         "path",
@@ -558,7 +561,10 @@
         "5.7",
         "2.40"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.7",
@@ -605,8 +611,6 @@
           "m": "entangled"
         }
       ],
-      "hindi": "जिसकी इन्द्रियाँ अपने वशमें हैं, जिसका अन्तःकरण निर्मल है, जिसका शरीर अपने वशमें है और सम्पूर्ण प्राणियोंकी आत्मा ही जिसकी आत्मा है, ऐसा कर्मयोगी कर्म करते हुए भी लिप्त नहीं होता।",
-      "english": "He who is devoted to the path of action, whose mind is pure, who has conquered the self, who has subdued his senses, and who realizes his Self as the Self in all beings, though acting, is not tainted.",
       "context": "श्रीकृष्ण कहते हैं कि जिसकी इंद्रियाँ वश में हैं, जिसका मन निर्मल है, और जो सभी प्राणियों में अपनी आत्मा को देखता है, वह कर्म करते हुए भी लिप्त नहीं होता।",
       "themes": [
         "detachment",
@@ -630,7 +634,10 @@
         "4.21",
         "5.13"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.8",
@@ -749,8 +756,6 @@
           "m": "convinced"
         }
       ],
-      "hindi": "।।5.8 -- 5.9।। तत्त्वको जाननेवाला सांख्ययोगी देखता, सुनता, छूता, सूँघता, खाता, चलता, ग्रहण करता, बोलता, मल-मूत्र का त्याग करता, सोता, श्वास लेता तथा आँखें खोलता और मूँदता भी सम्पूर्ण इन्द्रियाँ इन्द्रियोंके विषयोंमें बरत रही हैं' -- ऐसा समझकर 'मैं (स्वयं) कुछ भी नहीं करता हूँ' -- ऐसा माने।",
-      "english": "I do nothing at all,\" thus would the harmonized knower of Truth think, seeing, hearing, touching, smelling, eating, going, sleeping, and breathing.",
       "context": "श्रीकृष्ण कहते हैं कि ज्ञानी व्यक्ति जब भी इंद्रियों के द्वारा कोई क्रिया करता है, तो वह समझता है कि 'मैं कुछ भी नहीं कर रहा हूँ'।",
       "themes": [
         "awareness",
@@ -774,7 +779,10 @@
         "5.7",
         "1.21"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.9",
@@ -829,8 +837,6 @@
           "m": "considering."
         }
       ],
-      "hindi": "।।5.8 -- 5.9।। तत्त्वको जाननेवाला सांख्ययोगी देखता, सुनता, छूता, सूँघता, खाता, चलता, ग्रहण करता, बोलता, मल-मूत्र का त्याग करता, सोता हुआ, श्वास लेता तथा आँखें खोलता और मूँदता हुआ भी 'सम्पूर्ण इन्द्रियाँ इन्द्रियोंके विषयोंमें बरत रही हैं' -- ऐसा समझकर 'मैं (स्वयं) कुछ भी नहीं करता हूँ' -- ऐसा माने।",
-      "english": "Speaking, letting go, seizing, opening, and closing the eyes, one should be convinced that the senses move among the sense-objects.",
       "context": "श्रीकृष्ण कहते हैं कि ज्ञानी व्यक्ति जब भी बोलता है, सुनता है, या कोई क्रिया करता है, तो वह समझता है कि इंद्रियाँ ही इन क्रियाओं को कर रही हैं।",
       "themes": [
         "awareness",
@@ -854,7 +860,10 @@
         "5.10",
         "1.21"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.10",
@@ -921,8 +930,6 @@
           "m": "by water"
         }
       ],
-      "hindi": "जो (भक्तियोगी) सम्पूर्ण कर्मोंको भगवान् में अर्पण करके और आसक्तिका त्याग करके कर्म करता है, वह जलसे कमलके पत्तेकी तरह पापसे लिप्त नहीं होता।",
-      "english": "He who does actions, offering them to Brahman and abandoning attachment, is not tainted by sin, just as a lotus leaf is not tainted by water.",
       "context": "श्रीकृष्ण कहते हैं कि जो व्यक्ति कर्म को भगवान में अर्पण करके और आसक्ति त्यागकर करता है, वह पाप से लिप्त नहीं होता, जैसे कमल का पत्ता जल से अलग रहता है।",
       "themes": [
         "dedication",
@@ -946,7 +953,10 @@
         "5.9",
         "5.11"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.11",
@@ -1009,8 +1019,6 @@
           "m": "for the purification"
         }
       ],
-      "hindi": "कर्मयोगी आसक्तिका त्याग करके केवल (ममतारहित) इन्द्रियाँ-शरीर-मन-बुद्धि के द्वारा केवल अन्तःकरणकी शुद्धिके लिये ही कर्म करते हैं।",
-      "english": "Yogis, having abandoned attachment, perform actions only through the body, mind, intellect, and even the senses, for the purification of the self.",
       "context": "श्रीकृष्ण कहते हैं कि कर्मयोगी आसक्ति त्यागकर शरीर, मन, बुद्धि और इंद्रियों के द्वारा केवल आत्मा की शुद्धि के लिए ही कर्म करते हैं।",
       "themes": [
         "detachment",
@@ -1034,7 +1042,10 @@
         "3.7",
         "3.19"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.12",
@@ -1089,8 +1100,6 @@
           "m": "becomes entangled"
         }
       ],
-      "hindi": "कर्मयोगी कर्मफलका त्याग करके नैष्ठिकी शान्तिको प्राप्त होता है। परन्तु सकाम मनुष्य कामनाके कारण फलमें आसक्त होकर बँध जाता है।",
-      "english": "The one who is united (the well-poised or harmonized) having abandoned the fruit of action attains eternal peace; whereas the one who is not united (the unsteady or unbalanced), impelled by desire and attached to the fruit, is bound.",
       "context": "यह श्लोक कर्म और फल से जुड़े मोह के बारे में बताता है। आज के जीवन में हम अक्सर काम का फल चाहते हैं और उसकी चिंता करते हैं।",
       "themes": [
         "detachment",
@@ -1115,7 +1124,10 @@
         "2.47",
         "2.50"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.13",
@@ -1186,8 +1198,6 @@
           "m": "causing to be done"
         }
       ],
-      "hindi": "जिसकी इन्द्रियाँ और मन वशमें हैं, ऐसा देहधारी पुरुष नौ द्वारोंवाले शरीररूपी पुरमें सम्पूर्ण कर्मोंका विवेकपूर्वक मनसे त्याग करके निःसन्देह न करता हुआ और न करवाता हुआ सुखपूर्वक (अपने स्वरूपमें) स्थित रहता है।",
-      "english": "Mentally renouncing all actions and being self-controlled, the embodied one happily rests in the nine-gated city, neither acting nor causing others (body and senses) to act.",
       "context": "यह श्लोक इंद्रियों और मन पर नियंत्रण के महत्व को समझाता है। आज के जीवन में हमें बहुत सारे कामों में फंसने से बचना होता है।",
       "themes": [
         "self-control",
@@ -1212,7 +1222,10 @@
         "2.64",
         "4.21"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.14",
@@ -1275,8 +1288,6 @@
           "m": "is enacted"
         }
       ],
-      "hindi": "परमेश्वर मनुष्योंके न कर्तापनकी, न कर्मोंकी और न कर्मफलके साथ संयोगकी रचना करते हैं; किन्तु स्वभाव ही बरत रहा है।",
-      "english": "Neither does the Lord create agency nor actions for the world, nor union with the fruits of actions; rather, it is Nature that acts.",
       "context": "यह श्लोक ईश्वर और प्रकृति की भूमिका को समझाता है। आज के जीवन में हम अक्सर अपने फैसलों के परिणामों के लिए खुद को जिम्मेदार समझते हैं।",
       "themes": [
         "divine order",
@@ -1301,7 +1312,10 @@
         "3.28",
         "5.13"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.15",
@@ -1372,8 +1386,6 @@
           "m": "the living entities"
         }
       ],
-      "hindi": "सर्वव्यापी परमात्मा न किसीके पापकर्मको और न शुभकर्मको ही ग्रहण करता है; किन्तु अज्ञानसे ज्ञान ढका हुआ है, उसीसे सब जीव मोहित हो रहे हैं।",
-      "english": "The Lord takes neither the demerit nor the merit of any; knowledge is enveloped by ignorance, and beings are deluded.",
       "context": "यह श्लोक अज्ञान और ज्ञान के बारे में बताता है। आज के जी�न में हम अक्सर अपने कर्मों के फल के लिए डरे रहते हैं।",
       "themes": [
         "divine justice",
@@ -1399,7 +1411,10 @@
         "5.16",
         "3.29"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.16",
@@ -1462,8 +1477,6 @@
           "m": "Supreme Entity"
         }
       ],
-      "hindi": "परन्तु जिन्होंने अपने जिस ज्ञान-(विवक-) के द्वारा उस अज्ञानका नाश कर दिया है, उनका वह ज्ञान सूर्यकी तरह परमतत्त्व परमात्माको प्रकाशित कर देता है।",
-      "english": "But to those whose ignorance is destroyed by knowledge of the Self, like the sun, knowledge reveals the Supreme Brahman.",
       "context": "यह श्लोक ज्ञान की शक्ति को समझाता है। आज के जीवन में हमें अपने भीतर के ज्ञान को जागृत करना होता है।",
       "themes": [
         "self-realization",
@@ -1488,7 +1501,10 @@
         "2.39",
         "5.15"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.17",
@@ -1535,8 +1551,6 @@
           "m": "sins"
         }
       ],
-      "hindi": "जिनकी बुद्धि तदाकार हो रही है, जिनका मन तदाकार हो रहा है, जिनकी स्थिति परमात्मतत्वमें है, ऐसे परमात्मपरायण साधक ज्ञानके द्वारा पापरहित होकर अपुनरावृत्ति (परमगति) को प्राप्त होते हैं।",
-      "english": "Their intellect absorbed in That, their self being That, established in That, with That as their supreme goal, they go whence there is no return, their sins dispelled by knowledge.",
       "context": "यह श्लोक आत्म-ज्ञान से मुक्ति की ओर ले जाने के बारे में बताता है। आज के जीवन में हमें अपने आत्म-साक्षात्कार की दिशा में बढ़ना होता है।",
       "themes": [
         "self-realization",
@@ -1561,7 +1575,10 @@
         "4.32",
         "7.29"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.18",
@@ -1624,8 +1641,6 @@
           "m": "see with equal vision"
         }
       ],
-      "hindi": "ज्ञानी महापुरुष विद्या-विनययुक्त ब्राह्मणमें और चाण्डालमें तथा गाय, हाथी एवं कुत्तेमें भी समरूप परमात्माको देखनेवाले होते हैं।",
-      "english": "Sages look with an equal eye on a Brahmana endowed with learning and humility, on a cow, an elephant, a dog, and even an outcaste.",
       "context": "यह श्लोक सभी प्राणियों में समानता को समझाता है। आज के जीवन में हमें सभी के प्रति समान दृष्टिकोण रखना होता है।",
       "themes": [
         "equality",
@@ -1650,7 +1665,10 @@
         "5.19",
         "1.38"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.19",
@@ -1725,8 +1743,6 @@
           "m": "are seated"
         }
       ],
-      "hindi": "जिनका अन्तःकरण समतामें स्थित है, उन्होंने इस जीवित-अवस्थामें ही सम्पूर्ण संसारको जीत लिया है; ब्रह्म निर्दोष और सम है, इसलिये वे ब्रह्ममें ही स्थित हैं।",
-      "english": "Even here in this world, those whose minds rest in reality overcome birth; Brahman is indeed spotless and real; therefore they are established in Brahman.",
       "context": "यह श्लोक आंतरिक शांति के महत्व को समझाता है। आज के जीवन में हमें अपने भीतर की शांति को खोजना होता है।",
       "themes": [
         "self-realization",
@@ -1751,7 +1767,10 @@
         "6.20",
         "5.21"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.20",
@@ -1818,8 +1837,6 @@
           "m": "situated"
         }
       ],
-      "hindi": "जो प्रियको प्राप्त होकर हर्षित न हो और अप्रियको प्राप्त होकर उद्विग्न न हो, वह स्थिर बुद्धिवाला, मूढ़तारहित तथा ब्रह्मको जाननेवाला मनुष्य ब्रह्ममें स्थित है।",
-      "english": "Resting in Brahman, with a steady intellect and undeluded, the knower of Brahman neither rejoices upon obtaining what is pleasant nor grieves upon obtaining what is unpleasant.",
       "context": "यह श्लोक श्रीकृष्ण अर्जुन को योगी के गुणों के बारे में बता रहे हैं। आज के जीवन में यह समझ आती है कि बाहरी परिणामों से न उत्साहित होना और न ही निराश होना सच्चे शांति की ओर ले जाता है।",
       "themes": [
         "detachment",
@@ -1844,7 +1861,10 @@
         "2.30",
         "2.38"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.21",
@@ -1899,8 +1919,6 @@
           "m": "experiences"
         }
       ],
-      "hindi": "बाह्यस्पर्शमें आसक्तिरहित अन्तःकरणवाला साधक आत्मामें जो सुख है, उसको प्राप्त होता है। फिर वह ब्रह्ममें अभिन्नभावसे स्थित मनुष्य अक्षय सुखका अनुभव करता है।",
-      "english": "With the self unattached to external contacts, he finds happiness in the Self; with the self engaged in the meditation of Brahman, he attains endless happiness.",
       "context": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।",
       "themes": [
         "inner peace",
@@ -1924,7 +1942,10 @@
         "6.20",
         "5.19"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.22",
@@ -1991,8 +2012,6 @@
           "m": "the wise"
         }
       ],
-      "hindi": "क्योंकि हे कुन्तीनन्दन ! जो इन्द्रियों और विषयोंके संयोगसे पैदा होनेवाले भोग (सुख) हैं, वे आदि-अन्तवाले और दुःखके ही कारण हैं। अतः विवेकशील मनुष्य उनमें रमण नहीं करता।",
-      "english": "The enjoyments that arise from contact are only sources of pain, for they have a beginning and an end, O Arjuna; the wise do not rejoice in them.",
       "context": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।",
       "themes": [
         "impermanence",
@@ -2016,7 +2035,10 @@
         "1.38",
         "5.21"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.23",
@@ -2091,8 +2113,6 @@
           "m": "person"
         }
       ],
-      "hindi": "इस मनुष्य-शरीरमें जो कोई (मनुष्य) शरीर छूटनेसे पहले ही काम-क्रोधसे उत्पन्न होनेवाले वेगको सहन करनेमें समर्थ होता है, वह नर योगी है और वही सुखी है।",
-      "english": "He who is able, while still here in this world, to withstand the impulse born out of desire and anger before the liberation from the body, he is a Yogi, and he is a happy man.",
       "context": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।",
       "themes": [
         "self-control",
@@ -2116,7 +2136,10 @@
         "2.62",
         "5.22"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.24",
@@ -2167,8 +2190,6 @@
           "m": "attains"
         }
       ],
-      "hindi": "जो मनुष्य केवल परमात्मामें सुखवाला है और केवल परमात्मामें रमण करनेवाला है तथा जो केवल परमात्मामें ज्ञानवाला है, वह ब्रह्ममें अपनी स्थितिका अनुभव करनेवाला सांख्ययोगी निर्वाण ब्रह्मको प्राप्त होता है।",
-      "english": "He who is happy within, who rejoices within, and who is illuminated within, that Yogi attains absolute freedom, or Moksha, becoming Brahman himself.",
       "context": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।",
       "themes": [
         "self-realization",
@@ -2192,7 +2213,10 @@
         "5.17",
         "6.15"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.25",
@@ -2243,8 +2267,6 @@
           "m": "rejoice"
         }
       ],
-      "hindi": "जिनका शरीर मन-बुद्धि-इन्द्रियोंसहित वशमें है, जो सम्पूर्ण प्राणियोंके हितमें रत हैं, जिनके सम्पूर्ण संशय मिट गये हैं, जिनके सम्पूर्ण कल्मष (दोष) नष्ट हो गये हैं, वे विवेकी साधक निर्वाण ब्रह्मको प्राप्त होते हैं।",
-      "english": "The sages obtain absolute freedom or Moksha when their sins have been destroyed, their dualities have been torn asunder, they are self-controlled, and they are intent on the welfare of all beings.",
       "context": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।",
       "themes": [
         "self-mastery",
@@ -2268,7 +2290,10 @@
         "5.26",
         "12.13"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.26",
@@ -2319,8 +2344,6 @@
           "m": "of those who are self-realized"
         }
       ],
-      "hindi": "काम-क्रोधसे सर्वथा रहित, जीते हुए मनवाले और स्वरूपका साक्षात्कार किये हुए सांख्ययोगियोंके लिये दोनों ओरसे--शरीरके रहते हुए अथवा शरीर छूटनेके बाद) निर्वाण ब्रह्म परिपूर्ण है।",
-      "english": "Absolute freedom exists on all sides for those self-controlled ascetics who are free from desire and anger, who have controlled their thoughts, and who have realized the Self.",
       "context": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।",
       "themes": [
         "self-control",
@@ -2344,7 +2367,10 @@
         "2.51",
         "5.13"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.27",
@@ -2475,8 +2501,6 @@
           "m": "that person"
         }
       ],
-      "hindi": "।।5.27 -- 5.28।। बाह्य पदार्थोंको बाहर ही छोड़कर और नेत्रोंकी दृष्टिको भौंहोंके बीचमें स्थित करके तथा नासिकामें विचरनेवाले प्राण और अपान वायुको सम करके जिसकी इन्द्रियाँ, मन और बुद्धि अपने वशमें हैं, जो मोक्ष-परायण है तथा जो इच्छा, भय और क्रोधसे सर्वथा रहित है, वह मुनि सदा मुक्त ही है।",
-      "english": "Shutting out all external contacts and fixing the gaze between the eyebrows, realizing the outgoing and incoming breaths moving within the nostrils.",
       "context": "यह श्लोक कर्म संन्यास योग (Karma Sannyasa Yoga) में आता है। अर्जुन की उलझन के जवाब में कही गई यह बात आज के जीवन में भी उतनी ही सटीक लगती है — भाव को पहचानकर, धैर्य से कर्तव्य पर बने रहना।",
       "themes": [
         "meditation",
@@ -2500,7 +2524,10 @@
         "6.19",
         "6.35"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.28",
@@ -2575,8 +2602,6 @@
           "m": "he  is"
         }
       ],
-      "hindi": "।।5.27 -- 5.28।। बाह्य पदार्थोंको बाहर ही छोड़कर और नेत्रोंकी दृष्टिको भौंहोंके बीचमें स्थित करके तथा नासिकामें विचरनेवाले प्राण और अपान वायुको सम करके जिसकी इन्द्रियाँ, मन और बुद्धि अपने वशमें हैं, जो मोक्ष-परायण है तथा जो इच्छा, भय और क्रोधसे सर्वथा रहित है, वह मुनि सदा मुक्त ही है।",
-      "english": "With the senses, mind, and intellect ever controlled, having liberation as their supreme goal, free from desire, fear, and anger, the sage is truly liberated forever.",
       "context": "यह श्लोक कर्म संन्यास योग में आता है। आज के जीवन में, हम अक्सर बाहरी सफलता की तलाश में इन्द्रियों के गुलाम बन जाते हैं।",
       "themes": [
         "detachment",
@@ -2602,7 +2627,10 @@
         "17.25",
         "2.56"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "5.29",
@@ -2661,8 +2689,6 @@
           "m": "attains"
         }
       ],
-      "hindi": "भक्त मुझे सब यज्ञों और तपोंका भोक्ता, सम्पूर्ण लोकोंका महान् ईश्वर तथा सम्पूर्ण प्राणियोंका सुहृद् (स्वार्थरहित दयालु और प्रेमी) जानकर शान्तिको प्राप्त हो जाता है।",
-      "english": "He who knows Me as the enjoyer of sacrifices and austerities, the great Lord of all the worlds, and the friend of all beings, attains peace.",
       "context": "यह श्लोक भक्ति योग का वर्णन करता है। आधुनिक जीवन में, हम अक्सर भगवान को एक न्यायाधीश की तरह सोचते हैं, जबकि वह हमारा सबसे अच्छा मित्र हैं।",
       "themes": [
         "bhakti",
@@ -2687,7 +2713,10 @@
         "5.10",
         "5.28"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     }
   ]
 }

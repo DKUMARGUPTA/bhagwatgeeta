@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>अर्थ समीक्षा — Gita Sarathi (offline)</title>
+<!--
+  tools/meaning-review.html — single-file OFFLINE review tool (FIX PASS 2.5 Task 3).
+  No server, no network, no CDN. Opens content-review/meanings-review.json via a
+  file picker, autosaves decisions to localStorage, exports
+  meanings-review.csv in the EXACT format scripts/apply-meaning-review.ts reads.
+  Schema-driven: the field list comes from the JSON's "schema" array, so Pass 3
+  can reuse this tool for example / action / parallel fields unchanged.
+
+  Keyboard shortcuts (ignored while typing in a textarea):
+    a = Accept   e = Edit   r = Reject   j/k = next/prev verse
+    f = toggle flagged filter   u = toggle undecided filter   s = export CSV
+    n = next flagged verse (pipeline flags, ref_alignment suspect, or your own
+        ref_misaligned toggle)
+-->
+<style>
+  :root{
+    --bg:#faf9f6; --card:#ffffff; --ink:#1f2937; --muted:#6b7280;
+    --line:#e5e7eb; --accent:#b45309; --ok:#15803d; --bad:#b91c1c; --chip:#f3f4f6;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Noto Sans","Segoe UI",system-ui,sans-serif; font-size:15px; line-height:1.5;
+  }
+  .dev{
+    font-family:"Noto Sans Devanagari","Mangal","Nirmala UI","Noto Sans",sans-serif;
+  }
+  header{
+    position:sticky; top:0; z-index:10; background:var(--card);
+    border-bottom:1px solid var(--line); padding:10px 14px;
+  }
+  header h1{margin:0 0 8px; font-size:18px}
+  .bar{display:flex; flex-wrap:wrap; gap:8px; align-items:center}
+  .bar label{font-size:12px; color:var(--muted)}
+  input[type=text],select,button{
+    font:inherit; padding:7px 10px; border:1px solid var(--line); border-radius:8px; background:#fff;
+  }
+  button{cursor:pointer}
+  button:hover{background:#f9fafb}
+  button.primary{background:var(--accent); color:#fff; border-color:var(--accent)}
+  button.primary:hover{background:#92400e}
+  .chip{display:inline-block; padding:2px 8px; border-radius:999px; background:var(--chip); font-size:11px; color:var(--muted)}
+  .progress{font-size:13px; color:var(--muted); margin-left:auto}
+  main{max-width:880px; margin:0 auto; padding:14px; display:flex; flex-direction:column; gap:14px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px}
+  .card.decided-accept{border-left:4px solid var(--ok)}
+  .card.decided-edit{border-left:4px solid var(--accent)}
+  .card.decided-reject{border-left:4px solid var(--bad)}
+  .card-head{display:flex; flex-wrap:wrap; gap:8px; align-items:baseline; margin-bottom:8px}
+  .card-head .id{font-weight:700; font-size:16px}
+  .flags span{display:inline-block; margin:0 4px 4px 0; padding:2px 8px; border-radius:999px; background:#fef2f2; color:var(--bad); font-size:11px; border:1px solid #fecaca}
+  .sanskrit{font-size:17px; white-space:pre-wrap; margin:6px 0}
+  .iast{color:var(--muted); font-style:italic; font-size:14px; margin:4px 0}
+  .pd{background:#f8fafc; border:1px dashed var(--line); border-radius:8px; padding:8px 10px; font-size:13px; color:#475569; margin:8px 0; white-space:pre-wrap}
+  textarea{
+    width:100%; min-height:56px; font:inherit; padding:8px 10px; border:1px solid var(--line);
+    border-radius:8px; resize:vertical; background:#fffdfd;
+  }
+  .field-label{font-size:12px; color:var(--muted); margin:8px 0 4px}
+  .terms{font-size:13px; color:#374151; margin:4px 0}
+  .judge{background:#fff7ed; border:1px solid #fed7aa; border-radius:8px; padding:8px 10px; font-size:12px; margin:8px 0}
+  .judge b{color:#9a3412}
+  .unknown{font-size:12px; color:var(--muted); margin-top:6px}
+  .decisions{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+  .decisions button.on-accept{background:var(--ok); color:#fff; border-color:var(--ok)}
+  .decisions button.on-edit{background:var(--accent); color:#fff; border-color:var(--accent)}
+  .decisions button.on-reject{background:var(--bad); color:#fff; border-color:var(--bad)}
+  .help{font-size:12px; color:var(--muted)}
+  .alignment{background:#f8fafc; border:1px solid var(--line); border-radius:8px; padding:6px 10px; font-size:12px; color:var(--muted); margin:8px 0}
+  .alignment.bad{background:#fef2f2; border-color:#fecaca; color:var(--bad)}
+  .misaligned{display:flex; gap:6px; align-items:center; font-size:13px; color:#374151; margin-top:8px; cursor:pointer}
+  .misaligned input{accent-color:var(--bad)}
+  details{margin-top:6px}
+  details pre{background:#f8f8f8; padding:8px; border-radius:8px; overflow:auto; font-size:11px}
+  .toast{
+    position:fixed; bottom:16px; left:50%; transform:translateX(-50%);
+    background:#111827; color:#fff; padding:8px 16px; border-radius:999px; font-size:13px;
+    opacity:0; transition:opacity .25s; pointer-events:none;
+  }
+  .toast.show{opacity:.95}
+  @media (max-width:640px){ main{padding:10px} .card{padding:12px} header{padding:8px 10px} }
+</style>
+</head>
+<body>
+<header>
+  <h1>अर्थ समीक्षा · Meaning Review <span class="chip">offline</span></h1>
+  <div class="bar">
+    <input type="file" id="file" accept=".json,application/json">
+    <label for="reviewer">समीक्षक / reviewer</label>
+    <input type="text" id="reviewer" placeholder="नाम" style="width:140px">
+    <button id="f-flag" title="flagged वाले श्लोक">flagged</button>
+    <button id="f-hero" title="hero/curated priority">hero</button>
+    <button id="f-undecided" title="जिन पर निर्णय बाकी है">undecided</button>
+    <select id="f-chapter"><option value="">सभी अध्याय</option></select>
+    <button class="primary" id="export">Export CSV</button>
+    <span class="progress" id="progress">—</span>
+  </div>
+  <div class="help">शॉर्टकट: <b>a</b> accept · <b>e</b> edit · <b>r</b> reject · <b>j/k</b> अगला/पिछला · <b>n</b> अगला flagged · <b>f</b> flagged · <b>u</b> undecided · <b>s</b> export — सब स्थानीय रूप से सेव होता है (localStorage)</div>
+</header>
+<main id="cards"></main>
+<div class="toast" id="toast"></div>
+
+<script>
+/*REVIEW-TOOL-LOGIC-START*/
+/**
+ * Pure logic — no DOM, no storage. Extracted verbatim by the headless
+ * round-trip test (scripts/review-tool-test.ts): import -> edit -> export ->
+ * apply (scripts/apply-meaning-review.ts).
+ */
+const ReviewToolLogic = {
+  CSV_HEADER: "id,priority,sanskrit,meaning_hi,meaning_en,key_terms,flags,reviewer,decision,hindi_final,english_final,notes,ref_misaligned",
+
+  /** Parse a review JSON (as written by gen-meanings.ts writeReviewJson, with
+   *  the optional ref_alignment field patched in by pd-alignment-audit.ts). */
+  parseReviewJson(text) {
+    const data = JSON.parse(text);
+    if (!data || !Array.isArray(data.verses)) throw new Error("no verses array in review JSON");
+    const schema = Array.isArray(data.schema) && data.schema.length > 0 ? data.schema : Object.keys(data.verses[0]);
+    return { schema, meta: { state_file: data.state_file || "", generated_at: data.generated_at || "", pd_source: data.pd_source || "" }, verses: data.verses };
+  },
+
+  /** CSV escaping compatible with apply-meaning-review.ts's parser. */
+  csvEscape(s) {
+    return '"' + String(s).replace(/"/g, '""').replace(/\r?\n/g, " ") + '"';
+  },
+
+  keyTermsCell(terms) {
+    return (terms || []).map((t) => t.sa + "=" + t.hi + "/" + t.en).join("; ");
+  },
+
+  /**
+   * Build the CSV. decisions[id] is "", "accept", "edit" or "reject".
+   *  - accept: apply uses the generated meaning_hi / meaning_en columns
+   *  - edit:   apply uses hindi_final / english_final (edited texts)
+   *  - reject: row carries decision=reject (apply skips it)
+   * misaligned[id] === true marks "reference looks wrong" (ref_misaligned) —
+   * apply-meaning-review.ts then only accepts the verse AFTER an edit.
+   */
+  buildCsv(verses, decisions, reviewer, edits, notes, misaligned) {
+    const rows = [ReviewToolLogic.CSV_HEADER];
+    const sorted = [...verses].sort((a, b) => String(a.id).localeCompare(String(b.id), "en", { numeric: true }));
+    for (const v of sorted) {
+      const decision = (decisions && decisions[v.id]) || "";
+      const flags = Array.isArray(v.flags) ? v.flags.filter(Boolean).join("|") : "";
+      const kt = ReviewToolLogic.keyTermsCell(v.key_terms);
+      const noteParts = [];
+      if (Array.isArray(v.uncertain) && v.uncertain.length) noteParts.push("uncertain: " + v.uncertain.join("; "));
+      if (notes && notes[v.id]) noteParts.push(notes[v.id]);
+      rows.push([
+        v.id,
+        v.priority || "",
+        ReviewToolLogic.csvEscape(v.sanskrit || ""),
+        ReviewToolLogic.csvEscape(v.meaning_hi || ""),
+        ReviewToolLogic.csvEscape(v.meaning_en || ""),
+        ReviewToolLogic.csvEscape(kt),
+        ReviewToolLogic.csvEscape(flags),
+        (reviewer || "").trim(),
+        decision,
+        decision === "edit" ? ReviewToolLogic.csvEscape((edits && edits[v.id] && edits[v.id].hi) || "") : "",
+        decision === "edit" ? ReviewToolLogic.csvEscape((edits && edits[v.id] && edits[v.id].en) || "") : "",
+        noteParts.length ? ReviewToolLogic.csvEscape(noteParts.join(" · ")) : "",
+        misaligned && misaligned[v.id] ? "true" : "",
+      ].join(","));
+    }
+    return rows.join("\n") + "\n";
+  },
+
+  /** The alignment-audit flag patched into the review JSON by
+   *  pd-alignment-audit.ts (Task 3). Null when the audit has not run. */
+  refAlignment(v) {
+    return (v && v.ref_alignment) || null;
+  },
+
+  /** Does this verse need eyes? pipeline flags, alignment-audit suspect, or
+   *  the reviewer's own ref_misaligned toggle. Used by the flagged filter and
+   *  the "next flagged" shortcut (n). */
+  hasAnyFlag(v, misaligned) {
+    if (Array.isArray(v.flags) && v.flags.filter(Boolean).length > 0) return true;
+    const ra = ReviewToolLogic.refAlignment(v);
+    if (ra && ra.verdict === "suspect") return true;
+    if (misaligned && misaligned[v.id]) return true;
+    return false;
+  },
+
+  /** Accept guard: a verse flagged ref_misaligned can only be accepted after
+   *  an EDIT (enforced here in the UI and again in apply-meaning-review.ts). */
+  canAccept(v, misaligned) {
+    return !(misaligned && misaligned[v.id]);
+  },
+
+  /** Index of the next flagged verse after fromIdx (wraps around), or -1. */
+  nextFlaggedIndex(verses, fromIdx, misaligned) {
+    for (let step = 1; step <= verses.length; step++) {
+      const i = (fromIdx + step) % verses.length;
+      if (ReviewToolLogic.hasAnyFlag(verses[i], misaligned)) return i;
+    }
+    return -1;
+  },
+
+  /** Progress: how many verses have an explicit decision. */
+  progress(verses, decisions) {
+    const decided = verses.filter((v) => decisions[v.id] === "accept" || decisions[v.id] === "edit" || decisions[v.id] === "reject").length;
+    return { decided, total: verses.length };
+  },
+
+  /** Filter predicate used by the UI (and testable headless). */
+  matchesFilters(v, f) {
+    if (f.flagged && !(Array.isArray(v.flags) && v.flags.filter(Boolean).length > 0)) return false;
+    if (f.hero && v.priority !== "hero" && v.priority !== "curated") return false;
+    if (f.undecided && f._decisions && (f._decisions[v.id] === "accept" || f._decisions[v.id] === "edit" || f._decisions[v.id] === "reject")) return false;
+    if (f.chapter && String(v.id).split(".")[0] !== String(f.chapter)) return false;
+    return true;
+  },
+};
+if (typeof globalThis !== "undefined") globalThis.ReviewToolLogic = ReviewToolLogic;
+/*REVIEW-TOOL-LOGIC-END*/
+
+if (typeof document !== "undefined") (function () {
+  const $ = (id) => document.getElementById(id);
+  const state = {
+    schema: [], verses: [], meta: { state_file: "", generated_at: "", pd_source: "" },
+    decisions: {}, edits: {}, notes: {}, misaligned: {},
+    filters: { flagged: false, hero: false, undecided: false, chapter: "" },
+    focusIdx: 0, loaded: false,
+  };
+  const LS_KEY = "meaning-review-autosave";
+  const LS_REVIEWER = "meaning-review-reviewer";
+
+  function toast(msg) {
+    const t = $("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(t._h);
+    t._h = setTimeout(() => t.classList.remove("show"), 2200);
+  }
+
+  function storageKey() {
+    return LS_KEY + ":" + (state.meta.state_file || "x") + ":" + (state.meta.generated_at || "x");
+  }
+
+  function saveLocal() {
+    try {
+      localStorage.setItem(storageKey(), JSON.stringify({ decisions: state.decisions, edits: state.edits, notes: state.notes, misaligned: state.misaligned }));
+    } catch (e) { /* storage may be unavailable on file:// in some browsers */ }
+  }
+
+  function loadLocal() {
+    try {
+      const raw = localStorage.getItem(storageKey());
+      if (!raw) return false;
+      const saved = JSON.parse(raw);
+      state.decisions = saved.decisions || {};
+      state.edits = saved.edits || {};
+      state.notes = saved.notes || {};
+      state.misaligned = saved.misaligned || {};
+      return true;
+    } catch (e) { return false; }
+  }
+
+  function refreshProgress() {
+    const p = ReviewToolLogic.progress(state.verses, state.decisions);
+    $("progress").textContent = "निर्णय: " + p.decided + "/" + p.total;
+  }
+
+  function knownFields(v) {
+    // schema-driven: fields not specially rendered below show up as raw JSON
+    const special = new Set(["id", "priority", "sanskrit", "translit_iast", "pd_reference", "meaning_hi", "meaning_en", "key_terms", "flags", "fidelity_errors", "status", "uncertain"]);
+    const extra = (state.schema || Object.keys(v)).filter((k) => !special.has(k));
+    return extra;
+  }
+
+  function render() {
+    const root = $("cards");
+    root.innerHTML = "";
+    const visible = state.verses
+      .map((v, i) => ({ v, i }))
+      .filter(({ v }) => ReviewToolLogic.matchesFilters(v, { ...state.filters, _decisions: state.decisions }));
+    if (!visible.length) {
+      root.innerHTML = '<p style="color:var(--muted)">कोई श्लोक नहीं — file picker से meanings-review JSON खोलें।</p>';
+      refreshProgress();
+      return;
+    }
+    for (const { v, i } of visible) {
+      const d = state.decisions[v.id] || "";
+      const card = document.createElement("section");
+      card.className = "card" + (d ? " decided-" + d : "");
+      card.dataset.idx = String(i);
+      card.dataset.vid = v.id;
+
+      const head = document.createElement("div");
+      head.className = "card-head";
+      head.innerHTML = '<span class="id dev">श्लोक ' + v.id + "</span>" +
+        '<span class="chip">' + (v.priority || "?") + "</span>" +
+        '<span class="chip">' + (v.status || "") + "</span>" +
+        (d ? '<span class="chip">' + d + "</span>" : "");
+      card.appendChild(head);
+
+      if (Array.isArray(v.flags) && v.flags.filter(Boolean).length) {
+        const fl = document.createElement("div");
+        fl.className = "flags";
+        fl.innerHTML = v.flags.filter(Boolean).map((f) => "<span>" + String(f).replace(/</g, "&lt;") + "</span>").join("");
+        card.appendChild(fl);
+      }
+
+      // alignment-audit flag (patched into the JSON by pd-alignment-audit.ts)
+      const ra = ReviewToolLogic.refAlignment(v);
+      if (ra) {
+        const al = document.createElement("div");
+        al.className = "alignment" + (ra.verdict === "suspect" ? " bad" : "");
+        const bits = ["संदर्भ-ऑडिट: " + (ra.verdict === "suspect" ? "संदिग्ध (suspect)" : "ok")];
+        if (Array.isArray(ra.flags) && ra.flags.length) bits.push(ra.flags.join("; "));
+        if (ra.judge_pick) bits.push("judge picked " + ra.judge_pick);
+        al.textContent = bits.join(" — ");
+        card.appendChild(al);
+      }
+
+      const sa = document.createElement("div");
+      sa.className = "sanskrit dev";
+      sa.textContent = v.sanskrit || "";
+      card.appendChild(sa);
+
+      if (v.translit_iast) {
+        const ia = document.createElement("div");
+        ia.className = "iast";
+        ia.textContent = v.translit_iast;
+        card.appendChild(ia);
+      }
+
+      if (v.pd_reference) {
+        const pd = document.createElement("div");
+        pd.className = "pd";
+        const b = document.createElement("b");
+        b.textContent = "संदर्भ (Telang 1882): ";
+        pd.appendChild(b);
+        pd.appendChild(document.createTextNode(v.pd_reference));
+        card.appendChild(pd);
+      }
+
+      if (Array.isArray(v.fidelity_errors) && v.fidelity_errors.length) {
+        const je = document.createElement("div");
+        je.className = "judge";
+        je.innerHTML = "<b>जज की त्रुटियाँ:</b><br>" + v.fidelity_errors.map((e) =>
+          e.type + " [" + (e.lang || "?") + "] " + (e.span ? '"' + String(e.span).replace(/</g, "&lt;") + '" — ' : "") + String(e.note || "").replace(/</g, "&lt;")
+        ).join("<br>");
+        card.appendChild(je);
+      }
+
+      if (Array.isArray(v.uncertain) && v.uncertain.length) {
+        const un = document.createElement("div");
+        un.className = "unknown";
+        un.textContent = "अनिश्चित: " + v.uncertain.join("; ");
+        card.appendChild(un);
+      }
+
+      const makeField = (label, key) => {
+        const lab = document.createElement("div");
+        lab.className = "field-label dev";
+        lab.textContent = label;
+        card.appendChild(lab);
+        const ta = document.createElement("textarea");
+        ta.value = (state.edits[v.id] && state.edits[v.id][key]) || v[key] || "";
+        ta.dataset.field = key;
+        ta.dataset.vid = v.id;
+        ta.addEventListener("input", () => {
+          state.edits[v.id] = state.edits[v.id] || {};
+          state.edits[v.id][key] = ta.value;
+          if (state.decisions[v.id] === "accept") { state.decisions[v.id] = "edit"; render(); }
+          saveLocal();
+        });
+        card.appendChild(ta);
+        return ta;
+      };
+      makeField("meaning_hi (ऐप द्वारा तैयार)", "meaning_hi");
+      makeField("meaning_en (app-prepared)", "meaning_en");
+
+      if (Array.isArray(v.key_terms) && v.key_terms.length) {
+        const kt = document.createElement("div");
+        kt.className = "terms dev";
+        kt.innerHTML = "<span class='field-label'>मुख्य शब्द (key_terms)</span><br>" + v.key_terms.map((t) =>
+          "<b>" + String(t.sa).replace(/</g, "&lt;") + "</b> = " + String(t.hi).replace(/</g, "&lt;") + " / " + String(t.en).replace(/</g, "&lt;")
+        ).join("; ");
+        card.appendChild(kt);
+      }
+
+      const extras = knownFields(v);
+      if (extras.length) {
+        const det = document.createElement("details");
+        const sum = document.createElement("summary");
+        sum.textContent = "अन्य फ़ील्ड (" + extras.length + ")";
+        const pre = document.createElement("pre");
+        const obj = {};
+        for (const k of extras) obj[k] = v[k];
+        pre.textContent = JSON.stringify(obj, null, 1);
+        det.appendChild(sum);
+        det.appendChild(pre);
+        card.appendChild(det);
+      }
+
+      const dec = document.createElement("div");
+      dec.className = "decisions";
+      const mkBtn = (label, kind) => {
+        const b = document.createElement("button");
+        b.textContent = label;
+        if (d === kind) b.className = "on-" + kind;
+        b.addEventListener("click", () => decide(v.id, kind, i));
+        return b;
+      };
+      dec.appendChild(mkBtn("Accept ✓", "accept"));
+      dec.appendChild(mkBtn("Edit ✎", "edit"));
+      dec.appendChild(mkBtn("Reject ✕", "reject"));
+      card.appendChild(dec);
+
+      // "reference looks wrong" toggle — ref_misaligned in the exported CSV
+      const mis = document.createElement("label");
+      mis.className = "misaligned";
+      const cb = document.createElement("input");
+      cb.type = "checkbox";
+      cb.checked = Boolean(state.misaligned[v.id]);
+      cb.dataset.vid = v.id;
+      cb.addEventListener("change", () => {
+        if (cb.checked) {
+          state.misaligned[v.id] = true;
+          if (state.decisions[v.id] === "accept") {
+            delete state.decisions[v.id];
+            toast(v.id + " संदर्भ गलत चिह्नित — accept के लिए edit ज़रूरी है");
+          } else {
+            toast(v.id + " → ref_misaligned (संदर्भ गलत लग रहा है)");
+          }
+        } else {
+          delete state.misaligned[v.id];
+          toast(v.id + " → ref_misaligned हटाया");
+        }
+        saveLocal();
+        render();
+      });
+      mis.appendChild(cb);
+      mis.appendChild(document.createTextNode(" संदर्भ गलत लग रहा है (reference looks wrong)"));
+      card.appendChild(mis);
+
+      root.appendChild(card);
+    }
+    refreshProgress();
+  }
+
+  function decide(id, kind, idx) {
+    const verse = state.verses[idx];
+    if (kind === "accept" && !ReviewToolLogic.canAccept(verse, state.misaligned)) {
+      toast(id + " संदर्भ गलत चिह्नित — पहले edit करें, accept सिर्फ़ edit के बाद");
+      return;
+    }
+    if (kind === "edit") {
+      // keep current textarea values as the edited finals
+      state.edits[id] = state.edits[id] || {};
+      const card = document.querySelector('[data-vid="' + id + '"]');
+      if (card) {
+        for (const ta of card.querySelectorAll("textarea")) {
+          state.edits[id][ta.dataset.field] = ta.value;
+        }
+      }
+      if (verse && !state.edits[id].meaning_hi) state.edits[id].meaning_hi = verse.meaning_hi || "";
+      if (verse && !state.edits[id].meaning_en) state.edits[id].meaning_en = verse.meaning_en || "";
+    }
+    state.decisions[id] = kind;
+    saveLocal();
+    render();
+    toast(id + " → " + kind);
+  }
+
+  /** "next flagged" shortcut (n): jump to the next verse that carries
+   *  pipeline flags, an alignment-audit suspect verdict, or the reviewer's own
+   *  ref_misaligned toggle. Clears filters when the target is filtered out. */
+  function goToFlagged() {
+    const next = ReviewToolLogic.nextFlaggedIndex(state.verses, state.focusIdx, state.misaligned);
+    if (next < 0) { toast("कोई flagged श्लोक नहीं"); return; }
+    const hidden = !ReviewToolLogic.matchesFilters(state.verses[next], { ...state.filters, _decisions: state.decisions });
+    if (hidden) {
+      state.filters = { flagged: false, hero: false, undecided: false, chapter: "" };
+      for (const b of ["f-flag", "f-hero", "f-undecided"]) { const el = $(b); if (el) el.style.fontWeight = "400"; }
+      const sel = $("f-chapter");
+      if (sel) sel.value = "";
+    }
+    state.focusIdx = next;
+    render();
+    const card = document.querySelector('[data-vid="' + state.verses[next].id + '"]');
+    if (card) card.scrollIntoView({ block: "center" });
+    toast("→ flagged: " + state.verses[next].id);
+  }
+
+  function exportCsv() {
+    if (!state.loaded) { toast("पहले JSON खोलें"); return; }
+    const csv = ReviewToolLogic.buildCsv(state.verses, state.decisions, $("reviewer").value, state.edits, state.notes, state.misaligned);
+    const blob = new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "meanings-review.csv";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    toast("meanings-review.csv एक्सपोर्ट हुआ");
+  }
+
+  function loadFile(file) {
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const parsed = ReviewToolLogic.parseReviewJson(String(reader.result));
+        state.schema = parsed.schema;
+        state.verses = parsed.verses;
+        state.meta = parsed.meta;
+        state.decisions = {}; state.edits = {}; state.notes = {}; state.misaligned = {};
+        state.focusIdx = 0;
+        const restored = loadLocal();
+        state.loaded = true;
+        // chapters dropdown
+        const sel = $("f-chapter");
+        const chapters = [...new Set(state.verses.map((v) => String(v.id).split(".")[0]))].sort((a, b) => Number(a) - Number(b));
+        sel.innerHTML = '<option value="">सभी अध्याय</option>' + chapters.map((c) => '<option value="' + c + '">अध्याय ' + c + "</option>").join("");
+        render();
+        toast(restored ? "पिछला काम बहाल (autosave)" : "लोड: " + state.verses.length + " श्लोक");
+      } catch (e) {
+        toast("JSON पढ़ा नहीं जा सका: " + e.message);
+      }
+    };
+    reader.readAsText(file);
+  }
+
+  // ---- wire up ----
+  $("file").addEventListener("change", (e) => { if (e.target.files[0]) loadFile(e.target.files[0]); });
+  $("reviewer").value = localStorage.getItem(LS_REVIEWER) || "";
+  $("reviewer").addEventListener("input", () => { try { localStorage.setItem(LS_REVIEWER, $("reviewer").value); } catch (e) {} });
+  const toggle = (key, btnId) => {
+    $(btnId).addEventListener("click", () => {
+      state.filters[key] = !state.filters[key];
+      $(btnId).style.fontWeight = state.filters[key] ? "700" : "400";
+      render();
+    });
+  };
+  toggle("flagged", "f-flag");
+  toggle("hero", "f-hero");
+  toggle("undecided", "f-undecided");
+  $("f-chapter").addEventListener("change", () => { state.filters.chapter = $("f-chapter").value; render(); });
+  $("export").addEventListener("click", exportCsv);
+
+  document.addEventListener("keydown", (e) => {
+    if (e.target && (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT" || e.target.tagName === "SELECT")) return;
+    if (!state.loaded) return;
+    const visible = state.verses
+      .map((v, i) => ({ v, i }))
+      .filter(({ v }) => ReviewToolLogic.matchesFilters(v, { ...state.filters, _decisions: state.decisions }));
+    const pos = visible.findIndex(({ i }) => i === state.focusIdx);
+    const k = e.key.toLowerCase();
+    if (k === "j" && pos >= 0 && pos < visible.length - 1) { state.focusIdx = visible[pos + 1].i; render(); }
+    else if (k === "k" && pos > 0) { state.focusIdx = visible[pos - 1].i; render(); }
+    else if (k === "n") { goToFlagged(); }
+    else if (pos >= 0) {
+      const id = visible[pos].v.id;
+      if (k === "a") decide(id, "accept", visible[pos].i);
+      else if (k === "e") decide(id, "edit", visible[pos].i);
+      else if (k === "r") decide(id, "reject", visible[pos].i);
+      else if (k === "s") exportCsv();
+      else if (k === "f") { $("f-flag").click(); }
+      else if (k === "u") { $("f-undecided").click(); }
+    }
+  });
+})();
+</script>
+</body>
+</html>

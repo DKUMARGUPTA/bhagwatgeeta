@@ -1,7 +1,7 @@
 import type { GitaStory, GitaVerse, Synonyms, Templates } from "./types";
 import type { Intent, NluResult } from "./nlu";
 import { understand } from "./nlu";
-import { buildSafetyBlock, assessSafety } from "./safety";
+import { assessSafety, buildCheckinText, buildSafetyBlock, type CrisisTier } from "./safety";
 import type { VerseSearchIndex } from "./search";
 import { normalizeText, pickStable, tokenize, verseRef } from "./text";
 
@@ -10,6 +10,8 @@ export interface ChatSession {
   emotion: string | null;
   domain: string | null;
   lastQuery: string;
+  /** Sticky safety (ADDENDUM v2 §1e): "A" suppresses auto-verses for the session. */
+  crisisTier?: "A" | null;
 }
 
 export type ChipAction =
@@ -21,7 +23,10 @@ export type ChipAction =
   | { type: "example"; verseId: string }
   | { type: "meaning"; verseId: string }
   | { type: "open"; verseId: string }
-  | { type: "ask"; query: string };
+  | { type: "ask"; query: string }
+  | { type: "crisis_care" }
+  | { type: "crisis_continue" }
+  | { type: "helpline"; number: string };
 
 export interface Chip {
   id: string;
@@ -33,13 +38,15 @@ export interface Chip {
 export type ChatBlock =
   | { kind: "empathy"; text: string }
   | { kind: "parallel"; title: string; text: string; setting: string }
+  | { kind: "chapter_note"; title: string; text: string }
   | { kind: "shloka"; verse: GitaVerse; expanded?: boolean }
   | { kind: "example"; title: string; text: string }
   | { kind: "action"; title: string; text: string }
   | { kind: "meaning"; title: string; verse: GitaVerse }
   | { kind: "story"; title: string; story: GitaStory }
   | { kind: "text"; text: string }
-  | { kind: "safety"; text: string; care: string; helplines: readonly { id: string; label_hi: string; label_en: string; number: string; note: string }[] }
+  | { kind: "safety"; text: string; care: string; helplines: readonly { id: string; label_hi: string; label_en: string; number: string; url: string; verifiedOn: string }[] }
+  | { kind: "checkin"; text: string }
   | { kind: "clarify"; text: string }
   | { kind: "no_match"; text: string; verses: GitaVerse[] };
 
@@ -54,6 +61,10 @@ export interface ComposedMessage {
     confidence: number;
     verseId: string | null;
     suggested: GitaVerse[];
+    /** Crisis tier of this message (ADDENDUM v2 §1d). */
+    crisisTier?: CrisisTier | null;
+    /** True when the session must stay verse-free until the user continues. */
+    stickySafety?: boolean;
   };
 }
 
@@ -105,12 +116,22 @@ function answerBlocks(
   const lang = ctx.lang;
   const blocks: ChatBlock[] = [];
   blocks.push({ kind: "empathy", text: empathyFor(verse, emotion, ctx, seed) });
-  blocks.push({
-    kind: "parallel",
-    title: ctx.templates.arjun_parallel[lang],
-    text: verse.context.situation_hi,
-    setting: verse.context.setting,
-  });
+
+  // Context schema (ADDENDUM v2 §2b): only verse-specific context becomes the
+  // Arjuna parallel; chapter-level notes are labelled "अध्याय संदर्भ" and kept
+  // out of that block. Empty blocks are never emitted (§2c).
+  const c = verse.context;
+  if (c.kind === "verse" && (c.situation_hi || c.arjun_state || c.setting)) {
+    blocks.push({
+      kind: "parallel",
+      title: ctx.templates.arjun_parallel[lang],
+      text: c.situation_hi || c.arjun_state,
+      setting: c.setting,
+    });
+  } else if (c.kind === "chapter" && c.note_hi) {
+    blocks.push({ kind: "chapter_note", title: ctx.templates.chapter_ref[lang], text: c.note_hi });
+  }
+
   blocks.push({ kind: "shloka", verse });
   blocks.push({
     kind: "example",
@@ -122,7 +143,13 @@ function answerBlocks(
     title: ACTION_TITLE[lang],
     text: lang === "en" && verse.action_step_en ? verse.action_step_en : verse.action_step_hi,
   });
-  return blocks;
+  return blocks.filter((b) => {
+    if (b.kind === "parallel") return Boolean(b.text || b.setting);
+    if (b.kind === "chapter_note" || b.kind === "empathy" || b.kind === "example" || b.kind === "action") {
+      return Boolean(b.text);
+    }
+    return true;
+  });
 }
 
 function makeMessage(
@@ -142,6 +169,55 @@ function baseMeta(nlu: NluResult): ComposedMessage["meta"] {
     verseId: null,
     suggested: [],
   };
+}
+
+function crisisMeta(nlu: Pick<NluResult, "raw">, tier: CrisisTier, sticky: boolean): ComposedMessage["meta"] {
+  return {
+    intent: "question",
+    emotion: null,
+    domain: null,
+    confidence: 1,
+    verseId: null,
+    suggested: [],
+    crisisTier: tier,
+    stickySafety: sticky,
+  };
+}
+
+const CRISIS_CONTINUE_HI = "मैं ठीक हूँ, गीता से बात जारी रखें";
+const CRISIS_CONTINUE_EN = "I'm okay, continue with the Gita";
+
+/**
+ * Tier A care message: warm care block + helpline chips + the continue chip.
+ * No verse, no animation, no save chip — nothing but care and the way out.
+ */
+export function crisisCareMessage(lang: "hi" | "en", sticky = true): ComposedMessage {
+  const block = buildSafetyBlock(lang);
+  const chips: Chip[] = block.helplines.map((line, i) =>
+    chip(`helpline-${line.id}-${i}`, `${line.number}`, { type: "helpline", number: line.number }, "solid")
+  );
+  chips.push(
+    chip(
+      "crisis-continue",
+      lang === "hi" ? CRISIS_CONTINUE_HI : CRISIS_CONTINUE_EN,
+      { type: "crisis_continue" },
+      "outline"
+    )
+  );
+  return makeMessage(
+    [{ kind: "safety", text: block.text, care: block.care, helplines: block.helplines }],
+    chips,
+    crisisMeta({ raw: "" }, "A", sticky)
+  );
+}
+
+/** Tier B gentle check-in with the two choice chips (ADDENDUM v2 §1d). */
+function crisisCheckinMessage(lang: "hi" | "en"): ComposedMessage {
+  const chips: Chip[] = [
+    chip("crisis-yes", lang === "hi" ? "हाँ, बात करनी है" : "Yes, I want to talk", { type: "crisis_care" }, "solid"),
+    chip("crisis-no", lang === "hi" ? CRISIS_CONTINUE_HI : CRISIS_CONTINUE_EN, { type: "crisis_continue" }, "outline"),
+  ];
+  return makeMessage([{ kind: "checkin", text: buildCheckinText(lang) }], chips, crisisMeta({ raw: "" }, "B", false));
 }
 
 function answerMessage(
@@ -189,15 +265,19 @@ export function composeMessage(input: string, ctx: ComposerContext): ComposedMes
     );
   }
 
-  // 1. Safety first — never quote a verse in a crisis.
+  // 1. Safety first — never quote a verse in a crisis. Two tiers (§1d).
   const safety = assessSafety(trimmed);
   if (safety.isCrisis) {
-    const block = buildSafetyBlock(ctx.lang);
-    return makeMessage(
-      [{ kind: "safety", text: block.text, care: block.care, helplines: block.helplines }],
-      [],
-      { intent: "question", emotion: null, domain: null, confidence: 1, verseId: null, suggested: [] }
-    );
+    if (safety.tier === "B") {
+      return crisisCheckinMessage(ctx.lang);
+    }
+    return crisisCareMessage(ctx.lang);
+  }
+
+  // 1b. Sticky safety (§1e): after a Tier A response, the session stays
+  // verse-free until the user taps the continue chip.
+  if (ctx.session.crisisTier === "A") {
+    return crisisCareMessage(ctx.lang);
   }
 
   const nlu = understand(trimmed, ctx.synonyms);

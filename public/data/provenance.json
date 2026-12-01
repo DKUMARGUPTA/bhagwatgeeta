@@ -1,0 +1,292 @@
+{
+  "version": 1,
+  "note": "Per-field provenance (ADDENDUM v2 §4c / §6). classes = provenance records; verse_fields maps every verse field to a class ('meta_status' resolves to meta_curated/meta_draft/meta_fallback by verse.meta_status). 'shipped': whether the field is present in release data. Fields with license_status restricted/unverified must have shipped:false.",
+  "numbering_edition": {
+    "name_hi": "गीता प्रेस परम्परा — 701 श्लोक",
+    "name_en": "Gita Press tradition — 701 verses",
+    "total_verses": 701,
+    "note": "Chapter 9 has 34 shlokas; speaker lines (उवाच) are part of the traditional text."
+  },
+  "classes": {
+    "sanskrit": {
+      "label_hi": "संस्कृत श्लोक",
+      "label_en": "Sanskrit verse text",
+      "source": "gita/gita open dataset (bhagavadgita.io / vedics), content-source/verse.json",
+      "author": "traditional text (Bhagavad Gita)",
+      "edition": "Gita Press tradition — 701 shlokas",
+      "license_status": "pd",
+      "status": "verified",
+      "evidence": "dataset repository publishes the Unlicense; see content-source/SOURCE.md",
+      "shipped": true
+    },
+    "translit": {
+      "label_hi": "उच्चारण (रोमन)",
+      "label_en": "Transliteration",
+      "source": "gita/gita open dataset (bhagavadgita.io / vedics), content-source/verse.json",
+      "author": "bhagavadgita.io dataset",
+      "edition": "IAST-style romanization shipped with the dataset",
+      "license_status": "pd",
+      "status": "verified",
+      "evidence": "dataset repository publishes the Unlicense",
+      "shipped": true
+    },
+    "words": {
+      "label_hi": "पदार्थ (अंग्रेज़ी)",
+      "label_en": "Per-word meanings",
+      "source": "gita/gita open dataset (bhagavadgita.io / vedics), content-source/verse.json",
+      "author": "bhagavadgita.io dataset",
+      "edition": "word-by-word meanings shipped with the dataset",
+      "license_status": "pd",
+      "status": "verified",
+      "evidence": "dataset repository publishes the Unlicense",
+      "shipped": true
+    },
+    "translit_iast": {
+      "label_hi": "IAST लिप्यंतरण (ऐप-निर्मित)",
+      "label_en": "IAST transliteration (app-generated)",
+      "source": "this app — scripts/transliterate.ts, deterministic Devanagari→IAST table written for this project",
+      "author": "app pipeline (deterministic algorithm, no dataset text copied)",
+      "edition": "701 verses",
+      "license_status": "original",
+      "status": "draft",
+      "evidence": "generated locally by scripts/transliterate.ts; round-trip property tested in scripts/translit-test.ts (695/701 exact-canonical, exclusions documented)",
+      "shipped": true
+    },
+    "speaker": {
+      "label_hi": "वक्ता पंक्ति (उवाच)",
+      "label_en": "Speaker line",
+      "source": "gita/gita open dataset (bhagavadgita.io / vedics)",
+      "author": "traditional text",
+      "edition": "Gita Press tradition — 701 shlokas",
+      "license_status": "pd",
+      "status": "verified",
+      "evidence": "part of the traditional Sanskrit text",
+      "shipped": true
+    },
+    "translation_hindi": {
+      "label_hi": "हिन्दी अनुवाद",
+      "label_en": "Hindi translation",
+      "source": "gita/gita dataset, content-source/translation.json",
+      "author": "स्वामी रामसुखदास (गीता प्रेस परम्परा)",
+      "edition": "Sadhak Sanjivani tradition",
+      "license_status": "unverified",
+      "status": "verified",
+      "evidence": "no documented license proof for the translation; excluded from release data until permission or PD evidence",
+      "shipped": false
+    },
+    "translation_english": {
+      "label_hi": "अंग्रेज़ी अनुवाद",
+      "label_en": "English translation",
+      "source": "gita/gita dataset, content-source/translation.json",
+      "author": "स्वामी शिवानन्द (Divine Life Society rendering)",
+      "edition": "Sivananda rendering shipped with the dataset",
+      "license_status": "unverified",
+      "status": "verified",
+      "evidence": "no documented license proof for the translation; excluded from release data until permission or PD evidence",
+      "shipped": false
+    },
+    "meta_curated": {
+      "label_hi": "हस्तलिखित मेटाडेटा",
+      "label_en": "Hand-authored metadata",
+      "source": "this app (content-review/)",
+      "author": "app authors",
+      "edition": "12 sample verses",
+      "license_status": "original",
+      "status": "curated",
+      "shipped": true
+    },
+    "meta_draft": {
+      "label_hi": "LLM-प्रारूप मेटाडेटा",
+      "label_en": "LLM-drafted metadata",
+      "source": "this app, drafted by scripts/draft-metadata.ts, reviewable in content-review/review.csv",
+      "author": "app pipeline (LLM-assisted, human-reviewable)",
+      "edition": "619 verses",
+      "license_status": "original",
+      "status": "draft",
+      "shipped": true
+    },
+    "meta_fallback": {
+      "label_hi": "टेम्पलेट मेटाडेटा",
+      "label_en": "Template fallback metadata",
+      "source": "this app, scripts/apply-metadata.ts fallback",
+      "author": "app pipeline",
+      "edition": "70 verses",
+      "license_status": "original",
+      "status": "fallback",
+      "shipped": true
+    },
+    "meaning_original": {
+      "label_hi": "सरल अर्थ (ऐप-निर्मित, क्लीन-रूम)",
+      "label_en": "Simple meanings (app-generated, clean-room)",
+      "source": "this app — scripts/gen-meanings.ts; input strictly Devanagari verse text + chapter.verse + speaker; isolation tested by scripts/cleanroom-test.ts; similarity-gated against all restricted translations",
+      "author": "app clean-room pipeline (LLM-assisted, human-reviewable)",
+      "edition": "pilot 30 verses (pass 2); full run pending review",
+      "license_status": "original",
+      "status": "draft",
+      "evidence": "isolation + similarity + fidelity gates; review loop in content-review/meanings-review.csv",
+      "shipped": true
+    },
+    "source_note": {
+      "label_hi": "स्रोत पंक्ति",
+      "label_en": "Source note",
+      "source": "this app",
+      "author": "app authors",
+      "edition": "facts-only attribution",
+      "license_status": "original",
+      "status": "curated",
+      "shipped": true
+    },
+    "chapter_summaries": {
+      "label_hi": "अध्याय सारांश",
+      "label_en": "Chapter summaries",
+      "source": "this app (index.json summaries)",
+      "author": "app authors",
+      "edition": "18 chapters",
+      "license_status": "original",
+      "status": "draft",
+      "shipped": true
+    }
+  },
+  "verse_fields": {
+    "sanskrit": "sanskrit",
+    "translit": "translit",
+    "translit_iast": "translit_iast",
+    "words": "words",
+    "speaker": "speaker",
+    "hindi": "translation_hindi",
+    "english": "translation_english",
+    "meaning_hi": "meaning_original",
+    "meaning_en": "meaning_original",
+    "key_terms": "meaning_original",
+    "meaning_status": "meaning_original",
+    "themes": "meta_status",
+    "emotions": "meta_status",
+    "life_situations": "meta_status",
+    "example_hi": "meta_status",
+    "example_en": "meta_status",
+    "action_step_hi": "meta_status",
+    "action_step_en": "meta_status",
+    "related": "meta_status",
+    "context": "meta_status",
+    "source_note": "source_note"
+  },
+  "verse_overrides": {
+    "2.14": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "2.22": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "2.47": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "2.62": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "2.63": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "3.35": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "4.7": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "6.5": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "6.35": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "9.22": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "11.32": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    },
+    "18.66": {
+      "context": {
+        "source": "this app",
+        "author": "app authors (hand-authored)",
+        "license_status": "original",
+        "status": "curated"
+      }
+    }
+  },
+  "mode": "release",
+  "audio_sources": {
+    "sanskrit_chant": {
+      "what": "Sanskrit verse chant recordings, one per verse (public/audio/sa/*.m4a)",
+      "source": "HuggingFace dataset JDhruv14/Bhagavad-Gita_Audio",
+      "license": "Apache-2.0",
+      "attribution": "Verse-aligned human chant recordings (44.1 kHz), re-encoded to mono 32 kHz AAC 48 kbps",
+      "alignment": "Text alignment verified per verse against release data (similarity >= 0.85); 3 traditional-recitation boundary differences manually reviewed and accepted — see content-review/audio-alignment-report.md",
+      "note": "Audio only; no text shipped from the dataset."
+    },
+    "hi_en_narration": {
+      "what": "Hindi/English narration of the app-prepared example + action step (public/audio/hi|en/*.m4a)",
+      "source": "Microsoft neural voices via edge-tts (hi-IN-MadhurNeural / en-IN-PrabhatNeural)",
+      "content_provenance": "Reads ONLY the app-prepared example_hi/en + action_step_hi/en fields already shipped in release data (meaning_status: draft, review pending) — no copyrighted translation text is used",
+      "note": "Voice is AI-synthesized; labelled honestly in the Listen menu. Files generated locally by scripts/generate_narration_audio.py; playback is offline."
+    },
+    "device_tts_fallback": {
+      "what": "On-device Web Speech API voices used when a recorded file is absent",
+      "note": "Existing behaviour; Sanskrit has no reliable system voice and falls back to Hindi voice (labelled in UI)."
+    }
+  }
+}

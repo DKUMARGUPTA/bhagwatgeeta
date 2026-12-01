@@ -21,13 +21,16 @@ import { LotusMark } from "./motifs";
 import { useContent } from "./ContentProvider";
 import {
   composeMessage,
+  crisisCareMessage,
   type ChatBlock,
   type ChatSession,
   type Chip,
   type ChipAction,
   type ComposedMessage,
 } from "@/lib/gita/composer";
+import { audioUrlFor, playAudioFile, stopAudio } from "@/lib/gita/audio";
 import { cancelSpeech, isSpeechSupported, speak } from "@/lib/gita/tts";
+import { narrationText, speechText } from "@/lib/gita/verseText";
 import { registerChatSend } from "@/lib/gita/chatBridge";
 import { polishAnswer } from "@/lib/gita/aiPolish";
 import { UI, useT } from "@/lib/gita/strings";
@@ -69,7 +72,7 @@ export function ChatView({
   const [input, setInput] = useState("");
   const [thinking, setThinking] = useState(false);
   const [speakingId, setSpeakingId] = useState<string | null>(null);
-  const sessionRef = useRef<ChatSession>({ verseId: null, emotion: null, domain: null, lastQuery: "" });
+  const sessionRef = useRef<ChatSession>({ verseId: null, emotion: null, domain: null, lastQuery: "", crisisTier: null });
   const listRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
 
@@ -114,11 +117,14 @@ export function ChatView({
           emotion: composed.meta.emotion,
           domain: composed.meta.domain,
           lastQuery: text,
+          crisisTier: composed.meta.stickySafety ? "A" : sessionRef.current.crisisTier ?? null,
         };
 
+        // Safety and check-in messages are never sent through AI polish.
+        const safetyMessage = composed.blocks[0]?.kind === "safety" || composed.blocks[0]?.kind === "checkin";
         let finalMessage = composed;
         let aiPolished = false;
-        if (aiPolishRef.current && aiKeyRef.current) {
+        if (!safetyMessage && aiPolishRef.current && aiKeyRef.current) {
           const outcome = await polishAnswer(composed.blocks, {
             key: aiKeyRef.current,
             lang: langRef.current,
@@ -169,19 +175,35 @@ export function ChatView({
 
   async function listenTo(verse: GitaVerse | null) {
     if (!verse) return;
+    if (speakingId === verse.id) {
+      cancelSpeech();
+      stopAudio();
+      setSpeakingId(null);
+      return;
+    }
+    // Narration playback first: the pre-generated narration file (example +
+    // action step) when present; the device voice falls back honestly.
+    setSpeakingId(verse.id);
+    const started = await playAudioFile(audioUrlFor(lang === "en" ? "en" : "hi", verse.id), {
+      rate: ttsRate,
+      onEnded: () => setSpeakingId(null),
+    });
+    if (started) return;
     if (!isSpeechSupported()) {
+      setSpeakingId(null);
       toast.error(t(UI.chat.noVoice));
       return;
     }
-    if (speakingId === verse.id) {
-      cancelSpeech();
+    // Absence-safe (ADDENDUM v2 §4d) + Task 3: speak the narration text
+    // (meaning when present, else the example & action step), else Sanskrit.
+    const text = narrationText(verse, lang) || speechText(verse, lang) || verse.sanskrit;
+    if (!text.trim()) {
       setSpeakingId(null);
       return;
     }
     cancelSpeech();
-    setSpeakingId(verse.id);
     try {
-      await speak(lang === "en" ? verse.english : verse.hindi, lang === "en" ? "en" : "hi", {
+      await speak(text, lang === "en" ? "en" : "hi", {
         rate: ttsRate,
         gender: ttsGender,
       });
@@ -194,6 +216,34 @@ export function ChatView({
     switch (action.type) {
       case "ask":
         void send(action.query);
+        break;
+      case "crisis_care": {
+        // User chose to talk — show the care block (Tier A from now on).
+        sessionRef.current = { ...sessionRef.current, crisisTier: "A" };
+        setEntries((prev) => [...prev, { id: entryId(), role: "assistant", message: crisisCareMessage(lang, true) }]);
+        break;
+      }
+      case "crisis_continue": {
+        // User chose to continue with the Gita — clear the sticky flag.
+        sessionRef.current = { ...sessionRef.current, crisisTier: null };
+        const ack: ComposedMessage = {
+          id: entryId(),
+          blocks: [
+            {
+              kind: "text",
+              text: lang === "hi"
+                ? "ठीक है। जब तैयार हों, अपने मन की बात लिखिए — मैं यहीं हूँ।"
+                : "Okay. Whenever you are ready, write what is on your mind — I am here.",
+            },
+          ],
+          chips: [],
+          meta: { intent: "question", emotion: null, domain: null, confidence: 0, verseId: null, suggested: [] },
+        };
+        setEntries((prev) => [...prev, { id: ack.id, role: "assistant", message: ack }]);
+        break;
+      }
+      case "helpline":
+        window.location.href = `tel:${action.number}`;
         break;
       case "story":
         void send(lang === "hi" ? "इससे जुड़ी कहानी सुनाइए" : "tell me the story behind this");
@@ -265,7 +315,7 @@ export function ChatView({
               className="h-8 w-8 rounded-full"
               onClick={() => {
                 setEntries([]);
-                sessionRef.current = { verseId: null, emotion: null, domain: null, lastQuery: "" };
+                sessionRef.current = { verseId: null, emotion: null, domain: null, lastQuery: "", crisisTier: null };
               }}
               aria-label={t(UI.chat.newChat)}
               title={t(UI.chat.newChat)}
@@ -543,8 +593,22 @@ function BlockRenderer({
           <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-saffron">
             {block.title}
           </p>
-          <p className="mt-2 text-[13px] leading-6 text-muted-foreground">{block.setting}</p>
-          <p className="mt-1.5 text-[13px] leading-6 text-foreground/85">{block.text}</p>
+          {block.setting && (
+            <p className="mt-2 text-[13px] leading-6 text-muted-foreground">{block.setting}</p>
+          )}
+          {block.text && (
+            <p className="mt-1.5 text-[13px] leading-6 text-foreground/85">{block.text}</p>
+          )}
+        </div>
+      );
+
+    case "chapter_note":
+      return (
+        <div className="rounded-2xl border border-border bg-muted/40 p-4">
+          <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
+            {block.title}
+          </p>
+          <p className="mt-2 text-[13px] leading-6 text-muted-foreground">{block.text}</p>
         </div>
       );
 
@@ -635,7 +699,7 @@ function BlockRenderer({
                     {lang === "hi" ? line.label_hi : line.label_en}
                   </span>
                   <span className="block text-[10px] text-muted-foreground">
-                    {t(UI.chat.verifyNote)}
+                    {line.url ? line.url : `${t(UI.chat.verifiedLabel)} ${line.verifiedOn}`}
                   </span>
                 </span>
                 <span className="shrink-0 rounded-full bg-destructive px-3 py-1 text-[12px] font-semibold text-white">
@@ -644,6 +708,17 @@ function BlockRenderer({
               </a>
             ))}
           </div>
+        </div>
+      );
+
+    case "checkin":
+      return (
+        <div className="rounded-2xl border border-saffron/40 bg-saffron/[0.07] p-4">
+          <div className="flex items-center gap-2">
+            <HeartHandshake className="h-4 w-4 text-saffron" />
+            <p className="text-sm font-semibold">{block.text ? t(UI.chat.checkinTitle) : ""}</p>
+          </div>
+          <p className="mt-2 text-[13px] leading-6 text-foreground/90">{block.text}</p>
         </div>
       );
 

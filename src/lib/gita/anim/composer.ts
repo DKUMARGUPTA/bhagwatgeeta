@@ -141,6 +141,7 @@ export function motifsForVerse(verse: GitaVerse, motifs: Motifs): string[] {
   const tokens = new Set([
     ...tokenize(normalizeText(verse.sanskrit)),
     ...tokenize(normalizeText(verse.hindi)),
+    ...tokenize(normalizeText(verse.meaning_hi ?? "")),
     ...verse.words.map((w) => normalizeText(w.w)),
   ]);
 
@@ -277,7 +278,7 @@ export function composeScene(verse: GitaVerse, motifs: Motifs): SceneSpec {
     beats.push({ at: t + i * 1.5, do: "reveal", target: `line-${i}`, duration: 0.9, ease: "ease-out" });
   });
   t += lines.length * 1.5 + 0.4;
-  beats.push({ at: t, do: "reveal", target: "caption-meaning", text: verse.hindi, duration: 1.2, ease: "ease-out" });
+  beats.push({ at: t, do: "reveal", target: "caption-meaning", text: verse.hindi || verse.meaning_hi, duration: 1.2, ease: "ease-out" });
   t += 1.6;
   beats.push({ at: t, do: "reveal", target: "caption-action", text: verse.action_step_hi, duration: 1.2, ease: "ease-out" });
   t += 1.8;

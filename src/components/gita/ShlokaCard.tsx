@@ -19,8 +19,21 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover
 import { LotusMark, OrnamentRule } from "./motifs";
 import { useGitaStore } from "@/lib/gita/store";
 import { UI, useT } from "@/lib/gita/strings";
+import { audioUrlFor, playAudioFile, stopAudio, type AudioKind } from "@/lib/gita/audio";
 import { cancelSpeech, isSpeechSupported, speak, type SpeechLang } from "@/lib/gita/tts";
 import { verseRef } from "@/lib/gita/text";
+import {
+  copyPayload,
+  displayTranslit,
+  hasKeyTerms,
+  hasTranslit,
+  hasWords,
+  meaningSource,
+  meaningStatusLabel,
+  narrationAvailable,
+  narrationText,
+  speechText,
+} from "@/lib/gita/verseText";
 import type { GitaVerse } from "@/lib/gita/types";
 import { cn } from "@/lib/utils";
 
@@ -59,20 +72,95 @@ export function ShlokaCard({
 
   const saved = isBookmarked(verse.id);
   const sanskritLines = verse.sanskrit.split("\n").filter(Boolean);
+  const meaningSrc = meaningSource(verse, lang);
+  const meaning = meaningSrc?.text ?? null;
+  // Hindi/English toggle: visible when two languages are available in ANY source
+  const showEnglishToggle = Boolean(
+    (verse.hindi?.trim() || verse.meaning_hi?.trim()) && (verse.english?.trim() || verse.meaning_en?.trim())
+  );
+  const meaningLang: "hi" | "en" = meaningSrc?.lang ?? (lang === "en" ? "hi" : "en");
 
-  async function handleListen(speechLang: SpeechLang) {
+  type ListenOptionId = "sa-chant" | "hi-meaning" | "hi-narr" | "en-meaning" | "en-narr";
+  const listenOptions: { id: ListenOptionId; label: string; sub: string; available: boolean }[] = [
+    {
+      id: "sa-chant",
+      label: t(UI.audio.chantSa),
+      sub: t(UI.audio.chantSub),
+      available: Boolean(verse.sanskrit?.trim()),
+    },
+    {
+      id: "hi-narr",
+      label: t(UI.audio.narrHi),
+      sub: t(UI.audio.narrSub),
+      available: narrationAvailable(verse, "hi"),
+    },
+    {
+      id: "en-narr",
+      label: t(UI.audio.narrEn),
+      sub: t(UI.audio.narrSub),
+      available: narrationAvailable(verse, "en"),
+    },
+    {
+      id: "hi-meaning",
+      label: t(UI.audio.meaningHi),
+      sub: t(UI.audio.meaningSub),
+      available: Boolean(speechText(verse, "hi")?.trim()),
+    },
+    {
+      id: "en-meaning",
+      label: t(UI.audio.meaningEn),
+      sub: t(UI.audio.meaningSub),
+      available: Boolean(speechText(verse, "en")?.trim()),
+    },
+  ];
+  const availableListen = listenOptions.filter((o) => o.available);
+
+  async function handleListen(opt: ListenOptionId) {
+    setTtsOpen(false);
+    if (speaking) {
+      cancelSpeech();
+      stopAudio();
+      setSpeaking(false);
+      setSpeakingLine(null);
+      return;
+    }
+
+    // Recorded playback first (human chant / prepared narration); falls back
+    // to the device voice with an honest note when the file is absent.
+    const narrKind: AudioKind | null =
+      opt === "sa-chant" ? "sa" : opt === "hi-narr" ? "hi" : opt === "en-narr" ? "en" : null;
+    if (narrKind) {
+      setSpeaking(true);
+      setSpeakingLine(null);
+      const started = await playAudioFile(audioUrlFor(narrKind, verse.id), {
+        rate: ttsRate,
+        onEnded: () => {
+          setSpeaking(false);
+          setSpeakingLine(null);
+        },
+      });
+      if (started) return;
+      setSpeaking(false);
+      toast.info(t(UI.audio.fallbackNote));
+    }
+
     if (!isSpeechSupported()) {
       toast.error(t(UI.chat.noVoice));
       return;
     }
-    setTtsOpen(false);
-    if (speaking) {
-      cancelSpeech();
-      setSpeaking(false);
-      return;
-    }
+
     const text =
-      speechLang === "en" ? verse.english : speechLang === "hi" ? verse.hindi : verse.sanskrit;
+      opt === "sa-chant"
+        ? verse.sanskrit
+        : opt === "hi-meaning"
+          ? speechText(verse, "hi")
+          : opt === "en-meaning"
+            ? speechText(verse, "en")
+            : opt === "hi-narr"
+              ? narrationText(verse, "hi")
+              : narrationText(verse, "en");
+    if (!text?.trim()) return;
+    const speechLang: SpeechLang = opt.startsWith("sa") ? "sa" : opt.startsWith("hi") ? "hi" : "en";
     setSpeaking(true);
     setSpeakingLine(null);
     try {
@@ -98,7 +186,7 @@ export function ShlokaCard({
   }
 
   async function handleCopy() {
-    const payload = `${verse.sanskrit}\n\n${verse.hindi}\n\n— ${verseRef(verse, lang)}`;
+    const payload = `${copyPayload(verse, lang)}\n\n— ${verseRef(verse, lang)}`;
     try {
       await navigator.clipboard.writeText(payload);
       toast.success(t(UI.common.copied));
@@ -108,7 +196,7 @@ export function ShlokaCard({
   }
 
   async function handleShare() {
-    const payload = `${verse.sanskrit}\n\n${verse.hindi}\n\n— ${verseRef(verse, lang)}`;
+    const payload = `${copyPayload(verse, lang)}\n\n— ${verseRef(verse, lang)}`;
     try {
       if (navigator.share) {
         await navigator.share({ title: verseRef(verse, lang), text: payload });
@@ -145,7 +233,17 @@ export function ShlokaCard({
             <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-saffron">
               {verse.speaker}
             </p>
-            <p className="mt-0.5 text-sm font-semibold text-foreground">{verseRef(verse, lang)}</p>
+            <p className="mt-0.5 flex items-center gap-2 text-sm font-semibold text-foreground">
+              {verseRef(verse, lang)}
+              {verse.meta_status && verse.meta_status !== "curated" && (
+                <span
+                  className="shrink-0 rounded-full border border-border bg-muted/60 px-2 py-0.5 text-[10px] font-medium text-muted-foreground"
+                  title={lang === "hi" ? "सहायक मेटाडेटा समीक्षा-योग्य है" : "Metadata pending editorial review"}
+                >
+                  {lang === "hi" ? "संशोधन-योग्य (draft)" : "Needs review (draft)"}
+                </span>
+              )}
+            </p>
           </div>
           <span className="shrink-0 rounded-full border border-border bg-muted/60 px-2.5 py-1 text-[11px] font-medium text-muted-foreground">
             {lang === "hi"
@@ -170,32 +268,64 @@ export function ShlokaCard({
           ))}
         </div>
 
-        <p className="mt-3 text-[13px] italic leading-relaxed text-muted-foreground">
-          {verse.translit.replace(/\n/g, " ")}
-        </p>
+        {displayTranslit(verse) && (
+          <p className="mt-3 text-[13px] italic leading-relaxed text-muted-foreground">
+            {displayTranslit(verse)!.replace(/\n/g, " ")}
+          </p>
+        )}
 
         <OrnamentRule className="my-4" />
 
         <div className="rounded-xl bg-muted/55 p-4">
           <div className="mb-2 flex items-center justify-between gap-2">
             <span className="text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
-              {showEnglish ? t(UI.read.englishMeaning) : t(UI.read.hindiMeaning)}
+              {meaningSrc?.origin === "app"
+                ? meaningStatusLabel(verse, lang)
+                : meaning === null
+                  ? t(UI.read.meaning)
+                  : meaningLang === "en"
+                    ? t(UI.read.englishMeaning)
+                    : t(UI.read.hindiMeaning)}
             </span>
-            <button
-              type="button"
-              onClick={() => setShowEnglish((v) => !v)}
-              className="inline-flex items-center gap-1 rounded-full px-2 py-1 text-[11px] font-medium text-saffron transition-colors hover:bg-saffron/10"
-            >
-              <Languages className="h-3 w-3" />
-              {showEnglish ? "हिन्दी" : "English"}
-            </button>
+            {showEnglishToggle && (
+              <button
+                type="button"
+                onClick={() => setShowEnglish((v) => !v)}
+                className="inline-flex items-center gap-1 rounded-full px-2 py-1 text-[11px] font-medium text-saffron transition-colors hover:bg-saffron/10"
+              >
+                <Languages className="h-3 w-3" />
+                {showEnglish ? "हिन्दी" : "English"}
+              </button>
+            )}
           </div>
-          <p className="text-[15px] leading-7 text-foreground/90">
-            {showEnglish ? verse.english : verse.hindi}
-          </p>
+          {meaning === null ? (
+            <p className="text-[14px] italic leading-7 text-muted-foreground">
+              {t(UI.read.meaningPending)}
+            </p>
+          ) : (
+            <p className="text-[15px] leading-7 text-foreground/90">{meaning}</p>
+          )}
         </div>
 
-        {(!compact || initialWords) && verse.words.length > 0 && (
+        {hasKeyTerms(verse) && (
+          <div className="mt-3">
+            <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
+              {t(UI.read.keyTerms)}
+            </p>
+            <dl className="mt-2 grid grid-cols-1 gap-x-4 gap-y-1.5 rounded-xl border border-border/70 p-3 sm:grid-cols-2">
+              {verse.key_terms!.map((term) => (
+                <div key={term.sa} className="flex flex-wrap gap-1.5 text-[13px] leading-6">
+                  <dt className="shrink-0 font-medium text-saffron">{term.sa}</dt>
+                  <dd className="text-muted-foreground">
+                    {lang === "hi" ? term.hi : `${term.en} · ${term.hi}`}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        )}
+
+        {(!compact || initialWords) && hasWords(verse) && (
           <div className="mt-3">
             <button
               type="button"
@@ -219,16 +349,31 @@ export function ShlokaCard({
           </div>
         )}
 
-        {!compact && showContext && (
+        {!compact && showContext && verse.context.kind === "verse" && (verse.context.setting || verse.context.situation_hi) && (
           <div className="mt-4 rounded-xl border border-dashed border-saffron/40 bg-saffron/[0.06] p-4">
             <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-saffron">
               {t(UI.read.context)}
             </p>
-            <p className="mt-1.5 text-[13px] leading-6 text-muted-foreground">
-              {verse.context.setting}
+            {verse.context.setting && (
+              <p className="mt-1.5 text-[13px] leading-6 text-muted-foreground">
+                {verse.context.setting}
+              </p>
+            )}
+            {verse.context.situation_hi && (
+              <p className="mt-2 text-[13px] leading-6 text-muted-foreground">
+                {verse.context.situation_hi}
+              </p>
+            )}
+          </div>
+        )}
+
+        {!compact && showContext && verse.context.kind === "chapter" && verse.context.note_hi && (
+          <div className="mt-4 rounded-xl border border-dashed border-border bg-muted/40 p-4">
+            <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground">
+              {t(UI.read.chapterContext)}
             </p>
-            <p className="mt-2 text-[13px] leading-6 text-muted-foreground">
-              {verse.context.situation_hi}
+            <p className="mt-1.5 text-[13px] leading-6 text-muted-foreground">
+              {verse.context.note_hi}
             </p>
           </div>
         )}
@@ -243,7 +388,9 @@ export function ShlokaCard({
                 onClick={() => {
                   if (speaking) {
                     cancelSpeech();
+                    stopAudio();
                     setSpeaking(false);
+                    setSpeakingLine(null);
                   }
                 }}
               >
@@ -251,27 +398,24 @@ export function ShlokaCard({
                 {speaking ? t(UI.common.stop) : t(UI.common.listen)}
               </Button>
             </PopoverTrigger>
-            <PopoverContent align="start" className="w-auto p-2">
+            <PopoverContent align="start" className="w-auto min-w-56 p-2">
               <p className="px-2 pb-1.5 pt-1 text-[11px] font-medium text-muted-foreground">
                 {t(UI.chat.listenOptions)}
               </p>
               <div className="flex flex-col gap-1">
-                {(
-                  [
-                    { id: "sa", label: UI.common.sanskrit },
-                    { id: "hi", label: UI.common.hindi },
-                    { id: "en", label: UI.common.english },
-                  ] as const
-                ).map((opt) => (
+                {availableListen.map((opt) => (
                   <Button
                     key={opt.id}
                     variant="ghost"
                     size="sm"
-                    className="justify-start rounded-lg px-3 text-xs"
+                    className="h-auto justify-start rounded-lg px-3 py-2 text-left"
                     onClick={() => handleListen(opt.id)}
                   >
-                    <Volume2 className="mr-2 h-3.5 w-3.5 text-saffron" />
-                    {t(opt.label)}
+                    <Volume2 className="mr-2 mt-0.5 h-3.5 w-3.5 shrink-0 text-saffron" />
+                    <span className="flex flex-col items-start gap-0.5">
+                      <span className="text-xs font-medium">{opt.label}</span>
+                      <span className="text-[10px] leading-3 text-muted-foreground">{opt.sub}</span>
+                    </span>
                   </Button>
                 ))}
               </div>

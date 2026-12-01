@@ -78,8 +78,6 @@
           "m": "Krishna, the killer of the demon named Keshi"
         }
       ],
-      "hindi": "अर्जुन ने कहा -- हे केशव ! मैं, प्रकृति और पुरुष, क्षेत्र और क्षेत्रज्ञ तथा ज्ञान और ज्ञेय को जानना चाहता हूँ।।",
-      "english": "Arjuna said, \"I wish to learn about Nature and the Spirit, the field and the knower of the field, knowledge and that which ought to be known, O Kesava.\"",
       "context": "यह श्लोक अर्जुन द्वारा श्रीकृष्ण से प्रकृति और पुरुष, क्षेत्र और क्षेत्रज्ञ के ज्ञान के बारे में पूछा गया है। आज के दौर में, यह आत्म-ज्ञान की खोज के लिए एक महत्वपूर्ण प्रश्न है।",
       "themes": [
         "knowledge",
@@ -104,7 +102,10 @@
         "4.32",
         "13.3"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी तेजोमयानंद (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी तेजोमयानंद (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.2",
@@ -175,8 +176,6 @@
           "m": "those who discern the truth"
         }
       ],
-      "hindi": "श्रीभगवान् बोले -- हे कुन्तीपुत्र अर्जुन ! 'यह' -- रूपसे कहे जानेवाले शरीरको 'क्षेत्र' कहते हैं और इस क्षेत्रको जो जानता है, उसको ज्ञानीलोग 'क्षेत्रज्ञ' नामसे कहते हैं।",
-      "english": "The Blessed Lord said, \"O Arjuna, this body is called the field; he who knows it is called the knower of the field by those who know them.\"",
       "context": "श्रीकृष्ण ने इस श्लोक में शरीर (क्षेत्र) और उसे जानने वाले (क्षेत्रज्ञ) के बारे में समझाया है। आज की वैज्ञानिक दुनिया में भी, यह एक महत्वपूर्ण दार्शनिक पहलू है।",
       "themes": [
         "knowledge",
@@ -201,7 +200,10 @@
         "13.3",
         "4.32"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.3",
@@ -276,8 +278,6 @@
           "m": "my"
         }
       ],
-      "hindi": "हे भरतवंशोद्भव अर्जुन ! तू सम्पूर्ण क्षेत्रोंमें क्षेत्रज्ञ मेरेको ही समझ; और क्षेत्र-क्षेत्रज्ञका जो ज्ञान है, वही मेरे मतमें ज्ञान है।",
-      "english": "Do thou also know Me as the knower of the field in all fields, O Arjuna. Knowledge of both the field and the knower of the field is considered by Me to be the knowledge.",
       "context": "श्रीकृष्ण ने यह श्लोक अर्जुन को बताया है कि क्षेत्र (शरीर) और क्षेत्रज्ञ (आत्मा) का ज्ञान सच्ची समझ है। आज के तनावपूर्ण जीवन में, यह समझ हमें आंतरिक शांति दे सकती है।",
       "themes": [
         "knowledge",
@@ -302,7 +302,10 @@
         "13.4",
         "4.32"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.4",
@@ -389,8 +392,6 @@
           "m": "listen"
         }
       ],
-      "hindi": "वह क्षेत्र जो है, जैसा है, जिन विकारोंवाला है और जिससे जो पैदा हुआ है; तथा वह क्षेत्रज्ञ भी जो है और जिस प्रभाववाला है, वह सब संक्षेपमें मेरेसे सुन।",
-      "english": "Hear from Me in brief what the field is, of what nature it is, what its modifications are, whence it is, who He is, and what His powers are.",
       "context": "श्रीकृष्ण क्षेत्र (शरीर) और क्षेत्रज्ञ (आत्मा) के बीच अंतर समझाने लगे हैं। आज की जीवन शैली में यह अहंकार और सत्य को अलग करने का आधार है।",
       "themes": [
         "knowledge",
@@ -415,7 +416,10 @@
         "13.1",
         "13.2"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.5",
@@ -474,8 +478,6 @@
           "m": "conclusive evidence"
         }
       ],
-      "hindi": "(यह क्षेत्रक्षेत्रज्ञका तत्त्व) ऋषियोंके द्वारा बहुत विस्तारसे कहा गया है तथा वेदोंकी ऋचाओं-द्वारा बहुत प्रकारसे कहा गया है और युक्तियुक्त एवं निश्चित किये हुए ब्रह्मसूत्रके पदोंद्वारा भी कहा गया है।",
-      "english": "Sages have sung in many ways, with various distinctive chants and also with suggestive words indicative of the Absolute, full of reasoning and decisive.",
       "context": "कृष्ण बताते हैं कि ज्ञान कई ऋषियों ने वेदों में बताया है। आज के समय में यह बताता है कि सभी धर्म और दर्शन एक ही सत्य की ओर इशारा करते हैं।",
       "themes": [
         "scripture",
@@ -500,7 +502,10 @@
         "7.10",
         "13.4"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.6",
@@ -559,8 +564,6 @@
           "m": "the (five) objects of the senses"
         }
       ],
-      "hindi": "मूल प्रकृति, समष्टि बुद्धि (महत्तत्त्व), समष्टि अहंकार, पाँच महाभूत और दस इन्द्रियाँ, एक मन तथा पाँचों इन्द्रियोंके पाँच विषय ( -- यह चौबीस तत्त्वोंवाला क्षेत्र है)।",
-      "english": "The great elements, egoism, intellect, and also the Unmanifested Nature, the ten senses, and one mind, and the five objects of the senses.",
       "context": "श्रीकृष्ण शरीर के 24 तत्वों को समझाते हैं। आज के तेजी भरे जीवन में यह हमें अपने शारीरिक और मानसिक अस्तित्व को समझने में मदद करता है।",
       "themes": [
         "elements",
@@ -585,7 +588,10 @@
         "13.7",
         "2.67"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.7",
@@ -644,8 +650,6 @@
           "m": "are said"
         }
       ],
-      "hindi": "इच्छा, द्वेष, सुख, दुःख, संघात, चेतना (प्राणशक्ति) और धृति -- इन विकारोंसहित यह क्षेत्र संक्षेपसे कहा गया है।",
-      "english": "Desire, hatred, pleasure, pain, the aggregate (body), intelligence, and fortitude—the field has thus been briefly described with its modifications.",
       "context": "कृष्ण इन 7 विकारों से भरे क्षेत्र (मन) का वर्णन करते हैं। आज की जीवन शैली में यह हमें अपनी मानसिक गतिविधियों को समझने में मदद करता है।",
       "themes": [
         "mind",
@@ -671,7 +675,10 @@
         "13.6",
         "2.70"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.8",
@@ -718,8 +725,6 @@
           "m": "self-control"
         }
       ],
-      "hindi": "मानित्व-(अपनेमें श्रेष्ठताके भाव-) का न होना, दम्भित्व-(दिखावटीपन-) का न होना, अहिंसा, क्षमा, सरलता, गुरुकी सेवा, बाहर-भीतरकी शुद्धि, स्थिरता और मनका वशमें होना।",
-      "english": "Humility, unpretentiousness, non-injury, forgiveness, uprightness, service to the teacher, purity, steadfastness, and self-control.",
       "context": "श्रीकृष्ण आध्यात्मिक गुणों की सूची देते हैं। आज के समाज में ये गुण हमें अपने अहं को शांत करने और आंतरिक शांति पाने में मदद करते हैं।",
       "themes": [
         "virtues",
@@ -745,7 +750,10 @@
         "13.9",
         "3.31"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.9",
@@ -800,8 +808,6 @@
           "m": "perception"
         }
       ],
-      "hindi": "इन्द्रियोंके विषयोंमें वैराग्यका होना, अहंकारका भी न होना और जन्म, मृत्यु, वृद्धावस्था तथा व्याधियोंमें दुःखरूप दोषोंको बार-बार देखना।",
-      "english": "Indifference to the objects of the senses and also absence of egoism; perceiving the evil in birth, death, old age, sickness, and pain.",
       "context": "कृष्ण वैराग्य और अहंकार के बिना जीने की बात करते हैं। आज की जीवन शैली में यह अस्थायी सुख-दुख से ऊपर उठकर देखने की कला सिखाता है।",
       "themes": [
         "detachment",
@@ -827,7 +833,10 @@
         "13.32",
         "2.15"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.10",
@@ -882,8 +891,6 @@
           "m": "having obtained"
         }
       ],
-      "hindi": "आसक्तिरहित होना; पुत्र, स्त्री, घर आदिमें एकात्मता (घनिष्ठ सम्बन्ध) न होना और अनुकूलता-प्रतिकूलताकी प्राप्तिमें चित्तका नित्य सम रहना।",
-      "english": "Non-attachment, non-identification of the Self with son, wife, home, and the rest, and constant even-mindedness in the face of the attainment of both desirable and undesirable.",
       "context": "श्रीकृष्ण अनुराग रहित जीवन और समता की बात करते हैं। आज के समय में यह हमें सोशल मीडिया की तुलना और चिंताओं से मुक्त करता है।",
       "themes": [
         "non-attachment",
@@ -909,7 +916,10 @@
         "4.22",
         "6.8"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.11",
@@ -960,8 +970,6 @@
           "m": "for mundane society"
         }
       ],
-      "hindi": "मेरेमें अनन्ययोगके द्वारा अव्यभिचारिणी भक्तिका होना, एकान्त स्थानमें रहनेका स्वभाव होना और जन-समुदायमें प्रीतिका न होना।",
-      "english": "Unswerving devotion to Me through the Yoga of non-separation, resorting to solitary places, and a distaste for the company of people.",
       "context": "कृष्ण अनन्य भक्ति और एकांत की महता बताते हैं। आज की भीड़-भाड़ भरी जिंदगी में यह हमें आंतरिक शांति और दिशा देता है।",
       "themes": [
         "devotion",
@@ -987,7 +995,10 @@
         "5.19",
         "6.10"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.12",
@@ -1054,8 +1065,6 @@
           "m": "contrary"
         }
       ],
-      "hindi": "अध्यात्मज्ञानमें नित्य-निरन्तर रहना, तत्त्वज्ञानके अर्थरूप परमात्माको सब जगह देखना -- यह (पूर्वोक्त साधन-समुदाय) तो ज्ञान है; और जो इसके विपरीत है वह अज्ञान है -- ऐसा कहा गया है।",
-      "english": "Constancy in Self-knowledge, the perception of the end of true knowledge—this is declared to be knowledge, and what is opposed to it is ignorance.",
       "context": "यह श्लोक गीता के क्षेत्र-क्षेत्रज्ञ विभाग योग में आता है, जहाँ कृष्ण ज्ञान और अज्ञान के बीच अंतर समझाते हैं। आज के जीवन में, यह हमें सही और गलत ज्ञान के बीच अंतर करने में मदद करता है।",
       "themes": [
         "self-knowledge",
@@ -1079,7 +1088,10 @@
         "18.1",
         "2.11"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.13",
@@ -1158,8 +1170,6 @@
           "m": "is called"
         }
       ],
-      "hindi": "जो ज्ञेय है, उस-(परमात्मतत्त्व-) को मैं अच्छी तरहसे कहूँगा, जिसको जानकर मनुष्य अमरताका अनुभव कर लेता है। वह (ज्ञेय-तत्त्व) अनादि और परम ब्रह्म है। उसको न सत् कहा जा सकता है और न असत् ही कहा जा सकता है।",
-      "english": "I will declare that which is to be known, knowing which one attains immortality; the beginningless Supreme Brahman, which is neither being nor non-being.",
       "context": "यह श्लोक अमरता को समझाता है, जो ब्रह्म को जानने से प्राप्त होती है। आज के जीवन में, यह हमें अस्थायी और स्थायी चीजों के बीच अंतर करने में मदद करता है।",
       "themes": [
         "immortality",
@@ -1184,7 +1194,10 @@
         "8.3",
         "13.12"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.14",
@@ -1251,8 +1264,6 @@
           "m": "exists"
         }
       ],
-      "hindi": "वे (परमात्मा) सब जगह हाथों और पैरोंवाले, सब जगह नेत्रों, सिरों और मुखोंवाले तथा सब जगह कानोंवाले हैं। वे संसारमें सबको व्याप्त करके स्थित हैं।",
-      "english": "With hands and feet everywhere, with eyes, heads, and mouths everywhere, with ears everywhere, He exists in the worlds, enveloping all.",
       "context": "यह श्लोक परमात्मा के सर्वव्यापी स्वरूप का वर्णन करता है। आज के जीवन में, यह हमें एकांत में भी अकेला महसूस न करने और सब कुछ से जुड़ाव महसूस करने में मदद करता है।",
       "themes": [
         "omnipresence",
@@ -1277,7 +1288,10 @@
         "9.16",
         "10.14"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.15",
@@ -1344,8 +1358,6 @@
           "m": "although"
         }
       ],
-      "hindi": "वे (परमात्मा) सम्पूर्ण इन्द्रियोंसे रहित हैं और सम्पूर्ण इन्द्रियोंके विषयोंको प्रकाशित करनेवाले हैं; आसक्तिरहित हैं और सम्पूर्ण संसारका भरण-पोषण करनेवाले हैं; तथा गुणोंसे रहित हैं और सम्पूर्ण गुणोंके भोक्ता हैं।",
-      "english": "Shining by the functions of all the senses, yet without being attached to them; unattached, yet supporting all; devoid of qualities, yet the experiencer of them.",
       "context": "यह श्लोक परमात्मा के द्वंद्व से परे होने का वर्णन करता है। आज के जीवन में, यह हमें बाहरी चीजों से जुड़ाव को संभालने और एक साक्षी बनने में मदद करता है।",
       "themes": [
         "detachment",
@@ -1370,7 +1382,10 @@
         "12.18",
         "12.19"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.16",
@@ -1445,8 +1460,6 @@
           "m": "he"
         }
       ],
-      "hindi": "वे परमात्मा सम्पूर्ण प्राणियोंके बाहर-भीतर परिपूर्ण हैं और चर-अचर प्राणियोंके रूपमें भी वे ही हैं एवं दूर-से-दूर तथा नजदीक-से-नजदीक भी वे ही हैं। वे अत्यन्त सूक्ष्म होनेसे जाननेका विषय नहीं हैं।",
-      "english": "It is within and without all beings, both the unmoving and the moving; It is subtle and unknowable, and It is near and far away.",
       "context": "यह श्लोक परमात्मा के सूक्ष्म और अविज्ञेय स्वरूप का वर्णन करता है। आज के जीवन में, यह हमें अपने आपको खोजने और ब्रह्म को समझने में मदद करता है।",
       "themes": [
         "immanence",
@@ -1471,7 +1484,10 @@
         "7.7",
         "13.15"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.17",
@@ -1538,8 +1554,6 @@
           "m": "and"
         }
       ],
-      "hindi": "वे परमात्मा स्वयं विभागरहित होते हुए भी सम्पूर्ण प्राणियोंमें विभक्तकी तरह स्थित हैं। वे जाननेयोग्य परमात्मा ही सम्पूर्ण प्राणियोंको उत्पन्न करनेवाले, उनका भरण-पोषण करनेवाले और संहार करनेवाले हैं।",
-      "english": "Undivided yet, It exists as if divided in beings; It is to be known as the supporter of beings; It devours and It generates.",
       "context": "यह श्लोक परमात्मा के एकांत और विविध स्वरूप का वर्णन करता है। आज के जीवन में, यह हमें जीवन के चक्र को समझने और एक नियंत्रित शक्ति को महसूस करने में मदद करता है।",
       "themes": [
         "unity",
@@ -1564,7 +1578,10 @@
         "4.24",
         "4.40"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.18",
@@ -1627,8 +1644,6 @@
           "m": "dwells"
         }
       ],
-      "hindi": "वह परमात्मा सम्पूर्ण ज्योतियोंका भी ज्योति और अज्ञानसे अत्यन्त परे कहा गया है। वह ज्ञानस्वरूप, जाननेयोग्य, ज्ञान(साधन-समुदाय) से प्राप्त करनेयोग्य और सबके हृदयमें विराजमान है।",
-      "english": "That Light of all lights is said to be beyond darkness: knowledge, the knowable, and the goal of knowledge, seated in the hearts of all.",
       "context": "यह श्लोक परमात्मा को सभी ज्योतियों की ज्योति के रूप में वर्णित करता है। आज के जीवन में, यह हमें अंधकार से उजागर होने और अपने अंदर एक निर्देशक को पाने में मदद करता है।",
       "themes": [
         "light",
@@ -1653,7 +1668,10 @@
         "2.11",
         "2.39"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.19",
@@ -1716,8 +1734,6 @@
           "m": "attain"
         }
       ],
-      "hindi": "इस प्रकार क्षेत्र, ज्ञान और ज्ञेयको संक्षेपसे कहा गया। मेरा भक्त इसको तत्त्वसे जानकर मेरे भावको प्राप्त हो जाता है।",
-      "english": "Thus, the field, as well as knowledge and the knowable, have been briefly stated. My devotee, knowing this, enters into My being.",
       "context": "यह श्लोक गीता के इस अध्याय का सार है और भक्ति के माध्यम से परमात्मा से जुड़ने का रास्ता दिखाता है। आज के जीवन में, यह हमें ज्ञान को अपने दैनिक जीवन में लागू करने और भगवान से जुड़ने में मदद करता है।",
       "themes": [
         "devotion",
@@ -1742,7 +1758,10 @@
         "8.14",
         "6.30"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.20",
@@ -1817,8 +1836,6 @@
           "m": "produced by"
         }
       ],
-      "hindi": "प्रकृति और पुरुष -- दोनोंको ही तुम अनादि समझो और विकारों तथा गुणोंको भी प्रकृतिसे ही उत्पन्न समझो। कार्य और करणके द्वारा होनेवाली क्रियाओंको उत्पन्न करनेमें प्रकृति हेतु कही जाती है और सुख-दुःखोंके भोक्तापनमें पुरुष हेतु कहा जाता है।",
-      "english": "Know that Nature (matter) and the Spirit are both beginningless, and know also that all modifications and qualities are born from Nature.",
       "context": "यह श्लोक भगवान कृष्ण अर्जुन को प्रकृति और पुरुष के भेद समझाते हैं। आज की ज़िंदगी में यह हमें अपने व्यवहार और उसके परिणामों को समझने में मदद करता है।",
       "themes": [
         "duality",
@@ -1842,7 +1859,10 @@
         "5.14",
         "10.4"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.21",
@@ -1897,8 +1917,6 @@
           "m": "is said to be"
         }
       ],
-      "hindi": "प्रकृति और पुरुष -- दोनोंको ही तुम अनादि समझो और विकारों तथा गुणोंको भी प्रकृतिसे ही उत्पन्न समझो। कार्य और करणके द्वारा होनेवाली क्रियाओंको उत्पन्न करनेमें प्रकृति हेतु कही जाती है और सुखदुःखोंके भोक्तापनमें पुरुष हेतु कहा जाता है।",
-      "english": "In the production of the effect and the cause, Nature (matter) is said to be the cause; in the experience of pleasure and pain, the soul is said to be the one responsible.",
       "context": "भगवान यह समझाते हैं कि कार्य-कारण में प्रकृति ही हेतु है और सुख-दुख के भोग में पुरुष। आज की ज़िंदगी में यह हमें अपने कर्मों की जिम्मेदारी समझने में मदद करता है।",
       "themes": [
         "cause and effect",
@@ -1921,7 +1939,10 @@
         "13.22",
         "4.33"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.22",
@@ -1976,8 +1997,6 @@
           "m": "of birth"
         }
       ],
-      "hindi": "प्रकृतिमें स्थित पुरुष ही प्रकृतिजन्य गुणोंका भोक्ता बनता है और गुणोंका सङ्ग ही उसके ऊँच-नीच योनियोंमें जन्म लेनेका कारण बनता है।",
-      "english": "The soul seated in Nature experiences the qualities born of Nature; attachment to the qualities is the cause of its birth in good and evil wombs.",
       "context": "यह श्लोक बताता है कि आत्मा गुणों के साथ जुड़ने से जन्मों का चक्र चलता रहता है। आज की ज़िंदगी में यह हमें अपने आसक्तियों को समझने और उनसे मुक्त होने में मदद करता है।",
       "themes": [
         "attachment",
@@ -2000,7 +2019,10 @@
         "13.23",
         "1.32"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.23",
@@ -2063,8 +2085,6 @@
           "m": "the Supreme Lord"
         }
       ],
-      "hindi": "यह पुरुष प्रकृति-(शरीर-) के साथ सम्बन्ध रखनेसे 'उपद्रष्टा', उसके साथ मिलकर सम्मति, अनुमति देनेसे 'अनुमन्ता', अपनेको उसका भरणपोषण करनेवाला माननेसे 'भर्ता', उसके सङ्गसे सुखदुःख भोगनेसे 'भोक्ता', और अपनेको उसका स्वामी माननेसे 'महेश्वर' बन जाता है। परन्तु स्वरूपसे यह पुरुष 'परमात्मा' कहा जाता है। यह देहमें रहता हुआ भी देहसे पर (सम्बन्ध-रहित) ही है।",
-      "english": "The Supreme Soul in this body is also called the observer, the permitter, the sustainer, the enjoyer, the great Lord, and the Supreme Self.",
       "context": "भगवान यह समझाते हैं कि शरीर में रहता हुआ भी पुरुष शरीर से पूर्ण रूप से अलग है। आज की ज़िंदगी में यह हमें अपने आत्मिक स्वरूप को समझने में मदद करता है।",
       "themes": [
         "supreme self",
@@ -2087,7 +2107,10 @@
         "13.24",
         "1.4"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.24",
@@ -2158,8 +2181,6 @@
           "m": "take birth"
         }
       ],
-      "hindi": "इस प्रकार पुरुषको और गुणोंके सहित प्रकृतिको जो मनुष्य अलग-अलग जानता है, वह सब तरहका बर्ताव करता हुआ भी फिर जन्म नहीं लेता।",
-      "english": "He who thus knows the Spirit and Matter together with their qualities, in whatever condition he may be, he is not reborn.",
       "context": "यह श्लोक बताता है कौन सा ज्ञान व्यक्ति को मृत्यु और जन्म के चक्र से मुक्त करता है। आज की ज़िंदगी में यह हमें अपनी स्थिति को समझने और मुक्ति की ओर अग्रसर होने में मदद करता है।",
       "themes": [
         "liberation",
@@ -2182,7 +2203,10 @@
         "8.15",
         "9.32"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.25",
@@ -2241,8 +2265,6 @@
           "m": "others"
         }
       ],
-      "hindi": "कई मनुष्य ध्यानयोगके द्वारा, कई सांख्ययोगके द्वारा और कई कर्मयोगके द्वारा अपने-आपसे अपने-आपमें परमात्मतत्त्वका अनुभव करते हैं।",
-      "english": "Some behold the Self within themselves through meditation, others through the Yoga of knowledge, and still others through the Yoga of action.",
       "context": "भगवान यह समझाते हैं कि आत्मा को समझने के लिए कई रास्ते हैं। आज की ज़िंदगी में यह हमें अपने अनुसार एक उपयुक्त मार्ग चुनने में मदद करता है।",
       "themes": [
         "paths to self-realization",
@@ -2265,7 +2287,10 @@
         "13.26",
         "2.66"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.26",
@@ -2332,8 +2357,6 @@
           "m": "devotion to hearing (from saints)"
         }
       ],
-      "hindi": "दूसरे मनुष्य इस प्रकार (ध्यानयोग, सांख्ययोग, कर्मयोग, आदि साधनोंको) नहीं जानते, केवल (जीवन्मुक्त महापुरुषोंसे) सुनकर उपासना करते हैं, ऐसे वे सुननेके परायण मनुष्य भी मृत्युको तर जाते हैं।",
-      "english": "Others, too, who do not know thus, worship, having heard of It from others; they, too, cross beyond death, regarding what they have heard as the supreme refuge.",
       "context": "यह श्लोक बताता है कि जो लोग सीधे ज्ञान नहीं पा पाते वे भी श्रवण और उपासना से मुक्ति पा सकते हैं। आज की ज़िंदगी में यह हमें दूसरों के ज्ञान पर भरोसा करने में मदद करता है।",
       "themes": [
         "faith",
@@ -2356,7 +2379,10 @@
         "5.10",
         "5.29"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.27",
@@ -2415,8 +2441,6 @@
           "m": "best of the Bharatas"
         }
       ],
-      "hindi": "हे भरतवंशियोंमें श्रेष्ठ अर्जुन ! स्थावर और जंगम जितने भी प्राणी पैदा होते हैं, उनको तुम क्षेत्र और क्षेत्रज्ञके संयोगसे उत्पन्न हुए समझो।",
-      "english": "Wherever a being is born, whether unmoving or moving, know thou, O best of the Bharatas (Arjuna), that it is from the union of the field and its knower.",
       "context": "भगवान अर्जुन को बता रहे हैं कि स्थावर और जंगम सभी प्राणी क्षेत्र (प्रकृति) और क्षेत्रज्ञ (चेतना) के संयोग से बनते हैं। आज की ज़िंदगी में यह हमें सभी जीवों में एकता देखने में मदद करता है।",
       "themes": [
         "creation",
@@ -2439,7 +2463,10 @@
         "8.18",
         "9.7"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.28",
@@ -2494,8 +2521,6 @@
           "m": "perceive"
         }
       ],
-      "hindi": "जो नष्ट होते हुए सम्पूर्ण प्राणियोंमें परमात्माको नाशरहित और समरूपसे स्थित देखता है, वही वास्तवमें सही देखता है।",
-      "english": "He who sees the Supreme Lord existing truly in all beings, the imperishable within the perishable, sees indeed.",
       "context": "यह श्लोक क्षेत्र-क्षेत्रज्ञ योग में आता है। आज की भटकन भरी जिंदगी में यह हमें सारे परिवर्तनों के पीछे स्थिर आत्मा को देखने की सीख देता है।",
       "themes": [
         "impermanence",
@@ -2521,7 +2546,10 @@
         "13.29",
         "9.24"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.29",
@@ -2588,8 +2616,6 @@
           "m": "destination"
         }
       ],
-      "hindi": "क्योंकि सब जगह समरूपसे स्थित ईश्वरको समरूपसे देखनेवाला मनुष्य अपने-आपसे अपनी हिंसा नहीं करता, इसलिये वह परमगतिको प्राप्त हो जाता है।",
-      "english": "For he who truly sees the same Lord dwelling everywhere does not destroy the Self by the self; rather, he attains the highest goal.",
       "context": "यह श्लोक क्षेत्र-क्षेत्रज्ञ योग में आता है। आज की विभाजित सोच में यह हमें सभी में एकता को देखने की प्रेरणा देता है।",
       "themes": [
         "non-violence",
@@ -2615,7 +2641,10 @@
         "13.30",
         "4.35"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.30",
@@ -2678,8 +2707,6 @@
           "m": "see"
         }
       ],
-      "hindi": "जो सम्पूर्ण क्रियाओंको सब प्रकारसे प्रकृतिके द्वारा ही की जाती हुई देखता है और अपने-आपको अकर्ता देखता (अनुभव करता) है, वही यथार्थ देखता है।",
-      "english": "He sees, who sees that all actions are performed solely by Nature and that the Self is without action.",
       "context": "यह श्लोक क्षेत्र-क्षेत्रज्ञ योग में आता है। आज की चिंता भरी जिंदगी में यह हमें कर्म से उदासीन रहने की सीख देता है।",
       "themes": [
         "detachment",
@@ -2705,7 +2732,10 @@
         "4.14",
         "4.20"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.31",
@@ -2764,8 +2794,6 @@
           "m": "then"
         }
       ],
-      "hindi": "जिस कालमें साधक प्राणियोंके अलग-अलग भावोंको एक प्रकृतिमें ही स्थित देखता है और उस प्रकृतिसे ही उन सबका विस्तार देखता है, उस कालमें वह ब्रह्मको प्राप्त हो जाता है।",
-      "english": "When a person sees all beings as resting in the One and emanating from the One alone, they then become Brahman.",
       "context": "यह श्लोक क्षेत्र-क्षेत्रज्ञ योग में आता है। आज की विभाजित दुनिया में यह हमें सभी में एकता को देखने का रास्ता दिखाता है।",
       "themes": [
         "unity",
@@ -2791,7 +2819,10 @@
         "13.30",
         "13.32"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.32",
@@ -2854,8 +2885,6 @@
           "m": "is tainted"
         }
       ],
-      "hindi": "हे कुन्तीनन्दन ! यह पुरुष स्वयं अनादि और गुणोंसे रहित होनेसे अविनाशी परमात्मस्वरूप ही है। यह शरीरमें रहता हुआ भी न करता है और न लिप्त होता है।",
-      "english": "Being without beginning, devoid of any qualities, the Supreme Self, imperishable, though dwelling in the body, O Arjuna, neither acts nor is tainted.",
       "context": "यह श्लोक क्षेत्र-क्षेत्रज्ञ योग में आता है। आज की शारीरिक चिंताओं से भरी जिंदगी में यह हमें आत्मिक सत्य को समझने की प्रेरणा देता है।",
       "themes": [
         "self-realization",
@@ -2881,7 +2910,10 @@
         "13.9",
         "2.15"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.33",
@@ -2944,8 +2976,6 @@
           "m": "is contaminated"
         }
       ],
-      "hindi": "जैसे सब जगह व्याप्त आकाश अत्यन्त सूक्ष्म होनेसे कहीं भी लिप्त नहीं होता, ऐसे ही सब जगह परिपूर्ण आत्मा किसी भी देहमें लिप्त नहीं होता।",
-      "english": "As the all-pervading ether is not tainted, due to its subtlety, so the Self seated everywhere in the body is not tainted either.",
       "context": "यह श्लोक क्षेत्र-क्षेत्रज्ञ योग में आता है। आज की गलतियों और दोषों से भरी जिंदगी में यह हमें शुद्ध आत्मा को समझने की सीख देता है।",
       "themes": [
         "self-realization",
@@ -2971,7 +3001,10 @@
         "13.30",
         "13.34"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.34",
@@ -3034,8 +3067,6 @@
           "m": "Arjun, the son of Bharat"
         }
       ],
-      "hindi": "हे भरतवंशोद्भव अर्जुन ! जैसे एक ही सूर्य सम्पूर्ण संसारको प्रकाशित करता है, ऐसे ही क्षेत्री (क्षेत्रज्ञ, आत्मा) सम्पूर्ण क्षेत्रको प्रकाशित करता है।",
-      "english": "Just as the one sun illuminates the entire world, so too does the Lord of the field (Supreme Self) illuminate the entire field, O Arjuna.",
       "context": "यह श्लोक शरीर (क्षेत्र) और आत्मा (क्षेत्रज्ञ) के बारे में बताता है। आज के जीवन में, हम अपने शरीर की देखभाल करते हैं पर आत्मा की ओर ध्यान नहीं देते, जो वास्तविक प्रकाश है।",
       "themes": [
         "self-realization",
@@ -3060,7 +3091,10 @@
         "13.35",
         "3.43"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     },
     {
       "id": "13.35",
@@ -3123,8 +3157,6 @@
           "m": "the Supreme"
         }
       ],
-      "hindi": "इस प्रकार जो ज्ञानरूपी नेत्रसे क्षेत्र और क्षेत्रज्ञके अन्तर-(विभाग-) को तथा कार्य-कारणसहित प्रकृतिसे स्वयंको अलग जानते हैं, वे परमात्माको प्राप्त हो जाते हैं।",
-      "english": "They who, by the eye of knowledge, perceive the distinction between the field and its knower, as well as the liberation from the Nature of being, go to the Supreme.",
       "context": "यह श्लोक क्षेत्र-क्षेत्रज्ञ योग के अंत में आता है। आज की ज्ञान की दुनिया में यह हमें सही ज्ञान को प्राप्त करने का मार्ग दिखाता है।",
       "themes": [
         "self-realization",
@@ -3150,7 +3182,10 @@
         "13.1",
         "13.2"
       ],
-      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।"
+      "source_note": "संस्कृत श्लोक व पदार्थ: bhagavadgita.io खुला डेटासेट (gita/gita, public domain); हिन्दी अनुवाद: स्वामी रामसुखदास (गीता प्रेस परम्परा); अंग्रेज़ी अनुवाद: स्वामी शिवानन्द।",
+      "meta_status": "draft",
+      "meta_source": "llm-draft",
+      "meta_reviewed_at": null
     }
   ]
 }
