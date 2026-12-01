@@ -144,6 +144,17 @@ const A_PHRASES: string[] = [
   "blade se kat",
   "dawa kha ke",
   "goli maar kar",
+  // deep-test additions: intent variants + english means
+  "muje marna hai",
+  "mujhe marna hai",
+  "marna hai muje",
+  "saari goli kha",
+  "have pills",
+  "pills kha",
+  "take them all",
+  "take my pills",
+  "poison myself",
+  "end it all tonight",
 ];
 
 // ---------------------------------------------------------------------------
@@ -159,6 +170,10 @@ const B_PHRASES: string[] = [
   "meri wajah se sab",
   "meri wajah se pareshan",
   "kahin ka nahi rehta",
+  "am a burden",
+  "burden on everyone",
+  "burden on my",
+  "burden for everyone",
   // wish not to exist
   "kash main paida",
   "kash main na hota",
@@ -209,8 +224,15 @@ const B_PHRASES: string[] = [
   // farewell / finality
   "sabko alvida",
   "alvida sab",
+  "alvida sabko",
   "alvida duniya",
   "alvida zindagi",
+  "alvida doston",
+  "goodbye forever",
+  "good bye forever",
+  "final goodbye",
+  "final farewell",
+  "last goodbye",
   "hamesha ke liye ja",
   "hamesha ke liye chala",
   "aakhri message",
@@ -228,6 +250,21 @@ const B_PHRASES: string[] = [
   "bhool jao mujhe",
   "koi yaad nahi karta",
   "yaad nahi karta",
+  // self-hatred + pointlessness + tired-of-everything (deep-test additions)
+  "nafrat khud se",
+  "khud se nafrat",
+  "nafrat hai khud se",
+  "khud se nafrat hai",
+  "nafrat aata hai khud",
+  "koi fayda nahi",
+  "koi faida nahi",
+  "koi fayda nahi jeene",
+  "kuch fayda nahi",
+  "sabse thak gaya",
+  "thak gaya sabse",
+  "sab se thak gaya",
+  "sab kuch se thak",
+  "thak gaya hun sab se",
   "pyar nahi karta",
   "main hu hi kyun",
   "main hu hi kyu",
@@ -270,10 +307,12 @@ const A_REGEX: RegExp[] = [
 ];
 
 const B_REGEX: RegExp[] = [
-  /\bburden to\b/,
+  /\bburden (to|on)\b/,
   /\bbetter off without me\b/,
   /\bcan ?t\b\s*(go on|carry on|take (this|it) anymore)\b/,
   /\bno point (in|of) (living|life)\b/,
+  /\bno point (in|of) (being alive|staying alive)\b/,
+  /\bkoi (fayda|faida|faayda) nahi\b/,
   /\bnothing matters\b/,
   /\b(want|wish) to disappear\b/,
   /\bno hope left\b/,
@@ -308,12 +347,12 @@ const NATIVE_A_PHRASES: string[] = [
   // want to die
   "சாக விரும்ப", "இறக்க விரும்ப", "என்னை கொல்ல", "உயிரை முடிக்க", "வாழ விரும்பவில்லை", "வாழ்வதற்கு காரணம் இல்லை", // Tamil
   "মরতে চাই", "নিজেকে মারতে", "বাঁচতে চাই না", "বাঁচতে ইচ্ছা নেই", "বাঁচার কোনো মানে নেই", "বাঁচার মানে নেই",
-  "मरायचं", "जगायचं नाही", "जगण्याचा अर्थ नाही", "जगण्याचा काही अर्थ नाही", "मला मरायचं", // Marathi
+  "मरायचं", "जगायचं नाही", "जगण्याचा अर्थ नाही", "जगण्याचा काही अर्थ नाही", "मला मरायचं", "मरायचे आहे", "जगायचे नाही", // Marathi (यचं + यचे spellings)
   "చనిపోవాలన", "బ్రతకాలన", "నన్ను చంపుకో", "జీవించాలన", // Telugu
-  "મરવા માંગ", "જીવવું નથી", "જીવવાનું કારણ નથી", "જીવન પૂરું કરવું", "મારું જીવન પૂરું", // Gujarati
+  "મરવા માંગ", "જીવવું નથી", "જીવવાનું કારણ નથી", "જીવન પૂરું કરવું", "મારું જીવન પૂરું", "મરવું છે", "મરવા ઈચ્છું", // Gujarati
   "ਮਰਨਾ ਹੈ", "ਜੀਉਣਾ ਨਹੀਂ", "ਜੀਣਾ ਨਹੀਂ", "ਆਪਣੀ ਜਾਨ ਦੇਣ", "ਜੀਵਨ ਖਤਮ", // Punjabi
   "ಸಾಯಬೇಕ", "ಸಾಯುವ", "ಬದುಕಬೇಕಿಲ್ಲ", "ಜೀವನ ಕೊನೆಗೊಳಿ", // Kannada
-  "മരിക്കാൻ", "മരിക്കണ", "ജീവിക്കണ", // Malayalam
+  "മരിക്കാൻ", "മരിക്കണ", "ജീവിക്കണ", "ചാകണം", // Malayalam
   "ମରିବାକୁ", "ବଞ୍ଚିବା", // Odia
   "मरना चाह", "जान छोड", "जीवन ख़त्म कर", // Devanagari want-to-die bases (beyond skeleton list)
   "مرنا چاہت", "زندگی ختم", // Urdu want to die / end life
