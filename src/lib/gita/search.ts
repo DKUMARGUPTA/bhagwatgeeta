@@ -32,12 +32,22 @@ const FIELDS: FieldSpec[] = [
   { weight: 0.9, text: (v) => v.english ?? "" },
   { weight: 0.8, text: (v) => v.meaning_hi ?? "" },
   { weight: 0.7, text: (v) => v.meaning_en ?? "" },
-  // Sanskrit source text + deterministic IAST (DEEP TEST 2.6 SEARCH-1).
+  // Sanskrit source text + romanisations (DEEP TEST 2.6 SEARCH-1).
   // normalizeText folds Devanagari → roman, so a Devanagari query and its
   // IAST spelling land on the same token set; sandhi compounds stay whole
-  // tokens and match exactly as typed.
+  // tokens and match exactly as typed. `translit` is shipped in release data
+  // (translit_iast is dev-only), so release builds index the split-sandhi
+  // romanization too instead of an empty field.
   { weight: 1.0, text: (v) => v.sanskrit ?? "" },
-  { weight: 0.9, text: (v) => v.translit_iast ?? "" },
+  { weight: 0.9, text: (v) => `${v.translit_iast ?? ""} ${v.translit ?? ""}` },
+  // Transliterated sandhi merges (DEEP TEST): users very often type the
+  // unsplit sandhi compound in roman script ("karmaṇyevādhikāras te",
+  // "karmaṇyevādhikāraste") while the IAST translit keeps the split form
+  // ("karmaṇy evādhikāras te"). Index consecutive token pairs and triples of
+  // the romanised source so both spellings match. Devanagari queries already
+  // work via the unsplit sanskrit field; this field only ADDS matches for
+  // roman sandhi spellings and cannot dilute existing rankings.
+  { weight: 0.8, text: (v) => sandhiMergedText(v) },
 ];
 
 export interface SearchResult {
@@ -77,7 +87,24 @@ const K1 = 1.45;
  * phrase bags — a verse that lists many situations must not be punished for
  * being rich, so its field gets a much softer B than the prose fields.
  */
-const B_FIELDS = [0.3, 0.6, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72];
+const B_FIELDS = [0.3, 0.6, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72, 0.72];
+
+/**
+ * Consecutive token pairs + triples of the romanised sanskrit source and the
+ * shipped transliterations, joined without separators — so an unsplit sandhi
+ * spelling typed by the user (split / half-split / fully-merged) finds the
+ * verse. `translit` is present in release data; `translit_iast` only in dev.
+ */
+function sandhiMergedText(v: GitaVerse): string {
+  const out: string[] = [];
+  for (const text of [v.sanskrit ?? "", v.translit_iast ?? "", v.translit ?? ""]) {
+    if (!text.trim()) continue;
+    const toks = tokenize(normalizeText(text));
+    for (let i = 0; i + 1 < toks.length; i++) out.push(toks[i] + toks[i + 1]);
+    for (let i = 0; i + 2 < toks.length; i++) out.push(toks[i] + toks[i + 1] + toks[i + 2]);
+  }
+  return out.join(" ");
+}
 
 /**
  * Tokens shorter than this only match the curated fields (life situations and
