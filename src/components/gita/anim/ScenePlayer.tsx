@@ -19,6 +19,7 @@ import { validateScene } from "@/lib/gita/anim/validator";
 import { SCENE_EASINGS, type SceneBeat, type SceneSpec } from "@/lib/gita/anim/types";
 import type { GitaVerse } from "@/lib/gita/types";
 import { cancelSpeech, isSpeechSupported, speak } from "@/lib/gita/tts";
+import { narrationText } from "@/lib/gita/verseText";
 import { useGitaStore } from "@/lib/gita/store";
 import { verseRef } from "@/lib/gita/text";
 import { UI, useT } from "@/lib/gita/strings";
@@ -373,7 +374,7 @@ export function ScenePlayer({
       }
     }
     if (narrate && isSpeechSupported()) {
-      void speak(`${verse.sanskrit}। ${verse.hindi || verse.meaning_hi}`, "hi", { rate: Math.min(1.2, ttsRate * speed) });
+      void speak(`${verse.sanskrit}। ${narrationText(verse, "hi") || verse.hindi || verse.meaning_hi || ""}`, "hi", { rate: Math.min(1.2, ttsRate * speed) });
     }
     stopClock();
     rafRef.current = requestAnimationFrame(() => tickRef.current());
@@ -410,7 +411,7 @@ export function ScenePlayer({
     clock.playing = true;
     setPlaying(true);
     if (narrate && isSpeechSupported()) {
-      void speak(`${verse.sanskrit}। ${verse.hindi || verse.meaning_hi}`, "hi", { rate: Math.min(1.2, ttsRate * speed) });
+      void speak(`${verse.sanskrit}। ${narrationText(verse, "hi") || verse.hindi || verse.meaning_hi || ""}`, "hi", { rate: Math.min(1.2, ttsRate * speed) });
     }
     stopClock();
     rafRef.current = requestAnimationFrame(() => tickRef.current());

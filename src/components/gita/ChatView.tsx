@@ -28,13 +28,14 @@ import {
   type ChipAction,
   type ComposedMessage,
 } from "@/lib/gita/composer";
+import { audioUrlFor, playAudioFile, stopAudio } from "@/lib/gita/audio";
 import { cancelSpeech, isSpeechSupported, speak } from "@/lib/gita/tts";
+import { narrationText, speechText } from "@/lib/gita/verseText";
 import { registerChatSend } from "@/lib/gita/chatBridge";
 import { polishAnswer } from "@/lib/gita/aiPolish";
 import { UI, useT } from "@/lib/gita/strings";
 import { useGitaStore } from "@/lib/gita/store";
 import { verseRef } from "@/lib/gita/text";
-import { speechText } from "@/lib/gita/verseText";
 import type { GitaStory, GitaVerse } from "@/lib/gita/types";
 import { cn } from "@/lib/utils";
 
@@ -174,22 +175,33 @@ export function ChatView({
 
   async function listenTo(verse: GitaVerse | null) {
     if (!verse) return;
-    if (!isSpeechSupported()) {
-      toast.error(t(UI.chat.noVoice));
-      return;
-    }
     if (speakingId === verse.id) {
       cancelSpeech();
+      stopAudio();
       setSpeakingId(null);
       return;
     }
-    // Absence-safe (ADDENDUM v2 §4d) + Task 3: speak the clean meaning
-    // (meaning_hi/meaning_en) when present, else the dataset translation,
-    // otherwise the Sanskrit text.
-    const text = speechText(verse, lang) || verse.sanskrit;
-    if (!text.trim()) return;
-    cancelSpeech();
+    // Narration playback first: the pre-generated narration file (example +
+    // action step) when present; the device voice falls back honestly.
     setSpeakingId(verse.id);
+    const started = await playAudioFile(audioUrlFor(lang === "en" ? "en" : "hi", verse.id), {
+      rate: ttsRate,
+      onEnded: () => setSpeakingId(null),
+    });
+    if (started) return;
+    if (!isSpeechSupported()) {
+      setSpeakingId(null);
+      toast.error(t(UI.chat.noVoice));
+      return;
+    }
+    // Absence-safe (ADDENDUM v2 §4d) + Task 3: speak the narration text
+    // (meaning when present, else the example & action step), else Sanskrit.
+    const text = narrationText(verse, lang) || speechText(verse, lang) || verse.sanskrit;
+    if (!text.trim()) {
+      setSpeakingId(null);
+      return;
+    }
+    cancelSpeech();
     try {
       await speak(text, lang === "en" ? "en" : "hi", {
         rate: ttsRate,

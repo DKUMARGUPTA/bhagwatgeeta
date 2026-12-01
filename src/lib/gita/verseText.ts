@@ -93,6 +93,26 @@ export function speechText(verse: GitaVerse, lang: "hi" | "en"): string | null {
   return app?.trim() ? app : dataset?.trim() ? dataset : null;
 }
 
+/**
+ * Narration text (the "उदाहरण व आज का कदम" listen option): the app-prepared
+ * example + action step, both present for all 701 verses in release data.
+ * Pre-generated narration audio (public/audio/hi|en/*.m4a) is built from this
+ * exact composition, so label and content always match.
+ */
+export function narrationText(verse: GitaVerse, lang: "hi" | "en"): string | null {
+  const example = (lang === "en" ? verse.example_en : verse.example_hi)?.trim();
+  const step = (lang === "en" ? verse.action_step_en : verse.action_step_hi)?.trim();
+  const parts: string[] = [];
+  if (example) parts.push(`${lang === "en" ? "In today's life: " : "आज के जीवन में: "}${example}`);
+  if (step) parts.push(`${lang === "en" ? "One small step for today: " : "आज के लिए एक छोटा कदम: "}${step}`);
+  if (parts.length === 0) return null;
+  return parts.join(" ").replace(/\s+/g, " ").trim();
+}
+
+export function narrationAvailable(verse: GitaVerse, lang: "hi" | "en"): boolean {
+  return narrationText(verse, lang) !== null;
+}
+
 /** Share/copy payload built only from available fields. */
 export function copyPayload(verse: GitaVerse, lang: "hi" | "en"): string {
   const parts: string[] = [verse.sanskrit];

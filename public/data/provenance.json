@@ -268,5 +268,25 @@
       }
     }
   },
-  "mode": "release"
+  "mode": "release",
+  "audio_sources": {
+    "sanskrit_chant": {
+      "what": "Sanskrit verse chant recordings, one per verse (public/audio/sa/*.m4a)",
+      "source": "HuggingFace dataset JDhruv14/Bhagavad-Gita_Audio",
+      "license": "Apache-2.0",
+      "attribution": "Verse-aligned human chant recordings (44.1 kHz), re-encoded to mono 32 kHz AAC 48 kbps",
+      "alignment": "Text alignment verified per verse against release data (similarity >= 0.85); 3 traditional-recitation boundary differences manually reviewed and accepted — see content-review/audio-alignment-report.md",
+      "note": "Audio only; no text shipped from the dataset."
+    },
+    "hi_en_narration": {
+      "what": "Hindi/English narration of the app-prepared example + action step (public/audio/hi|en/*.m4a)",
+      "source": "Microsoft neural voices via edge-tts (hi-IN-MadhurNeural / en-IN-PrabhatNeural)",
+      "content_provenance": "Reads ONLY the app-prepared example_hi/en + action_step_hi/en fields already shipped in release data (meaning_status: draft, review pending) — no copyrighted translation text is used",
+      "note": "Voice is AI-synthesized; labelled honestly in the Listen menu. Files generated locally by scripts/generate_narration_audio.py; playback is offline."
+    },
+    "device_tts_fallback": {
+      "what": "On-device Web Speech API voices used when a recorded file is absent",
+      "note": "Existing behaviour; Sanskrit has no reliable system voice and falls back to Hindi voice (labelled in UI)."
+    }
+  }
 }

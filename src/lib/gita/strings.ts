@@ -47,6 +47,20 @@ export const UI = {
     verses: { hi: "श्लोक", en: "verses" },
     minutes: { hi: "मिनट", en: "min" },
   },
+  audio: {
+    chantSa: { hi: "संस्कृत श्लोक", en: "Sanskrit verse" },
+    chantSub: { hi: "मानव उच्चारण · रिकॉर्डेड", en: "human recitation · recorded" },
+    narrHi: { hi: "हिन्दी — उदाहरण व कदम", en: "Hindi — example & step" },
+    narrEn: { hi: "अंग्रेज़ी — उदाहरण व कदम", en: "English — example & step" },
+    narrSub: { hi: "ऐप-तैयार नैरेशन · AI आवाज़", en: "app narration · AI voice" },
+    meaningHi: { hi: "हिन्दी सरल अर्थ", en: "Hindi meaning" },
+    meaningEn: { hi: "अंग्रेज़ी सरल अर्थ", en: "English meaning" },
+    meaningSub: { hi: "डिवाइस आवाज़", en: "device voice" },
+    fallbackNote: {
+      hi: "ऑडियो फ़ाइल नहीं मिली — डिवाइस आवाज़ से सुनाया जा रहा है।",
+      en: "Audio file unavailable — reading with the device voice.",
+    },
+  },
   home: {
     greeting: { hi: "नमस्ते", en: "Namaste" },
     heroTitle: {
@@ -221,8 +235,8 @@ export const UI = {
     large: { hi: "बड़ा", en: "Large" },
     speech: { hi: "सुनना", en: "Listening" },
     speechBody: {
-      hi: "आवाज़ आपके डिवाइस के सिस्टम TTS पर निर्भर है। हिन्दी आवाज़ न हो तो डिवाइस की सेटिंग में जोड़ें।",
-      en: "Voices come from your device's system TTS. If no Hindi voice exists, add one in device settings.",
+      hi: "संस्कृत श्लोक मानव-उच्चारण रिकॉर्डिंग से बजते हैं; हिन्दी/अंग्रेज़ी नैरेशन ऐप-तैयार आवाज़ में। फ़ाइल न मिले तो डिवाइस की TTS आवाज़ उपयोग होती है — गति और आवाज़ यहीं से लागू होते हैं।",
+      en: "Sanskrit verses play from human-chant recordings; Hindi/English narration uses the app's prepared voice. When a file is missing, the device TTS voice reads it — speed and voice below apply then.",
     },
     speed: { hi: "गति", en: "Speed" },
     voice: { hi: "आवाज़", en: "Voice" },

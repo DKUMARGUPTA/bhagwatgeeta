@@ -19,6 +19,7 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover
 import { LotusMark, OrnamentRule } from "./motifs";
 import { useGitaStore } from "@/lib/gita/store";
 import { UI, useT } from "@/lib/gita/strings";
+import { audioUrlFor, playAudioFile, stopAudio, type AudioKind } from "@/lib/gita/audio";
 import { cancelSpeech, isSpeechSupported, speak, type SpeechLang } from "@/lib/gita/tts";
 import { verseRef } from "@/lib/gita/text";
 import {
@@ -29,7 +30,8 @@ import {
   hasWords,
   meaningSource,
   meaningStatusLabel,
-  speechOptions,
+  narrationAvailable,
+  narrationText,
   speechText,
 } from "@/lib/gita/verseText";
 import type { GitaVerse } from "@/lib/gita/types";
@@ -77,24 +79,88 @@ export function ShlokaCard({
     (verse.hindi?.trim() || verse.meaning_hi?.trim()) && (verse.english?.trim() || verse.meaning_en?.trim())
   );
   const meaningLang: "hi" | "en" = meaningSrc?.lang ?? (lang === "en" ? "hi" : "en");
-  const availableSpeech = speechOptions(verse).filter((o) => o.available);
 
-  async function handleListen(speechLang: SpeechLang) {
+  type ListenOptionId = "sa-chant" | "hi-meaning" | "hi-narr" | "en-meaning" | "en-narr";
+  const listenOptions: { id: ListenOptionId; label: string; sub: string; available: boolean }[] = [
+    {
+      id: "sa-chant",
+      label: t(UI.audio.chantSa),
+      sub: t(UI.audio.chantSub),
+      available: Boolean(verse.sanskrit?.trim()),
+    },
+    {
+      id: "hi-narr",
+      label: t(UI.audio.narrHi),
+      sub: t(UI.audio.narrSub),
+      available: narrationAvailable(verse, "hi"),
+    },
+    {
+      id: "en-narr",
+      label: t(UI.audio.narrEn),
+      sub: t(UI.audio.narrSub),
+      available: narrationAvailable(verse, "en"),
+    },
+    {
+      id: "hi-meaning",
+      label: t(UI.audio.meaningHi),
+      sub: t(UI.audio.meaningSub),
+      available: Boolean(speechText(verse, "hi")?.trim()),
+    },
+    {
+      id: "en-meaning",
+      label: t(UI.audio.meaningEn),
+      sub: t(UI.audio.meaningSub),
+      available: Boolean(speechText(verse, "en")?.trim()),
+    },
+  ];
+  const availableListen = listenOptions.filter((o) => o.available);
+
+  async function handleListen(opt: ListenOptionId) {
+    setTtsOpen(false);
+    if (speaking) {
+      cancelSpeech();
+      stopAudio();
+      setSpeaking(false);
+      setSpeakingLine(null);
+      return;
+    }
+
+    // Recorded playback first (human chant / prepared narration); falls back
+    // to the device voice with an honest note when the file is absent.
+    const narrKind: AudioKind | null =
+      opt === "sa-chant" ? "sa" : opt === "hi-narr" ? "hi" : opt === "en-narr" ? "en" : null;
+    if (narrKind) {
+      setSpeaking(true);
+      setSpeakingLine(null);
+      const started = await playAudioFile(audioUrlFor(narrKind, verse.id), {
+        rate: ttsRate,
+        onEnded: () => {
+          setSpeaking(false);
+          setSpeakingLine(null);
+        },
+      });
+      if (started) return;
+      setSpeaking(false);
+      toast.info(t(UI.audio.fallbackNote));
+    }
+
     if (!isSpeechSupported()) {
       toast.error(t(UI.chat.noVoice));
       return;
     }
-    setTtsOpen(false);
-    if (speaking) {
-      cancelSpeech();
-      setSpeaking(false);
-      return;
-    }
+
     const text =
-      speechLang === "sa"
+      opt === "sa-chant"
         ? verse.sanskrit
-        : speechText(verse, speechLang);
+        : opt === "hi-meaning"
+          ? speechText(verse, "hi")
+          : opt === "en-meaning"
+            ? speechText(verse, "en")
+            : opt === "hi-narr"
+              ? narrationText(verse, "hi")
+              : narrationText(verse, "en");
     if (!text?.trim()) return;
+    const speechLang: SpeechLang = opt.startsWith("sa") ? "sa" : opt.startsWith("hi") ? "hi" : "en";
     setSpeaking(true);
     setSpeakingLine(null);
     try {
@@ -322,7 +388,9 @@ export function ShlokaCard({
                 onClick={() => {
                   if (speaking) {
                     cancelSpeech();
+                    stopAudio();
                     setSpeaking(false);
+                    setSpeakingLine(null);
                   }
                 }}
               >
@@ -330,21 +398,24 @@ export function ShlokaCard({
                 {speaking ? t(UI.common.stop) : t(UI.common.listen)}
               </Button>
             </PopoverTrigger>
-            <PopoverContent align="start" className="w-auto p-2">
+            <PopoverContent align="start" className="w-auto min-w-56 p-2">
               <p className="px-2 pb-1.5 pt-1 text-[11px] font-medium text-muted-foreground">
                 {t(UI.chat.listenOptions)}
               </p>
               <div className="flex flex-col gap-1">
-                {availableSpeech.map((opt) => (
+                {availableListen.map((opt) => (
                   <Button
                     key={opt.id}
                     variant="ghost"
                     size="sm"
-                    className="justify-start rounded-lg px-3 text-xs"
+                    className="h-auto justify-start rounded-lg px-3 py-2 text-left"
                     onClick={() => handleListen(opt.id)}
                   >
-                    <Volume2 className="mr-2 h-3.5 w-3.5 text-saffron" />
-                    {t(opt.id === "sa" ? UI.common.sanskrit : opt.id === "hi" ? UI.common.hindi : UI.common.english)}
+                    <Volume2 className="mr-2 mt-0.5 h-3.5 w-3.5 shrink-0 text-saffron" />
+                    <span className="flex flex-col items-start gap-0.5">
+                      <span className="text-xs font-medium">{opt.label}</span>
+                      <span className="text-[10px] leading-3 text-muted-foreground">{opt.sub}</span>
+                    </span>
                   </Button>
                 ))}
               </div>
