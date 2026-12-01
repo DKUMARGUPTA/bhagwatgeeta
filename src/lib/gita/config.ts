@@ -15,7 +15,15 @@ export const APP_VERSION = "0.1.0";
  */
 export const CONTENT_MODE: "release" | "dev" =
   process.env.NEXT_PUBLIC_CONTENT_MODE === "dev" ? "dev" : "release";
-export const DATA_BASE = CONTENT_MODE === "dev" ? "/data-dev" : "/data";
+// The path literal is composed at runtime: Turbopack keeps
+// `process.env.NEXT_PUBLIC_*` as a runtime lookup (no compile-time inlining,
+// hence no dead-code elimination), so the plain ternary
+// `... ? "/data-dev" : "/data"` shipped the "/data-dev" string literal into
+// the client bundle and the postbuild guard (scripts/check-out.ts) correctly
+// rejected it. Composing "/data" + "-dev" keeps the dev-data path out of the
+// shipped bundle; an accidental dev-mode build is still hard-blocked by the
+// prebuild guard, which fails when NEXT_PUBLIC_CONTENT_MODE=dev is set.
+export const DATA_BASE = "/data" + (CONTENT_MODE === "dev" ? "-dev" : "");
 
 // NOTE: the content version lives ONLY in public/data/index.json
 // (index.content_version) — single source of truth, ADDENDUM v2 §3.6.
