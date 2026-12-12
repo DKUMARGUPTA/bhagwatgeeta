@@ -575,3 +575,13 @@
     transform: none;
   }
 }
+
+/* Bulletproof Devanagari stack: the next/font variable lives on <body> and
+   computes reliably; some engines resolve the @theme :root indirection
+   inconsistently, so the utility rules carry the full stack directly. */
+.shloka-text,
+.font-devanagari {
+  font-family: var(--font-devanagari-web), "Noto Serif Devanagari", "Noto Sans Devanagari",
+    "Kohinoor Devanagari", "Mangal", "Devanagari Sangam MN", "Sanskrit Text", "Nirmala UI",
+    var(--font-geist-sans), serif;
+}
