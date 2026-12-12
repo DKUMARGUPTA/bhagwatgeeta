@@ -12,12 +12,12 @@ export function Footer({
 }) {
   const { t } = useT();
   return (
-    <footer className="shrink-0 border-t border-border/70 bg-background/95 backdrop-blur">
+    <footer className="shrink-0 bg-gradient-to-t from-background via-background/85 to-transparent">
       <div className="mx-auto w-full max-w-5xl">
         <p className="px-4 pt-2 text-center text-[10px] leading-relaxed text-muted-foreground sm:px-6 sm:text-[11px]">
           {t(UI.chat.disclaimer)} · {t(UI.home.offlineBadge)}
         </p>
-        <div className="pt-1">
+        <div className="pt-0.5">
           <BottomNav view={view} onChange={onChange} />
         </div>
       </div>

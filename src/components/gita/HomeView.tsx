@@ -143,10 +143,10 @@ export function HomeView({
       </section>
 
       {/* Verse of the day */}
-      <section aria-labelledby="vod-heading">
+      <section aria-labelledby="vod-heading" className="animate-rise" style={{ animationDelay: "60ms" }}>
         <div className="mb-3 flex items-end justify-between gap-3">
           <div>
-            <h3 id="vod-heading" className="text-lg font-semibold tracking-tight">
+            <h3 id="vod-heading" className="title-gold-bar text-lg font-semibold tracking-tight">
               {t(UI.home.verseOfDay)}
             </h3>
             <p className="text-xs text-muted-foreground">
@@ -180,9 +180,9 @@ export function HomeView({
       </section>
 
       {/* Mood chips */}
-      <section aria-labelledby="mood-heading">
+      <section aria-labelledby="mood-heading" className="animate-rise" style={{ animationDelay: "130ms" }}>
         <div className="mb-3">
-          <h3 id="mood-heading" className="text-lg font-semibold tracking-tight">
+          <h3 id="mood-heading" className="title-gold-bar text-lg font-semibold tracking-tight">
             {t(UI.home.moodTitle)}
           </h3>
           <p className="mt-0.5 text-xs text-muted-foreground">{t(UI.home.moodBody)}</p>
@@ -199,9 +199,9 @@ export function HomeView({
                 key={mood.key}
                 type="button"
                 onClick={() => onAsk(mood.query[lang])}
-                className="group flex min-h-[64px] items-center gap-3 rounded-2xl border border-border bg-card p-3 text-left transition-all hover:-translate-y-0.5 hover:border-saffron/50 hover:shadow-md active:translate-y-0"
+                className="card-lift group flex min-h-[64px] items-center gap-3 rounded-2xl border border-border bg-card p-3 text-left hover:border-saffron/50 active:translate-y-0"
               >
-                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-saffron/12 text-saffron transition-colors group-hover:bg-saffron/20">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-saffron/25 to-sindoor/15 text-saffron ring-1 ring-inset ring-saffron/25 transition-transform duration-200 group-hover:scale-105">
                   <Icon className="h-[18px] w-[18px]" />
                 </span>
                 <span className="text-[13px] font-medium leading-tight">{label}</span>
@@ -212,8 +212,8 @@ export function HomeView({
       </section>
 
       {/* Journey */}
-      <section aria-labelledby="journey-heading">
-        <h3 id="journey-heading" className="mb-3 text-lg font-semibold tracking-tight">
+      <section aria-labelledby="journey-heading" className="animate-rise" style={{ animationDelay: "200ms" }}>
+        <h3 id="journey-heading" className="title-gold-bar mb-3 text-lg font-semibold tracking-tight">
           {t(UI.home.journey)}
         </h3>
         <div className="grid grid-cols-3 gap-2.5">
@@ -229,7 +229,7 @@ export function HomeView({
               className="rounded-2xl border border-border bg-card p-3 text-left transition-colors hover:border-saffron/40 sm:p-4"
             >
               <stat.icon className="h-4 w-4 text-saffron" />
-              <p className="mt-2 text-2xl font-semibold leading-none">{stat.value}</p>
+              <p className="gold-text mt-2 text-2xl font-semibold leading-none">{stat.value}</p>
               <p className="mt-1 text-[11px] text-muted-foreground">{t(stat.label)}</p>
             </button>
           ))}
@@ -237,9 +237,9 @@ export function HomeView({
       </section>
 
       {/* Chapters */}
-      <section aria-labelledby="chapters-heading">
+      <section aria-labelledby="chapters-heading" className="animate-rise" style={{ animationDelay: "270ms" }}>
         <div className="mb-3">
-          <h3 id="chapters-heading" className="text-lg font-semibold tracking-tight">
+          <h3 id="chapters-heading" className="title-gold-bar text-lg font-semibold tracking-tight">
             {t(UI.home.chaptersTitle)}
           </h3>
           <p className="mt-0.5 text-xs text-muted-foreground">{t(UI.home.chaptersBody)}</p>
@@ -254,11 +254,11 @@ export function HomeView({
               className={cn(
                 "flex min-w-[132px] flex-col items-start gap-1 rounded-2xl border p-3 text-left transition-all",
                 ch.available
-                  ? "border-border bg-card hover:-translate-y-0.5 hover:border-saffron/50 hover:shadow-md"
+                  ? "card-lift border-border bg-card hover:border-saffron/50"
                   : "cursor-not-allowed border-dashed border-border/70 bg-muted/40 opacity-60"
               )}
             >
-              <span className="text-[11px] font-medium text-saffron">
+              <span className="gold-text font-devanagari text-base font-semibold leading-none">
                 {t(UI.common.chapter)} {ch.chapter}
               </span>
               <span className="text-[13px] font-medium leading-snug">

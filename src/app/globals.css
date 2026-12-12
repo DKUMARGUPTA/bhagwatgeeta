@@ -49,7 +49,7 @@
 }
 
 @theme {
-  --font-devanagari: "Noto Serif Devanagari", "Noto Sans Devanagari", "Kohinoor Devanagari",
+  --font-devanagari: var(--font-devanagari-web), "Noto Serif Devanagari", "Noto Sans Devanagari", "Kohinoor Devanagari",
     "Mangal", "Devanagari Sangam MN", "Sanskrit Text", "Nirmala UI", var(--font-geist-sans),
     serif;
   --animate-float-slow: float-slow 9s ease-in-out infinite;
@@ -153,6 +153,10 @@
   body {
     @apply bg-background text-foreground antialiased;
     font-feature-settings: "kern" 1;
+    background-image:
+      radial-gradient(52rem 30rem at 112% -6%, color-mix(in oklab, var(--saffron) 10%, transparent), transparent 60%),
+      radial-gradient(46rem 28rem at -8% 104%, color-mix(in oklab, var(--gold) 12%, transparent), transparent 62%);
+    background-attachment: fixed;
   }
   ::selection {
     background: color-mix(in oklab, var(--saffron) 30%, transparent);
@@ -519,5 +523,55 @@
   }
   .reveal-line {
     opacity: 1;
+  }
+}
+
+/* ---------- delight layer: lift, ornament, hairline ---------- */
+.card-lift {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s;
+}
+.card-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -14px color-mix(in oklab, var(--sindoor) 42%, transparent);
+}
+
+.title-gold-bar {
+  position: relative;
+  padding-bottom: 0.45rem;
+}
+.title-gold-bar::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 3.25rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--sindoor), var(--saffron) 60%, var(--gold));
+}
+
+.header-hairline {
+  position: relative;
+}
+.header-hairline::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in oklab, var(--saffron) 55%, transparent) 30%,
+    color-mix(in oklab, var(--gold) 55%, transparent) 70%,
+    transparent
+  );
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-lift:hover {
+    transform: none;
   }
 }

@@ -22,14 +22,14 @@ export function Header({ onSettings }: { onSettings: () => void }) {
   }
 
   return (
-    <header className="shrink-0 border-b border-border/70 bg-background/85 backdrop-blur supports-[backdrop-filter]:bg-background/70">
+    <header className="header-hairline shrink-0 border-b border-border/70 bg-background/85 backdrop-blur supports-[backdrop-filter]:bg-background/70">
       <div className="mx-auto flex h-16 w-full max-w-5xl items-center justify-between gap-3 px-4 sm:px-6">
         <div className="flex min-w-0 items-center gap-3">
           <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gradient-to-br from-saffron/25 to-sindoor/20 ring-1 ring-saffron/30">
             <LotusMark className="h-7 w-7" />
           </span>
           <div className="min-w-0 leading-tight">
-            <h1 className="truncate text-base font-semibold tracking-tight sm:text-lg">
+            <h1 className="truncate font-devanagari text-[15px] font-semibold sm:text-lg sm:tracking-wide">
               {lang === "hi" ? APP_NAME : APP_NAME_EN}
             </h1>
             <p className="hidden truncate text-[11px] text-muted-foreground sm:block">

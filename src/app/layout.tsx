@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Noto_Serif_Devanagari } from "next/font/google";
 import "./globals.css";
 import { Providers } from "@/components/providers";
 import { APP_NAME, APP_NAME_EN, SITE_URL } from "@/lib/gita/config";
@@ -12,6 +12,14 @@ const geistSans = Geist({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+});
+
+// Self-hosted serif Devanagari for shlokas and display headings (offline-safe)
+const devanagari = Noto_Serif_Devanagari({
+  variable: "--font-devanagari-web",
+  subsets: ["devanagari"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
 });
 
 const title = `${APP_NAME} · ${APP_NAME_EN}`;
@@ -104,7 +112,7 @@ export default function RootLayout({
   return (
     <html lang="hi" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} min-h-screen antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${devanagari.variable} min-h-screen antialiased`}
       >
         <Providers>{children}</Providers>
       </body>

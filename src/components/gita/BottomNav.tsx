@@ -25,8 +25,8 @@ export function BottomNav({
   ];
 
   return (
-    <nav aria-label="Primary" className="mx-auto w-full max-w-5xl">
-      <ul className="flex items-stretch justify-between gap-1 px-2 pb-[env(safe-area-inset-bottom)] sm:px-6">
+    <nav aria-label="Primary" className="mx-auto w-full max-w-5xl px-2 pb-[env(safe-area-inset-bottom)] sm:px-6">
+      <ul className="mb-1.5 flex items-stretch justify-between gap-0.5 rounded-[1.4rem] border border-border/60 bg-card/85 p-1.5 shadow-[0_10px_30px_-14px_rgba(38,19,10,0.5)] backdrop-blur-lg">
         {items.map((item) => {
           const active = view === item.id;
           const Icon = item.icon;
@@ -38,18 +38,20 @@ export function BottomNav({
                 aria-current={active ? "page" : undefined}
                 className={cn(
                   "group flex w-full flex-col items-center justify-center gap-1 rounded-xl px-1 py-2 text-[11px] font-medium transition-colors sm:text-xs",
-                  active ? "text-saffron" : "text-muted-foreground hover:text-foreground"
+                  active ? "text-saffron dark:text-gold" : "text-muted-foreground hover:text-foreground"
                 )}
               >
                 <span
                   className={cn(
                     "grid h-8 w-12 place-items-center rounded-full transition-all duration-200",
-                    active ? "bg-saffron/15 ring-1 ring-saffron/30" : "group-hover:bg-muted"
+                    active
+                      ? "bg-gradient-to-br from-saffron to-sindoor text-white shadow-md ring-1 ring-sindoor/40"
+                      : "group-hover:bg-muted"
                   )}
                 >
                   <Icon className="h-[18px] w-[18px]" strokeWidth={active ? 2.2 : 1.8} />
                 </span>
-                <span className="leading-none">{t(item.label)}</span>
+                <span className={cn("leading-none", active && "font-semibold")}>{t(item.label)}</span>
               </button>
             </li>
           );
