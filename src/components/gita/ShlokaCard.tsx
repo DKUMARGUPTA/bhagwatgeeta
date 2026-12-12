@@ -33,6 +33,7 @@ import {
   narrationAvailable,
   narrationText,
   speechText,
+  verseShareUrl,
 } from "@/lib/gita/verseText";
 import type { GitaVerse } from "@/lib/gita/types";
 import { cn } from "@/lib/utils";
@@ -186,7 +187,7 @@ export function ShlokaCard({
   }
 
   async function handleCopy() {
-    const payload = `${copyPayload(verse, lang)}\n\n— ${verseRef(verse, lang)}`;
+    const payload = `${copyPayload(verse, lang)}\n\n— ${verseRef(verse, lang)}\n\n${verseShareUrl(verse.id)}`;
     try {
       await navigator.clipboard.writeText(payload);
       toast.success(t(UI.common.copied));
@@ -199,9 +200,9 @@ export function ShlokaCard({
     const payload = `${copyPayload(verse, lang)}\n\n— ${verseRef(verse, lang)}`;
     try {
       if (navigator.share) {
-        await navigator.share({ title: verseRef(verse, lang), text: payload });
+        await navigator.share({ title: verseRef(verse, lang), text: payload, url: verseShareUrl(verse.id) });
       } else {
-        await navigator.clipboard.writeText(payload);
+        await navigator.clipboard.writeText(`${payload}\n\n${verseShareUrl(verse.id)}`);
         toast.success(t(UI.common.copied));
       }
     } catch {

@@ -11,6 +11,7 @@
  * draft  -> "सरल अर्थ (ऐप द्वारा तैयार · समीक्षा जारी)"
  * verified -> "सरल अर्थ (समीक्षित)"
  */
+import { SITE_URL } from "./config";
 import type { GitaVerse } from "./types";
 
 export interface MeaningSource {
@@ -119,6 +120,16 @@ export function copyPayload(verse: GitaVerse, lang: "hi" | "en"): string {
   const meaning = meaningText(verse, lang);
   if (meaning) parts.push(meaning);
   return parts.filter(Boolean).join("\n\n");
+}
+
+/**
+ * Deep link for a verse: opens the app directly at this verse's sheet
+ * (DeepLinkHandler reads ?verse=ch.v). Uses the runtime origin so preview
+ * deployments share correctly too.
+ */
+export function verseShareUrl(verseId: string): string {
+  const origin = typeof window !== "undefined" ? window.location.origin : SITE_URL;
+  return `${origin}/?verse=${encodeURIComponent(verseId)}`;
 }
 
 /** Label for the meaning block (FIX PASS 2 Task 3). */
