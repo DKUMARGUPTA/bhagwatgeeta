@@ -204,13 +204,18 @@ export const UI = {
     badge: { hi: "गीता कॉमिक", en: "Gita comic" },
     p1: { hi: "स्थिति", en: "Setting" },
     p2: { hi: "दुविधा", en: "Dilemma" },
-    p3: { hi: "कृष्ण-वाणी", en: "Krishna's word" },
+    p3: { hi: "कृष्ण-वाणी", en: "The verse" },
+    p4: { hi: "आज का जीवन", en: "Life today" },
     battleCaption: { hi: "कुरुक्षेत्र की रणभूमि", en: "The field of Kurukshetra" },
     dilemmaFallback: {
       hi: "अर्जुन थम जाता है — मन के प्रश्न उठ खड़े होते हैं।",
       en: "Arjuna halts — the questions of the heart rise.",
     },
     action: { hi: "आज का कदम", en: "Today's step" },
+    credit: {
+      hi: "चित्र: ऐप के बंडल किए गए कला-संपदा · श्लोक: सत्यापित सार्वजनिक डेटासेट",
+      en: "Art: bundled in-app assets · Verse: verified public-domain dataset",
+    },
   },
   saved: {
     title: { hi: "सहेजा और डायरी", en: "Saved & Journal" },

@@ -5,6 +5,8 @@
 
 export const APP_NAME = "गीता सारथी";
 export const APP_NAME_EN = "Gita Sarathi";
+/** Canonical production URL — used for metadata, JSON-LD and the sitemap. */
+export const SITE_URL = "https://bhagwatgeeta-xi.vercel.app";
 export const APP_TAGLINE_HI = "अपने प्रश्न का उत्तर — श्लोक, कथा और आज के उदाहरण के साथ";
 export const APP_TAGLINE_EN = "Answers to your questions — with verse, story and a modern example";
 export const APP_VERSION = "0.1.0";
