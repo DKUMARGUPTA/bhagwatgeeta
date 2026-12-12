@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   // routes and uses no next/image, so `next build` emits a deployable `out/`.
   // See docs/DEPLOY.md for the manual build + offline checklist.
   output: "export",
+  trailingSlash: true,
   images: { unoptimized: true },
   devIndicators: false,
   reactStrictMode: true,

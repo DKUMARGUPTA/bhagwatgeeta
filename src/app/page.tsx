@@ -42,6 +42,7 @@ export default function Page() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <link rel="preload" as="image" href="/comics/hero.webp" fetchPriority="high" />
       <GitaApp />
     </>
   );

@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useTheme } from "next-themes";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
@@ -21,6 +21,7 @@ import type { View } from "./BottomNav";
 import { FONT_SCALE_PX, useGitaStore } from "@/lib/gita/store";
 import { requestChatSend } from "@/lib/gita/chatBridge";
 import { UI, useT } from "@/lib/gita/strings";
+import { useContent } from "./ContentProvider";
 import type { GitaStory } from "@/lib/gita/types";
 import { cn } from "@/lib/utils";
 
@@ -65,6 +66,7 @@ export function GitaApp() {
     document.documentElement.lang = lang;
   }, [lang]);
 
+
   const navigate = useCallback(
     (next: View) => {
       if (next === "read" && view !== "read") setReadChapter(null);
@@ -74,6 +76,16 @@ export function GitaApp() {
   );
 
   const openVerse = useCallback((id: string) => setDetailId(id), []);
+
+  // SEO deep links (from the static /chapter pages): open the verse sheet over Read
+  const handleVerseLink = useCallback((id: string) => {
+    setDetailId(id);
+    setView("read");
+  }, []);
+  const handleChapterLink = useCallback((chapter: number) => {
+    setReadChapter(chapter);
+    setView("read");
+  }, []);
 
   const openScene = useCallback((id: string) => {
     setAnimateId(id);
@@ -134,6 +146,7 @@ export function GitaApp() {
       </div>
 
       <VerseSheet verseId={detailId} onClose={() => setDetailId(null)} onOpenVerse={openVerse} />
+      <DeepLinkHandler onVerse={handleVerseLink} onChapter={handleChapterLink} />
 
       <Dialog open={sceneOpen} onOpenChange={setSceneOpen}>
         <DialogContent className="max-h-[92dvh] max-w-xl overflow-y-auto rounded-2xl" aria-describedby={undefined}>
@@ -164,4 +177,38 @@ export function GitaApp() {
       </Sheet>
     </ContentProvider>
   );
+}
+
+/**
+ * SEO deep links: /?chapter=N and /?verse=ch.v from the static chapter pages.
+ * Must live INSIDE ContentProvider so it sees the loaded verses; defers the
+ * state change so the first paint stays synchronous (react-hooks rules).
+ */
+function DeepLinkHandler({
+  onVerse,
+  onChapter,
+}: {
+  onVerse: (id: string) => void;
+  onChapter: (chapter: number) => void;
+}) {
+  const { verses } = useContent();
+  const firedRef = useRef(false);
+
+  useEffect(() => {
+    if (firedRef.current || verses.length === 0) return;
+    const id = window.setTimeout(() => {
+      firedRef.current = true;
+      const q = new URLSearchParams(window.location.search);
+      const vid = q.get("verse");
+      const ch = Number(q.get("chapter"));
+      if (vid && verses.some((v) => v.id === vid)) {
+        onVerse(vid);
+      } else if (Number.isInteger(ch) && ch >= 1 && ch <= 18) {
+        onChapter(ch);
+      }
+    }, 0);
+    return () => window.clearTimeout(id);
+  }, [verses, onVerse, onChapter]);
+
+  return null;
 }
