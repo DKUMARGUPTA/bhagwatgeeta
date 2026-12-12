@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import {
   ArrowRight,
   Brain,
@@ -14,6 +15,7 @@ import {
   Bookmark,
   NotebookPen,
   CalendarCheck,
+  Images,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -21,6 +23,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { HeroScene, LotusMark, PetalField } from "./motifs";
 import { ShlokaCard } from "./ShlokaCard";
+import { ComicStrip } from "./comics/ComicStrip";
 import { useContent } from "./ContentProvider";
 import { UI, useT } from "@/lib/gita/strings";
 import { useGitaStore } from "@/lib/gita/store";
@@ -59,6 +62,7 @@ export function HomeView({
   const bookmarks = useGitaStore((s) => s.bookmarks);
   const journal = useGitaStore((s) => s.journal);
   const streak = useGitaStore((s) => s.streak);
+  const [showComic, setShowComic] = useState(false);
 
   const vod = verses.length > 0 ? verses[dayOfYear() % verses.length] : null;
 
@@ -144,7 +148,22 @@ export function HomeView({
           <LotusMark className="h-6 w-6 opacity-70" />
         </div>
         {vod ? (
-          <ShlokaCard verse={vod} compact showContext={false} onOpen={onOpenVerse} />
+          <>
+            <ShlokaCard verse={vod} compact showContext={false} onOpen={onOpenVerse} />
+            <div className="mt-2.5 flex justify-center">
+              <button
+                type="button"
+                onClick={() => setShowComic((v) => !v)}
+                aria-expanded={showComic}
+                className="inline-flex items-center gap-1.5 rounded-full border-2 border-[#26130a] bg-[#ffb02e] px-4 py-2 text-xs font-bold uppercase tracking-wide text-[#26130a] transition-transform hover:-translate-y-0.5 active:translate-y-0"
+                style={{ boxShadow: "2.5px 2.5px 0 rgba(38,19,10,0.85)" }}
+              >
+                <Images className="h-3.5 w-3.5" />
+                {showComic ? t(UI.comic.hide) : t(UI.comic.show)}
+              </button>
+            </div>
+            {showComic && <ComicStrip verse={vod} className="mt-3 animate-pop" />}
+          </>
         ) : (
           <Skeleton className="h-64 w-full rounded-2xl" />
         )}

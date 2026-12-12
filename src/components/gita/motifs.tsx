@@ -169,10 +169,38 @@ export function HeroScene({ className }: { className?: string }) {
       </defs>
 
       <rect width="480" height="250" fill="url(#sky-g)" />
+
+      {/* drifting clouds */}
+      <g className="animate-cloud-drift" fill="#fff1d4" opacity="0.3">
+        <ellipse cx="92" cy="38" rx="52" ry="10" />
+        <ellipse cx="150" cy="52" rx="38" ry="8" />
+        <ellipse cx="404" cy="26" rx="46" ry="9" />
+      </g>
+      <g className="animate-cloud-drift" fill="#ffe3ad" opacity="0.22" style={{ animationDelay: "-8s", animationDuration: "21s" }}>
+        <ellipse cx="220" cy="70" rx="44" ry="8" />
+        <ellipse cx="430" cy="60" rx="36" ry="7" />
+      </g>
+
+      {/* twinkling stars */}
+      <g fill="#fff6d8">
+        <circle cx="46" cy="34" r="1.8" className="animate-twinkle" />
+        <circle cx="120" cy="22" r="1.4" className="animate-twinkle" style={{ animationDelay: "0.9s" }} />
+        <circle cx="206" cy="40" r="1.6" className="animate-twinkle" style={{ animationDelay: "1.7s" }} />
+        <circle cx="262" cy="26" r="1.3" className="animate-twinkle" style={{ animationDelay: "2.3s" }} />
+        <circle cx="446" cy="44" r="1.5" className="animate-twinkle" style={{ animationDelay: "1.2s" }} />
+        <circle cx="66" cy="66" r="1.2" className="animate-twinkle" style={{ animationDelay: "2.8s" }} />
+      </g>
+
       <circle cx="348" cy="86" r="86" fill="url(#sun-g)" opacity="0.55" />
       <circle cx="348" cy="86" r="30" fill="#ffe9b0" opacity="0.95" />
 
-      <g stroke="#ffe3ad" strokeWidth="1.2" opacity="0.35">
+      <g
+        className="svg-view animate-spin-slow"
+        style={{ transformOrigin: "348px 86px", animationDuration: "70s" }}
+        stroke="#ffe3ad"
+        strokeWidth="1.2"
+        opacity="0.35"
+      >
         <path d="M348 12V40" />
         <path d="M348 132V160" />
         <path d="M274 86H302" />
@@ -193,7 +221,7 @@ export function HeroScene({ className }: { className?: string }) {
         fill="url(#fg-g)"
       />
 
-      <g stroke="#2a0f0c" strokeWidth="1.4" fill="none" opacity="0.55">
+      <g className="animate-bob" stroke="#2a0f0c" strokeWidth="1.4" fill="none" opacity="0.55">
         <path d="M96 150c6-4 12-4 18 0" />
         <path d="M120 142c5-3 10-3 15 0" />
         <path d="M386 150c6-4 12-4 18 0" />

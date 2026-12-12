@@ -11,6 +11,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ShlokaCard } from "./ShlokaCard";
+import { ComicStrip } from "./comics/ComicStrip";
 import { useContent } from "./ContentProvider";
 import { UI, useT } from "@/lib/gita/strings";
 import { verseRef } from "@/lib/gita/text";
@@ -59,6 +60,8 @@ export function VerseSheet({
               </DialogHeader>
 
               <ShlokaCard verse={verse} showContext className="shadow-none" />
+
+              <ComicStrip verse={verse} stacked className="mt-5" />
 
               {related.length > 0 && (
                 <div className="mt-5">

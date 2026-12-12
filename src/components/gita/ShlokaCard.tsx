@@ -217,7 +217,7 @@ export function ShlokaCard({
   return (
     <article
       className={cn(
-        "relative overflow-hidden rounded-2xl border border-border bg-card shadow-sm",
+        "relative overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-shadow hover:shadow-md hover:shadow-saffron/15",
         className
       )}
     >

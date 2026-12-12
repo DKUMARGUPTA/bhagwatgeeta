@@ -3,6 +3,7 @@
 import { BookOpen, Feather, Landmark, Sparkles } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
 import { useContent } from "./ContentProvider";
+import { StoryMiniArt } from "./comics/ComicStrip";
 import { UI, useT } from "@/lib/gita/strings";
 import { verseRef } from "@/lib/gita/text";
 import type { GitaStory } from "@/lib/gita/types";
@@ -65,8 +66,11 @@ export function StoriesView({
                   onOpenStory(story);
                 }
               }}
-              className="cursor-pointer rounded-2xl border border-border bg-card p-4 transition-all hover:border-saffron/40 hover:shadow-sm sm:p-5"
+              className="group cursor-pointer overflow-hidden rounded-2xl border-2 border-[#26130a] bg-card transition-all hover:-translate-y-0.5 hover:shadow-md sm:p-0"
+              style={{ boxShadow: "3px 3px 0 rgba(38,19,10,0.8)" }}
             >
+              <StoryMiniArt story={story} />
+              <div className="p-4 sm:p-5">
               <div className="flex items-start gap-3">
                 <span className={cn("grid h-9 w-9 shrink-0 place-items-center rounded-xl", style.className)}>
                   <Icon className="h-4 w-4" />
@@ -108,6 +112,7 @@ export function StoriesView({
                     </button>
                   </div>
                 </div>
+              </div>
               </div>
             </article>
           );

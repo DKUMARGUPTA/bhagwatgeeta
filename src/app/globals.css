@@ -202,6 +202,184 @@
   }
 }
 
+/* ---------- comic / graphics effects ---------- */
+:root {
+  --comic-ink: #26130a;
+  --comic-paper: #fdf3df;
+  --comic-paper-2: #f7e6c4;
+  --comic-gold: #ffb02e;
+}
+.dark {
+  --comic-paper: #fbf0d8;
+  --comic-paper-2: #f3dfb8;
+}
+.svg-view {
+  transform-box: view-box;
+}
+.comic-halftone {
+  background-image: radial-gradient(color-mix(in oklab, var(--comic-ink) 22%, transparent) 1.1px, transparent 1.3px);
+  background-size: 7px 7px;
+}
+.comic-paper {
+  background:
+    radial-gradient(circle at 14% 18%, color-mix(in oklab, var(--gold) 16%, transparent), transparent 40%),
+    radial-gradient(circle at 88% 86%, color-mix(in oklab, var(--saffron) 12%, transparent), transparent 42%),
+    var(--comic-paper);
+}
+.comic-panel {
+  position: relative;
+  overflow: hidden;
+  border: 2px solid var(--comic-ink);
+  border-radius: 14px;
+  background: var(--comic-paper);
+  box-shadow: 4px 4px 0 color-mix(in oklab, var(--comic-ink) 85%, transparent);
+}
+.comic-caption {
+  display: inline-block;
+  max-width: 85%;
+  border: 2px solid var(--comic-ink);
+  border-radius: 8px;
+  background: var(--comic-gold);
+  color: var(--comic-ink);
+  padding: 2px 9px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  box-shadow: 2px 2px 0 color-mix(in oklab, var(--comic-ink) 85%, transparent);
+}
+.comic-bubble {
+  position: relative;
+  border: 2px solid var(--comic-ink);
+  border-radius: 14px;
+  background: #fffdf6;
+  color: #2b1608;
+  padding: 8px 11px;
+  box-shadow: 3px 3px 0 color-mix(in oklab, var(--comic-ink) 80%, transparent);
+}
+.comic-bubble::before {
+  content: "";
+  position: absolute;
+  top: -9px;
+  left: 22px;
+  width: 12px;
+  height: 12px;
+  background: #fffdf6;
+  border-top: 2px solid var(--comic-ink);
+  border-left: 2px solid var(--comic-ink);
+  transform: rotate(45deg);
+}
+.comic-bubble-right::before {
+  left: auto;
+  right: 22px;
+}
+.comic-number {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--comic-ink);
+  border-radius: 999px;
+  background: #fffdf6;
+  color: var(--comic-ink);
+  font-size: 11px;
+  font-weight: 800;
+  box-shadow: 2px 2px 0 color-mix(in oklab, var(--comic-ink) 85%, transparent);
+}
+.comic-starburst {
+  filter: drop-shadow(2px 2px 0 color-mix(in oklab, var(--comic-ink) 70%, transparent));
+}
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96) rotate(-0.5deg);
+  }
+  70% {
+    transform: translateY(-2px) scale(1.01) rotate(0.4deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+}
+.animate-pop {
+  opacity: 0;
+  animation: pop-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+@keyframes cloud-drift {
+  from {
+    transform: translateX(-7px);
+  }
+  to {
+    transform: translateX(7px);
+  }
+}
+.animate-cloud-drift {
+  transform-box: view-box;
+  animation: cloud-drift 16s ease-in-out infinite alternate;
+}
+@keyframes bob {
+  from {
+    transform: translateY(-2.5px);
+  }
+  to {
+    transform: translateY(2.5px);
+  }
+}
+.animate-bob {
+  transform-box: view-box;
+  animation: bob 3.2s ease-in-out infinite alternate;
+}
+@keyframes twinkle {
+  from {
+    opacity: 0.18;
+  }
+  to {
+    opacity: 0.9;
+  }
+}
+.animate-twinkle {
+  animation: twinkle 3.4s ease-in-out infinite alternate;
+}
+@keyframes halo-pulse {
+  from {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0.85;
+    transform: scale(1.06);
+  }
+}
+.animate-halo {
+  transform-box: view-box;
+  transform-origin: center;
+  animation: halo-pulse 5s ease-in-out infinite alternate;
+}
+@keyframes shimmer-sweep {
+  from {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  to {
+    transform: translateX(320%) skewX(-18deg);
+  }
+}
+.shimmer-sweep {
+  position: relative;
+  overflow: hidden;
+}
+.shimmer-sweep::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 34%;
+  background: linear-gradient(90deg, transparent, rgba(255, 244, 214, 0.38), transparent);
+  animation: shimmer-sweep 4.6s ease-in-out infinite;
+  pointer-events: none;
+}
+
 /* ---------- custom scrollbars ---------- */
 * {
   scrollbar-width: thin;

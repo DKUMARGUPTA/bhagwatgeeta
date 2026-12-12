@@ -197,6 +197,21 @@ export const UI = {
     versesInStory: { hi: "इस कहानी के श्लोक", en: "Verses in this story" },
     honestLabel: { hi: "यह गीता का पाठ नहीं, एक आधुनिक उदाहरण है।", en: "This is a modern illustration, not Gita text." },
   },
+  comic: {
+    stripTitle: { hi: "श्लोक-कॉमिक", en: "Verse comic" },
+    show: { hi: "कॉमिक पैनल देखें", en: "See comic panels" },
+    hide: { hi: "कॉमिक हटाएँ", en: "Hide comic" },
+    badge: { hi: "गीता कॉमिक", en: "Gita comic" },
+    p1: { hi: "स्थिति", en: "Setting" },
+    p2: { hi: "दुविधा", en: "Dilemma" },
+    p3: { hi: "कृष्ण-वाणी", en: "Krishna's word" },
+    battleCaption: { hi: "कुरुक्षेत्र की रणभूमि", en: "The field of Kurukshetra" },
+    dilemmaFallback: {
+      hi: "अर्जुन थम जाता है — मन के प्रश्न उठ खड़े होते हैं।",
+      en: "Arjuna halts — the questions of the heart rise.",
+    },
+    action: { hi: "आज का कदम", en: "Today's step" },
+  },
   saved: {
     title: { hi: "सहेजा और डायरी", en: "Saved & Journal" },
     bookmarks: { hi: "बुकमार्क", en: "Bookmarks" },
