@@ -21,7 +21,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
-import { HeroScene, LotusMark, PetalField } from "./motifs";
+import { LotusMark, PetalField } from "./motifs";
 import { ShlokaCard } from "./ShlokaCard";
 import { ComicStrip } from "./comics/ComicStrip";
 import { useContent } from "./ContentProvider";
@@ -129,7 +129,17 @@ export function HomeView({
             </Button>
           </div>
         </div>
-        <HeroScene className="relative -mt-1 block h-56 w-full opacity-95 sm:absolute sm:inset-y-0 sm:right-0 sm:mt-0 sm:h-full sm:w-[54%] sm:[mask-image:linear-gradient(to_right,transparent,black_24%)]" />
+        <img
+          src="/comics/hero.webp"
+          alt={lang === "hi"
+            ? "कुरुक्षेत्र का सूर्योदय — कृष्ण और अर्जुन का स्वर्ण रथ"
+            : "Kurukshetra at dawn — the golden chariot of Krishna and Arjuna"}
+          width={1200}
+          height={686}
+          loading="eager"
+          decoding="async"
+          className="relative -mt-1 block h-56 w-full object-cover object-[center_30%] [mask-image:linear-gradient(to_bottom,transparent,black_22%)] sm:absolute sm:inset-y-0 sm:right-0 sm:mt-0 sm:h-full sm:w-[54%] sm:object-center sm:[mask-image:linear-gradient(to_right,transparent,black_18%)]"
+        />
       </section>
 
       {/* Verse of the day */}

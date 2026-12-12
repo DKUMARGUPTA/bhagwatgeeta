@@ -43,6 +43,28 @@ export function ScenePlayerById({
 
 const CHAIN_LABELS = ["चिंतन", "आसक्ति", "कामना", "क्रोध", "मोह", "स्मृति-भ्रम", "पतन"];
 
+/**
+ * Illustrated backdrops per scene mood (bundled comic art — no runtime AI).
+ * The SVG stage assets still animate on top of the artwork.
+ */
+const SCENE_ART: Record<string, string> = {
+  action: "/comics/panel-battlefield.webp",
+  time: "/comics/panel-battlefield.webp",
+  anger: "/comics/panel-dilemma.webp",
+  restlessness: "/comics/panel-dilemma.webp",
+  wisdom: "/comics/panel-counsel.webp",
+  transformation: "/comics/panel-counsel.webp",
+  awakening: "/comics/panel-counsel.webp",
+  expansion: "/comics/panel-counsel.webp",
+  calm: "/comics/panel-modern.webp",
+  hope: "/comics/panel-modern.webp",
+  purification: "/comics/panel-modern.webp",
+};
+
+function artForMood(mood: string): string {
+  return SCENE_ART[mood] ?? "/comics/panel-counsel.webp";
+}
+
 const SVG_NS = "http://www.w3.org/2000/svg";
 
 function targetOf(root: HTMLElement | null, id: string): HTMLElement | SVGElement | null {
@@ -455,6 +477,21 @@ export function ScenePlayer({
     if (!ctx) return;
     ctx.fillStyle = palette.bg;
     ctx.fillRect(0, 0, 720, 520);
+    const art = new Image();
+    await new Promise<void>((resolve) => {
+      art.onload = () => resolve();
+      art.onerror = () => resolve();
+      art.src = artForMood(scene?.mood ?? "wisdom");
+    });
+    if (art.naturalWidth > 0) {
+      const ar = art.naturalWidth / art.naturalHeight;
+      const boxAr = 720 / 440;
+      let dw = 720;
+      let dh = 440;
+      if (ar > boxAr) dw = 440 * ar;
+      else dh = 720 / ar;
+      ctx.drawImage(art, (720 - dw) / 2, (440 - dh) / 2, dw, dh);
+    }
     ctx.drawImage(image, 0, 0, 720, 440);
     ctx.fillStyle = "#fff8e7";
     ctx.font = "600 24px system-ui, sans-serif";
@@ -474,7 +511,7 @@ export function ScenePlayer({
     } catch {
       /* canvas tainted — ignore */
     }
-  }, [lang, palette.bg, verse]);
+  }, [lang, palette.bg, scene, verse]);
 
   if (!scene) {
     return (
@@ -493,6 +530,21 @@ export function ScenePlayer({
         className="relative overflow-hidden rounded-2xl border border-border"
         style={{ background: palette.bg }}
       >
+        <img
+          src={artForMood(scene?.mood ?? "wisdom")}
+          alt=""
+          aria-hidden="true"
+          width={1344}
+          height={768}
+          loading="lazy"
+          decoding="async"
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0"
+          style={{ background: `linear-gradient(to top, ${palette.bg}e6 0%, ${palette.bg}66 46%, ${palette.bg}22 100%)` }}
+        />
         <svg
           ref={stageRef}
           viewBox="0 0 360 220"
@@ -503,9 +555,9 @@ export function ScenePlayer({
         >
           <defs>
             <linearGradient id={`sky-${verse.id.replace(".", "-")}`} x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor={palette.bg} />
-              <stop offset="72%" stopColor={palette.accent} stopOpacity="0.32" />
-              <stop offset="100%" stopColor={palette.accent} stopOpacity="0.55" />
+              <stop offset="0%" stopColor={palette.bg} stopOpacity="0.30" />
+              <stop offset="72%" stopColor={palette.accent} stopOpacity="0.16" />
+              <stop offset="100%" stopColor={palette.accent} stopOpacity="0.26" />
             </linearGradient>
             <radialGradient id={`halo-${verse.id.replace(".", "-")}`} cx="0.5" cy="0.5" r="0.5">
               <stop offset="0%" stopColor="var(--gold)" stopOpacity="0.55" />
@@ -542,8 +594,8 @@ export function ScenePlayer({
             )}
 
             <g data-anim="ground" data-hidden="false">
-              <path d="M-10 196c60-18 120-24 190-10 62 12 122 6 190-8v60H-10Z" fill={palette.bg} opacity="0.96" />
-              <path d="M-10 208c70-14 130-10 190 0 60 10 120 4 190-6v36H-10Z" fill="#000" opacity="0.28" />
+              <path d="M-10 196c60-18 120-24 190-10 62 12 122 6 190-8v60H-10Z" fill={palette.bg} opacity="0.55" />
+              <path d="M-10 208c70-14 130-10 190 0 60 10 120 4 190-6v36H-10Z" fill="#000" opacity="0.18" />
             </g>
 
             {scene.template === "expansion" && (
