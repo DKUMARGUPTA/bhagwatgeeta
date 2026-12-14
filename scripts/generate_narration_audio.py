@@ -25,7 +25,7 @@ from pathlib import Path
 
 import edge_tts
 
-REPO = Path("/home/z/my-project")
+REPO = Path(__file__).resolve().parent.parent
 VOICE = {"hi": "hi-IN-MadhurNeural", "en": "en-IN-PrabhatNeural"}
 GAP_SECONDS = 0.35
 REPORT_PATH = REPO / "content-review" / "narration-audio-report.md"

@@ -31,7 +31,7 @@ from pathlib import Path
 
 import pyarrow.parquet as pq
 
-REPO = Path("/home/z/my-project")
+REPO = Path(__file__).resolve().parent.parent
 OUT_DIR = REPO / "public" / "audio" / "sa"
 TMP_DIR = Path("/home/z/audio-shards")
 MANIFEST_PATH = REPO / "public" / "data" / "audio-manifest.json"
