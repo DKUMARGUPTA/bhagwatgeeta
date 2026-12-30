@@ -4,7 +4,7 @@ import { BookOpen, Bookmark, Clapperboard, Home, MessageCircle, ScrollText } fro
 import { cn } from "@/lib/utils";
 import { UI, useT } from "@/lib/gita/strings";
 
-export type View = "home" | "chat" | "read" | "animate" | "stories" | "saved";
+export type View = "home" | "chat" | "read" | "cinema" | "stories" | "saved";
 
 export function BottomNav({
   view,
@@ -19,7 +19,7 @@ export function BottomNav({
     { id: "home", icon: Home, label: UI.nav.home },
     { id: "chat", icon: MessageCircle, label: UI.nav.chat },
     { id: "read", icon: BookOpen, label: UI.nav.read },
-    { id: "animate", icon: Clapperboard, label: UI.nav.animate },
+    { id: "cinema", icon: Clapperboard, label: UI.nav.cinema },
     { id: "stories", icon: ScrollText, label: UI.nav.stories },
     { id: "saved", icon: Bookmark, label: UI.nav.saved },
   ];

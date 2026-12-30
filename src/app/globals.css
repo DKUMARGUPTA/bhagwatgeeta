@@ -339,3 +339,38 @@
     opacity: 1;
   }
 }
+
+/* ================= Katha Cinema ================= */
+@keyframes ken-in {
+  from { transform: scale(1.02) translate(0, 0); }
+  to   { transform: scale(1.16) translate(0, -1.5%); }
+}
+@keyframes ken-out {
+  from { transform: scale(1.18); }
+  to   { transform: scale(1.03); }
+}
+@keyframes ken-left {
+  from { transform: scale(1.14) translate(2.5%, 0); }
+  to   { transform: scale(1.14) translate(-2.5%, -1%); }
+}
+@keyframes ken-right {
+  from { transform: scale(1.14) translate(-2.5%, 0); }
+  to   { transform: scale(1.14) translate(2.5%, -1%); }
+}
+@keyframes caption-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-caption {
+  animation: caption-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.cinema-poster-shine {
+  background: linear-gradient(
+    115deg,
+    transparent 0%,
+    rgba(255, 235, 190, 0.14) 42%,
+    rgba(255, 235, 190, 0.28) 50%,
+    rgba(255, 235, 190, 0.14) 58%,
+    transparent 100%
+  );
+}

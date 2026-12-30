@@ -22,6 +22,12 @@ import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { HeroScene, LotusMark, PetalField } from "./motifs";
 import { ShlokaCard } from "./ShlokaCard";
 import { useContent } from "./ContentProvider";
+import {
+  formatDuration,
+  sceneTitle,
+  storyDuration,
+  type CinemaStory,
+} from "@/lib/gita/cinema";
 import { UI, useT } from "@/lib/gita/strings";
 import { useGitaStore } from "@/lib/gita/store";
 import { cn } from "@/lib/utils";
@@ -48,11 +54,15 @@ export function HomeView({
   onAsk,
   onOpenVerse,
   onOpenChapter,
+  cinemaStories,
+  onPlayCinema,
 }: {
-  onNavigate: (view: "chat" | "read" | "stories" | "saved") => void;
+  onNavigate: (view: "chat" | "read" | "cinema" | "stories" | "saved") => void;
   onAsk: (query: string) => void;
   onOpenVerse: (id: string) => void;
   onOpenChapter: (chapter: number) => void;
+  cinemaStories: CinemaStory[];
+  onPlayCinema: (story: CinemaStory) => void;
 }) {
   const { ready, error, index, verses, aux, reload } = useContent();
   const { lang, t } = useT();
@@ -127,6 +137,51 @@ export function HomeView({
         </div>
         <HeroScene className="relative -mt-1 block h-56 w-full opacity-95 sm:absolute sm:inset-y-0 sm:right-0 sm:mt-0 sm:h-full sm:w-[54%] sm:[mask-image:linear-gradient(to_right,transparent,black_24%)]" />
       </section>
+
+      {/* Katha Cinema showcase */}
+      {cinemaStories.length > 0 && (
+        <section aria-labelledby="cinema-heading">
+          <div className="mb-3 flex items-end justify-between gap-3">
+            <div>
+              <h3 id="cinema-heading" className="flex items-center gap-2 text-lg font-semibold tracking-tight">
+                <span className="grid h-7 w-7 place-items-center rounded-lg bg-saffron/12 text-saffron">
+                  <Sparkles className="h-4 w-4" />
+                </span>
+                {t(UI.cinema.title)}
+              </h3>
+              <p className="mt-0.5 text-xs text-muted-foreground">{t(UI.cinema.subtitle)}</p>
+            </div>
+            <button
+              type="button"
+              onClick={() => onNavigate("cinema")}
+              className="shrink-0 text-xs font-semibold text-saffron transition-colors hover:text-saffron/80"
+            >
+              {lang === "hi" ? "सब देखें" : "See all"}
+            </button>
+          </div>
+          <div className="hide-scrollbar -mx-4 flex gap-3 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0">
+            {cinemaStories.map((story) => (
+              <button
+                key={story.id}
+                type="button"
+                onClick={() => onPlayCinema(story)}
+                className="group relative h-48 w-32 shrink-0 overflow-hidden rounded-2xl border border-border shadow-sm transition-all hover:-translate-y-1 hover:border-gold/50 hover:shadow-lg sm:h-56 sm:w-40"
+                aria-label={`${t(UI.cinema.play)} ${sceneTitle(story, lang)}`}
+              >
+                <img src={story.cover} alt="" loading="lazy" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent" />
+                <div className="absolute right-2 top-2 grid h-8 w-8 place-items-center rounded-full bg-white/15 text-white opacity-0 backdrop-blur transition-opacity group-hover:opacity-100">
+                  <span className="text-[10px] font-bold">{formatDuration(storyDuration(story, lang))}m</span>
+                </div>
+                <div className="absolute inset-x-0 bottom-0 p-2.5 text-left">
+                  <p className="text-[13px] font-bold leading-tight text-white">{sceneTitle(story, lang)}</p>
+                  <p className="mt-0.5 text-[10px] text-white/60">{lang === "hi" ? story.tagline_hi : story.tagline_en}</p>
+                </div>
+              </button>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Verse of the day */}
       <section aria-labelledby="vod-heading">

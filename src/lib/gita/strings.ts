@@ -10,7 +10,7 @@ export const UI = {
     home: { hi: "होम", en: "Home" },
     chat: { hi: "बातचीत", en: "Chat" },
     read: { hi: "पढ़ें", en: "Read" },
-    animate: { hi: "दृश्य", en: "Animate" },
+    cinema: { hi: "कथा", en: "Cinema" },
     stories: { hi: "कहानियाँ", en: "Stories" },
     saved: { hi: "सहेजा", en: "Saved" },
   },
@@ -156,7 +156,7 @@ export const UI = {
   },
   chips: {
     story: { hi: "पूरी कहानी", en: "Full story" },
-    animate: { hi: "एनिमेशन", en: "Animate" },
+    animate: { hi: "कथा देखें", en: "Watch story" },
     listen: { hi: "सुनाओ", en: "Listen" },
     more: { hi: "और श्लोक", en: "More verses" },
     save: { hi: "सहेजें", en: "Save" },
@@ -186,6 +186,22 @@ export const UI = {
     chapterContext: { hi: "अध्याय संदर्भ", en: "Chapter context" },
     actionStep: { hi: "आज के लिए", en: "For today" },
     modernExample: { hi: "आज का उदाहरण", en: "Modern example" },
+  },
+  cinema: {
+    title: { hi: "कथा सिनेमा", en: "Katha Cinema" },
+    subtitle: {
+      hi: "गीता की कथाएँ — चित्रों और वाणी के साथ, एक वीडियो की तरह।",
+      en: "Gita stories — with pictures and voice, like a video.",
+    },
+    featured: { hi: "आज की कथा", en: "Featured story" },
+    allStories: { hi: "सभी कथाएँ", en: "All stories" },
+    play: { hi: "कथा चलाएँ", en: "Play story" },
+    offline: { hi: "ऑफ़लाइन चलती है", en: "Works offline" },
+    footer: {
+      hi: "सभी चित्र AI-निर्मित कला हैं · संवाद गीता के प्रमाणित पाठ पर आधारित",
+      en: "All artwork is AI-generated · narration is based on the Gita's authentic text",
+    },
+    loadError: { hi: "कथाएँ लोड नहीं हो सकीं। इंटरनेट चालू करके फिर कोशिश करें।", en: "Could not load stories. Check your connection and retry." },
   },
   stories: {
     title: { hi: "कहानियाँ", en: "Stories" },

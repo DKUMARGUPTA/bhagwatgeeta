@@ -8,8 +8,8 @@
  * so the dev server's changing asset hashes never poison the cache.
  */
 
-const CACHE = "gita-sarathi-v2";
-const PRECACHE = ["/", "/data/index.json", "/manifest.webmanifest", "/logo.svg"];
+const CACHE = "gita-sarathi-v3";
+const PRECACHE = ["/", "/data/index.json", "/cinema/cinema.json", "/manifest.webmanifest", "/logo.svg"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -74,6 +74,10 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
 
   if (url.pathname.startsWith("/data/")) {
+    event.respondWith(staleWhileRevalidate(request));
+    return;
+  }
+  if (url.pathname.startsWith("/cinema/")) {
     event.respondWith(staleWhileRevalidate(request));
     return;
   }
