@@ -2,21 +2,20 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useTheme } from "next-themes";
-import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
-import { Button } from "@/components/ui/button";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
 import { ContentProvider } from "./ContentProvider";
 import { HomeView } from "./HomeView";
 import { ChatView } from "./ChatView";
 import { ReadView } from "./ReadView";
-import { AnimateView } from "./AnimateView";
+import { CinemaView } from "./CinemaView";
 import { StoriesView } from "./StoriesView";
 import { SavedView } from "./SavedView";
 import { SettingsView } from "./SettingsView";
 import { VerseSheet, StorySheet } from "./Sheets";
-import { ScenePlayerById } from "./anim/ScenePlayer";
+import { CinemaPlayer } from "./cinema/CinemaPlayer";
+import { loadCinema, type CinemaStory } from "@/lib/gita/cinema";
 import type { View } from "./BottomNav";
 import { FONT_SCALE_PX, useGitaStore } from "@/lib/gita/store";
 import { requestChatSend } from "@/lib/gita/chatBridge";
@@ -30,8 +29,10 @@ export function GitaApp() {
   const [detailId, setDetailId] = useState<string | null>(null);
   const [detailStory, setDetailStory] = useState<GitaStory | null>(null);
   const [readChapter, setReadChapter] = useState<number | null>(null);
-  const [animateId, setAnimateId] = useState<string | null>(null);
-  const [sceneOpen, setSceneOpen] = useState(false);
+  const [cinemaStory, setCinemaStory] = useState<CinemaStory | null>(null);
+  const [cinemaStories, setCinemaStories] = useState<CinemaStory[]>([]);
+  const [cinemaLoading, setCinemaLoading] = useState(true);
+  const [cinemaError, setCinemaError] = useState<string | null>(null);
   const [settingsOpen, setSettingsOpen] = useState(false);
 
   const { t } = useT();
@@ -66,6 +67,25 @@ export function GitaApp() {
     document.documentElement.lang = lang;
   }, [lang]);
 
+  // Load the cinema manifest once; it is a small static file that the
+  // service worker caches, so replays work offline.
+  useEffect(() => {
+    let cancelled = false;
+    loadCinema()
+      .then((m) => {
+        if (cancelled) return;
+        setCinemaStories(m.stories);
+        setCinemaLoading(false);
+      })
+      .catch(() => {
+        if (cancelled) return;
+        setCinemaError(t(UI.cinema.loadError));
+        setCinemaLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [t]);
 
   const navigate = useCallback(
     (next: View) => {
@@ -87,10 +107,27 @@ export function GitaApp() {
     setView("read");
   }, []);
 
-  const openScene = useCallback((id: string) => {
-    setAnimateId(id);
-    setSceneOpen(true);
-  }, []);
+  const openCinema = useCallback(
+    (story: CinemaStory) => {
+      setCinemaStory(story);
+    },
+    []
+  );
+
+  const openCinemaForVerse = useCallback(
+    (verseId: string) => {
+      const chapter = Number(verseId.split(".")[0]);
+      const match =
+        cinemaStories.find((s) => s.verse_ids.some((v) => v === verseId)) ??
+        cinemaStories.find((s) => s.chapter === chapter);
+      if (match) {
+        setCinemaStory(match);
+      } else {
+        setView("cinema");
+      }
+    },
+    [cinemaStories]
+  );
 
   const ask = useCallback((query: string) => {
     requestChatSend(query);
@@ -111,7 +148,7 @@ export function GitaApp() {
         <main id="main-content" className="min-h-0 flex-1">
           {/* Chat stays mounted so the conversation survives tab switches. */}
           <div className={cn("flex h-full min-h-0 flex-col", view !== "chat" && "hidden")}>
-            <ChatView active={view === "chat"} onOpenVerse={openVerse} onOpenAnimate={openScene} />
+            <ChatView active={view === "chat"} onOpenVerse={openVerse} onOpenCinema={openCinemaForVerse} />
           </div>
 
           {view !== "chat" && (
@@ -125,11 +162,18 @@ export function GitaApp() {
                     setReadChapter(chapter);
                     setView("read");
                   }}
+                  cinemaStories={cinemaStories}
+                  onPlayCinema={openCinema}
                 />
               )}
               {view === "read" && <ReadView initialChapter={readChapter} onOpenVerse={openVerse} />}
-              {view === "animate" && (
-                <AnimateView initialVerseId={animateId} onOpenVerse={openVerse} />
+              {view === "cinema" && (
+                <CinemaView
+                  stories={cinemaStories}
+                  loading={cinemaLoading}
+                  error={cinemaError}
+                  onPlay={openCinema}
+                />
               )}
               {view === "stories" && (
                 <StoriesView
@@ -148,16 +192,18 @@ export function GitaApp() {
       <VerseSheet verseId={detailId} onClose={() => setDetailId(null)} onOpenVerse={openVerse} />
       <DeepLinkHandler onVerse={handleVerseLink} onChapter={handleChapterLink} />
 
-      <Dialog open={sceneOpen} onOpenChange={setSceneOpen}>
-        <DialogContent className="max-h-[92dvh] max-w-xl overflow-y-auto rounded-2xl" aria-describedby={undefined}>
-          <DialogHeader className="text-left">
-            <DialogTitle className="text-base font-semibold">
-              {lang === "hi" ? "श्लोक से दृश्य" : "Shloka to Scene"}
-            </DialogTitle>
-          </DialogHeader>
-          {animateId && <ScenePlayerById verseId={animateId} />}
-        </DialogContent>
-      </Dialog>
+      {cinemaStory && cinemaStories.length > 0 && (
+        <CinemaPlayer
+          story={cinemaStory}
+          stories={cinemaStories}
+          onOpenVerse={(id) => {
+            setCinemaStory(null);
+            setDetailId(id);
+          }}
+          onSelectStory={setCinemaStory}
+          onClose={() => setCinemaStory(null)}
+        />
+      )}
       <StorySheet
         story={detailStory}
         onClose={() => setDetailStory(null)}

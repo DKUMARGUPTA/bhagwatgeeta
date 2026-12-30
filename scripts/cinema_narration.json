@@ -1,0 +1,122 @@
+{
+  "arjuna-vishada": {
+    "title_hi": "अर्जुन का विषाद",
+    "title_en": "Arjuna's Despair",
+    "tagline_hi": "वह क्षण जब पैदा हुई गीता",
+    "tagline_en": "The moment that gave birth to the Gita",
+    "chapter": 1,
+    "verse_ids": ["1.47", "2.1"],
+    "scenes": [
+      {
+        "ken": "in",
+        "hi": "कुरुक्षेत्र की भोर आ चुकी थी। दो विशाल सेनाएँ आमने-सामने खड़ी थीं, और शंखनाद के साथ महायुद्ध शुरू होने वाला था।",
+        "en": "Dawn had broken over Kurukshetra. Two vast armies stood face to face, and with the sounding of conch shells, the great war was about to begin."
+      },
+      {
+        "ken": "left",
+        "hi": "अर्जुन ने अपने सारथी श्रीकृष्ण से कहा — अच्युत, मेरे रथ को दोनों सेनाओं के बीच ले चलो। मैं देखना चाहता हूँ कि आज युद्ध में कौन-कौन सामने है।",
+        "en": "Arjuna said to his charioteer Krishna — O Achyuta, place my chariot between the two armies. I wish to see who stands before me in this battle."
+      },
+      {
+        "ken": "right",
+        "hi": "पर जो देखा, उसे देखकर उनका हृदय काँप उठा। अपने ही पितामह भीष्म, गुरु द्रोणाचार्य, चाचा, भाई, मित्र — अपने ही लोग दोनों पक्षों में खड़े थे।",
+        "en": "But what he saw made his heart tremble. His own grandfather Bhishma, his teacher Drona, uncles, brothers, friends — his own people stood on both sides."
+      },
+      {
+        "ken": "in",
+        "hi": "अर्जुन के हाथ काँपने लगे। गांडीव धनुष उनके हाथों से छूटने लगा। तीर-तंज: शरीर जलने लगा, और मुख सूख गया।",
+        "en": "Arjuna's hands began to tremble. The Gandiva bow slipped from his grip. His body burned, and his mouth went dry."
+      },
+      {
+        "ken": "out",
+        "hi": "वे रथ पर नीचे बैठ गए और बोले — हे गोविंद, मैं नहीं लड़ूँगा। इस विजय में मुझे कोई सुख नहीं दिखता। युद्ध करके मैं इसे भी नहीं चाहता जिसके लिए यह सब है।",
+        "en": "He sat down on his chariot and said — O Govinda, I will not fight. I see no joy in this victory. I do not even want the kingdom, if it comes at this price."
+      },
+      {
+        "ken": "in",
+        "hi": "तब श्रीकृष्ण ने मुस्कुराकर कहा — तुम जिनके लिए शोक करते हो, वे योगी जीवन में मरते नहीं। आत्मा न कभी जन्म लेती है, न कभी मरती है। और वहीं से शुरू हुआ — श्रीमद्भगवद्गीता का अमर ज्ञान।",
+        "en": "Then Krishna smiled and said — you grieve for those who need no grief. The soul is never born, and it never dies. And from that moment began the timeless wisdom of the Bhagavad Gita."
+      }
+    ]
+  },
+  "vishvarupa": {
+    "title_hi": "विश्वरूप दर्शन",
+    "title_en": "The Cosmic Form",
+    "tagline_hi": "जब अर्जुन ने देखा ब्रह्मांड",
+    "tagline_en": "When Arjuna beheld the universe",
+    "chapter": 11,
+    "verse_ids": ["11.9", "11.32"],
+    "scenes": [
+      {
+        "ken": "in",
+        "hi": "गीता का ज्ञान बढ़ता गया। अब अर्जुन के मन में एक इच्छा जागी। उन्होंने विनम्रता से कहा — हे कृष्ण, यदि आप कृपा करें, तो अपना वास्तविक दिव्य स्वरूप दिखाइए।",
+        "en": "The teaching grew deeper. And now a desire awakened in Arjuna's heart. He humbly said — O Krishna, if you are pleased with me, show me your true cosmic form."
+      },
+      {
+        "ken": "in",
+        "hi": "श्रीकृष्ण बोले — पार्थ, तुम मुझे सारथी समझकर भूल गए। मेरा यह मानव रूप देखकर भ्रमित मत होओ। मैं तुम्हें दिव्य दृष्टि देता हूँ — ताकि तुम मेरा विराट स्वरूप सह सको।",
+        "en": "Krishna said — Partha, you forget who rides beside you. Do not be confused by this human form. I grant you divine eyes, so that you may behold my cosmic form."
+      },
+      {
+        "ken": "in",
+        "hi": "सहसा आकाश भर गया — हज़ारों मुख, अनंत नेत्र, सहस्र सूर्यों जैसी आभा! एक ही दिव्य देह में समस्त ब्रह्मांड। अर्जुन देखता रह गया।",
+        "en": "Suddenly the heavens filled — thousands of faces, endless eyes, radiance like a thousand suns! Within one divine body, the entire universe. Arjuna could only stare in wonder."
+      },
+      {
+        "ken": "out",
+        "hi": "फिर दिखा काल का भयंकर रूप। स्वयं भगवान बोले — मैं काल हूँ, लोकों का नाश करने वाला। सब सेनाएँ विनाश की ओर दौड़ी चली आ रही हैं।",
+        "en": "Then appeared the fierce form of Time. The Lord himself said — I am Time, the destroyer of worlds. All these armies are rushing toward their destruction."
+      },
+      {
+        "ken": "in",
+        "hi": "अर्जुन के रोंगटे खड़े हो गए। हाथ जोड़कर उन्होंने प्रार्थना की — हे विश्वेश्वर, माफ कीजिए। भ्रम में मैं आपको नाम से पुकारता रहा। कृपा करके पुनः अपना सौम्य प्रिय रूप धारण कीजिए।",
+        "en": "Arjuna's hair stood on end. With folded hands he prayed — O Lord of the universe, forgive me. In my ignorance, I called you merely by name. Please return to your gentle, beloved form."
+      },
+      {
+        "ken": "out",
+        "hi": "श्रीकृष्ण पुनः वही प्रिय सारथी बन गए — शांत, मधुर और सुंदर। बोले — यह रूप देखना मुझसे छोड़ किसी के लिए संभव नहीं। अब इस स्वरूप को छोड़कर, प्रेम से मेरा स्मरण करो।",
+        "en": "Krishna became once more the beloved charioteer — serene, sweet and beautiful. He said — no one but you has beheld this form. Now set it aside, and remember me with love."
+      }
+    ]
+  },
+  "sharanagati": {
+    "title_hi": "शरणागति — अंतिम वचन",
+    "title_en": "The Final Refuge",
+    "tagline_hi": "गीता का चरमोत्कर्ष — १८.६६",
+    "tagline_en": "The Gita's ultimate promise — 18.66",
+    "chapter": 18,
+    "verse_ids": ["18.66", "18.73"],
+    "scenes": [
+      {
+        "ken": "in",
+        "hi": "अठारहवें अध्याय में उपदेश समा कर लेने वाला था। श्रीकृष्ण ने कहा — पार्थ, यह सारा ज्ञान मैंने तुझे तेरे हित के लिए कहा है। अब जो तुझे ठीक लगे, वही कर।",
+        "en": "In the eighteenth chapter, the teaching was nearing its close. Krishna said — Partha, I have shared this wisdom for your good. Now do as you choose."
+      },
+      {
+        "ken": "in",
+        "hi": "और फिर वही अमृत वाक्य — सर्वधर्मान् परित्यज्य मामेकं शरणं व्रज। सब चिंताएँ छोड़कर केवल मेरी शरण में आ — मैं तुझे समस्त पापों से मुक्त कर दूँगा। शोक मत कर।",
+        "en": "And then, the immortal words — Abandon all anxieties and take refuge in me alone. I shall free you from all sins. Do not grieve."
+      },
+      {
+        "ken": "in",
+        "hi": "अर्जुन का सारा संशय विलीन हो गया। जैसे वर्षों का बोझ एक क्षण में उतर गया हो। उनके नयनों में अब आँसू नहीं — शांति थी।",
+        "en": "All of Arjuna's doubt melted away. As if a burden of years had lifted in a single moment. His eyes now held not tears, but peace."
+      },
+      {
+        "ken": "out",
+        "hi": "अर्जुन खड़े हुए और गांडीव को फिर से उठा लिया। अब उनके भीतर विषाद नहीं था — दृढ़ निश्चय था।",
+        "en": "Arjuna rose and lifted the Gandiva once more. Within him now there was no despair — only firm resolve."
+      },
+      {
+        "ken": "left",
+        "hi": "उन्होंने कहा — हे अच्युत, मेरा मोह नष्ट हो गया, स्मृति लब्ध हुई। मैं आपकी आज्ञा से तत्पर हूँ। और उन्होंने अपना देवदत्त शंख पुनः बजाया।",
+        "en": "He said — O Achyuta, my delusion is destroyed, my composure is restored. By your grace I stand ready. And he sounded his conch, the Devadatta, once more."
+      },
+      {
+        "ken": "in",
+        "hi": "यही है गीता का सार — जब जीवन में कोई राह न दिखे, तो सारा भार छोड़कर उस सच्चे आश्रय की ओर एक कदम बढ़ाओ। हर क्षण एक नया जन्म है।",
+        "en": "This is the essence of the Gita — when no path is visible in life, set down your burden and take one step toward the true refuge. Every moment is a new beginning."
+      }
+    ]
+  }
+}

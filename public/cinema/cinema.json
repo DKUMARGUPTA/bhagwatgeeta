@@ -1,0 +1,990 @@
+{
+ "version": 2,
+ "stories": [
+  {
+   "id": "arjuna-vishada",
+   "title_hi": "अर्जुन का विषाद",
+   "title_en": "Arjuna's Despair",
+   "tagline_hi": "वह क्षण जब पैदा हुई गीता",
+   "tagline_en": "The moment that gave birth to the Gita",
+   "chapter": 1,
+   "verse_ids": [
+    "1.47",
+    "2.1"
+   ],
+   "cover": "/cinema/arjuna-vishada/s4.jpg",
+   "scenes": [
+    {
+     "image": "/cinema/arjuna-vishada/s1.jpg",
+     "ken": "in",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "कुरुक्षेत्र की भोर आ चुकी थी"
+      },
+      {
+       "t": 3.58,
+       "text": "दो विशाल सेनाएँ आमने-सामने खड़ी थीं"
+      },
+      {
+       "t": 7.08,
+       "text": "और शंखनाद के साथ महायुद्ध शुरू"
+      },
+      {
+       "t": 9.68,
+       "text": "होने वाला था"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "Dawn had broken over Kurukshetra Two"
+      },
+      {
+       "t": 3.68,
+       "text": "vast armies stood face to face"
+      },
+      {
+       "t": 6.54,
+       "text": "and with the sounding of conch"
+      },
+      {
+       "t": 8.3,
+       "text": "shells the great war was about"
+      },
+      {
+       "t": 10.76,
+       "text": "to begin"
+      }
+     ],
+     "dur_hi": 11.86,
+     "audio_hi": "/cinema/audio/arjuna-vishada/hi/s1.mp3",
+     "dur_en": 12.36,
+     "audio_en": "/cinema/audio/arjuna-vishada/en/s1.mp3"
+    },
+    {
+     "image": "/cinema/arjuna-vishada/s2.jpg",
+     "ken": "left",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "अर्जुन ने अपने सारथी श्रीकृष्ण से"
+      },
+      {
+       "t": 2.7,
+       "text": "कहा अच्युत मेरे रथ को दोनों"
+      },
+      {
+       "t": 5.26,
+       "text": "सेनाओं के बीच ले चलो मैं"
+      },
+      {
+       "t": 8.38,
+       "text": "देखना चाहता हूँ कि आज युद्ध"
+      },
+      {
+       "t": 10.72,
+       "text": "में कौन-कौन सामने है"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "Arjuna said to his charioteer Krishna"
+      },
+      {
+       "t": 2.86,
+       "text": "O Achyuta place my chariot between"
+      },
+      {
+       "t": 5.57,
+       "text": "the two armies I wish to"
+      },
+      {
+       "t": 8.23,
+       "text": "see who stands before me in"
+      },
+      {
+       "t": 10.42,
+       "text": "this battle"
+      }
+     ],
+     "dur_hi": 14.05,
+     "audio_hi": "/cinema/audio/arjuna-vishada/hi/s2.mp3",
+     "dur_en": 12.15,
+     "audio_en": "/cinema/audio/arjuna-vishada/en/s2.mp3"
+    },
+    {
+     "image": "/cinema/arjuna-vishada/s3.jpg",
+     "ken": "right",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "पर जो देखा उसे देखकर उनका"
+      },
+      {
+       "t": 2.72,
+       "text": "हृदय काँप उठा अपने ही पितामह"
+      },
+      {
+       "t": 6.32,
+       "text": "भीष्म गुरु द्रोणाचार्य चाचा भाई मित्र"
+      },
+      {
+       "t": 10.26,
+       "text": "अपने ही लोग दोनों पक्षों में"
+      },
+      {
+       "t": 12.38,
+       "text": "खड़े थे"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "But what he saw made his"
+      },
+      {
+       "t": 1.88,
+       "text": "heart tremble His own grandfather Bhishma"
+      },
+      {
+       "t": 6.11,
+       "text": "his teacher Drona uncles brothers friends"
+      },
+      {
+       "t": 10.05,
+       "text": "his own people stood on both"
+      },
+      {
+       "t": 12.15,
+       "text": "sides"
+      }
+     ],
+     "dur_hi": 14.24,
+     "audio_hi": "/cinema/audio/arjuna-vishada/hi/s3.mp3",
+     "dur_en": 13.77,
+     "audio_en": "/cinema/audio/arjuna-vishada/en/s3.mp3"
+    },
+    {
+     "image": "/cinema/arjuna-vishada/s4.jpg",
+     "ken": "in",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "अर्जुन के हाथ काँपने लगे गांडीव"
+      },
+      {
+       "t": 3.83,
+       "text": "धनुष उनके हाथों से छूटने लगा"
+      },
+      {
+       "t": 7.58,
+       "text": "तीर-तंज शरीर जलने लगा और मुख"
+      },
+      {
+       "t": 10.39,
+       "text": "सूख गया"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "Arjuna's hands began to tremble The"
+      },
+      {
+       "t": 3.48,
+       "text": "Gandiva bow slipped from his grip"
+      },
+      {
+       "t": 6.81,
+       "text": "His body burned and his mouth"
+      },
+      {
+       "t": 9.17,
+       "text": "went dry"
+      }
+     ],
+     "dur_hi": 12.43,
+     "audio_hi": "/cinema/audio/arjuna-vishada/hi/s4.mp3",
+     "dur_en": 10.97,
+     "audio_en": "/cinema/audio/arjuna-vishada/en/s4.mp3"
+    },
+    {
+     "image": "/cinema/arjuna-vishada/s5.jpg",
+     "ken": "out",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "वे रथ पर नीचे बैठ गए"
+      },
+      {
+       "t": 2.26,
+       "text": "और बोले हे गोविंद मैं नहीं"
+      },
+      {
+       "t": 4.62,
+       "text": "लड़ूँगा इस विजय में मुझे कोई"
+      },
+      {
+       "t": 8.04,
+       "text": "सुख नहीं दिखता युद्ध करके मैं"
+      },
+      {
+       "t": 11.58,
+       "text": "इसे भी नहीं चाहता जिसके लिए"
+      },
+      {
+       "t": 13.75,
+       "text": "यह सब है"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "He sat down on his chariot"
+      },
+      {
+       "t": 2.45,
+       "text": "and said O Govinda I will"
+      },
+      {
+       "t": 5.09,
+       "text": "not fight I see no joy"
+      },
+      {
+       "t": 8.11,
+       "text": "in this victory I do not"
+      },
+      {
+       "t": 10.86,
+       "text": "even want the kingdom if it"
+      },
+      {
+       "t": 12.88,
+       "text": "comes at this price"
+      }
+     ],
+     "dur_hi": 16.3,
+     "audio_hi": "/cinema/audio/arjuna-vishada/hi/s5.mp3",
+     "dur_en": 15.41,
+     "audio_en": "/cinema/audio/arjuna-vishada/en/s5.mp3"
+    },
+    {
+     "image": "/cinema/arjuna-vishada/s6.jpg",
+     "ken": "in",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "तब श्रीकृष्ण ने मुस्कुराकर कहा तुम"
+      },
+      {
+       "t": 2.9,
+       "text": "जिनके लिए शोक करते हो वे"
+      },
+      {
+       "t": 5.17,
+       "text": "योगी जीवन में मरते नहीं आत्मा"
+      },
+      {
+       "t": 8.72,
+       "text": "न कभी जन्म लेती है न"
+      },
+      {
+       "t": 10.82,
+       "text": "कभी मरती है और वहीं से"
+      },
+      {
+       "t": 14.38,
+       "text": "शुरू हुआ श्रीमद्भगवद्गीता का अमर ज्ञान"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "Then Krishna smiled and said you"
+      },
+      {
+       "t": 2.71,
+       "text": "grieve for those who need no"
+      },
+      {
+       "t": 5.05,
+       "text": "grief The soul is never born"
+      },
+      {
+       "t": 8.53,
+       "text": "and it never dies And from"
+      },
+      {
+       "t": 11.45,
+       "text": "that moment began the timeless wisdom"
+      },
+      {
+       "t": 14.25,
+       "text": "of the Bhagavad Gita"
+      }
+     ],
+     "dur_hi": 18.89,
+     "audio_hi": "/cinema/audio/arjuna-vishada/hi/s6.mp3",
+     "dur_en": 16.51,
+     "audio_en": "/cinema/audio/arjuna-vishada/en/s6.mp3"
+    }
+   ]
+  },
+  {
+   "id": "vishvarupa",
+   "title_hi": "विश्वरूप दर्शन",
+   "title_en": "The Cosmic Form",
+   "tagline_hi": "जब अर्जुन ने देखा ब्रह्मांड",
+   "tagline_en": "When Arjuna beheld the universe",
+   "chapter": 11,
+   "verse_ids": [
+    "11.9",
+    "11.32"
+   ],
+   "cover": "/cinema/vishvarupa/s3.jpg",
+   "scenes": [
+    {
+     "image": "/cinema/vishvarupa/s1.jpg",
+     "ken": "in",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "गीता का ज्ञान बढ़ता गया अब"
+      },
+      {
+       "t": 3.43,
+       "text": "अर्जुन के मन में एक इच्छा"
+      },
+      {
+       "t": 5.5,
+       "text": "जागी उन्होंने विनम्रता से कहा हे"
+      },
+      {
+       "t": 9.12,
+       "text": "कृष्ण यदि आप कृपा करें तो"
+      },
+      {
+       "t": 11.85,
+       "text": "अपना वास्तविक दिव्य स्वरूप दिखाइए"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "The teaching grew deeper And now"
+      },
+      {
+       "t": 3.27,
+       "text": "a desire awakened in Arjuna's heart"
+      },
+      {
+       "t": 7.16,
+       "text": "He humbly said O Krishna if"
+      },
+      {
+       "t": 9.67,
+       "text": "you are pleased with me show"
+      },
+      {
+       "t": 11.97,
+       "text": "me your true cosmic form"
+      }
+     ],
+     "dur_hi": 15.6,
+     "audio_hi": "/cinema/audio/vishvarupa/hi/s1.mp3",
+     "dur_en": 14.81,
+     "audio_en": "/cinema/audio/vishvarupa/en/s1.mp3"
+    },
+    {
+     "image": "/cinema/vishvarupa/s2.jpg",
+     "ken": "in",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "श्रीकृष्ण बोले पार्थ तुम मुझे सारथी"
+      },
+      {
+       "t": 3.15,
+       "text": "समझकर भूल गए मेरा यह मानव"
+      },
+      {
+       "t": 6.68,
+       "text": "रूप देखकर भ्रमित मत होओ मैं"
+      },
+      {
+       "t": 10.18,
+       "text": "तुम्हें दिव्य दृष्टि देता हूँ ताकि"
+      },
+      {
+       "t": 12.74,
+       "text": "तुम मेरा विराट स्वरूप सह सको"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "Krishna said Partha you forget who"
+      },
+      {
+       "t": 2.79,
+       "text": "rides beside you Do not be"
+      },
+      {
+       "t": 5.77,
+       "text": "confused by this human form I"
+      },
+      {
+       "t": 9.09,
+       "text": "grant you divine eyes so that"
+      },
+      {
+       "t": 11.49,
+       "text": "you may behold my cosmic form"
+      }
+     ],
+     "dur_hi": 16.22,
+     "audio_hi": "/cinema/audio/vishvarupa/hi/s2.mp3",
+     "dur_en": 14.76,
+     "audio_en": "/cinema/audio/vishvarupa/en/s2.mp3"
+    },
+    {
+     "image": "/cinema/vishvarupa/s3.jpg",
+     "ken": "in",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "सहसा आकाश भर गया हज़ारों मुख"
+      },
+      {
+       "t": 3.06,
+       "text": "अनंत नेत्र सहस्र सूर्यों जैसी आभा"
+      },
+      {
+       "t": 7.46,
+       "text": "एक ही दिव्य देह में समस्त"
+      },
+      {
+       "t": 9.29,
+       "text": "ब्रह्मांड अर्जुन देखता रह गया"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "Suddenly the heavens filled thousands of"
+      },
+      {
+       "t": 2.65,
+       "text": "faces endless eyes radiance like a"
+      },
+      {
+       "t": 5.97,
+       "text": "thousand suns Within one divine body"
+      },
+      {
+       "t": 9.92,
+       "text": "the entire universe Arjuna could only"
+      },
+      {
+       "t": 13.57,
+       "text": "stare in wonder"
+      }
+     ],
+     "dur_hi": 13.79,
+     "audio_hi": "/cinema/audio/vishvarupa/hi/s3.mp3",
+     "dur_en": 15.88,
+     "audio_en": "/cinema/audio/vishvarupa/en/s3.mp3"
+    },
+    {
+     "image": "/cinema/vishvarupa/s4.jpg",
+     "ken": "out",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "फिर दिखा काल का भयंकर रूप"
+      },
+      {
+       "t": 3.36,
+       "text": "स्वयं भगवान बोले मैं काल हूँ"
+      },
+      {
+       "t": 6.04,
+       "text": "लोकों का नाश करने वाला सब"
+      },
+      {
+       "t": 9.28,
+       "text": "सेनाएँ विनाश की ओर दौड़ी चली"
+      },
+      {
+       "t": 11.64,
+       "text": "आ रही हैं"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "Then appeared the fierce form of"
+      },
+      {
+       "t": 2.48,
+       "text": "Time The Lord himself said I"
+      },
+      {
+       "t": 5.72,
+       "text": "am Time the destroyer of worlds"
+      },
+      {
+       "t": 9.17,
+       "text": "All these armies are rushing toward"
+      },
+      {
+       "t": 11.94,
+       "text": "their destruction"
+      }
+     ],
+     "dur_hi": 14.11,
+     "audio_hi": "/cinema/audio/vishvarupa/hi/s4.mp3",
+     "dur_en": 14.11,
+     "audio_en": "/cinema/audio/vishvarupa/en/s4.mp3"
+    },
+    {
+     "image": "/cinema/vishvarupa/s5.jpg",
+     "ken": "in",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "अर्जुन के रोंगटे खड़े हो गए"
+      },
+      {
+       "t": 3.32,
+       "text": "हाथ जोड़कर उन्होंने प्रार्थना की हे"
+      },
+      {
+       "t": 6.19,
+       "text": "विश्वेश्वर माफ कीजिए भ्रम में मैं"
+      },
+      {
+       "t": 10.18,
+       "text": "आपको नाम से पुकारता रहा कृपा"
+      },
+      {
+       "t": 13.76,
+       "text": "करके पुनः अपना सौम्य प्रिय रूप"
+      },
+      {
+       "t": 16.28,
+       "text": "धारण कीजिए"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "Arjuna's hair stood on end With"
+      },
+      {
+       "t": 3.6,
+       "text": "folded hands he prayed O Lord"
+      },
+      {
+       "t": 6.07,
+       "text": "of the universe forgive me In"
+      },
+      {
+       "t": 9.27,
+       "text": "my ignorance I called you merely"
+      },
+      {
+       "t": 12.01,
+       "text": "by name Please return to your"
+      },
+      {
+       "t": 15.04,
+       "text": "gentle beloved form"
+      }
+     ],
+     "dur_hi": 18.55,
+     "audio_hi": "/cinema/audio/vishvarupa/hi/s5.mp3",
+     "dur_en": 17.79,
+     "audio_en": "/cinema/audio/vishvarupa/en/s5.mp3"
+    },
+    {
+     "image": "/cinema/vishvarupa/s6.jpg",
+     "ken": "out",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "श्रीकृष्ण पुनः वही प्रिय सारथी बन"
+      },
+      {
+       "t": 2.84,
+       "text": "गए शांत मधुर और सुंदर बोले"
+      },
+      {
+       "t": 6.74,
+       "text": "यह रूप देखना मुझसे छोड़ किसी"
+      },
+      {
+       "t": 9.21,
+       "text": "के लिए संभव नहीं अब इस"
+      },
+      {
+       "t": 12.39,
+       "text": "स्वरूप को छोड़कर प्रेम से मेरा"
+      },
+      {
+       "t": 14.79,
+       "text": "स्मरण करो"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "Krishna became once more the beloved"
+      },
+      {
+       "t": 2.52,
+       "text": "charioteer serene sweet and beautiful He"
+      },
+      {
+       "t": 6.86,
+       "text": "said no one but you has"
+      },
+      {
+       "t": 8.91,
+       "text": "beheld this form Now set it"
+      },
+      {
+       "t": 12.08,
+       "text": "aside and remember me with love"
+      }
+     ],
+     "dur_hi": 16.8,
+     "audio_hi": "/cinema/audio/vishvarupa/hi/s6.mp3",
+     "dur_en": 15.6,
+     "audio_en": "/cinema/audio/vishvarupa/en/s6.mp3"
+    }
+   ]
+  },
+  {
+   "id": "sharanagati",
+   "title_hi": "शरणागति — अंतिम वचन",
+   "title_en": "The Final Refuge",
+   "tagline_hi": "गीता का चरमोत्कर्ष — १८.६६",
+   "tagline_en": "The Gita's ultimate promise — 18.66",
+   "chapter": 18,
+   "verse_ids": [
+    "18.66",
+    "18.73"
+   ],
+   "cover": "/cinema/sharanagati/s3.jpg",
+   "scenes": [
+    {
+     "image": "/cinema/sharanagati/s1.jpg",
+     "ken": "in",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "अठारहवें अध्याय में उपदेश समा कर"
+      },
+      {
+       "t": 2.81,
+       "text": "लेने वाला था श्रीकृष्ण ने कहा"
+      },
+      {
+       "t": 6.42,
+       "text": "पार्थ यह सारा ज्ञान मैंने तुझे"
+      },
+      {
+       "t": 9.1,
+       "text": "तेरे हित के लिए कहा है"
+      },
+      {
+       "t": 12.32,
+       "text": "अब जो तुझे ठीक लगे वही"
+      },
+      {
+       "t": 14.56,
+       "text": "कर"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "In the eighteenth chapter the teaching"
+      },
+      {
+       "t": 2.69,
+       "text": "was nearing its close Krishna said"
+      },
+      {
+       "t": 6.2,
+       "text": "Partha I have shared this wisdom"
+      },
+      {
+       "t": 9.06,
+       "text": "for your good Now do as"
+      },
+      {
+       "t": 11.83,
+       "text": "you choose"
+      }
+     ],
+     "dur_hi": 16.01,
+     "audio_hi": "/cinema/audio/sharanagati/hi/s1.mp3",
+     "dur_en": 13.53,
+     "audio_en": "/cinema/audio/sharanagati/en/s1.mp3"
+    },
+    {
+     "image": "/cinema/sharanagati/s2.jpg",
+     "ken": "in",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "और फिर वही अमृत वाक्य सर्वधर्मान्"
+      },
+      {
+       "t": 3.23,
+       "text": "परित्यज्य मामेकं शरणं व्रज सब चिंताएँ"
+      },
+      {
+       "t": 7.43,
+       "text": "छोड़कर केवल मेरी शरण में आ"
+      },
+      {
+       "t": 9.97,
+       "text": "मैं तुझे समस्त पापों से मुक्त"
+      },
+      {
+       "t": 12.24,
+       "text": "कर दूँगा शोक मत कर"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "And then the immortal words Abandon"
+      },
+      {
+       "t": 3.5,
+       "text": "all anxieties and take refuge in"
+      },
+      {
+       "t": 6.54,
+       "text": "me alone I shall free you"
+      },
+      {
+       "t": 9.5,
+       "text": "from all sins Do not grieve"
+      }
+     ],
+     "dur_hi": 16.17,
+     "audio_hi": "/cinema/audio/sharanagati/hi/s2.mp3",
+     "dur_en": 13.64,
+     "audio_en": "/cinema/audio/sharanagati/en/s2.mp3"
+    },
+    {
+     "image": "/cinema/sharanagati/s3.jpg",
+     "ken": "in",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "अर्जुन का सारा संशय विलीन हो"
+      },
+      {
+       "t": 2.34,
+       "text": "गया जैसे वर्षों का बोझ एक"
+      },
+      {
+       "t": 5.85,
+       "text": "क्षण में उतर गया हो उनके"
+      },
+      {
+       "t": 8.96,
+       "text": "नयनों में अब आँसू नहीं शांति"
+      },
+      {
+       "t": 11.4,
+       "text": "थी"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "All of Arjuna's doubt melted away"
+      },
+      {
+       "t": 3.44,
+       "text": "As if a burden of years"
+      },
+      {
+       "t": 5.62,
+       "text": "had lifted in a single moment"
+      },
+      {
+       "t": 8.64,
+       "text": "His eyes now held not tears"
+      },
+      {
+       "t": 11.32,
+       "text": "but peace"
+      }
+     ],
+     "dur_hi": 12.9,
+     "audio_hi": "/cinema/audio/sharanagati/hi/s3.mp3",
+     "dur_en": 13.04,
+     "audio_en": "/cinema/audio/sharanagati/en/s3.mp3"
+    },
+    {
+     "image": "/cinema/sharanagati/s4.jpg",
+     "ken": "out",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "अर्जुन खड़े हुए और गांडीव को"
+      },
+      {
+       "t": 2.47,
+       "text": "फिर से उठा लिया अब उनके"
+      },
+      {
+       "t": 5.68,
+       "text": "भीतर विषाद नहीं था दृढ़ निश्चय"
+      },
+      {
+       "t": 8.31,
+       "text": "था"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "Arjuna rose and lifted the Gandiva"
+      },
+      {
+       "t": 2.59,
+       "text": "once more Within him now there"
+      },
+      {
+       "t": 5.95,
+       "text": "was no despair only firm resolve"
+      }
+     ],
+     "dur_hi": 9.82,
+     "audio_hi": "/cinema/audio/sharanagati/hi/s4.mp3",
+     "dur_en": 9.8,
+     "audio_en": "/cinema/audio/sharanagati/en/s4.mp3"
+    },
+    {
+     "image": "/cinema/sharanagati/s5.jpg",
+     "ken": "left",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "उन्होंने कहा हे अच्युत मेरा मोह"
+      },
+      {
+       "t": 2.7,
+       "text": "नष्ट हो गया स्मृति लब्ध हुई"
+      },
+      {
+       "t": 6.17,
+       "text": "मैं आपकी आज्ञा से तत्पर हूँ"
+      },
+      {
+       "t": 9.68,
+       "text": "और उन्होंने अपना देवदत्त शंख पुनः"
+      },
+      {
+       "t": 12.44,
+       "text": "बजाया"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "He said O Achyuta my delusion"
+      },
+      {
+       "t": 2.84,
+       "text": "is destroyed my composure is restored"
+      },
+      {
+       "t": 6.92,
+       "text": "By your grace I stand ready"
+      },
+      {
+       "t": 10.1,
+       "text": "And he sounded his conch the"
+      },
+      {
+       "t": 12.15,
+       "text": "Devadatta once more"
+      }
+     ],
+     "dur_hi": 14.21,
+     "audio_hi": "/cinema/audio/sharanagati/hi/s5.mp3",
+     "dur_en": 14.86,
+     "audio_en": "/cinema/audio/sharanagati/en/s5.mp3"
+    },
+    {
+     "image": "/cinema/sharanagati/s6.jpg",
+     "ken": "in",
+     "captions_hi": [
+      {
+       "t": 0.11,
+       "text": "यही है गीता का सार जब"
+      },
+      {
+       "t": 2.24,
+       "text": "जीवन में कोई राह न दिखे"
+      },
+      {
+       "t": 4.65,
+       "text": "तो सारा भार छोड़कर उस सच्चे"
+      },
+      {
+       "t": 7.12,
+       "text": "आश्रय की ओर एक कदम बढ़ाओ"
+      },
+      {
+       "t": 10.57,
+       "text": "हर क्षण एक नया जन्म है"
+      }
+     ],
+     "captions_en": [
+      {
+       "t": 0.1,
+       "text": "This is the essence of the"
+      },
+      {
+       "t": 1.8,
+       "text": "Gita when no path is visible"
+      },
+      {
+       "t": 4.68,
+       "text": "in life set down your burden"
+      },
+      {
+       "t": 7.4,
+       "text": "and take one step toward the"
+      },
+      {
+       "t": 9.52,
+       "text": "true refuge Every moment is a"
+      },
+      {
+       "t": 12.61,
+       "text": "new beginning"
+      }
+     ],
+     "dur_hi": 14.37,
+     "audio_hi": "/cinema/audio/sharanagati/hi/s6.mp3",
+     "dur_en": 14.52,
+     "audio_en": "/cinema/audio/sharanagati/en/s6.mp3"
+    }
+   ]
+  }
+ ]
+}

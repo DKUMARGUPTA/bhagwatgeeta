@@ -54,11 +54,11 @@ function entryId(): string {
 export function ChatView({
   active,
   onOpenVerse,
-  onOpenAnimate,
+  onOpenCinema,
 }: {
   active: boolean;
   onOpenVerse: (id: string) => void;
-  onOpenAnimate?: (id: string) => void;
+  onOpenCinema?: (id: string) => void;
 }) {
   const { ready, aux, search, stories, verses } = useContent();
   const { lang, t } = useT();
@@ -267,8 +267,8 @@ export function ChatView({
         break;
       }
       case "animate":
-        if (verse && onOpenAnimate) {
-          onOpenAnimate(verse.id);
+        if (verse && onOpenCinema) {
+          onOpenCinema(verse.id);
         } else {
           toast.info(t(UI.chat.followupsAnimation));
         }
@@ -362,7 +362,7 @@ export function ChatView({
                 speakingId={speakingId}
                 onChip={(chip) => handleChip(chip.action, chipVerse(chip))}
                 onOpenVerse={onOpenVerse}
-                onAnimate={onOpenAnimate}
+                onCinema={onOpenCinema}
               />
             ))}
 
@@ -450,14 +450,14 @@ function MessageBubble({
   speakingId,
   onChip,
   onOpenVerse,
-  onAnimate,
+  onCinema,
 }: {
   entry: ChatEntry;
   lang: "hi" | "en";
   speakingId: string | null;
   onChip: (chip: Chip) => void;
   onOpenVerse: (id: string) => void;
-  onAnimate?: (id: string) => void;
+  onCinema?: (id: string) => void;
 }) {
   const { t } = useT();
 
@@ -505,7 +505,7 @@ function MessageBubble({
               if (verse) onChip({ id: `l-${verse.id}`, label: "", action: { type: "listen", verseId: verse.id } });
             }}
             onOpenVerse={onOpenVerse}
-            onAnimate={onAnimate}
+            onCinema={onCinema}
           />
         ))}
 
@@ -567,14 +567,14 @@ function BlockRenderer({
   speakingId,
   onListen,
   onOpenVerse,
-  onAnimate,
+  onCinema,
 }: {
   block: ChatBlock;
   lang: "hi" | "en";
   speakingId: string | null;
   onListen: () => void;
   onOpenVerse: (id: string) => void;
-  onAnimate?: (id: string) => void;
+  onCinema?: (id: string) => void;
 }) {
   const { t } = useT();
 
@@ -619,7 +619,7 @@ function BlockRenderer({
           compact
           showContext={false}
           onOpen={onOpenVerse}
-          onAnimate={onAnimate}
+          onCinema={onCinema}
           className="shadow-none"
         />
       );
@@ -636,7 +636,7 @@ function BlockRenderer({
             showContext={false}
             initialWords
             onOpen={onOpenVerse}
-            onAnimate={onAnimate}
+            onCinema={onCinema}
             className="shadow-none"
           />
         </div>

@@ -44,7 +44,7 @@ export function ShlokaCard({
   showContext = true,
   initialWords = false,
   onOpen,
-  onAnimate,
+  onCinema,
   className,
 }: {
   verse: GitaVerse;
@@ -52,7 +52,7 @@ export function ShlokaCard({
   showContext?: boolean;
   initialWords?: boolean;
   onOpen?: (verseId: string) => void;
-  onAnimate?: (verseId: string) => void;
+  onCinema?: (verseId: string) => void;
   className?: string;
 }) {
   const { lang, t } = useT();
@@ -447,13 +447,13 @@ export function ShlokaCard({
           >
             <Copy className="h-3.5 w-3.5" />
           </Button>
-          {onAnimate && (
+          {onCinema && (
             <Button
               variant="ghost"
               size="sm"
               className="h-9 rounded-full px-2.5 text-xs"
-              onClick={() => onAnimate(verse.id)}
-              aria-label={lang === "hi" ? "दृश्य देखें" : "Watch scene"}
+              onClick={() => onCinema(verse.id)}
+              aria-label={lang === "hi" ? "कथा देखें" : "Watch story"}
             >
               <Clapperboard className="h-3.5 w-3.5" />
             </Button>
