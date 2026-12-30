@@ -584,6 +584,8 @@
   font-family: var(--font-devanagari-web), "Noto Serif Devanagari", "Noto Sans Devanagari",
     "Kohinoor Devanagari", "Mangal", "Devanagari Sangam MN", "Sanskrit Text", "Nirmala UI",
     var(--font-geist-sans), serif;
+}
+
 /* ================= Katha Cinema ================= */
 @keyframes ken-in {
   from { transform: scale(1.02) translate(0, 0); }
