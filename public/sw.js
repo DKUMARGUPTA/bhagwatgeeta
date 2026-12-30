@@ -8,7 +8,7 @@
  * so the dev server's changing asset hashes never poison the cache.
  */
 
-const CACHE = "gita-sarathi-v3";
+const CACHE = "gita-sarathi-v4";
 const PRECACHE = ["/", "/data/index.json", "/cinema/cinema.json", "/manifest.webmanifest", "/logo.svg"];
 
 self.addEventListener("install", (event) => {
@@ -78,6 +78,12 @@ self.addEventListener("fetch", (event) => {
     return;
   }
   if (url.pathname.startsWith("/cinema/")) {
+    event.respondWith(staleWhileRevalidate(request));
+    return;
+  }
+  // Verse audio (public/media/audio): cache as it is played so listened
+  // verses keep working offline without precaching ~200 MB upfront.
+  if (url.pathname.startsWith("/media/")) {
     event.respondWith(staleWhileRevalidate(request));
     return;
   }
